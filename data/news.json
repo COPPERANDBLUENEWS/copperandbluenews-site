@@ -1,14 +1,30 @@
 {
- "updated": "2026-11-28T19:33:28Z",
+ "updated": "2026-11-28T20:27:48Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (3)",
-  "Google News (90)"
+  "Sportsnet (2)",
+  "Google News (91)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Oilers at Kraken projected lineups",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONGQxcXVxSjJrRWNwWkUzNGVvRjZHSnltcENCLUVDZGdLMmdUUVBINEh4dE1jTms0VnJ4cElicDkzQU9xVGZpRDlpM3hPbURHeXh0a3JDX2Q5ZDhyTnZnbFB5cS1xdFpCTUdPWDlNMzUzRURUUHVGTGwzeHcwSzdFcDNPNk9qTlpTRHo1c3NB?oc=5",
+   "source": "NHL.com",
+   "published": "2026-11-28T20:13:01Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "\"It Was Terrible:\" Oilers Blow Another Lead In Fifth Straight Loss",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUFISUcwZEsxZVBrMl9OQ0JLbHZqSFNybVptSHh5NTZXMkJYRXkyZDgzcU9sMTBTM0lGYkVYcjFqN0ttVzRhaWNTa2k2bHJOdndicnVaWXRZUU1sYVRObWRQdmpOeUYzS09Mb2pGdXJiN1J0UnRST2ZVUXBrSVJ1ZGF0aW1ZMS1YUGM5LW0yeFFraWxKZ1d0ZFRES09RblVLQm8tTElwT0RlWEktLTlsOXgzVFB6QmhPT1hKb0Fn?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-11-28T19:50:27Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Kraken Rally Past Oilers as Kakko Strikes Twice in Third Period",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BbFhaMHNja2tUM0NoSEVzSnNsQTgwNlZ3WF9WMXJoTy1uMnBUczluQjBKV1pZcDJSZF9pWVluelBCNG9kNk1vMXBOS240eC1aQUVVOU4tR2RoQmRTVGdOZDZhWjlpNUJHVzhfanR4d2FYd0s3QVE?oc=5",
@@ -22,14 +38,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2VRdk1qdDBIeHdEUDFUNmxwNzEwcHpVTW45b016OG5KaW5qdWJjaHJ2UU9qbDRvV3BQLWJZTkhBUVhtNVB2YmFxcVI3UFZfMTdIU2MzUlEyQngzdFZaRFV0SmhCZllVZjZYNTE2aU1WWE9ZZ1JuYmlhSU83MWdLd2Q2RUJFa3BCNTk0MHZOYzBVMnJxYlhYUm1XQVNkVmduNzcyM0t3NnBrY3RsQmc3QjhoQldRSTUt?oc=5",
    "source": "Davy Jones' Locker Room",
    "published": "2026-11-28T18:26:43Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Behind Kaapo Kakko, Kraken look for home-and-home sweep of Oilers",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN2VoVXdCNnlwd3R0dVlkMll5Qkt4NXdQb2c1bFZQeTNhRHhrcjJlV2dTOXVKT2NvOXlfSWxZMzZLY0FNaFNfdGMtY0ZpdlJxYnZBY0lRSnF4enJZYjJUQ0RZNWdpTi04eGdJODZXUUM0VGJhdnBjTE9nWGdpQnFyVXlJS0J3cnhTTWJYTkRoR3dOcl83Y1B3Tl9VUG5jWUU?oc=5",
-   "source": "WJOX-FM",
-   "published": "2026-11-28T17:35:30Z",
    "snippet": "",
    "via": "google"
   },
@@ -146,14 +154,6 @@
    "via": "google"
   },
   {
-   "title": "Wow: Well-rested Edmonton Oilers put back to sleep by the Seattle Kraken",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEE4b3JLc0tsUldVeDhYZnJhWnNQY0pnMWJrMjJTblNNX2pmeGo5c2oxTlVzYi1GUko1M0I3YmNYdElTdmp4Vjd6aEJzQnFNSVJQZ0JlRXhQVWlJa3ZxZW1qckdrQUs5UkgybS11elAyS21uSjN3bWRZUzBXOUtpRDZNRXk3cmlZUkVjbTgyNTBuWW1jaUNlbVFvdldnYWp4Q2NzWUNvdHRtcldWZ2MwN1E3X3VJZEV2LTBhZXZZaUVPWDR6clZITVNR?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-11-28T11:42:09Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
    "url": "https://www.nhl.com/oilers/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026-x2526",
    "source": "EdmontonOilers.com",
@@ -166,13 +166,6 @@
    "source": "NHL.com",
    "published": "2026-11-28T05:00:00Z",
    "snippet": "NHL.com's fantasy staff continues to cover the latest trends and storylines in the League through the lens of NHL EDGE puck and player tracker stats. Today, we look at three advanced stats…"
-  },
-  {
-   "title": "NHL Highlights: Kraken 4, Oilers 2",
-   "url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-kraken-4-oilers-2/",
-   "source": "Sportsnet",
-   "published": "2026-11-28T04:06:46Z",
-   "snippet": "Kaapo Kakko had two goals and Matty Beniers had two assists as the Seattle Kraken beat the Edmonton Oilers 4-2."
   },
   {
    "title": "Oilers’ McDavid snipes top corner for power-play goal vs. Kraken",
@@ -278,6 +271,13 @@
    "source": "EdmontonOilers.com",
    "published": "2026-11-24T00:26:57.813Z",
    "snippet": "EDMONTON, AB - The Edmonton Oilers have acquired forward Austin Roest from the Nashville Predators in exchange for forward James Stefan. Roest (5’10”, 185 lbs, 22) has appeared in 15 games…"
+  },
+  {
+   "title": "Blues rally from three down in third period, defeat Oilers in shootout",
+   "url": "https://www.nhl.com/news/edmonton-oilers-st-louis-blues-game-recap-november-22-2026",
+   "source": "NHL.com",
+   "published": "2026-11-23T04:54:00Z",
+   "snippet": "ST. LOUIS -- Jimmy Snuggerud had a goal and an assist for the St. Louis Blues, who rallied from a three-goal deficit in the third period for a 5-4 shootout win against the Edmonton Oilers…"
   }
  ]
 }
