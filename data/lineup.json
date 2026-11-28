@@ -285,6 +285,12 @@
  },
  "scratches": [
   {
+   "id": 8483455,
+   "name": "Isaac Howard",
+   "num": 53,
+   "pos": "L"
+  },
+  {
    "id": 8482166,
    "name": "Shakir Mukhamadullin",
    "num": 85,
@@ -477,5 +483,5 @@
    "note": null
   }
  },
- "updated": "2026-11-28T17:26:39Z"
+ "updated": "2026-11-28T21:53:33Z"
 }
