@@ -1,157 +1,20 @@
 {
- "updated": "2026-11-28T21:53:29Z",
+ "updated": "2026-11-28T22:24:05Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (2)",
-  "Google News (91)"
+  "Sportsnet (2)"
  ],
  "errors": [
-  "Edmonton Journal: syntax error: line 1, column 0"
+  "Edmonton Journal: syntax error: line 1, column 0",
+  "Google News: HTTP Error 503: Service Unavailable"
  ],
  "items": [
   {
-   "title": "GDB 29.0: Oilers look to snap five-game losing streak in rematch vs. the Kraken (9PM MT, SNW)",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNDVvQVhBN0FvbVFuUkpjTXNQZHVxWUJIbHJTWFlkcHpwNC1hQkpnTl9mSndwQmVjQTkycFpsMUY1M3FrYVVVUEJpV0dRSnIxNU52M29RTVVxYThRbEE0Nk9DSUY3VnBaRUdxaEhVckl4YWc0SkJwQ0p4QlJnc0toYWNXcDJRcVRUTzYzRm5MalFDX2VMOFNTS3B6UHk1T3hERnJNT3h1NkszbjA5TGEwZEdIczUzcHEzWERkSUV6R2o0MVhObkxRT25mQXNacy1fV3ZRZA?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-11-28T21:51:02Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "How to watch Oilers vs. Kraken: TV channel and streaming options for November 28",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLWhHaEE3aEYxcENRa09zUVBRU2FNbnNJMkgyendFVVlPNnFkeldDemxqdkV0MlZiQTlpOHRKa19EcjlPeDh5dmlWTDBidzBVMTFWSUlueFpPN2lTZ0tjX3BCUFMybkNmQmZqQUpRT3BGU2luMGhheGJXc2dEZGhtNmFjZVJUbndkNldvXzEwUFdJQTk5TzN3cml0UDk?oc=5",
-   "source": "The New York Times",
-   "published": "2026-11-28T20:44:20Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers could have overcome poor refereeing against the Kraken",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNlNJSXQxcnNpeDNscy1LZVVwV3l2VFAzRUFkYWVISDFKWWxOSXUzQmttcHNSX0k4bElxMjBtU21iT1ZzNXpGbWtmYzJuQ3JBaFVmOFJlaVdmWnhPRVZWWTlFUzM1QWVlZnl0a28zdWE1UFA0N0Jjbl9tY1F1djlJV2I1cklqSG9aZFRkQV9BN1ZOcVdxQzZlRWRWQW1fZw?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-11-28T20:40:11Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Watch NHL Mini: Seattle Kraken vs Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYU5fdWNhODVTQ1NaOGFMWnhVVXV3UElfTU5CMGdrOU40US1SaVJQMWRSNzV4dk5HbC04NFR0UjV1WlJYZ2dsaWNlNTBEUzFBZEVwd3hjMHI3UGJxOHFtdi1MMUplVU1lbEdFc05HS1hlZEdXT1FvUkotb0REWkpXSHYwNVFHSGJVX1Fj?oc=5",
-   "source": "Disney Plus",
-   "published": "2026-11-28T20:31:13Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Oilers at Kraken projected lineups",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONGQxcXVxSjJrRWNwWkUzNGVvRjZHSnltcENCLUVDZGdLMmdUUVBINEh4dE1jTms0VnJ4cElicDkzQU9xVGZpRDlpM3hPbURHeXh0a3JDX2Q5ZDhyTnZnbFB5cS1xdFpCTUdPWDlNMzUzRURUUHVGTGwzeHcwSzdFcDNPNk9qTlpTRHo1c3NB?oc=5",
+   "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-preview-november-28-2026",
    "source": "NHL.com",
-   "published": "2026-11-28T20:13:01Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "\"It Was Terrible:\" Oilers Blow Another Lead In Fifth Straight Loss",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUFISUcwZEsxZVBrMl9OQ0JLbHZqSFNybVptSHh5NTZXMkJYRXkyZDgzcU9sMTBTM0lGYkVYcjFqN0ttVzRhaWNTa2k2bHJOdndicnVaWXRZUU1sYVRObWRQdmpOeUYzS09Mb2pGdXJiN1J0UnRST2ZVUXBrSVJ1ZGF0aW1ZMS1YUGM5LW0yeFFraWxKZ1d0ZFRES09RblVLQm8tTElwT0RlWEktLTlsOXgzVFB6QmhPT1hKb0Fn?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-11-28T19:50:27Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Kraken Rally Past Oilers as Kakko Strikes Twice in Third Period",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BbFhaMHNja2tUM0NoSEVzSnNsQTgwNlZ3WF9WMXJoTy1uMnBUczluQjBKV1pZcDJSZF9pWVluelBCNG9kNk1vMXBOS240eC1aQUVVOU4tR2RoQmRTVGdOZDZhWjlpNUJHVzhfanR4d2FYd0s3QVE?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-11-28T18:32:18Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Seattle vs. Edmonton PREVIEW (again!): Can Seattle clean up the Post-Thanksgiving Oil?",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2VRdk1qdDBIeHdEUDFUNmxwNzEwcHpVTW45b016OG5KaW5qdWJjaHJ2UU9qbDRvV3BQLWJZTkhBUVhtNVB2YmFxcVI3UFZfMTdIU2MzUlEyQngzdFZaRFV0SmhCZllVZjZYNTE2aU1WWE9ZZ1JuYmlhSU83MWdLd2Q2RUJFa3BCNTk0MHZOYzBVMnJxYlhYUm1XQVNkVmduNzcyM0t3NnBrY3RsQmc3QjhoQldRSTUt?oc=5",
-   "source": "Davy Jones' Locker Room",
-   "published": "2026-11-28T18:26:43Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers (17-7-4) vs Kraken (12-10-1) | 7:00 p.m.",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGx1VGpmN19YbjFRQzhYeW8wOWdwcGdFZDZBeV9DZW5vN1BwcEF3V0kyelVROU5BNlA0dWR5QjhYRUdKR3J3cy1peXFWcEpPZXo4SGp0b3NFd1h5NVRCV1dLa0t2R0FjRld5NlkzYlp0M2NyWS1hX2tlUXZKWkxpeDBwM2ZKSU9Qcm8wYTJvOTJRemJLc2szblVydXNTS2VqSld3?oc=5",
-   "source": "NHL.com",
-   "published": "2026-11-28T17:14:35Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Kraken look for sweep of Oilers after killing seven penalties in Edmonton",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa2dtaXN1Q2o1eVM1LTFOSGNPQ0IwbXdvY3NZQ0x4bElDREdEel9FSGV3dGtBeDA5VXEwTG5vaUNWdC1SSk1PVHdoel9pZ1ZiTTdRQTZjNDVDTEZMZmdDR3VpMWotWk1aUDBIRlI2OFJsRzZEYmNWcjl3azVWaHR3dXl5QkpjOFR6blU1WVFxcEJqeWlCTV9Hc2ZHU0c?oc=5",
-   "source": "Hockey.com",
-   "published": "2026-11-28T17:05:14Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Why Are Mike Babcock And Leon Draisaitl Frustrated With The Edmonton Oilers’ Performance?",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRjVjYUxXejFOQ3MzYmlGTjJGbXJFLWljUDc5TEp1U2RkWkgyaHBkUU1IX2NsNGZ2cUg2TW1JWjg4YU0wZ211UzhOZXZweUl1OHlqeU5aWXNtZXhuZjVHYXl0dUtoN0tTOWYxM1JweW5oTG1SVDZaZW5oMjIxYy1VdWNZMjZBUF95aEVNR3pSZlBLNXI0VF94M3Q2Q2o3NHFodHZiY0d2cElEMzVtakJkM2hVYVlNR1NFQUtEellqcDFJallBRUE?oc=5",
-   "source": "NDTV Sports",
-   "published": "2026-11-28T16:54:15Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "The Day After 28.0: Oilers lose fifth straight in 4-2 defeat to Kraken",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2o1M1M3b0RUWno1UGx1ZXpBRFBDUWFUXzM0dkM3cW96WjVVd3RTVXFQQ09NZEVKX3BXNWdUMmV4anBhZzU3XzRqN1hWTEhZbElEb2lFMWlOTWo5dHFTVjlqYTlsT0xLYUtuR0VrNGExaXFKY1JvQ2N5SGQydkg4TUtOd1lpNW9UY2tEamJtM3RkVEV2?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-11-28T16:40:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "McDavid and Bouchard Make History as Oilers Struggle",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMHdPQmNXZmd3VnNreFdjTjJESlJYelN4RGNrRkJnc1ZueEhWTm5Dd2RyeTRPXzVRZnk5U3gtTnN6bXZXd0RLaEF1aTNDbmRaeVNfX3ZZM3JvRGdSRE9qWmpvamdhNzJhT1d5QkdoMzdLSkQwSUlHUXhuZFNaR3hKT1N5UXZTQQ?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-11-28T15:29:29Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Player grades: Edmonton Oilers again steal defeat from jaws of victory, losing to Seattle Kraken",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOW5WckgwTE9rVHZmUU9YU3dRUzBNMWxybmM0dTVsdFN5a3BEblZidDdleEtIREVSa1V3Q2FaeUtxNGJuOEZfbWxhdWJDQXN3MXFIMHpfU3paZXBQY1JLQ18yWllvRi16MXlUaHFoaWhrNzFvVFE5NFF6b3ZvOVhVOVFFNzI0blVHd19za1VpZXNJWTMwSWlYSjN1TGZwa1ViTldJZ0JraTdaYkdsZkM4WVMzWXNjeTM5aHBOLWQ5S2R0a2dWc1kyZ1NrWEhabWRJclM2QTlGZWtESTd0N29NUnJBYWhlUQ?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-11-28T15:04:16Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "3 Takeaways From Oilers’ Embarrassing 4-2 Loss to Kraken",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS005Zk5rME9IYVBOQzRVUHNkN1RvbjgtWDhreGoxdm5sMWY5cEZsV2N3NnR5T1BmVW5QRlRaZGdLcW8zMElJWVNPNnIxTG5Yd004Y3BzR3JFSXZ3ek5vMkVlZmFGQ3dLRFpIQVBsdG9hcFNOV1hQYjJpbk41Nmo1cm9odHNaUWFkdHMyZnQ2SEowN05kMnRpdGhR?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-11-28T14:25:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "How the new Oilers acquisitions are performing so far this season",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDlDd3phQmx6Zl9GM3MwMUt3aFFybl82MVY2WkE1RXlyZVFhcEoxV2M5Z1FBdHI2aW1EcUdycEtqM29HdVFnZ3lsVWxxaEg5MC1udmVNVGpIOHNJSkZ0NHVVZXQ2cjNmWmhwT3lVNHlEa0ZDdG14U3hPNGsyYjRyVk5rOE1KYjVZS0pvUkFPQTlPbjY1UEtaMlFSWFFDNEN0Z3dV?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-11-28T14:00:02Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers' top power-play unit 'not good enough' in fifth straight loss",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT0lBQms3c1hzVGVXSlVkXzltUzlYN24wT1NoU1ZDbkN5cENXQUpXamtKZGFRRXZfb3Z2OVlrd3NDTXpnT3JWaS1aWXprNlVvMmpFcU1TRXk3Z1hma3BMQWhUcHNhOHZDWWZEWWhlaGxVQmE5MjBfNzBKREY0UjJxWVl0Y01QdDByU0RMajNXWi1JMjZWRFh0bVBfM2wwdmN5ZE81Q0dR?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-11-28T14:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers start and finish poorly, the power play has problems, and the five game losing streak",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVWNQYTJJdnVfUzh0UF9TV0JCRkMtalZ5Y25xekd4SUM0SC15WFdxM0o5aDlEVXFPZ29MRFRQNjFoRjdLbXczMldVNTEya2U4ZXBkNG9naWJYb3Y3QW13QVFNNXFKYUVIVFVSR3BtZUQ5WlRQSndTbGlYSGJTb3o0dDlsUHpmb2R0NTU4bGE5UGs5eTVXN3JtY1lNdXp3Yl9hVHdza3MtZ2RrMTJ0VWc?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-11-28T14:00:00Z",
-   "snippet": "",
-   "via": "google"
+   "published": "2026-11-28T19:58:28.447Z",
+   "snippet": "OILERS (17-7-4) at KRAKEN (12-10-1) 10 p.m. ET; Prime Video, KONG, SN, TVAS Oilers projected lineup Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins…"
   },
   {
    "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
@@ -159,6 +22,13 @@
    "source": "NHL.com",
    "published": "2026-11-28T05:23:00Z",
    "snippet": "EDMONTON -- Kaapo Kakko scored twice in the third period, and the Seattle Kraken rallied to hand the Edmonton Oilers their season-high fifth straight loss with a 4-2 win at Rogers Place on…"
+  },
+  {
+   "title": "Oilers’ top power-play unit ‘not good enough’ in fifth straight loss",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-top-power-play-unit-not-good-enough-in-fifth-straight-loss/",
+   "source": "Sportsnet",
+   "published": "2026-11-28T05:02:10Z",
+   "snippet": "The Oilers felt like the game should have been out of reach by the third period. Hockey’s best power play simply didn’t produce — that unit owns this loss."
   },
   {
    "title": "NHL EDGE stats behind McDavid’s historic start for Oilers",
@@ -278,6 +148,41 @@
    "source": "NHL.com",
    "published": "2026-11-23T04:54:00Z",
    "snippet": "ST. LOUIS -- Jimmy Snuggerud had a goal and an assist for the St. Louis Blues, who rallied from a three-goal deficit in the third period for a 5-4 shootout win against the Edmonton Oilers…"
+  },
+  {
+   "title": "QUICK RECAP: Blues 5, Oilers 4 (SO)",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-at-blues-11-22-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-11-23T00:10:32.365Z",
+   "snippet": "ST. LOUIS, MO - Couldn't hold on to close out the road trip on a winning note. Despite holding a three-goal lead midway through the third period, the Edmonton Oilers couldn't protect their…"
+  },
+  {
+   "title": "PROJECTED LINEUP: Oilers at Blues",
+   "url": "https://www.nhl.com/oilers/news/projected-lineup-oilers-at-blues-11-22-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-11-22T18:04:46.321Z",
+   "snippet": "ST. LOUIS, MO – Goalie Tristan Jarry will get the start, while defenceman Jake Walman is projected to draw back into the lineup for the Edmonton Oilers when they cap off a weekend…"
+  },
+  {
+   "title": "Hurricanes score five in second period in win against Oilers",
+   "url": "https://www.nhl.com/news/edmonton-oilers-carolina-hurricanes-game-recap-november-21-2026",
+   "source": "NHL.com",
+   "published": "2026-11-21T23:05:00Z",
+   "snippet": "RALEIGH, N.C. -- The Carolina Hurricanes scored five goals in the second period of a 7-4 win against the Edmonton Oilers at Lenovo Center on Saturday."
+  },
+  {
+   "title": "QUICK RECAP: Hurricanes 7, Oilers 4",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-at-hurricanes-11-21-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-11-21T21:10:00Z",
+   "snippet": "RALEIGH, NC \\- Couldn't contain the storm. In a game of many swings against the reigning Stanley Cup champions, the Edmonton Oilers couldn’t hold onto two separate two-goal leads in a wild…"
+  },
+  {
+   "title": "PRE-GAME REPORT: Oilers at Hurricanes",
+   "url": "https://www.nhl.com/oilers/news/pre-game-report-oilers-at-hurricanes-11-21-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-11-20T22:40:18.87Z",
+   "snippet": "The Edmonton Oilers start back-to-back games to close out their six-game road trip on Saturday afternoon at the Lenovo Center against the Carolina Hurricanes. You can watch the game live on…"
   }
  ]
 }
