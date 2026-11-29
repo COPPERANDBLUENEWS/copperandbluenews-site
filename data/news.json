@@ -1,14 +1,22 @@
 {
- "updated": "2026-11-29T15:43:43Z",
+ "updated": "2026-11-29T15:53:35Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (5)",
-  "Google News (87)"
+  "Google News (88)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Edmonton Oilers rely on their big guys, but which great NHL team doesn’t? 9 Things",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVURBMUY1LWtEQmFMaTNWX1hfU0h0YXRYc3c0SzY4WDhaNWtKendLa3ZMZkRsUzFpODRlbE5yVUIxTEJxYlJrbmVqZnktZVBiNTNxZ3hyQlhPQmpPYkRQX0J1b2ppVUtyQjZZVjhzWGZlam5uekl1QS1CYnBSZlprOWR5YkRQX1Jzb2VXNWJ5cERRaVNoV0szY0lyQUhhSXd5OVZjZ1A3OUxfVXc5MjRPMDg5aU5JZEh3UXhLVnQ2d3p5dw?oc=5",
+   "source": "Telegraph-Journal",
+   "published": "2026-11-29T15:50:43Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Draisaitl, Bouchard with late game, then OT magic in Edmonton Oilers miracle comeback over Kraken",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNkx3R2l3UnFyaEZweWlla0hZeFVUR19aU3pINzdBd3l0UE1rZlFJRTExN3dGdXlDTUc2SWZxTW5fR3FJb0kxQ05XUWV5bDlKZ3ZLYXZKWi0teENCOUlTU0cwYUlxNFl5dDlRQVQ3NExBQnZWdmtxUVJBYWtvT2RKVGVxNGJZQXlCeE5SNFBRVlVhQndPcm1HTExQdm9EcFlCMHQtblZhN2k2M1JuWGxPX0hOMUdRMGY2MC0xUU5EeVhUbnljVHJtQnVXeUpOc2FUNG5lelVqemFhb2F3MDd0WVFYbk5zMU5E?oc=5",
@@ -146,14 +154,6 @@
    "via": "google"
   },
   {
-   "title": "Oilers Rally Late, Draisaitl Wins It in OT to Snap Losing Skid",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdm1qWVYwd3dudk16ZmlMN3RHWGQwM3FTRkhkMENCS1M2VF9wbC1CUXVDUlNWa3pLMnA2SGpsS3hrZzFsOXBNT2h1OTRnV0ZlNFZVNWZoMXBzWmZhaHFoWHk5MW1TdVRsa2JQQktCNGw0VHdDeHl4QjlPNXprdHpEN0hmbThuWkNKOXpkNGoxX21md1RxRWg4bUw1ajN1TmxUZmZDbzJkVjdCaGVjV0RCbmpnVFJsRGcwRXBj?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-11-29T07:01:48Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "McDavid leaks behind Kraken defence and scores to put Oilers on the board",
    "url": "https://www.sportsnet.ca/nhl/video/mcdavid-leaks-behind-kraken-defence-and-scores-to-put-oilers-on-the-board/",
    "source": "Sportsnet",
@@ -183,8 +183,8 @@
   },
   {
    "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
-   "url": "https://www.nhl.com/oilers/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026-x2526",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
+   "source": "NHL.com",
    "published": "2026-11-28T05:23:00Z",
    "snippet": "EDMONTON -- Kaapo Kakko scored twice in the third period, and the Seattle Kraken rallied to hand the Edmonton Oilers their season-high fifth straight loss with a 4-2 win at Rogers Place on…"
   },
