@@ -3,7 +3,7 @@
   "id": 2026020427,
   "startTimeUTC": "2026-11-29T03:00:00Z",
   "gameDate": "2026-11-28",
-  "state": "FUT",
+  "state": "PRE",
   "home": false,
   "venue": "Climate Pledge Arena",
   "opponent": {
@@ -37,9 +37,9 @@
   ],
   [
    {
-    "id": 8482703,
-    "name": "Colton Dach",
-    "num": 34,
+    "id": 8483455,
+    "name": "Isaac Howard",
+    "num": 53,
     "pos": "LW"
    },
    {
@@ -127,9 +127,9 @@
   ],
   [
    {
-    "id": 8478013,
-    "name": "Jake Walman",
-    "num": 96,
+    "id": 8482166,
+    "name": "Shakir Mukhamadullin",
+    "num": 85,
     "pos": "LD"
    },
    {
@@ -181,10 +181,10 @@
     "pos": "R"
    },
    {
-    "id": 8482703,
-    "name": "Colton Dach",
-    "num": 34,
-    "pos": "C"
+    "id": 8483455,
+    "name": "Isaac Howard",
+    "num": 53,
+    "pos": "L"
    },
    {
     "id": 8479365,
@@ -193,9 +193,9 @@
     "pos": "C"
    },
    {
-    "id": 8478013,
-    "name": "Jake Walman",
-    "num": 96,
+    "id": 8480834,
+    "name": "Ty Emberson",
+    "num": 49,
     "pos": "D"
    },
    {
@@ -229,13 +229,6 @@
    "status": "IR"
   },
   {
-   "id": 8483512,
-   "name": "Matt Savoie",
-   "num": 22,
-   "pos": "C",
-   "status": "IR"
-  },
-  {
    "id": 8475786,
    "name": "Zach Hyman",
    "num": 18,
@@ -250,16 +243,14 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Projection is based on the Last Game (2026-11-27) lineup until morning skate or practice updates."
- ],
+ "notes": [],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Last Game (2026-11-27)",
-   "updatedAt": "2026-11-28T16:49:50.583Z"
+   "basis": "Bob Stauffer",
+   "updatedAt": "2026-11-29T02:45:51.799Z"
   },
   {
    "name": "DailyFaceoff",
@@ -274,26 +265,32 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Unconfirmed",
+  "status": "Confirmed",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
    "num": 35,
    "pos": "G"
   },
-  "note": null
+  "note": "Levi will start in Seattle on Saturday. "
  },
  "scratches": [
   {
-   "id": 8483455,
-   "name": "Isaac Howard",
-   "num": 53,
-   "pos": "L"
+   "id": 8483512,
+   "name": "Matt Savoie",
+   "num": 22,
+   "pos": "C"
   },
   {
-   "id": 8482166,
-   "name": "Shakir Mukhamadullin",
-   "num": 85,
+   "id": 8482703,
+   "name": "Colton Dach",
+   "num": 34,
+   "pos": "C"
+  },
+  {
+   "id": 8478013,
+   "name": "Jake Walman",
+   "num": 96,
    "pos": "D"
   }
  ],
@@ -457,8 +454,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
     "what": "line combinations",
-    "basis": "Last Game (2026-11-27)",
-    "updatedAt": "2026-11-28T17:04:02.286Z"
+    "basis": "Sound of Hockey",
+    "updatedAt": "2026-11-29T02:40:55.376Z"
    },
    {
     "name": "DailyFaceoff",
@@ -473,15 +470,15 @@
     "num": 35,
     "pos": "G"
    },
-   "status": "Unconfirmed",
+   "status": "Confirmed",
    "backup": {
     "id": 8483668,
     "name": "Nikke Kokko",
     "num": 39,
     "pos": "G"
    },
-   "note": null
+   "note": "Daccord will start vs. Edmonton on Saturday. "
   }
  },
- "updated": "2026-11-28T21:53:33Z"
+ "updated": "2026-11-29T02:55:23Z"
 }
