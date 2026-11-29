@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:34:18Z",
+ "updated": "2026-11-29T06:30:14Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,11 +12,35 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
-  "rss (10)",
+  "rss (11)",
   "uploads playlist (52)"
  ],
  "errors": [],
  "videos": [
+  {
+   "id": "zynvB8Posfk",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Mike Babcock 11.28.26",
+   "published": "2026-11-29T06:10:53Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/zynvB8Posfk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=zynvB8Posfk",
+   "embed": "https://www.youtube-nocookie.com/embed/zynvB8Posfk",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "KiHJKtFpHKE",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Evan Bouchard 11.28.26",
+   "published": "2026-11-29T06:09:23Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/KiHJKtFpHKE/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=KiHJKtFpHKE",
+   "embed": "https://www.youtube-nocookie.com/embed/KiHJKtFpHKE",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "dGHWKrgp8Bk",
    "type": "Pre-Raw",

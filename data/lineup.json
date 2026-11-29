@@ -3,7 +3,7 @@
   "id": 2026020427,
   "startTimeUTC": "2026-11-29T03:00:00Z",
   "gameDate": "2026-11-28",
-  "state": "LIVE",
+  "state": "OFF",
   "home": false,
   "venue": "Climate Pledge Arena",
   "opponent": {
@@ -279,7 +279,7 @@
    "num": 35,
    "pos": "G"
   },
-  "note": "Levi will start in Seattle on Saturday. "
+  "note": null
  },
  "scratches": [
   {
@@ -441,6 +441,13 @@
     "status": "IR"
    },
    {
+    "id": 8484800,
+    "name": "Berkly Catton",
+    "num": 27,
+    "pos": "C",
+    "status": "Day-to-day"
+   },
+   {
     "id": 8480876,
     "name": "Curtis Douglas",
     "num": 42,
@@ -453,6 +460,13 @@
     "num": 31,
     "pos": "G",
     "status": "IR"
+   },
+   {
+    "id": 8482259,
+    "name": "Bobby McMann",
+    "num": 74,
+    "pos": "C",
+    "status": "Day-to-day"
    }
   ],
   "notes": [],
@@ -467,7 +481,7 @@
     "url": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
     "what": "line combinations",
     "basis": "Sound of Hockey",
-    "updatedAt": "2026-11-29T02:40:55.376Z"
+    "updatedAt": "2026-11-29T05:43:29.432Z"
    },
    {
     "name": "DailyFaceoff",
@@ -489,8 +503,8 @@
     "num": 39,
     "pos": "G"
    },
-   "note": "Daccord will start vs. Edmonton on Saturday. "
+   "note": null
   }
  },
- "updated": "2026-11-29T03:34:18Z"
+ "updated": "2026-11-29T06:30:14Z"
 }
