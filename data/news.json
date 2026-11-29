@@ -1,22 +1,14 @@
 {
- "updated": "2026-11-29T10:33:51Z",
+ "updated": "2026-11-29T11:30:01Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (5)",
-  "Google News (91)"
+  "Google News (92)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
-  {
-   "title": "Three Takeaways – Catton and McMann injured in stinging Kraken OT loss to Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMVF1MlZIUXpxMHB1Rlh5djU2amp3MFhlbGJhT19RbUxqdDQyWk14RmJ2dmM3ZC04UjRua2pqVE0tMFhpalNzQTdYMkttVFpIUjNlUFZmajV0TjhSRTl2MmxYNnh0VFRTTzJ6aUlld1VHTU95SXBzYW9jbHEzREtidlJB0gGHAUFVX3lxTE1sQko5NDBnbGJKNlVIMkUwSU5ManZNdC1EODJndVdxTndSSDN4US15UEczTlVRV3RnenRUSExWSWNxZmlRT3JWQUozaVRkMlEyUFg4bVVkVUp6bENEWERkUlR3dUo1cF9pVGVzZXRIZUw2QVl3VmlpQXFQLVd2d2U5c3hUSGR6Yw?oc=5",
-   "source": "Sound Of Hockey",
-   "published": "2026-11-29T09:25:36Z",
-   "snippet": "",
-   "via": "google"
-  },
   {
    "title": "QUICK RECAP: Oilers 3, Kraken 2 (OT)",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5haTdVcUJGSllxX2xibFd2UmhfeHZjbF9uUHVfcUR1Q0lTNG44SzM5QmdlOE5uZ2Y0bFc5Zl8xcXpUekhnM1lOUC01WXNzQnZ4VTI2NU5oMUREVlFacVVCRl9HemhLMDBqZUNJaUhvamNIVVFVTGtCbE1B?oc=5",
@@ -38,6 +30,14 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTE53QWN4UDlJQ1FqSkdRZVJyUlpjbDhPTk1KNGdDblFFY2toRGV1UmVmUk5DODgyaFY0TXA3UE5XMFN3U0JPZ2YwMmRZUmtyNDNNLUVoaVhoWVI5U1BXaFBxLWg0YnluQUEzMnVJcnlZNjhGaFRPekhuR2ZHRk9WMjVqdk1Ia2E1VEVQcjdoODJxU0dzdDkxcUlFNEJ0U1VIUHJN?oc=5",
    "source": "Davy Jones' Locker Room",
    "published": "2026-11-29T09:14:32Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Leon Draisaitl scores overtime goal to lift Edmonton Oilers to 3-2 win over Seattle Kraken",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaURmS3BrRjB6enF5bG9qNUdSM3dmV3BpX0NPODVKb0lORWNrUDBnX2lwc0w2UUUxWXF4cXFLdDRrRFM2TFEtVzRCZnpLSHlRYmhwRG9LbGVXNmhmWFlFdW9yQmV3NE9HN0lCU2wxcGtoOE5iVXY1TVpnR09uS1RBVnk0VmZSNENOU3NYcjlWMU9lZHRZcEYxYUxRc1E2dzQ0OEhjUDdUcldiakpLZFYtRlhKRWZxay1yR3NXTExjNHNVb010UTlFVWhnaUlJTks3cjhzaW9WNzhPTnQ5cTlfUDJmeExaLWpxN0JqbHRZNNIB9AFBVV95cUxNdVBGQ0Z4M0Y4UGttU0FZbnczYlFSckhqMDA0dm9XOTFIcHY2OEdzOFpHX1p1REl4WWNRclEwUDhtUWMtNVRsUDR2R1dES215V3FTaE5Fd0lLUXlvVG5xZHpnb2VjZENGMFJnU0twRlpLQ3M3WV9kcTRRMENxS1dRUzRUcnZXM0laSWEzRVpJcEREaFltV1N1cF8zZ0dYMk5VNFp2d0dwaVJCNGowSHMyVWpfY2hEZFZVc3NhcUtWVTN5RG54MjA0SjZFeTFJaEllNkpYNjZIWUNERUw1eVctQ2p5dUR1dlVOSk5YYVpTLVowb1NU?oc=5",
+   "source": "News.com.au",
+   "published": "2026-11-29T09:08:12Z",
    "snippet": "",
    "via": "google"
   },
@@ -82,18 +82,18 @@
    "via": "google"
   },
   {
-   "title": "Hail Mary of all Hail Marys stops Edmonton Oilers bleeding",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdjlvNERBblRLdWJSUmpqdlJ2LTRPRk1CclloX1I2M1pUcTBDQnVLZ01IX0NvWEJ2TmJqblZBMmx3LXl1RUlOZmYzbDdka3oyakFwbTluV3ZiRG5mRzBkakE5SXcxZUI2ZmJiRnYzM2VseW15a0ozd1N5eVhVaFNpM1NNZUlBZw?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-11-29T06:54:38Z",
+   "title": "Oilers 3-2 Kraken (Nov 28, 2026) Game Recap",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aZnJVcy1XRzVzMzdTYmdmNHBNMjFSWnNLc0tYYmlwNUFFUkYyNEtqdmRCQmlJbnpRV3cxSXlfSG9tVUVFLVlraUduZXctOUdidjhZS29ja0ZtLWc?oc=5",
+   "source": "ESPN",
+   "published": "2026-11-29T06:59:43Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Draisaitl scores in overtime to lift Oilers to 3-2 win over Kraken",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTm1Ia3NnOFZmVFRJdE9KSlB0bFVfU2c1TTZIMl9lNjc3YXlib2t6Rl9RN1NjczFsRGs2S0dWemZBNFdvblFKQWdydTNudWVGTTYxY01PNWVCakhpLWRSNllWZzNLakEtQTJ1VVJLdDRYaEFGaXVWai1ob1RnbmdYZ0ZYSlg5eWV2OU82U3JPNW1WZ1BXZkJieDZ0M0dUaXV6TnRJZUhFaHJWWDFialFv?oc=5",
-   "source": "Castanet",
-   "published": "2026-11-29T06:45:35Z",
+   "title": "Hail Mary of all Hail Marys stops Edmonton Oilers bleeding",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdjlvNERBblRLdWJSUmpqdlJ2LTRPRk1CclloX1I2M1pUcTBDQnVLZ01IX0NvWEJ2TmJqblZBMmx3LXl1RUlOZmYzbDdka3oyakFwbTluV3ZiRG5mRzBkakE5SXcxZUI2ZmJiRnYzM2VseW15a0ozd1N5eVhVaFNpM1NNZUlBZw?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-11-29T06:54:38Z",
    "snippet": "",
    "via": "google"
   },
@@ -122,6 +122,22 @@
    "via": "google"
   },
   {
+   "title": "Seattle Kraken blow late lead, fall 3-2 in OT to Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUXBnbGoxUFA0eUtfTXhNQ0hEeE1rMGgyejU1aTdXMk1hZjI4NGlyS09kdUJ0XzlveU0wLXR6Z1p4NWVmZmlpT19DVHhLQXplNUJFMWdSYW1OMkRqX3NrcWZ6ZDFFbTZJSU5NVHRXNmRuaDBOQmpBQ2lnTzJPWjRUUFRR?oc=5",
+   "source": "FOX 13 Seattle",
+   "published": "2026-11-29T06:22:32Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers rally for OT defeat of Kraken to snap 5-game skid",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjV0Q5TXFMQ3l1dElVUktUcUo0dWFSLVQteXlURGRYWFR3UWRORENKT19lRERRS3Z6clBBMFFzczNLM1lzaTl1b3lqWExlN0JjZzV6YWtHLWlOZ2pCeVdEQ3hOcWR0OXdQRUxqeVpPSm4?oc=5",
+   "source": "Tri-City Herald",
+   "published": "2026-11-29T06:22:06Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Post-Game Instant Analysis: Edmonton vs Seattle",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXB3TjBIYnhjRmJGTnE1TDdOS3NCMGVrWXZ6X2JoUVFxaE5jTDFyWkZXOGQ4ZHRWVVA5YUpXR29sNmFVUzVRZDRzZjg5SE4wMUUtUGtMSjY2d2N2S2FrVXhCN0VHUzdUdHdaT3h1Qzl6MzFpaUp6UG1RVXg0c3RfMm5nMlB0TTJ1aHduYy1DLUdQVEJ6bUItUmZIbw?oc=5",
    "source": "NHL.com",
@@ -139,19 +155,10 @@
   },
   {
    "title": "Gotta See It: Draisaitl pots OT winner after Bouchard’s last-second tying goal",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ1lONkh1T0x2WFlmb284OXd1X01xSG9mS1paY0owU0Vsdnd1a0pHS00wMVBKTGY0SkotdThvSk1faS1HTDl3VllXTlN1Wmc4YnI1dDZCQ1Vua3EzUHhYeTdCZXU3TldUd0RKck1WcVFkaURmU2RMcWppZ0JpZnAtOThjeFlVV2tjZFJyU0NsNUlpRU9ZRzgza1ZDTUFHYmtWRjEzUUx4WjZPaHhWa3BiTVZn?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-11-29T06:05:43Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "10 Seconds From Victory, Kraken Beaten By Oilers In OT",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aOS05djRUY19VcmlQYk5qb2dUM2JIbWk5akVDRW51MGo1R3N4X3o2WkVtN19nY21iM1UxenFhNVEwSVRzTGxYWDhBSE5qY2ZFTi1KTUZVaG93eVRlTXlPcXNmejVxWnhzZ3B0SmF1M1RPNlNKcFlNZEdEWnM?oc=5",
-   "source": "Pacific North Hockey",
-   "published": "2026-11-29T05:57:14Z",
-   "snippet": "",
-   "via": "google"
+   "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-draisaitl-pots-ot-winner-after-bouchards-last-second-tying-goal/",
+   "source": "Sportsnet",
+   "published": "2026-11-29T05:58:31Z",
+   "snippet": "Watch as Edmonton Oilers defenceman Evan Bouchard scores a clutch, late tying goal before Leon Draisaitl finishes the job with the overtime winner."
   },
   {
    "title": "McDavid leaks behind Kraken defence and scores to put Oilers on the board",
@@ -183,8 +190,8 @@
   },
   {
    "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
-   "url": "https://www.nhl.com/oilers/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026-x2526",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
+   "source": "NHL.com",
    "published": "2026-11-28T05:23:00Z",
    "snippet": "EDMONTON -- Kaapo Kakko scored twice in the third period, and the Seattle Kraken rallied to hand the Edmonton Oilers their season-high fifth straight loss with a 4-2 win at Rogers Place on…"
   },
@@ -271,13 +278,6 @@
    "source": "NHL.com",
    "published": "2026-11-24T18:37:21.759Z",
    "snippet": "GOLDEN KNIGHTS (14-6-5) at OILERS (17-5-4) 8 p.m. ET; TVAS, SN, TNT, HBO MAX Golden Knights projected lineup Brett Howden -- Jack Eichel -- Mark Stone Trevor Connelly -- William Karlsson --…"
-  },
-  {
-   "title": "McDavid bid for 200-point season drawing raves from Gretzky, others",
-   "url": "https://www.nhl.com/news/oilers-mcdavid-bid-for-200-point-season-drawing-raves-from-gretzky-and-rest-of-hockey-world",
-   "source": "NHL.com",
-   "published": "2026-11-24T05:00:00Z",
-   "snippet": "Connor McDavid has taken a high bar and set it at an unbelievable level this season. The Edmonton Oilers forward is on pace to challenge the 200-point plateau, which is something only Wayne…"
   }
  ]
 }
