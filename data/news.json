@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T04:03:53Z",
+ "updated": "2026-11-29T04:43:30Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (1)",
-  "Google News (88)"
+  "Google News (90)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -31,6 +31,14 @@
    "source": "Sportsnet",
    "published": "2026-11-29T03:03:54Z",
    "snippet": "The Edmonton Oilers look to snap their-five game losing skid as they face the Seattle Kraken on Saturday. Catch all the action on Sportsnet and Sportsnet+ or through our NHL Live Tracker,…"
+  },
+  {
+   "title": "Edmonton Oilers bring in hot-shooting forward, put him on second line vs Kraken",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEZBX3U3b0c0MmlCNE9hakJHVExfdUo1OW5VZ0pTWElUUzJnbVcwdUhwZEFCa0d6S0ptR285WEVlZlAtSzdSU0UzODFSbUVENm5vTm16eno5YWEtbXBJeW5aUHVPT0tUNGxHWnkxcWRJa1ZUakNOdG03SWVLVDNvamtHUzdkSHluTkpNTzNFRlVfWEhhaXRsZHFoREJMUGhCeng2Qg?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-11-29T02:59:22Z",
+   "snippet": "",
+   "via": "google"
   },
   {
    "title": "Evan Bouchard posts assist Friday against Kraken",
@@ -66,9 +74,9 @@
   },
   {
    "title": "Edmonton Oilers bring in hot-shooting forward, but can he fix scoring woes?",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEZBX3U3b0c0MmlCNE9hakJHVExfdUo1OW5VZ0pTWElUUzJnbVcwdUhwZEFCa0d6S0ptR285WEVlZlAtSzdSU0UzODFSbUVENm5vTm16eno5YWEtbXBJeW5aUHVPT0tUNGxHWnkxcWRJa1ZUakNOdG03SWVLVDNvamtHUzdkSHluTkpNTzNFRlVfWEhhaXRsZHFoREJMUGhCeng2Qg?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-11-29T01:21:34Z",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNnhOT1pwRURwTVlYaEoxN3RNdTJmRUR6dTlQRVRrTEVCZ3lzRldSOVVDZC01RGgyTEo4S0owSE9LQWRkQ2UtM2NGN3pTb1RrdE56d3FPbmpzN0VTZm9tMjNQdFJWRnRwTGFUMFlFWUdUVXhBUk9XSGUtQVJ2ZmZDcGY2M2R4bHNqMUtSTk13VnRwVm9jSHdaWHUtY0ZtNmc0UUJieTQwNVZMdFQwa2FYVWJfeW9Mc1E4eFE?oc=5",
+   "source": "Telegraph-Journal",
+   "published": "2026-11-29T01:14:53Z",
    "snippet": "",
    "via": "google"
   },
@@ -160,14 +168,6 @@
    "via": "google"
   },
   {
-   "title": "Kraken look for sweep of Oilers after killing seven penalties in Edmonton",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa2dtaXN1Q2o1eVM1LTFOSGNPQ0IwbXdvY3NZQ0x4bElDREdEel9FSGV3dGtBeDA5VXEwTG5vaUNWdC1SSk1PVHdoel9pZ1ZiTTdRQTZjNDVDTEZMZmdDR3VpMWotWk1aUDBIRlI2OFJsRzZEYmNWcjl3azVWaHR3dXl5QkpjOFR6blU1WVFxcEJqeWlCTV9Hc2ZHU0c?oc=5",
-   "source": "Hockey.com",
-   "published": "2026-11-28T17:05:14Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
    "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
    "source": "NHL.com",
@@ -225,10 +225,10 @@
   },
   {
    "title": "Eichel scores twice, Golden Knights hand Oilers fourth straight loss",
-   "url": "https://www.nhl.com/news/vegas-golden-knights-edmonton-oilers-game-recap-november-24-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/vegas-golden-knights-edmonton-oilers-game-recap-november-24-2026-x8132",
+   "source": "EdmontonOilers.com",
    "published": "2026-11-25T05:10:00Z",
-   "snippet": "EDMONTON – Jack Eichel scored twice, and the Vegas Golden Knights handed the Edmonton Oilers their fourth straight loss with a 5-3 win at Rogers Place on Tuesday."
+   "snippet": "EDMONTON – Jack Eichel scored twice, and the Vegas Golden Knights handed the Edmonton Oilers their fourth straight loss, 5-3 at Rogers Place on Tuesday."
   },
   {
    "title": "BLOG: Elks welcomed onto the ice at Rogers Place as Grey Cup champions",
