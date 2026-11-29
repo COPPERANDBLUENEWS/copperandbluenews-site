@@ -3,7 +3,7 @@
   "id": 2026020427,
   "startTimeUTC": "2026-11-29T03:00:00Z",
   "gameDate": "2026-11-28",
-  "state": "PRE",
+  "state": "LIVE",
   "home": false,
   "venue": "Climate Pledge Arena",
   "opponent": {
@@ -13,7 +13,7 @@
   },
   "puckDropPT": "Sat Nov 28, 8 PM PT"
  },
- "status": "Projected",
+ "status": "Confirmed",
  "forwards": [
   [
    {
@@ -243,8 +243,15 @@
    "status": "Out"
   }
  ],
- "notes": [],
+ "notes": [
+  "Dressed players and starting goalie are official (NHL game sheet). Line combinations are DailyFaceoff's; the NHL doesn't publish lines."
+ ],
  "sources": [
+  {
+   "name": "NHL.com Gamecenter",
+   "url": "https://www.nhl.com/gamecenter/2026020427",
+   "what": "official dressed lineup"
+  },
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
@@ -298,7 +305,7 @@
   "abbrev": "SEA",
   "name": "Kraken",
   "place": "Seattle",
-  "status": "Projected",
+  "status": "Confirmed",
   "forwards": [
    [
     {
@@ -451,6 +458,11 @@
   "notes": [],
   "sources": [
    {
+    "name": "NHL.com Gamecenter",
+    "url": "https://www.nhl.com/gamecenter/2026020427",
+    "what": "official dressed lineup"
+   },
+   {
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
     "what": "line combinations",
@@ -480,5 +492,5 @@
    "note": "Daccord will start vs. Edmonton on Saturday. "
   }
  },
- "updated": "2026-11-29T02:55:23Z"
+ "updated": "2026-11-29T03:34:18Z"
 }
