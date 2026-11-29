@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T19:00:05Z",
+ "updated": "2026-11-29T19:35:33Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (4)",
-  "Google News (88)"
+  "Google News (87)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -42,6 +42,14 @@
    "via": "google"
   },
   {
+   "title": "Oilers Prospect Update: Viljami Marjala picking up points amid Condors’ struggles",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUENadk9SVzY3bnhEVUplNlNkWk11bUpKVXZZcmRYclE1VlJYeENUeHJWSWVnT3cxakQyd2FiV3NkUlVQelNaSWphRnpwTkNCUmt6aXl5UXVYRXdnQ0g4YjJpNzJFbl9CZV9KXzFLaGVTb1dzWFJNUlN0MkNBZ1BVRHBwbzJGWXk2X2tqcy1KLTlEYmF2ak56a2duZ2o4UQ?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-11-29T18:07:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Oilers' stars continue carrying the load",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ1c4OWp6eEkta2JrbmE3bDJwOFg2eU1ZaFV5SjVoRHBxd0Q5d0VSZjR4bFJ2c1A5YVZYWExVLVlYUzZEZUtsTDdTUi0za3BjVlYxTVROSkprbHBNR01oMDhsaU9GQXktVTNRZUxQT0ZlOFVKQVNRdm9EN05GWjlLYQ?oc=5",
    "source": "Oil On Whyte",
@@ -54,6 +62,14 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcDRBWmlkblItYW1tQ0lQZUd2bVhzcG5pc3RjdVdkaDJUYmdJRWkxNHZvbWJ5RTk4WWlScE5yUHNHUHVVSXh6bUR0enhjQ0U4WlBzWW1fNzVNQWsxRlVPRGVDTDRqQjMzWHoxUmp6NDQ0cGROZV8wU0c1T0p1b09CUjNqRGtnVEFHaEhwcGtqY0k0TUxvZVBhRENHQW5KVk1yN0tLejBKWQ?oc=5",
    "source": "Sportsnet.ca",
    "published": "2026-11-29T16:50:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "The Day After 29.0: Oilers snap five-game skid in Seattle, but more PDO regression looms",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSkJFVE93TndiREJLTC10RHJ6MHRRX0ZIN0lucjY4bWZnVHB1MUc5SVk5X0ZLYnBJSHNXLUc5YnRvbjhmT0EtNXNhdmFCTlBac2hLVngwR0JJOXpsQWFkWWlmUWdxb1drcjd4RlIwQVByVTRTaDE2RjFHZlVmYllqdWtwSlU?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-11-29T16:02:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -114,14 +130,6 @@
    "via": "google"
   },
   {
-   "title": "The Day After 29.0: Oilers snap five-game skid in Seattle, but more PDO regression looms",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSkJFVE93TndiREJLTC10RHJ6MHRRX0ZIN0lucjY4bWZnVHB1MUc5SVk5X0ZLYnBJSHNXLUc5YnRvbjhmT0EtNXNhdmFCTlBac2hLVngwR0JJOXpsQWFkWWlmUWdxb1drcjd4RlIwQVByVTRTaDE2RjFHZlVmYllqdWtwSlU?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-11-29T12:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "10 Seconds From Victory, Kraken Beaten By Oilers In OT",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aOS05djRUY19VcmlQYk5qb2dUM2JIbWk5akVDRW51MGo1R3N4X3o2WkVtN19nY21iM1UxenFhNVEwSVRzTGxYWDhBSE5qY2ZFTi1KTUZVaG93eVRlTXlPcXNmejVxWnhzZ3B0SmF1M1RPNlNKcFlNZEdEWnM?oc=5",
    "source": "Pacific North Hockey",
@@ -146,17 +154,9 @@
    "via": "google"
   },
   {
-   "title": "Three Takeaways – Catton and McMann injured in stinging Kraken OT loss to Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMVF1MlZIUXpxMHB1Rlh5djU2amp3MFhlbGJhT19RbUxqdDQyWk14RmJ2dmM3ZC04UjRua2pqVE0tMFhpalNzQTdYMkttVFpIUjNlUFZmajV0TjhSRTl2MmxYNnh0VFRTTzJ6aUlld1VHTU95SXBzYW9jbHEzREtidlJB0gGHAUFVX3lxTE1sQko5NDBnbGJKNlVIMkUwSU5ManZNdC1EODJndVdxTndSSDN4US15UEczTlVRV3RnenRUSExWSWNxZmlRT3JWQUozaVRkMlEyUFg4bVVkVUp6bENEWERkUlR3dUo1cF9pVGVzZXRIZUw2QVl3VmlpQXFQLVd2d2U5c3hUSGR6Yw?oc=5",
-   "source": "Sound Of Hockey",
-   "published": "2026-11-29T09:25:36Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Draisaitl scores in OT, Oilers stun Kraken with late rally",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026-x7659",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
+   "source": "NHL.com",
    "published": "2026-11-29T07:07:00Z",
    "snippet": "SEATTLE — Leon Draisaitl scored 10 seconds into overtime, and the Edmonton Oilers rallied back from a two-goal deficit in the third period for a 3-2 win against the Seattle Kraken at…"
   },
@@ -197,8 +197,8 @@
   },
   {
    "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
-   "url": "https://www.nhl.com/oilers/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026-x2526",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
+   "source": "NHL.com",
    "published": "2026-11-28T05:23:00Z",
    "snippet": "EDMONTON -- Kaapo Kakko scored twice in the third period, and the Seattle Kraken rallied to hand the Edmonton Oilers their season-high fifth straight loss with a 4-2 win at Rogers Place on…"
   },
@@ -253,10 +253,10 @@
   },
   {
    "title": "Eichel scores twice, Golden Knights hand Oilers fourth straight loss",
-   "url": "https://www.nhl.com/oilers/news/vegas-golden-knights-edmonton-oilers-game-recap-november-24-2026-x8132",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/vegas-golden-knights-edmonton-oilers-game-recap-november-24-2026",
+   "source": "NHL.com",
    "published": "2026-11-25T05:10:00Z",
-   "snippet": "EDMONTON – Jack Eichel scored twice, and the Vegas Golden Knights handed the Edmonton Oilers their fourth straight loss, 5-3 at Rogers Place on Tuesday."
+   "snippet": "EDMONTON – Jack Eichel scored twice, and the Vegas Golden Knights handed the Edmonton Oilers their fourth straight loss with a 5-3 win at Rogers Place on Tuesday."
   },
   {
    "title": "BLOG: Elks welcomed onto the ice at Rogers Place as Grey Cup champions",
