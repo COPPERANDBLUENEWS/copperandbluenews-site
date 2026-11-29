@@ -1,14 +1,22 @@
 {
- "updated": "2026-11-29T12:31:17Z",
+ "updated": "2026-11-29T13:07:50Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (5)",
-  "Google News (90)"
+  "Google News (89)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "The Day After 29.0: Oilers snap five-game skid in Seattle, but more PDO regression looms",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSkJFVE93TndiREJLTC10RHJ6MHRRX0ZIN0lucjY4bWZnVHB1MUc5SVk5X0ZLYnBJSHNXLUc5YnRvbjhmT0EtNXNhdmFCTlBac2hLVngwR0JJOXpsQWFkWWlmUWdxb1drcjd4RlIwQVByVTRTaDE2RjFHZlVmYllqdWtwSlU?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-11-29T12:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "10 Seconds From Victory, Kraken Beaten By Oilers In OT",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aOS05djRUY19VcmlQYk5qb2dUM2JIbWk5akVDRW51MGo1R3N4X3o2WkVtN19nY21iM1UxenFhNVEwSVRzTGxYWDhBSE5qY2ZFTi1KTUZVaG93eVRlTXlPcXNmejVxWnhzZ3B0SmF1M1RPNlNKcFlNZEdEWnM?oc=5",
@@ -142,14 +150,6 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWFFsTFZsUW9OM3VzenF5VkxqeC01aldSWWwzZFNQbEwtdUxIQ2pCWnZVRFg3SmQ2WDJaNFAzWGczSVl6TkJTTmJkLUZXVGl6SG9Ib2twbkFITTFZdnhUWm9MWVh2YXRNcnFoZkt4bzg3Qi1XUmZUVUFvcURDNUM1dFBFSUh6WnZQaXEyYTBWTkZFa2dmQllTQzYyY2h3Zw?oc=5",
    "source": "Sportsnet.ca",
    "published": "2026-11-29T06:30:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers rally for OT defeat of Kraken to snap 5-game skid",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMHdZbmhxRTZJTktsVDhZTnZxWlNMV3NVMjVJa3pPNVNvSTlTdXhZTFdMX3BLQ1pRWlA2WFZjTFNYNjlhb056WnRMQnI4eDR4Q1dhbzRFUmhSR0UxZElxdzNqVnh5a3BPRmdieGxiRy1aLUJFNkp3VWhpZDdYczFoRlhMUW14ZjkyTTdEWkJySXhKX0dOS2FRN29iZ2hzUkNTTGc?oc=5",
-   "source": "KNBR",
-   "published": "2026-11-29T06:15:12Z",
    "snippet": "",
    "via": "google"
   },
