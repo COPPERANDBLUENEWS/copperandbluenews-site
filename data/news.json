@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:07:50Z",
+ "updated": "2026-11-29T13:45:19Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (5)",
@@ -9,6 +9,14 @@
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "What do the Edmonton Oilers have left in the minors that they can count on?",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWZZMWNwbk5MYVItME5pZWZUa1pQTk9TQ0otV21UWmZZOThRWFQ0VktDaTJDSUZaT1l2YU50Q3FweUZwR3FFdjRsd29GNzlqSkRyMVlVa2xhdThIUmJ1ZTA5eEpEaGZzMzAyMEo0aS1GUl9UNzBSNmY2QTlGNzdwZnl2dnRhSkNpeUtYNmYyT3VsNTIxeVl1WA?oc=5",
+   "source": "The New York Times",
+   "published": "2026-11-29T13:14:23Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "The Day After 29.0: Oilers snap five-game skid in Seattle, but more PDO regression looms",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSkJFVE93TndiREJLTC10RHJ6MHRRX0ZIN0lucjY4bWZnVHB1MUc5SVk5X0ZLYnBJSHNXLUc5YnRvbjhmT0EtNXNhdmFCTlBac2hLVngwR0JJOXpsQWFkWWlmUWdxb1drcjd4RlIwQVByVTRTaDE2RjFHZlVmYllqdWtwSlU?oc=5",
@@ -30,6 +38,14 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KalJHTkM0bFdBczVHc2dCdUZXRDZlU2I3STVxS0wzSmxscU5Ta2IyblhJRWttYmVfeVllRXV1R1ZRV0xsLWExNnV6TmUzTTV0dWtyelVPTF9UejNzLVZQcG1PeDdFSm00enFlVGR3VGhibXA4N3FEWkhTOA?oc=5",
    "source": "Sportsnet.ca",
    "published": "2026-11-29T10:40:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Three Takeaways – Catton and McMann injured in stinging Kraken OT loss to Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMVF1MlZIUXpxMHB1Rlh5djU2amp3MFhlbGJhT19RbUxqdDQyWk14RmJ2dmM3ZC04UjRua2pqVE0tMFhpalNzQTdYMkttVFpIUjNlUFZmajV0TjhSRTl2MmxYNnh0VFRTTzJ6aUlld1VHTU95SXBzYW9jbHEzREtidlJB0gGHAUFVX3lxTE1sQko5NDBnbGJKNlVIMkUwSU5ManZNdC1EODJndVdxTndSSDN4US15UEczTlVRV3RnenRUSExWSWNxZmlRT3JWQUozaVRkMlEyUFg4bVVkVUp6bENEWERkUlR3dUo1cF9pVGVzZXRIZUw2QVl3VmlpQXFQLVd2d2U5c3hUSGR6Yw?oc=5",
+   "source": "Sound Of Hockey",
+   "published": "2026-11-29T09:25:36Z",
    "snippet": "",
    "via": "google"
   },
@@ -138,22 +154,6 @@
    "via": "google"
   },
   {
-   "title": "Draisaitl scores in overtime as Oilers rally past Kraken",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUVNHNWptblZtdDBVZjVLRnAta2tLcjdQcDdJS1J0WUpZVjZEN0kyTmVzLTd0OV9pbnpQS0FsdXZGVXFCdlpodnBQdVJYc2JnY3ZSY1F1bXVoWE1ka3FrUVo5M0IwcndxcGcza0tQYjI5TjZLRTdJYm1zT1h4T0VRX3VISXdkT2hjT0YzVWpSdGNLRExzdFE?oc=5",
-   "source": "Hockey.com",
-   "published": "2026-11-29T06:33:30Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "‘We stuck with it’: Draisaitl on Oilers’ comeback win over Kraken",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWFFsTFZsUW9OM3VzenF5VkxqeC01aldSWWwzZFNQbEwtdUxIQ2pCWnZVRFg3SmQ2WDJaNFAzWGczSVl6TkJTTmJkLUZXVGl6SG9Ib2twbkFITTFZdnhUWm9MWVh2YXRNcnFoZkt4bzg3Qi1XUmZUVUFvcURDNUM1dFBFSUh6WnZQaXEyYTBWTkZFa2dmQllTQzYyY2h3Zw?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-11-29T06:30:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "McDavid leaks behind Kraken defence and scores to put Oilers on the board",
    "url": "https://www.sportsnet.ca/nhl/video/mcdavid-leaks-behind-kraken-defence-and-scores-to-put-oilers-on-the-board/",
    "source": "Sportsnet",
@@ -239,10 +239,10 @@
   },
   {
    "title": "Eichel scores twice, Golden Knights hand Oilers fourth straight loss",
-   "url": "https://www.nhl.com/news/vegas-golden-knights-edmonton-oilers-game-recap-november-24-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/vegas-golden-knights-edmonton-oilers-game-recap-november-24-2026-x8132",
+   "source": "EdmontonOilers.com",
    "published": "2026-11-25T05:10:00Z",
-   "snippet": "EDMONTON – Jack Eichel scored twice, and the Vegas Golden Knights handed the Edmonton Oilers their fourth straight loss with a 5-3 win at Rogers Place on Tuesday."
+   "snippet": "EDMONTON – Jack Eichel scored twice, and the Vegas Golden Knights handed the Edmonton Oilers their fourth straight loss, 5-3 at Rogers Place on Tuesday."
   },
   {
    "title": "BLOG: Elks welcomed onto the ice at Rogers Place as Grey Cup champions",
