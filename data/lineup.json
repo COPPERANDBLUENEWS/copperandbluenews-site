@@ -1,19 +1,19 @@
 {
  "game": {
-  "id": 2026020427,
-  "startTimeUTC": "2026-11-29T03:00:00Z",
-  "gameDate": "2026-11-28",
-  "state": "OFF",
-  "home": false,
-  "venue": "Climate Pledge Arena",
+  "id": 2026020441,
+  "startTimeUTC": "2026-12-02T01:00:00Z",
+  "gameDate": "2026-12-01",
+  "state": "FUT",
+  "home": true,
+  "venue": "Rogers Place",
   "opponent": {
-   "abbrev": "SEA",
-   "name": "Kraken",
-   "place": "Seattle"
+   "abbrev": "BUF",
+   "name": "Sabres",
+   "place": "Buffalo"
   },
-  "puckDropPT": "Sat Nov 28, 8 PM PT"
+  "puckDropPT": "Tue Dec 1, 6 PM PT"
  },
- "status": "Confirmed",
+ "status": "Projected",
  "forwards": [
   [
    {
@@ -243,15 +243,8 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Dressed players and starting goalie are official (NHL game sheet). Line combinations are DailyFaceoff's; the NHL doesn't publish lines."
- ],
+ "notes": [],
  "sources": [
-  {
-   "name": "NHL.com Gamecenter",
-   "url": "https://www.nhl.com/gamecenter/2026020427",
-   "what": "official dressed lineup"
-  },
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
@@ -261,7 +254,7 @@
   },
   {
    "name": "DailyFaceoff",
-   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-11-28",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-01",
    "what": "starting goalie"
   }
  ],
@@ -272,7 +265,7 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Confirmed",
+  "status": "Unconfirmed",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
@@ -302,88 +295,82 @@
   }
  ],
  "opponent": {
-  "abbrev": "SEA",
-  "name": "Kraken",
-  "place": "Seattle",
-  "status": "Confirmed",
+  "abbrev": "BUF",
+  "name": "Sabres",
+  "place": "Buffalo",
+  "status": "Projected",
   "forwards": [
    [
     {
-     "id": 8476905,
-     "name": "Chandler Stephenson",
-     "num": 9,
+     "id": 8482659,
+     "name": "Josh Doan",
+     "num": 91,
      "pos": "LW"
     },
     {
-     "id": 8484800,
-     "name": "Berkly Catton",
-     "num": 27,
+     "id": 8483468,
+     "name": "Jiri Kulich",
+     "num": 20,
      "pos": "C"
     },
     {
-     "id": 8474586,
-     "name": "Jordan Eberle",
-     "num": 7,
+     "id": 8479420,
+     "name": "Tage Thompson",
+     "num": 72,
      "pos": "RW"
     }
    ],
    [
     {
-     "id": 8481554,
-     "name": "Kaapo Kakko",
-     "num": 84,
+     "id": 8481522,
+     "name": "Peyton Krebs",
+     "num": 19,
      "pos": "LW"
     },
     {
-     "id": 8482665,
-     "name": "Matty Beniers",
+     "id": 8480802,
+     "name": "Ryan McLeod",
+     "num": 71,
+     "pos": "C"
+    },
+    {
+     "id": 8482097,
+     "name": "Jack Quinn",
+     "num": 22,
+     "pos": "RW"
+    }
+   ],
+   [
+    {
+     "id": 8475722,
+     "name": "Jason Zucker",
+     "num": 17,
+     "pos": "LW"
+    },
+    {
+     "id": 8480064,
+     "name": "Josh Norris",
+     "num": 9,
+     "pos": "C"
+    }
+   ],
+   [
+    {
+     "id": 8479359,
+     "name": "Beck Malenstyn",
+     "num": 29,
+     "pos": "LW"
+    },
+    {
+     "id": 8475842,
+     "name": "Sam Carrick",
      "num": 10,
      "pos": "C"
     },
     {
-     "id": 8482713,
-     "name": "Mackie Samoskevich",
-     "num": 11,
-     "pos": "RW"
-    }
-   ],
-   [
-    {
-     "id": 8482259,
-     "name": "Bobby McMann",
-     "num": 74,
-     "pos": "LW"
-    },
-    {
-     "id": 8477919,
-     "name": "Frederick Gaudreau",
-     "num": 89,
-     "pos": "C"
-    },
-    {
-     "id": 8484241,
-     "name": "Matthew Wood",
-     "num": 71,
-     "pos": "RW"
-    }
-   ],
-   [
-    {
-     "id": 8482751,
-     "name": "Ryan Winterton",
-     "num": 26,
-     "pos": "LW"
-    },
-    {
-     "id": 8483570,
-     "name": "Ben Meyers",
-     "num": 59,
-     "pos": "C"
-    },
-    {
-     "id": 8482874,
-     "name": "Jacob Melanson",
-     "num": 63,
+     "id": 8479941,
+     "name": "Justin Danforth",
+     "num": 15,
      "pos": "RW"
     }
    ]
@@ -391,80 +378,80 @@
   "defence": [
    [
     {
-     "id": 8478407,
-     "name": "Vince Dunn",
-     "num": 29,
+     "id": 8480807,
+     "name": "Mattias Samuelsson",
+     "num": 23,
      "pos": "LD"
     },
     {
-     "id": 8476457,
-     "name": "Adam Larsson",
-     "num": 6,
+     "id": 8480839,
+     "name": "Rasmus Dahlin",
+     "num": 26,
      "pos": "RD"
     }
    ],
    [
     {
-     "id": 8482858,
-     "name": "Ryker Evans",
-     "num": 41,
+     "id": 8482671,
+     "name": "Owen Power",
+     "num": 25,
      "pos": "LD"
     },
     {
-     "id": 8477986,
-     "name": "Brandon Montour",
-     "num": 62,
+     "id": 8479982,
+     "name": "Conor Timmins",
+     "num": 21,
      "pos": "RD"
     }
    ],
    [
     {
-     "id": 8479324,
-     "name": "Ryan Lindgren",
-     "num": 55,
+     "id": 8482803,
+     "name": "Olen Zellweger",
+     "num": 8,
      "pos": "LD"
     },
     {
-     "id": 8479372,
-     "name": "Josh Mahura",
-     "num": 28,
+     "id": 8481806,
+     "name": "Louis Crevier",
+     "num": 46,
      "pos": "RD"
     }
    ]
   ],
   "injured": [
    {
-    "id": 8477955,
-    "name": "Jared McCann",
-    "num": 19,
-    "pos": "LW",
+    "id": 8476891,
+    "name": "Matt Grzelcyk",
+    "num": 24,
+    "pos": "D",
     "status": "IR"
    },
    {
-    "id": 8484800,
-    "name": "Berkly Catton",
-    "num": 27,
+    "id": 8484797,
+    "name": "Konsta Helenius",
+    "num": 94,
     "pos": "C",
+    "status": "IR"
+   },
+   {
+    "id": 8482896,
+    "name": "Tyson Kozak",
+    "num": 48,
+    "pos": "C",
+    "status": "Out"
+   },
+   {
+    "id": 8484145,
+    "name": "Zach Benson",
+    "num": 6,
+    "pos": "LW",
     "status": "Day-to-day"
    },
    {
-    "id": 8480876,
-    "name": "Curtis Douglas",
-    "num": 42,
-    "pos": "C",
-    "status": "IR"
-   },
-   {
-    "id": 8475831,
-    "name": "Philipp Grubauer",
-    "num": 31,
-    "pos": "G",
-    "status": "IR"
-   },
-   {
-    "id": 8482259,
-    "name": "Bobby McMann",
-    "num": 74,
+    "id": 8483500,
+    "name": "Noah Ostlund",
+    "num": 86,
     "pos": "C",
     "status": "Day-to-day"
    }
@@ -472,39 +459,34 @@
   "notes": [],
   "sources": [
    {
-    "name": "NHL.com Gamecenter",
-    "url": "https://www.nhl.com/gamecenter/2026020427",
-    "what": "official dressed lineup"
-   },
-   {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
+    "url": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
     "what": "line combinations",
-    "basis": "Sound of Hockey",
-    "updatedAt": "2026-11-29T05:43:29.432Z"
+    "basis": "Last Game (2026-11-27)",
+    "updatedAt": "2026-11-28T16:48:07.460Z"
    },
    {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-11-28",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-01",
     "what": "starting goalie"
    }
   ],
   "goalie": {
    "starter": {
-    "id": 8478916,
-    "name": "Joey Daccord",
-    "num": 35,
+    "id": 8480045,
+    "name": "Ukko-Pekka Luukkonen",
+    "num": 1,
     "pos": "G"
    },
-   "status": "Confirmed",
+   "status": "Unconfirmed",
    "backup": {
-    "id": 8483668,
-    "name": "Nikke Kokko",
-    "num": 39,
+    "id": 8479312,
+    "name": "Alex Lyon",
+    "num": 34,
     "pos": "G"
    },
    "note": null
   }
  },
- "updated": "2026-11-29T06:30:14Z"
+ "updated": "2026-11-29T07:21:20Z"
 }
