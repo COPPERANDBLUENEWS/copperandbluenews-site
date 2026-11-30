@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T19:47:23Z",
+ "updated": "2026-11-30T21:32:33Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (0)",
+  "Sportsnet (1)",
   "Google News (87)"
  ],
  "errors": [
@@ -10,10 +10,49 @@
  ],
  "items": [
   {
-   "title": "RAW | McDavid 11.30.26",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZWx6ckt6TUVBYVE4dGxZal9lcGlpbzFQTWdFa2VsRS1JSmpwVldDQmxLWmNXaGNmNXh2M0RIMDNxT3FMeGVYU1Y2T3ZpVlZoOURHdlpVblI4dGZiTVZhWmlJb1NhZThNLWlrb2QwUlNrbFJQN0t1MHJFbTRLUGZmOGhYWFVJTmJ1Mk9oUS1NLXhwWDJxM1E?oc=5",
+   "title": "FEATURE: Levi On The Rise",
+   "url": "https://www.nhl.com/oilers/news/feature-levi-on-the-rise",
+   "source": "EdmontonOilers.com",
+   "published": "2026-11-30T21:26:42.833Z",
+   "snippet": "EDMONTON, AB – From the moment he stepped on the ice with his new Oilers teammates this past summer during Captain's Skates, the competitiveness and ability of goalie Devon Levi was on…"
+  },
+  {
+   "title": "McDavid, Oilers making most of captain's increased ice time",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1c4TWtCSi1JNXVHT0FSVXN2X1dmUmk4SmdLbEtDTGNYbnhzbkxqXzdlZ09rTTdnQVEwT3VtRFRwak5ycDdtdThkRFpIWERWR1puekV6Z2tRb2UyMzlBTTNyMl9ZN254LXJPUTBDaEZFeXhEYmJQcnh0c1VFY2YyOXpCYUtfaVlVaTJIdHMybHFuRnZm?oc=5",
+   "source": "NHL.com",
+   "published": "2026-11-30T21:17:45Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Mike Babcock just the latest coach at risk of overusing Connor McDavid",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTE1zYTBfS21VYmdyaVVtTUNLSkdXd1dJNWNPUWlvMTB1Nl9QekdncHNhNWhTNTlHTE5DQmVLbS1ObmNZRGZhUGVwYnFZNERGWkwxcVR4QlhucE13dXRFQi14OVRVeURWVGpBSEd5ZU1KY2VfYnQtSEV6cWx1WTVpRG1RblhXUDlqRmRNTHV6ZjBaYVN2S2RPY2NWdGpiUTdCNm0yNFZVUkdoRGE5?oc=5",
+   "source": "Sportsnet.ca",
+   "published": "2026-11-30T20:28:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Brief hiccup or return to last season’s problems: What’s with the Oilers?",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWg4Wk9uNnA1R3hjSkR6bEJ4QnNoeUY2NEo0UGN0TDdyYVZqQ01FNW85UXNiUDhsUXBSN3lad191OVo3dVRZVS1wY3ItdEZpR0pXeGxFYTFVTE5nYm96QVk4b1NBaUNMdURyQnRPWWMxMHp1RGFMb2hQQkJJUmJNTjRnR2hlMnpaOUlRSFVMQ09oOXRoTVJ0eXBWakUzb1VOcTg2N2VDcnE?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-11-30T19:48:14Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "RAW | Connor McDavid 11.30.26",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xTkh3c2hHR2VTcU8xVzB3RllTd0ZpdjJXUmYxZmVKaWhsRng2cW53TFBwUTM2V25NdjZiQXBVWDdfdDJtRjQzQWFWRE5Tak92Z054U25zOExTbGdnS2R0STZTRDFrckNvenFRZnFwNGlrMVp6ZVZpSzM0cERiQzg?oc=5",
    "source": "NHL.com",
    "published": "2026-11-30T19:37:25Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Monday Musings: NHL’s best goal scorer, Michkov drama, and Oilers injury context",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdzdBOEM1SUpfU0kzNUVrT2ltQU9rWDcya3F5bDQ1elBVOFZJc3BkQS1yMWxRa0JNbFhXOUpWUDR1Qzl3Q0d0U2o0LUVYd1dYWjFtWDkxT1JyYXBhZmFDb1ZyQ1ZMZmVxWnZJWXlSaU92SFFIc2txWFp6WkRLTWdRU0E3VUlpUnNqd19zbkR1bUhIWEg2QWxuZjVR?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-11-30T19:19:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -122,38 +161,6 @@
    "via": "google"
   },
   {
-   "title": "Oilers Need to Carry Aggressive Approach From First Period Through Entire Game",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdGQwQ095aHlUbXMyaUQyOEpjXzRxb2tmNll1RlVOZFdQZ1RXV09yRDR5Qm1vdkt5Yk1fUHIxQ0dVNDIzV2U2MTNJRGRVcDVKQkJ4YnhyTUhxTVhjTDJNRWpLaXhFakNXOVR6VnE1MmJ3Ni1fUENxUDJDaXRJTlpfY3d6aUQyMzBKNEtZNGIyWU1zZjI0dFVRaHZZN3dZeXlDUGdxUVo0TDNmM1Zy?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-11-30T13:35:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers in action against the Sabres following overtime victory",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlRnWTI4WmxmOUNtb2dQOGJ3dDFvY3d3a1BhaTh5aG1jck5tMnYxWXhfOVhlel9JemdFOHFSYWRKMmtlYnNPcDFodFI5VktQUUtnT2dDWFBjQnAzMUwzRTFNTTkzSk80TGNmZGpscXFodDBubnA5SjN3MEp5V2k0MjBPU1Z6OS1hQU9FenJXMk9OOTdUWmcwcjAzeml0Q1pxTDdj?oc=5",
-   "source": "FOX Sports",
-   "published": "2026-11-30T09:00:33Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "The Carolina Hurricanes just matched one of the Edmonton Oilers' longstanding achievements",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcEY4MGdUX0JLVnlrdE8tVVJlV2Z3ODBqSk9zb2NoR2VQeF9TSnpiQmhBVm9fdEpGNFFfZXoxamlXaEp4ZFR6aTBBeHVlQ3hTTmlYRHhNaEJvSmlSUEx6Zi1ZZW9PR2Q3Nk4taFI2VXJNNFlPV0VSbE1WcFpEaE90UGI0czlfT2k1QWxKZW5sTlhES2ZpYm0tTkFGUzR2cWJnR2RsYjhpTThCbkpUdTBxUHlIN0FoemJGVDZSSTFndGdORlE?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-11-30T04:43:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Former Edmonton Oilers ace has literally ended up in Siberia",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWl0aUFkdEZzZVVpcDI4eE4xbjRfNzdQT2xGRnFWS21DU1J6WFhiNjdMQ09tald5bmZwUTNFU3hRZkIzYlRHX1NfRW1SY0R1WXVGNkFsSktaQmdEVTlHdXIybkhBZ3lKZ3Zoa1dvQ1FXR3FKVnBJa1VkREVaRHN4bnJza280S1Fta1AzOU9lb3RBcXBBSldEX2kyUWFHNDQ?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-11-30T03:50:05Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Draisaitl scores in OT, Oilers stun Kraken with late rally",
    "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
    "source": "NHL.com",
@@ -183,8 +190,8 @@
   },
   {
    "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
-   "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026-x2526",
+   "source": "EdmontonOilers.com",
    "published": "2026-11-28T05:23:00Z",
    "snippet": "EDMONTON -- Kaapo Kakko scored twice in the third period, and the Seattle Kraken rallied to hand the Edmonton Oilers their season-high fifth straight loss with a 4-2 win at Rogers Place on…"
   },
@@ -271,13 +278,6 @@
    "source": "NHL.com",
    "published": "2026-11-24T18:37:21.759Z",
    "snippet": "GOLDEN KNIGHTS (14-6-5) at OILERS (17-5-4) 8 p.m. ET; TVAS, SN, TNT, HBO MAX Golden Knights projected lineup Brett Howden -- Jack Eichel -- Mark Stone Trevor Connelly -- William Karlsson --…"
-  },
-  {
-   "title": "McDavid bid for 200-point season drawing raves from Gretzky, others",
-   "url": "https://www.nhl.com/news/oilers-mcdavid-bid-for-200-point-season-drawing-raves-from-gretzky-and-rest-of-hockey-world",
-   "source": "NHL.com",
-   "published": "2026-11-24T05:00:00Z",
-   "snippet": "Connor McDavid has taken a high bar and set it at an unbelievable level this season. The Edmonton Oilers forward is on pace to challenge the 200-point plateau, which is something only Wayne…"
   }
  ]
 }
