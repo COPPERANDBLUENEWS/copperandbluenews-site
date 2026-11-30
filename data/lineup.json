@@ -243,16 +243,14 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Projection is based on the Last Game (2026-11-28) lineup until morning skate or practice updates."
- ],
+ "notes": [],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Last Game (2026-11-28)",
-   "updatedAt": "2026-11-29T15:43:18.475Z"
+   "basis": "Bob Stauffer",
+   "updatedAt": "2026-11-30T18:13:02.328Z"
   },
   {
    "name": "DailyFaceoff",
@@ -304,9 +302,9 @@
   "forwards": [
    [
     {
-     "id": 8482659,
-     "name": "Josh Doan",
-     "num": 91,
+     "id": 8481522,
+     "name": "Peyton Krebs",
+     "num": 19,
      "pos": "LW"
     },
     {
@@ -324,15 +322,15 @@
    ],
    [
     {
-     "id": 8481522,
-     "name": "Peyton Krebs",
-     "num": 19,
+     "id": 8484797,
+     "name": "Konsta Helenius",
+     "num": 94,
      "pos": "LW"
     },
     {
-     "id": 8480802,
-     "name": "Ryan McLeod",
-     "num": 71,
+     "id": 8480064,
+     "name": "Josh Norris",
+     "num": 9,
      "pos": "C"
     },
     {
@@ -350,10 +348,16 @@
      "pos": "LW"
     },
     {
-     "id": 8480064,
-     "name": "Josh Norris",
-     "num": 9,
+     "id": 8480802,
+     "name": "Ryan McLeod",
+     "num": 71,
      "pos": "C"
+    },
+    {
+     "id": 8482659,
+     "name": "Josh Doan",
+     "num": 91,
+     "pos": "RW"
     }
    ],
    [
@@ -414,9 +418,9 @@
      "pos": "LD"
     },
     {
-     "id": 8481806,
-     "name": "Louis Crevier",
-     "num": 46,
+     "id": 8484305,
+     "name": "Zach Metsa",
+     "num": 73,
      "pos": "RD"
     }
    ]
@@ -464,8 +468,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
     "what": "line combinations",
-    "basis": "Last Game (2026-11-27)",
-    "updatedAt": "2026-11-28T16:48:07.460Z"
+    "basis": "Paul Hamilton",
+    "updatedAt": "2026-11-30T18:12:00.497Z"
    },
    {
     "name": "DailyFaceoff",
@@ -490,5 +494,5 @@
    "note": null
   }
  },
- "updated": "2026-11-30T17:39:21Z"
+ "updated": "2026-11-30T18:39:50Z"
 }
