@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T23:25:21Z",
+ "updated": "2026-11-30T00:26:41Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (3)",
-  "Google News (86)"
+  "Sportsnet (2)",
+  "Google News (85)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -168,13 +168,6 @@
    "snippet": "Watch as Edmonton Oilers defenceman Evan Bouchard scores a clutch, late tying goal before Leon Draisaitl finishes the job with the overtime winner."
   },
   {
-   "title": "McDavid leaks behind Kraken defence and scores to put Oilers on the board",
-   "url": "https://www.sportsnet.ca/nhl/video/mcdavid-leaks-behind-kraken-defence-and-scores-to-put-oilers-on-the-board/",
-   "source": "Sportsnet",
-   "published": "2026-11-29T05:32:00Z",
-   "snippet": "Watch as Edmonton Oilers captain Connor McDavid leaks behind the Seattle Kraken defence and scores on a break to put his team on the board in the third period."
-  },
-  {
    "title": "QUICK RECAP: Oilers 3, Kraken 2 (OT)",
    "url": "https://www.nhl.com/oilers/news/live-updates-oilers-at-kraken-11-28-26",
    "source": "EdmontonOilers.com",
@@ -253,10 +246,10 @@
   },
   {
    "title": "Eichel scores twice, Golden Knights hand Oilers fourth straight loss",
-   "url": "https://www.nhl.com/oilers/news/vegas-golden-knights-edmonton-oilers-game-recap-november-24-2026-x8132",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/vegas-golden-knights-edmonton-oilers-game-recap-november-24-2026",
+   "source": "NHL.com",
    "published": "2026-11-25T05:10:00Z",
-   "snippet": "EDMONTON – Jack Eichel scored twice, and the Vegas Golden Knights handed the Edmonton Oilers their fourth straight loss, 5-3 at Rogers Place on Tuesday."
+   "snippet": "EDMONTON – Jack Eichel scored twice, and the Vegas Golden Knights handed the Edmonton Oilers their fourth straight loss with a 5-3 win at Rogers Place on Tuesday."
   },
   {
    "title": "BLOG: Elks welcomed onto the ice at Rogers Place as Grey Cup champions",
@@ -278,6 +271,13 @@
    "source": "EdmontonOilers.com",
    "published": "2026-11-24T18:43:43.264Z",
    "snippet": "EDMONTON, AB – Forward Ryan Nugent-Hopkins will be back in the lineup for the Edmonton Oilers when they welcome their Pacific Division rivals in the Vegas Golden Knights to Rogers Place on…"
+  },
+  {
+   "title": "Golden Knights at Oilers projected lineups",
+   "url": "https://www.nhl.com/news/vegas-golden-knights-edmonton-oilers-game-preview-november-24-2026",
+   "source": "NHL.com",
+   "published": "2026-11-24T18:37:21.759Z",
+   "snippet": "GOLDEN KNIGHTS (14-6-5) at OILERS (17-5-4) 8 p.m. ET; TVAS, SN, TNT, HBO MAX Golden Knights projected lineup Brett Howden -- Jack Eichel -- Mark Stone Trevor Connelly -- William Karlsson --…"
   }
  ]
 }
