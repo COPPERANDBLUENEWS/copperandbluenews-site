@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:39:50Z",
+ "updated": "2026-11-30T19:15:37Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -18,23 +18,11 @@
  "errors": [],
  "videos": [
   {
-   "id": "5SPUnXjv6Kk",
-   "type": "Raw",
-   "title": "RAW | Connor McDavid 11.30.26",
-   "published": "2026-11-30T18:10:55Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/5SPUnXjv6Kk/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=5SPUnXjv6Kk",
-   "embed": "https://www.youtube-nocookie.com/embed/5SPUnXjv6Kk",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
    "id": "ChWj8AJdPSw",
    "type": "Raw",
    "title": "RAW | Mike Babcock 11.30.26",
-   "published": "2026-11-30T18:00:00Z",
-   "publishedSource": "title",
+   "published": "2026-11-30T18:31:42Z",
+   "publishedSource": "rss",
    "thumbnail": "https://i.ytimg.com/vi/ChWj8AJdPSw/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=ChWj8AJdPSw",
    "embed": "https://www.youtube-nocookie.com/embed/ChWj8AJdPSw",
@@ -45,11 +33,23 @@
    "id": "IwijjGAD3Ow",
    "type": "Raw",
    "title": "RAW | Devon Levi 11.30.26",
-   "published": "2026-11-30T18:00:00Z",
-   "publishedSource": "title",
+   "published": "2026-11-30T18:28:24Z",
+   "publishedSource": "rss",
    "thumbnail": "https://i.ytimg.com/vi/IwijjGAD3Ow/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=IwijjGAD3Ow",
    "embed": "https://www.youtube-nocookie.com/embed/IwijjGAD3Ow",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "5SPUnXjv6Kk",
+   "type": "Raw",
+   "title": "RAW | Connor McDavid 11.30.26",
+   "published": "2026-11-30T18:10:55Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/5SPUnXjv6Kk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=5SPUnXjv6Kk",
+   "embed": "https://www.youtube-nocookie.com/embed/5SPUnXjv6Kk",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   },
