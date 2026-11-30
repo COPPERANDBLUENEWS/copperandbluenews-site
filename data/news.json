@@ -1,14 +1,22 @@
 {
- "updated": "2026-11-30T03:43:54Z",
+ "updated": "2026-11-30T04:26:12Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (0)",
-  "Google News (85)"
+  "Google News (83)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Former Edmonton Oilers ace has literally ended up in Siberia",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWl0aUFkdEZzZVVpcDI4eE4xbjRfNzdQT2xGRnFWS21DU1J6WFhiNjdMQ09tald5bmZwUTNFU3hRZkIzYlRHX1NfRW1SY0R1WXVGNkFsSktaQmdEVTlHdXIybkhBZ3lKZ3Zoa1dvQ1FXR3FKVnBJa1VkREVaRHN4bnJza280S1Fta1AzOU9lb3RBcXBBSldEX2kyUWFHNDQ?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-11-30T03:50:05Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "A Fresh Start For The Edmonton Oilers",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQXzhEZTRkeVNDRklxbHZlSmw2R1ZRRkY5ZW02QlhHd29sd0ozTlBRZS1JWDFDTENnNVRwQjhOaGRTb0pWT1EwbHFJOF9zTkI3T29jZjZZOEZ6S0dKdGNZOHlwc3d3ZS1EMkxiX0ZaRGVtTVRyRlgtdW12THBqSkNKMVRldThrZmpLQi1DdXFBS2J3djg5SmVwbHRScw?oc=5",
@@ -22,14 +30,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV1VablhOUTJLTGVtTmFCR3A4Sl95ZEllRks1VlBkWU9icGdEWXR2V0ZRdXMxRWZISS1pWjdzUFhqeHJEQWhrRXQtMWZteXVXeVJ3ZGRwTno5cnZjVFhnSXZpeEtRQllDSFVkOThXRU5xTlg2R0JySG5qWDJaalZQa004Rk52TWVvWWpyRUZzanY3c3psMzVkVHJQRDljMEtZdER2SGt0ODlob1VHVEh2aGtacmxESW1ncEF1NlQ5d1Nqc1p4UnJLWXNZcUxUUmo4?oc=5",
    "source": "NDTV Sports",
    "published": "2026-11-30T01:02:34Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Split With Kraken: Not Frauds, Not Contenders",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQX2Zrc0NYb3FBb2lLMXdNeGpudEJ2LVBJeWowRUNaQnVlUmR4emhfWU9QaWhVLXlYVW5tSlk5MFl4NU1ZSzJ2MDhmanZqcXZISmtDb2V5UjVnVHFldjVRcGFHLWsxVURQajZ6YlZNdGdQd05ZeFlJT244R1dXalRDaEhIZVNLZEdWaUxRV2R1Zlc1bFBKbzZXZHQ0RkRVUGQwQThRd1o5NlhXM3ZfUUw0bWtKeG5mcjNndnBJcmdHbVg1ZGVkQzBSa3ppSFdOcC1za2xjNTdPQU1LOXFCZVdqQklhbEpwUnF0ZWNzeEdBT1pEdw?oc=5",
-   "source": "WWLTV.com",
-   "published": "2026-11-30T00:54:36Z",
    "snippet": "",
    "via": "google"
   },
@@ -54,22 +54,6 @@
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeU8wUVVOZkhpNEd0WVdsMTcxV0d6ZVgwUDBteEVnOWZzcDVVVnduc3NZczhWVGF5NDJLM2pKRkxEQW1Damd4MllNUV9IN2RFeXJXc2w5OHNtS01fWFBRNXZwWkFzX0tjTEg5cFp5Y01FNHdfdXhocDRBT084bEdBdzJqN0JzYlVWeGdHUDlyMW1XQzlXNndfNmY5QjlmLW0za3JjYlRHMmRmYnFlSlQ0ZVE0anlpbVllMnlaekxXZWFRRkYyNS1ldFBIZTJ2QQ?oc=5",
    "source": "Oil On Whyte",
    "published": "2026-11-29T20:24:01Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers 2026-27 NHL Line Combo",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiODJWUzZZS2tmVTBrdkh5OG9JbFRjdWQ0Y3YwNEFwTjJaUnVJQlhydW0ycElDRHc0Q2xrbzVhV3ZDZS1DTHFPVGhUMktqNzNWQjVDd2RWa1pidkNJUXRpaHFHV3RUUkQ3M2pHTVl6MA?oc=5",
-   "source": "ESPN",
-   "published": "2026-11-29T20:21:45Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers overturn a two-goal deficit against Seattle Kraken and win with a last-minute goal in overtime",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZnpJWnIxN2poZDQ1QzNGTzRKb2ZkZzBZWEJFd2RpVUd5QU12TWhKeFQtc1BKUEI4Z3BOVkpaWmx1ZlJfcS1WZ1VKV0VhMXZCREoxZ3d5eHhDSi00V2dib1dwRVQ5SlV5MnE1THNNckloRmJxbEloM3c3NmxNa3pHUWhRSkdXVjdJN0YxcFpXdENYZXZCc1ZOMUxiYnF4bll5cWFyOU8xSFRDU2N0SUNxYnhZMzZwUUgxd2h1Z0RQb2ZJV3Z4RkJzdkE1bzN1WlI4Y00yeTBETHRKUVQ2bm53Sw?oc=5",
-   "source": "arabcanadanews.ca",
-   "published": "2026-11-29T19:03:09Z",
    "snippet": "",
    "via": "google"
   },
@@ -122,6 +106,14 @@
    "via": "google"
   },
   {
+   "title": "Oilers Rally Past Kraken, but Still Rely Too Much on Stars",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTGxSUUgxUTBGTGo2eUVXNzJ3M0llTmtkTnFPanY0ejFDbjdxc3RvUC1uQVQ1LU5TSHRoY3VRYmtOSkM5LXc4MVBxWk92dUt3WVo1bjlOVW1lOXdjREU1ZXZHR2xFVHJidXFkdHowMlRCMmlVb045a0JCQ3ZRNi1YcHk3SUgydzIyV1F3cnJjV1RkLTdvVnc?oc=5",
+   "source": "BVM Sports",
+   "published": "2026-11-29T17:05:43Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Oilers remain overly reliant on stars despite comeback over Kraken",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcDRBWmlkblItYW1tQ0lQZUd2bVhzcG5pc3RjdVdkaDJUYmdJRWkxNHZvbWJ5RTk4WWlScE5yUHNHUHVVSXh6bUR0enhjQ0U4WlBzWW1fNzVNQWsxRlVPRGVDTDRqQjMzWHoxUmp6NDQ0cGROZV8wU0c1T0p1b09CUjNqRGtnVEFHaEhwcGtqY0k0TUxvZVBhRENHQW5KVk1yN0tLejBKWQ?oc=5",
    "source": "Sportsnet.ca",
@@ -150,6 +142,14 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS01TT3Fvc3pjQTNJMW5UQVQtQktVOEpwWkZ0Y3NmOEw5SjFKaXp1RW9BbTN6OGhCZ0dDVjh3YldVSnRmNC1sTld5SnZWZElFMWdmNDNmMWx4SEdqUk9WUlJTYjB4ZWRZQ05zYTFvYm1mdmZnOWtTREw4ckEzWUNxU2U1am9DNkYxeTl3UUp3NmFxREs0bi0yLTdPNm1qYXFxbDRndjgxUEFuTnhTcWh2RzFCWERMX0tfLVpJdTE0RkFvS2tNcnFVdDQweTVnYXJrNU1v?oc=5",
    "source": "Edmonton Journal",
    "published": "2026-11-29T15:11:05Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Esa Tikkanen Deserves to Be in Oilers Hall of Fame",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUncxcWxhTXNiS1VDc254cU5idHBJU0hYTHFkSklPUWdjSlptVl8xZmYyVENLM2pHQjNYUjRsUlN3NHBQbHJ1WE1Lb1lOWUZCNDYxeGVoVVlLMjY3Ny1Rek41a3J3THRvUHVKVUpJOS13MVhldVVsbFAwQzJLVzllRFZabE9xUkE?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-11-29T15:05:00Z",
    "snippet": "",
    "via": "google"
   },
