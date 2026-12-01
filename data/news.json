@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T16:59:39Z",
+ "updated": "2026-12-01T17:26:50Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (1)",
-  "Google News (84)"
+  "Google News (85)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -30,6 +30,14 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlZ4QXY0eG1HdTlFRVdURUhzbXI4a3liNTdSSmFyekhBTTRBajZaaWl3Zl9JZ1EwalN0U3FOeWhTTjR1TXFvUnlieDNGSkY2Skwxdm5VSVprN1FULTJzRVpsZ28tdUdIdy1wZjVmVWZraEtMR1BxU2pUT1pWWm5HUzY4SVVmYmt5TjVRSUt3STlIRmg3RWpUdVVrRGVTd0F6V0hZZWs4TVJNS0o5a2VSeQ?oc=5",
    "source": "Inside The Rink",
    "published": "2026-12-01T15:22:57Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers Mailbag: Trading Connor? … Win some, lose some … Figure out the shootout already",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWU10QTNiMWNabC1HcVVFUXN1dnlqLTdxTnEwMU5OYnZHdkVpd3Y2Q29xRGdTN2NpYVowT2RROVgwdThCdTRPTmJiLXcweDdGOWt6UWpmY0ZvV2Y1NHNwNDBxbE82UnJJeHRhVEJRLWs0dFNyRlFWajdaSFZ1c3hkSUxFdnJuY1NnMnRjNGNkd1BTdGdKVDhLV0p4cjQ?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-01T15:20:27Z",
    "snippet": "",
    "via": "google"
   },
@@ -86,14 +94,6 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUjROQ1J2UkxPUW0yYWh4eDVIYzRJdzA5aEJBZ2t2b3U5b2FXOVBQWTZiT25vY0plbTdIT2lSUTI4QUJSNFgyUndaRkczbllRakFwcTZBdGZmSmQ2c25OZ1Mzb0ZMamoydGdYV0hXRUY4OWhwM293eW4zeWVldnphTmVEWWFjeFAzMF9iV0ZOVGt3Zw?oc=5",
    "source": "Oilers Nation",
    "published": "2026-12-01T14:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Mailbag: Trading Connor? … Win some, lose some … Figure out the shootout already",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWU10QTNiMWNabC1HcVVFUXN1dnlqLTdxTnEwMU5OYnZHdkVpd3Y2Q29xRGdTN2NpYVowT2RROVgwdThCdTRPTmJiLXcweDdGOWt6UWpmY0ZvV2Y1NHNwNDBxbE82UnJJeHRhVEJRLWs0dFNyRlFWajdaSFZ1c3hkSUxFdnJuY1NnMnRjNGNkd1BTdGdKVDhLV0p4cjQ?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-01T13:46:51Z",
    "snippet": "",
    "via": "google"
   },
