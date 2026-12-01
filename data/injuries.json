@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01T17:26:50Z",
+ "updated": "2026-12-01T19:28:47Z",
  "basis": {
   "name": "NHL.com projected lineups",
-  "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-preview-november-28-2026",
-  "date": "2026-11-28",
-  "title": "Oilers at Kraken projected lineups"
+  "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-preview-december-1-2026",
+  "date": "2026-12-01",
+  "title": "Sabres at Oilers projected lineups"
  },
  "players": [
   {
@@ -13,12 +13,12 @@
    "injury": "knee",
    "status": "Out",
    "expectedReturn": "\"Maybe December\" (Babcock, Sep 29)",
-   "updated": "2026-11-28",
+   "updated": "2026-12-01",
    "sources": [
     {
      "name": "NHL.com",
-     "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-preview-november-28-2026",
-     "date": "2026-11-28"
+     "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-preview-december-1-2026",
+     "date": "2026-12-01"
     },
     {
      "name": "Edmonton Journal",
@@ -34,12 +34,12 @@
    "injury": "migrane",
    "status": "IR",
    "expectedReturn": null,
-   "updated": "2026-11-28",
+   "updated": "2026-12-01",
    "sources": [
     {
      "name": "NHL.com",
-     "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-preview-november-28-2026",
-     "date": "2026-11-28"
+     "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-preview-december-1-2026",
+     "date": "2026-12-01"
     },
     {
      "name": "EdmontonOilers.com",
@@ -55,12 +55,12 @@
    "injury": "knee) Mattias Janmark (undisclosed",
    "status": "Out",
    "expectedReturn": null,
-   "updated": "2026-11-28",
+   "updated": "2026-12-01",
    "sources": [
     {
      "name": "NHL.com",
-     "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-preview-november-28-2026",
-     "date": "2026-11-28"
+     "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-preview-december-1-2026",
+     "date": "2026-12-01"
     }
    ],
    "note": null
@@ -71,12 +71,12 @@
    "injury": "undisclosed",
    "status": "LTIR",
    "expectedReturn": null,
-   "updated": "2026-11-28",
+   "updated": "2026-12-01",
    "sources": [
     {
      "name": "NHL.com",
-     "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-preview-november-28-2026",
-     "date": "2026-11-28"
+     "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-preview-december-1-2026",
+     "date": "2026-12-01"
     },
     {
      "name": "EdmontonOilers.com",
@@ -92,12 +92,12 @@
    "injury": "undisclosed",
    "status": "Out",
    "expectedReturn": null,
-   "updated": "2026-11-28",
+   "updated": "2026-12-01",
    "sources": [
     {
      "name": "NHL.com",
-     "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-preview-november-28-2026",
-     "date": "2026-11-28"
+     "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-preview-december-1-2026",
+     "date": "2026-12-01"
     }
    ],
    "note": null
