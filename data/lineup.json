@@ -479,20 +479,20 @@
   ],
   "goalie": {
    "starter": {
-    "id": 8480045,
-    "name": "Ukko-Pekka Luukkonen",
-    "num": 1,
+    "id": 8481551,
+    "name": "Colten Ellis",
+    "num": 92,
     "pos": "G"
    },
-   "status": "Unconfirmed",
+   "status": "Likely",
    "backup": {
     "id": 8479312,
     "name": "Alex Lyon",
     "num": 34,
     "pos": "G"
    },
-   "note": null
+   "note": "Ellis is expected to start Tuesday in Edmonton. "
   }
  },
- "updated": "2026-11-30T18:39:50Z"
+ "updated": "2026-12-01T14:13:56Z"
 }
