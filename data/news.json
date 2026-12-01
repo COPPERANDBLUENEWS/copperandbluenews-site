@@ -1,19 +1,26 @@
 {
- "updated": "2026-12-01T02:47:21Z",
+ "updated": "2026-12-01T05:11:20Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (1)",
-  "Google News (83)"
+  "Google News (84)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Devon Levi poised to face former team as Edmonton hosts Buffalo",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVVNxYUFxa3JVUWlFdlpQU0QtZC1DMDV6dm9GOWRKMlk4cDhLUlMwOVZfUUxvbDhEQWg5ZnJSbF9PVnJ2anZkSUhvMzh6OU5QRXFSZ0tzMTBkbUtucjI1akdIWXU3ajQzTE5wZDdtdmh5VmlBR3pBdkYwNVZXVmtlVjNaZU5mRlNicmFtWWprUC12eXJuLVdfRTZEYkxBdHRRMU5XdXJVNi15dnM?oc=5",
-   "source": "KNBR",
-   "published": "2026-12-01T01:55:59Z",
+   "title": "Levi thriving for Oilers after traveling long road back to NHL ",
+   "url": "https://www.nhl.com/news/devon-levi-thriving-for-edmonton-oilers-after-long-road-back-to-nhl",
+   "source": "NHL.com",
+   "published": "2026-12-01T05:00:00Z",
+   "snippet": "EDMONTON -- Devon Levi considered himself an NHL goalie even while playing in the American Hockey League the past two seasons. All he needed was an opportunity. He's received one with the…"
+  },
+  {
+   "title": "PREVIEW: Oilers vs. Sabres",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5MEw3TVExRjhOR2Y2VFlUejVpZ0Q3TVkwTkdIZ2FpcC13SnNyaENNUjF1ZENGdjZ0TkpuY21rWUtTWElDWmxCdzZLTkY1anpKZ3NpTERWVVlOYy1Vc3Izdy1Tek1rLVR6ZDZORU15azBocGM?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-01T04:30:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -21,7 +28,15 @@
    "title": "‘Henrique, it’s over’: Former Edmonton Oiler retires after 16-year career",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZWZkbVNJaGp5MlNfbGhHd3M2Ri04YXNTSHIzN2UzWFBrcmtjZHJOYm1XbkxQNzNBb0ZWSUtUQ0xmZGNCSjVhdUwzQ2JCYTRSUWsybnoxOFo1ZlB0YzN1a3p5ZVJSaDJWdlNkYUkyeWRfSFF5VmxPcnJFeHdwa3JOSTA2eEJhQTA0dHM3a1pYRUEybTlrZXJYdkx6cXdXZzQ?oc=5",
    "source": "Oilers Nation",
-   "published": "2026-12-01T01:48:57Z",
+   "published": "2026-12-01T03:20:46Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Devon Levi poised to face former team as Edmonton hosts Buffalo",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVVNxYUFxa3JVUWlFdlpQU0QtZC1DMDV6dm9GOWRKMlk4cDhLUlMwOVZfUUxvbDhEQWg5ZnJSbF9PVnJ2anZkSUhvMzh6OU5QRXFSZ0tzMTBkbUtucjI1akdIWXU3ajQzTE5wZDdtdmh5VmlBR3pBdkYwNVZXVmtlVjNaZU5mRlNicmFtWWprUC12eXJuLVdfRTZEYkxBdHRRMU5XdXJVNi15dnM?oc=5",
+   "source": "KNBR",
+   "published": "2026-12-01T01:55:59Z",
    "snippet": "",
    "via": "google"
   },
@@ -161,16 +176,15 @@
   },
   {
    "title": "Mike Babcock just the latest coach at risk of overusing Connor McDavid",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTE1zYTBfS21VYmdyaVVtTUNLSkdXd1dJNWNPUWlvMTB1Nl9QekdncHNhNWhTNTlHTE5DQmVLbS1ObmNZRGZhUGVwYnFZNERGWkwxcVR4QlhucE13dXRFQi14OVRVeURWVGpBSEd5ZU1KY2VfYnQtSEV6cWx1WTVpRG1RblhXUDlqRmRNTHV6ZjBaYVN2S2RPY2NWdGpiUTdCNm0yNFZVUkdoRGE5?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-11-30T20:30:00Z",
-   "snippet": "",
-   "via": "google"
+   "url": "https://www.sportsnet.ca/nhl/article/mike-babcock-just-the-latest-coach-at-risk-of-overusing-connor-mcdavid/",
+   "source": "Sportsnet",
+   "published": "2026-11-30T20:27:43Z",
+   "snippet": "Mike Babcock isn’t the only coach to come to the Oilers with a plan to lessen Connor McDavid’s workload, only to lean harder than ever. It’s a delicate balance, writes Sportsnet’s Mark…"
   },
   {
    "title": "Draisaitl scores in OT, Oilers stun Kraken with late rally",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026-x7659",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
+   "source": "NHL.com",
    "published": "2026-11-29T07:07:00Z",
    "snippet": "SEATTLE — Leon Draisaitl scored 10 seconds into overtime, and the Edmonton Oilers rallied back from a two-goal deficit in the third period for a 3-2 win against the Seattle Kraken at…"
   },
@@ -197,8 +211,8 @@
   },
   {
    "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
-   "url": "https://www.nhl.com/oilers/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026-x2526",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
+   "source": "NHL.com",
    "published": "2026-11-28T05:23:00Z",
    "snippet": "EDMONTON -- Kaapo Kakko scored twice in the third period, and the Seattle Kraken rallied to hand the Edmonton Oilers their season-high fifth straight loss with a 4-2 win at Rogers Place on…"
   },
@@ -231,13 +245,6 @@
    "snippet": "EDMONTON, AB - Time to get Krackin'. Goaltender Tristan Jarry will get the start for the Edmonton Oilers in tonight's first leg of a back-to-back with the Seattle Kraken, while forward…"
   },
   {
-   "title": "PREVIEW: Oilers vs. Kraken",
-   "url": "https://www.nhl.com/oilers/news/preview-oilers-vs-kraken-11-27-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-11-27T05:51:21.457Z",
-   "snippet": "The Edmonton Oilers begin a home-and-away back-to-back against the Seattle Kraken on Friday night at Rogers Place. You can watch the game live on Sportsnet at 7:00 PM MT or listen on the…"
-  },
-  {
    "title": "Golden Knights topple Oilers in battle of best teams in Pacific Division",
    "url": "https://www.nhl.com/news/vegas-golden-knights-topple-edmonton-oilers-in-battle-of-pacific-division-best",
    "source": "NHL.com",
@@ -246,10 +253,10 @@
   },
   {
    "title": "Eichel scores twice, Golden Knights hand Oilers fourth straight loss",
-   "url": "https://www.nhl.com/oilers/news/vegas-golden-knights-edmonton-oilers-game-recap-november-24-2026-x8132",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/vegas-golden-knights-edmonton-oilers-game-recap-november-24-2026",
+   "source": "NHL.com",
    "published": "2026-11-25T05:10:00Z",
-   "snippet": "EDMONTON – Jack Eichel scored twice, and the Vegas Golden Knights handed the Edmonton Oilers their fourth straight loss, 5-3 at Rogers Place on Tuesday."
+   "snippet": "EDMONTON – Jack Eichel scored twice, and the Vegas Golden Knights handed the Edmonton Oilers their fourth straight loss with a 5-3 win at Rogers Place on Tuesday."
   },
   {
    "title": "BLOG: Elks welcomed onto the ice at Rogers Place as Grey Cup champions",
@@ -271,13 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-11-24T18:43:43.264Z",
    "snippet": "EDMONTON, AB – Forward Ryan Nugent-Hopkins will be back in the lineup for the Edmonton Oilers when they welcome their Pacific Division rivals in the Vegas Golden Knights to Rogers Place on…"
-  },
-  {
-   "title": "Golden Knights at Oilers projected lineups",
-   "url": "https://www.nhl.com/news/vegas-golden-knights-edmonton-oilers-game-preview-november-24-2026",
-   "source": "NHL.com",
-   "published": "2026-11-24T18:37:21.759Z",
-   "snippet": "GOLDEN KNIGHTS (14-6-5) at OILERS (17-5-4) 8 p.m. ET; TVAS, SN, TNT, HBO MAX Golden Knights projected lineup Brett Howden -- Jack Eichel -- Mark Stone Trevor Connelly -- William Karlsson --…"
   }
  ]
 }
