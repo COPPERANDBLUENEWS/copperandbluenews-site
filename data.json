@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-02T02:17:09+00:00",
+  "updated": "2026-12-02T05:13:02+00:00",
   "next": {
+    "id": 2026020456,
+    "gameType": 2,
+    "startTimeUTC": "2026-12-04T01:00:00Z",
+    "dateMT": "Thu Dec 3",
+    "timeMT": "7 PM MT",
+    "timePT": "6 PM PT",
+    "venue": "Rogers Place",
+    "state": "FUT",
+    "scheduleState": "OK",
+    "lastPeriod": null,
+    "away": {
+      "abbrev": "WSH",
+      "name": "Capitals",
+      "place": "Washington",
+      "score": null
+    },
+    "home": {
+      "abbrev": "EDM",
+      "name": "Oilers",
+      "place": "Edmonton",
+      "score": null
+    }
+  },
+  "last": {
     "id": 2026020441,
     "gameType": 2,
     "startTimeUTC": "2026-12-02T01:00:00Z",
@@ -8,9 +32,9 @@
     "timeMT": "7 PM MT",
     "timePT": "6 PM PT",
     "venue": "Rogers Place",
-    "state": "LIVE",
+    "state": "OFF",
     "scheduleState": "OK",
-    "lastPeriod": null,
+    "lastPeriod": "SO",
     "away": {
       "abbrev": "BUF",
       "name": "Sabres",
@@ -21,42 +45,18 @@
       "abbrev": "EDM",
       "name": "Oilers",
       "place": "Edmonton",
-      "score": 0
-    }
-  },
-  "last": {
-    "id": 2026020427,
-    "gameType": 2,
-    "startTimeUTC": "2026-11-29T03:00:00Z",
-    "dateMT": "Sat Nov 28",
-    "timeMT": "9 PM MT",
-    "timePT": "8 PM PT",
-    "venue": "Climate Pledge Arena",
-    "state": "OFF",
-    "scheduleState": "OK",
-    "lastPeriod": "OT",
-    "away": {
-      "abbrev": "EDM",
-      "name": "Oilers",
-      "place": "Edmonton",
       "score": 3
-    },
-    "home": {
-      "abbrev": "SEA",
-      "name": "Kraken",
-      "place": "Seattle",
-      "score": 2
     }
   },
   "standings": {
-    "wins": 18,
+    "wins": 19,
     "losses": 7,
     "otLosses": 4,
-    "points": 40,
-    "gamesPlayed": 29,
+    "points": 42,
+    "gamesPlayed": 30,
     "divisionSequence": 1,
     "divisionName": "Pacific",
     "streakCode": "W",
-    "streakCount": 1
+    "streakCount": 2
   }
 }

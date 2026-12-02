@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:54:53Z",
+ "updated": "2026-12-02T05:13:17Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,11 +12,59 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
-  "rss (10)",
-  "uploads playlist (54)"
+  "rss (7)",
+  "uploads playlist (55)"
  ],
  "errors": [],
  "videos": [
+  {
+   "id": "BQUL45rA9gw",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Mike Babcock 12.01.26",
+   "published": "2026-12-02T04:33:12Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/BQUL45rA9gw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=BQUL45rA9gw",
+   "embed": "https://www.youtube-nocookie.com/embed/BQUL45rA9gw",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "SF1FJKsa3cI",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Leon Draisaitl 12.01.26",
+   "published": "2026-12-02T04:28:55Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/SF1FJKsa3cI/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=SF1FJKsa3cI",
+   "embed": "https://www.youtube-nocookie.com/embed/SF1FJKsa3cI",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "A5xJjUgWnSI",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Devon Levi 12.01.26",
+   "published": "2026-12-02T04:26:00Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/A5xJjUgWnSI/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=A5xJjUgWnSI",
+   "embed": "https://www.youtube-nocookie.com/embed/A5xJjUgWnSI",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "yiFA1PLK22A",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Mathieu Joseph 12.01.26",
+   "published": "2026-12-02T04:10:01Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/yiFA1PLK22A/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=yiFA1PLK22A",
+   "embed": "https://www.youtube-nocookie.com/embed/yiFA1PLK22A",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "zLcTxpiqbLI",
    "type": "Pre-Raw",
@@ -734,54 +782,6 @@
    "thumbnail": "https://i.ytimg.com/vi/Ra3znK7V50c/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=Ra3znK7V50c",
    "embed": "https://www.youtube-nocookie.com/embed/Ra3znK7V50c",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "vGTJUoRPrb0",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Connor Murphy 11.09.26",
-   "published": "2026-11-09T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/vGTJUoRPrb0/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=vGTJUoRPrb0",
-   "embed": "https://www.youtube-nocookie.com/embed/vGTJUoRPrb0",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "XOPjPSAbPdg",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Leon Draisaitl 11.09.26",
-   "published": "2026-11-09T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/XOPjPSAbPdg/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=XOPjPSAbPdg",
-   "embed": "https://www.youtube-nocookie.com/embed/XOPjPSAbPdg",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "9prZxV1MWK0",
-   "type": "Pre-Raw",
-   "title": "PRE-RAW | Ryan Nugent-Hopkins 11.09.26",
-   "published": "2026-11-09T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/9prZxV1MWK0/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=9prZxV1MWK0",
-   "embed": "https://www.youtube-nocookie.com/embed/9prZxV1MWK0",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "KtU5thTUe9U",
-   "type": "Pre-Raw",
-   "title": "PRE-RAW | Mike Babcock 11.09.26",
-   "published": "2026-11-09T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/KtU5thTUe9U/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=KtU5thTUe9U",
-   "embed": "https://www.youtube-nocookie.com/embed/KtU5thTUe9U",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }
