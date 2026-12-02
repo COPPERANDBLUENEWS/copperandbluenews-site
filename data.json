@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:49:49+00:00",
+  "updated": "2026-12-02T02:17:09+00:00",
   "next": {
     "id": 2026020441,
     "gameType": 2,
@@ -8,20 +8,20 @@
     "timeMT": "7 PM MT",
     "timePT": "6 PM PT",
     "venue": "Rogers Place",
-    "state": "FUT",
+    "state": "LIVE",
     "scheduleState": "OK",
     "lastPeriod": null,
     "away": {
       "abbrev": "BUF",
       "name": "Sabres",
       "place": "Buffalo",
-      "score": null
+      "score": 2
     },
     "home": {
       "abbrev": "EDM",
       "name": "Oilers",
       "place": "Edmonton",
-      "score": null
+      "score": 0
     }
   },
   "last": {
