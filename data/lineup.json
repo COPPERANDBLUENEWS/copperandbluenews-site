@@ -3,7 +3,7 @@
   "id": 2026020441,
   "startTimeUTC": "2026-12-02T01:00:00Z",
   "gameDate": "2026-12-01",
-  "state": "LIVE",
+  "state": "FINAL",
   "home": true,
   "venue": "Rogers Place",
   "opponent": {
@@ -501,5 +501,5 @@
    "note": "Ellis will start Tuesday in Edmonton. "
   }
  },
- "updated": "2026-12-02T01:17:11Z"
+ "updated": "2026-12-02T03:56:52Z"
 }

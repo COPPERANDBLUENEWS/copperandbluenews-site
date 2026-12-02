@@ -1,14 +1,22 @@
 {
- "updated": "2026-12-02T02:17:19Z",
+ "updated": "2026-12-02T03:56:48Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (3)",
-  "Google News (91)"
+  "Sportsnet (2)",
+  "Google News (89)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Buffalo Sabres at Edmonton Oilers - NHL Game Summary - Dec 01, 2026",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQR2hoY3lma1lfUWhvTENXaENUQ21fSmg5VnYwRHNib0VBYko4Y25Da2ptVlA4ZmFMWFliRld1SkNPdHBwOFR0T0NwdlBCVjUtQ0RNc1JWcDBTcEpma2JGOWJDN0lSYUt5TGZGODdORG8yak42QkNQNXBJbmp5NU04ZmhIX2dNWlBTZ2pWeFRpT1gxVEVWa09JZnJkUjYyQW1JNnFkdTV5eC12N2F3bTJ5OHdjUVZJSm5rUDdvM3ZjOUFJa1NzdHBkaEJsNUlqTXZORF9KSHNRRGVsV1pvbUhHREdBay1lbG02eW1FTXNn?oc=5",
+   "source": "USA Today",
+   "published": "2026-12-02T03:37:06Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Evan Bouchard notches three points in Saturday's win over Kraken",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTHFSRkQ4ZFpzazRDR1ZuXzRjbkg0UU1LdmgtVGNORFpzVnU0SkxpdWhSbjZzWDU2a21femQzZWdBdE9uN09UWkFEVXNXN2ZSYU1mM3lQNXFfbjgtUWpkMUM5dWN5RmptTTJjV1lTVnJaazQwUDlKblEwSlV3YXhUUXpXWW85cmtDV242Y3JOdDZDOUg2Q2FWOHl5WjJtNmxQZHk2aFpqQ2E3U1Z60gGyAUFVX3lxTFBYcnZpeURzTHdUTTFJdUN2T0V5a1FZOXh4V1lWMC1MODByRlRRclB6QXYtRmNWZUxnSXdvNWtqYmM5RFZBWmVaTDJyX0JiWHEwcXJraVFPN1c0UktlMTBTdEVZNjNpYk5oWFMyUktWNkRtbUNqdmRwYS1IMEZScjJRS0tJaUhBVmZIcXN3UzZDbHNZMl9tNmxTVWEyR0xpMm1DeVNkVU5mR0hrVDhRY243Mnc?oc=5",
@@ -26,10 +34,10 @@
    "via": "google"
   },
   {
-   "title": "Oilers Next Gen Game Presented by bubly",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdWdrWUxkX0lYX1NMTzVaTzRDM2hibVltSWVuTGVCSmJfNVRweEd0a2N2a3QycFE5TWEwUlFJR3dNOHh3NDFVT3Vnc3piRjRwYktScEg4WE5nRS1mNjhNWUhyQkF3Y0xMbjVvSWhvRWVNN0JUaWNFTllGN3hqck1Tc0Q1dE04SmZmRmRJVEU1QQ?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-02T01:44:07Z",
+   "title": "Gamenight: Sabres at Oilers",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uUFZ0UHExSUNkSEQ4MGVQY25ydkl2T21PVXlCYlhXamotcXdKb2FSa3JjVnd0eWh5NDltSXNKeVJNZlNsVFM5LTBnZ3ZydTJNS3NSYU5RZUV4TTdSSUc4VkdJY2xiYTRnLUNNdHR6cnV6VlZCc3lz?oc=5",
+   "source": "Audacy",
+   "published": "2026-12-02T01:49:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -37,20 +45,20 @@
    "title": "Sabres at Oilers | How to watch, lineup notes, and storylines",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFRabUNfOU54XzAxZWZqZW5uNnN3Y1dUOWpMQWd0QnNHSnpFeGliZ3haOHRJYTRCbUJYaXVJT255TFhzVXlSQ3YxLWNlU25tbUoyNkJ3ak1Ec1M5SkdWNnZtYVpEMjF5Nk1oSE5kN3BtMWdFZ3NmN0R0OWhJa2dsaWlTc0VJb2ZXYjNXMl9lVXNIOFJCS2V4RTVFbng?oc=5",
    "source": "NHL.com",
-   "published": "2026-12-02T01:30:00Z",
+   "published": "2026-12-02T01:37:38Z",
    "snippet": "",
    "via": "google"
   },
   {
    "title": "[Free] *Buffalo Sabres vs. Edmonton Oilers Live 𝐒𝐭𝐫𝐞𝐚𝐦𝐬 ON NHL Free Tv Game",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS1BlakV6U2RCUWg0WEo1QVQwRXFRa2xyY0g2R1FYMWh3X0pScE1PTkpTTWR1bGtkclFGcWxzV2NSUF9KYngyY2xTWlVLaEZ0bkJnVU04c0JmQkFRVjBRWU4yMmp0cHRiYkJYOHVHbDl3MXNkTUZDMkN3dno0b3hnZXJwZXl1bjVhUTdn?oc=5",
-   "source": "Northern Ontario Business",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VQWxYcks0el9ERDdFZTU5X0lTQ2xseUNoaTdCRTlFX3NESlg1R0hBSUpuYjI5QnJJampwSTJYSE0ycXBLaXE0Z3BJcnQ1aVlMQ0xmMnJJenhSUjl3UHRnLUc0cmxUQk1TeDQ0UzM2OEFkMXI3U0ZBcQ?oc=5",
+   "source": "SooLeader.com",
    "published": "2026-12-02T01:13:10Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "LIVE UPDATES: Oilers vs. Sabres",
+   "title": "QUICK RECAP: Oilers 3, Sabres 2 (SO)",
    "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-sabres-12-01-26",
    "source": "EdmontonOilers.com",
    "published": "2026-12-02T00:58:56.327Z",
@@ -80,6 +88,22 @@
    "snippet": "Devon Levi faces his former team as the Edmonton Oilers battle the Buffalo Sabres on Tuesday. Live coverage on Sportsnet and Sportsnet+ begins at 8 p.m. ET / 6 p.m. PCT, or follow along…"
   },
   {
+   "title": "Washington Capitals - Edmonton Oilers - Dec 3, 2026",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53YTZrTXpNNzMyWTFlejYyX3lvek51bGJrWnlrREltZnl2SHVZV001cUpybDM0MmhkRlg1Y3FJSFpBeWx3d09SdTM2NV9DSVQtY3o2SlI2dm1DekZuUG1pS3pWSGlSZGY4TF8zZFAzcHc?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-02T00:55:08Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers NHL Line Combinations",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94aGNZeWNjSU9oV1hyQklGUmIwVS1NcVQ3b2s3aFR2eHlCUXplMDJvdU1HU3JBVExUWWVFcjFFS0tvNTZ3Z0p1aDFYME5qNDcyWDlsSmJmdEwtd0RnT2V4bVJMQm1OenFDd0FuUmg1OWM4M3NINThJeg?oc=5",
+   "source": "Daily Faceoff",
+   "published": "2026-12-02T00:37:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Kakko scores twice in 3rd as Kraken hand Oilers their 5th straight loss",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWTRnQUJ6eFRZM2FXWUFjODRIZEJwUDZqVXJIQlEzOTlEazhxUzRTSTFZZGZJSVN0SzZoSnpjd1FSZWxOdlJQSDFqRE41dHM1SGROcGpSLVhqTWtyVV9zY3BkNnFvclZ4YTY0SFlMMzZpelVoaEdiUDVGSUxseDNzLUl0V1VfdUxoMEQxV2Y3dnlMSUlMaWN1aDZNVkdlcWk5bjNFZUtqM0JHN01WWGhoM1NkaEkzaFVZMkJ3VEtXQng2Y1Z5cDJjTWVLdDFVWlRmSzBwT3RHaVRHMVlSYlp2eFFaMy1TRk5HTnQtWGQ2U1ZndjBFYmUwTjJWWGZxZ3BXR0VB?oc=5",
    "source": "New Castle News",
@@ -92,14 +116,6 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVZ1R2JETHB4RVRMd0VWMFBKZlVyWlRiOHQ1eXN5M1FFeHJienZwTlZKV0ExcG5DOXE0bVNvNmxGWTJLVVJJRUZuWjJENnV5dWh4MTY5R2R5OXJuUXhNWnRZbmpwdS1rTE53WkY4NFVnOWp4dnhGOHg5cklCd3N4R0RmSjJtTFpvRmtRS3dVaUQ2QWFMcTl3WEFn?oc=5",
    "source": "NHL.com",
    "published": "2026-12-01T22:52:35Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Buffalo Sabres - Edmonton Oilers - Dec 1, 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95amV1RFVqU2lCN2x5M3hILURITWlCZXVFeTdZendEdzktQm1yRy1xTVlmc3BXc2FZVW1PT3FqZ2pSWXQ4Y0RqN1FFaVE2VV9Gb2xzN1BTMThIbVM5alA3M3FUZmZLTDhqQloxVGZYNVU?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-01T22:21:59Z",
    "snippet": "",
    "via": "google"
   },
@@ -152,20 +168,11 @@
    "via": "google"
   },
   {
-   "title": "‘It’ll be fun’: Levi looks forward to facing former Sabres ‘mates as Oilers goalie shines",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORldCNE1XVzZrdlhNWTJDd2RsU2NYbTBVdk9ZMXJScVc4OGgwSndWN2s4a0N5UkhjVDBCVnJLTDQ5NHVESFZGU3FOSklSSkJWMVVCb2Q5TGRVam41UHRRUDZQWVAtM21jelhRZFBpMkdJWHUyQmJxWWlDTld2WmpUY0Fxc1FRX3laUFhaT2RYM01sYmVwUC1tRjlqNnQ3UEttUS1MOEQxSy1CVWJpckpDbl80QU9VT3VDekN6ajFjNjJFbVp2LW42MXhCMkg?oc=5",
-   "source": "CTV News",
-   "published": "2026-12-01T19:40:49Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Sabres at Oilers projected lineups",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcjdaSV9WVkNtZzdvRVRrSmdnRVY0R29WMno1el93R21PVnNvSUh1ZzU5eFlnY1RYVkQyYXVvQlhaOG43dlJaWGVNUnZlYmpXUnFIand2OHNBQjhWNU1IbUpiRzhqOU9SYzlScXFzVjlQa1JFTVZsemhpZTFtam8zSTByLXR2MWpSRVJBZQ?oc=5",
+   "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-preview-december-1-2026",
    "source": "NHL.com",
-   "published": "2026-12-01T19:26:17Z",
-   "snippet": "",
-   "via": "google"
+   "published": "2026-12-01T19:08:59.663Z",
+   "snippet": "SABRES (11-11-4) at OILERS (18-7-4) 8 p.m. ET; SN1, SNE, SNO, TVAS2, MSG-B Sabres projected lineup Peyton Krebs -- Jiri Kulich -- Tage Thompson Konsta Helenius -- Josh Norris -- Jack Quinn…"
   },
   {
    "title": "Gauthier leads 3 Stars of the Month for November",
@@ -173,13 +180,6 @@
    "source": "NHL.com",
    "published": "2026-12-01T19:01:15.198Z",
    "snippet": "NEW YORK – Anaheim Ducks left wing Cutter Gauthier, Minnesota Wild left wing Kirill Kaprizov and Edmonton Oilers center Leon Draisaitl have been named the NHL’s “Three Stars” for the month…"
-  },
-  {
-   "title": "Oilers’ Kapanen pokes fun at Levi’s positivity amid losing streak",
-   "url": "https://www.sportsnet.ca/nhl/video/oilers-kapanen-pokes-fun-at-levis-positivity-amid-losing-streak/",
-   "source": "Sportsnet",
-   "published": "2026-12-01T18:22:31Z",
-   "snippet": "Edmonton Oilers forward Kasperi Kapanen pokes fun at teammate Devin Levi’s constant positivity amid the team’s five-game losing streak, but says it’s great for morale and the locker room."
   },
   {
    "title": "How Oilers’ reliance on superstars, lack of depth could backfire",
@@ -231,13 +231,6 @@
    "snippet": "SEATTLE — Leon Draisaitl scored 10 seconds into overtime, and the Edmonton Oilers rallied back from a two-goal deficit in the third period for a 3-2 win against the Seattle Kraken at…"
   },
   {
-   "title": "QUICK RECAP: Oilers 3, Kraken 2 (OT)",
-   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-at-kraken-11-28-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-11-29T03:05:18.521Z",
-   "snippet": "SEATTLE, WA – No sleep in Seattle. The Edmonton Oilers rallied in crazy fashion to earn a 3-2 overtime victory over the Seattle Kraken on Saturday at Climate Pledge Arena, tying the game…"
-  },
-  {
    "title": "RELEASE: Howard recalled; Savoie activated off LTIR & loaned to Condors",
    "url": "https://www.nhl.com/oilers/news/release-howard-recalled-savoie-activated-off-ltir-loaned-to-condors",
    "source": "EdmontonOilers.com",
@@ -278,6 +271,13 @@
    "source": "NHL.com",
    "published": "2026-11-25T05:54:36.619Z",
    "snippet": "EDMONTON -- The battle between the top two teams in the Pacific Division lived up to its billing on Tuesday in what was the first encounter between the Vegas Golden Knights and Edmonton…"
+  },
+  {
+   "title": "Eichel scores twice, Golden Knights hand Oilers fourth straight loss",
+   "url": "https://www.nhl.com/oilers/news/vegas-golden-knights-edmonton-oilers-game-recap-november-24-2026-x8132",
+   "source": "EdmontonOilers.com",
+   "published": "2026-11-25T05:10:00Z",
+   "snippet": "EDMONTON – Jack Eichel scored twice, and the Vegas Golden Knights handed the Edmonton Oilers their fourth straight loss, 5-3 at Rogers Place on Tuesday."
   }
  ]
 }
