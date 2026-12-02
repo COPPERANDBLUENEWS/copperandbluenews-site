@@ -1,19 +1,43 @@
 {
- "updated": "2026-12-02T18:32:39Z",
+ "updated": "2026-12-02T20:01:12Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (3)",
-  "Google News (87)"
+  "Sportsnet (1)",
+  "Google News (85)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
+   "title": "Ovechkin farewell tour hits Edmonton for matchup vs. McDavid",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWI4U0xYVF81aG04OHFZTnRZLWM1YTlwajdUNEhZVjI2VXRONmRlYl81M1lhY1hHYWpLTzl0N0lBOW9kaXBxV0JaSGZ4YTRWUUlBM0VXZEJvMDdGQkZ2R0k5cExHS1plS191OFRQUXEzbGZzdXY1dFE4OUJ1aTJBU0VCTXdNa1RWNUhLRnBoMlZSbDhZQVdoRlpmLWg?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-02T19:25:09Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "McDavid and Draisaitl just surpassed Crosby and Malkin on an impressive NHL list",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORS1vbE9YNllGd2dRS1RLYVgwV2FFYmVnVTNodW5MMzdWaTE2MFNXc2pYMFppM3RHbUZjQzJBajNjSzZkMnNaemNhSXdQTUdTeVNhelNURDRaZW5kM1F2d1F3TFk4X1l3RHBlTDRJdzdib0JXY1JZS2QwZVNwbXZuVkFFNE51SEds?oc=5",
    "source": "Daily Hive",
    "published": "2026-12-02T18:15:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Leon Draisaitl, Connor McDavid score in the Oilers’ 3-2 shootout win over the Sabres",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQXzBFZGNMNW4xWVFrZHhaaXFLVDZlQk9xX3Z1UkVzQUtfc1p1MVYwSEhuMnJQU0psYnRFdjhIQnZoc25BWUl6UWhyaFNZcTBMTk5PcUczR0JQM3RvcXV0X1JZd1FtekdKTkFKb3FmampkckhHYXRGem92YnFSQ1lGQl9FQzlyRHotM1haV2ltcDhCbEZuRGJ2N1FoTC1zanJyb3oxWkNob1NQZnl5YXpEVzFVZnpSdkVxSGk2ajJ0al9adVp6ZExZQ09JaVF5NzNmNnFOVzB2Z2Y4aVF3MkVYZkczUzk2RHfSAecBQVVfeXFMUF8wRWRjTDVuMVlRa2R4WmlxS1Q2ZUJPcV92dVJFc0FLX3NadTFWMEhIbjJyUFNKbGJ0RXY4SEJ2aHNuQVlJelFocmhTWXEwTE5OT3FHM0dCUDN0b3F1dF9SWXdRbXpHSk5BSm9xZmpqZHJIR2F0RnpvdmJxUkNZRkJfRUM5ckR6LTNYWldpbXA4QmxGbkRidjdRaEwtc2pycm96MVpDaG9TUGZ5eWF6RFcxVWZ6UnZFcUhpNmoydGpfWnVaemRMWUNPSWlReTczZjZxTlcwdmdmOGlRdzJFWGZHM1M5NkR3?oc=5",
+   "source": "myMotherLode.com",
+   "published": "2026-12-02T17:35:55Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Watch NHL Mini: Buffalo Sabres vs Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYXpkNDNpY21jeVRDV2xGS0hNZjl3WDBxaWxQTnczRU9RWHlqaGE4SjgxeDhOZlVidVZqYTlmNk9LSDIwWThRdGMzTHhCTjVvUFBOTzBSZDJMcEtJWjZZZmhrT3Jla2tOSDZlckREbkdhbDFGclJVeEpkdFpWUG5hTWt6VHo4YXl4OXI0?oc=5",
+   "source": "Disney Plus",
+   "published": "2026-12-02T17:33:57Z",
    "snippet": "",
    "via": "google"
   },
@@ -62,14 +86,6 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYW9rbVdvNFJfZGlxdVlGY0UtTy1hVThsZlJHRmlDYlVrS0ZOcUpCcEE1enJHX3lYN2dEMFlra1hFS1Q2eEVzRWM3VUtHQ1NRdElPN1hOUWhlMHNvX2hyQkpicWQyakY3LVlBdVoyZ3BVOU5Td2Y1X3gzMFJRU3NpRU4yZjNPeUE?oc=5",
    "source": "The Hockey Writers",
    "published": "2026-12-02T15:45:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers goalie Devon Levi shares honest reaction to beating ex-team Sabres",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nZTMtVV9nUDdmUFpnU1F5Sm1sM2doQmNCUmU5RnZ0Zk1sWUFfOW9vNGtDLUtPZVJZdFVPRnpYbVB6QUdFR1JhWXU0MS1xbDFNbXU4?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "published": "2026-12-02T15:25:41Z",
    "snippet": "",
    "via": "google"
   },
@@ -129,18 +145,10 @@
    "via": "google"
   },
   {
-   "title": "Washington Capitals - Edmonton Oilers - Dec 3, 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53YTZrTXpNNzMyWTFlejYyX3lvek51bGJrWnlrREltZnl2SHVZV001cUpybDM0MmhkRlg1Y3FJSFpBeWx3d09SdTM2NV9DSVQtY3o2SlI2dm1DekZuUG1pS3pWSGlSZGY4TF8zZFAzcHc?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-02T12:55:08Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Inside the Oilers’ dressing room after Devon Levi gets his revenge on Sabres in shootout",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN3FGeEdzZFZsM1FWa2FGQ0hKalhsc0RQSFpqbUlVNU1FVTVSODlBNGRrU2I5aURIdC1BdkNmQWc0UzVZWGZhb2pLRl9FTVczQXBNNTVXd01iaHhhZW1xODZWeE5QN09tVUpiWnVkWnlVMkpIT3g5NEg5Q2F3OTMtYVlPdE1tRy1kVWVLZHFmS0o?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-02T12:20:55Z",
+   "title": "Oilers' Levi felt the love beating former Buffalo teammates",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWDJEdjR3Z2xmUldxblRFaWZ1dWYyY29WSlp3dV9oWGotNWtmZTJ4SUZwVXMwYXl5dk5wc0YyeXNZV3JLdE0tTGM3eTItQmRJaDkxR3pTZHRSd2IxbHpSTmFwSmZkZEw5czdKNGxDa040Sm9nd0NuZmt6WVJIWDVnM29TVzhhaUJIQ0xURzNkSzYwVTZkdmwwMkQ3cG1MTExTTHFMYTlNR3Y1QmV4TWRvYg?oc=5",
+   "source": "CTV News",
+   "published": "2026-12-02T12:38:32Z",
    "snippet": "",
    "via": "google"
   },
@@ -153,33 +161,11 @@
    "via": "google"
   },
   {
-   "title": "The Day After 30.0: Oilers thank Sabres for Devon Levi, ‘We’ll gladly take him over here’",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQVNsdHNCWUdmV1doRVQ4TnVzb3k1LVFwNkZEaEVwUnFGRHY5X2ExNi1IZVlmMTNkeTFDU1k2QkFWeTcxSGJ3TzJKU3pGMlIyWFNNdjVwd21lNk42aTYxZGdXUW42Wk1BaG5VdEV2a2hhTDMxVGR4eDJJcU41bGtCaVFDLUpPQQ?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-02T12:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "‘All the potential’: Devon Levi continues to make his case for Oilers",
-   "url": "https://www.sportsnet.ca/nhl/article/all-the-potential-devon-levi-continues-to-make-his-case-for-oilers/",
-   "source": "Sportsnet",
-   "published": "2026-12-02T05:36:27Z",
-   "snippet": "What if Stan Bowman stumbled upon a goalie in Levi who can be a legit No. 1?"
-  },
-  {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
    "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
    "source": "NHL.com",
    "published": "2026-12-02T05:34:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
-  },
-  {
-   "title": "McDavid shows off slick hands in shootout to deliver Oilers victory",
-   "url": "https://www.sportsnet.ca/nhl/video/mcdavid-shows-off-slick-hands-in-shootout-to-deliver-oilers-victory/",
-   "source": "Sportsnet",
-   "published": "2026-12-02T04:23:06Z",
-   "snippet": "Watch as Edmonton Oilers captain Connor McDavid shows off the slick mitts to beat Colten Ellis. Ryan Nugent-Hopkins caps it off the shootout as they take down the Buffalo Sabres."
   },
   {
    "title": "QUICK RECAP: Oilers 3, Sabres 2 (SO)",
@@ -239,15 +225,15 @@
   },
   {
    "title": "McDavid, Oilers making most of captain's increased ice time",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time-x8089",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time",
+   "source": "NHL.com",
    "published": "2026-11-30T21:11:07.784Z",
    "snippet": "EDMONTON -- Mike Babcock had an idea of how he was going to deploy Connor McDavid this season and an estimate on the number of minutes the Edmonton Oilers star forward would play per game."
   },
   {
    "title": "Draisaitl scores in OT, Oilers stun Kraken with late rally",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026-x7659",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
+   "source": "NHL.com",
    "published": "2026-11-29T07:07:00Z",
    "snippet": "SEATTLE — Leon Draisaitl scored 10 seconds into overtime, and the Edmonton Oilers rallied back from a two-goal deficit in the third period for a 3-2 win against the Seattle Kraken at…"
   },
@@ -267,8 +253,8 @@
   },
   {
    "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
-   "url": "https://www.nhl.com/oilers/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026-x2526",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
+   "source": "NHL.com",
    "published": "2026-11-28T05:23:00Z",
    "snippet": "EDMONTON -- Kaapo Kakko scored twice in the third period, and the Seattle Kraken rallied to hand the Edmonton Oilers their season-high fifth straight loss with a 4-2 win at Rogers Place on…"
   },
@@ -278,6 +264,20 @@
    "source": "NHL.com",
    "published": "2026-11-28T05:00:00Z",
    "snippet": "NHL.com's fantasy staff continues to cover the latest trends and storylines in the League through the lens of NHL EDGE puck and player tracker stats. Today, we look at three advanced stats…"
+  },
+  {
+   "title": "QUICK RECAP: Kraken 4, Oilers 2",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-kraken-11-27-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-11-28T01:01:23.762Z",
+   "snippet": "EDMONTON, AB – Another Krack at 'em tomorrow. Forward Kaapo Kakko scored a pair of late goals just two minutes apart for the Seattle Kraken, who rallied to hand the Edmonton Oilers their…"
+  },
+  {
+   "title": "PROJECTED LINEUP: Oilers vs. Kraken",
+   "url": "https://www.nhl.com/oilers/news/projected-lineup-oilers-vs-kraken-11-27-26-x3286",
+   "source": "EdmontonOilers.com",
+   "published": "2026-11-27T18:13:39.827Z",
+   "snippet": "EDMONTON, AB - Time to get Krackin'. Goaltender Tristan Jarry will get the start for the Edmonton Oilers in tonight's first leg of a back-to-back with the Seattle Kraken, while forward…"
   }
  ]
 }
