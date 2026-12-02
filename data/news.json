@@ -1,14 +1,30 @@
 {
- "updated": "2026-12-02T06:47:25Z",
+ "updated": "2026-12-02T08:32:52Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (5)",
-  "Google News (88)"
+  "Google News (85)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWUhTNVpmT1JIUlItdDJJd3NEb3VYY1duZFBwcWctTDJrclhBYTJMcnFPYTJVOUVSSWJFYm5JemVrZ3lGOGlydVZWbXpnVlZ2MWZ3Q1FzOGxkRDEzclRWZ2EteXREZGc1NFJEaEpGSGRQblY2OHpWaUpPRC03QXltbUlOem42b3RfeWc?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-02T07:28:37Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Buffalo Sabres - Edmonton Oilers - Dec 1, 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yRVhyUGg5cjYzekt6dWhRbWlsbGtPQ2F0MTc0M3JmOHZBVzNTS0pKMllfOUI3MWdkZVNqWEptWXQ3NktySHl3OURoeE1TcGFaT2N6bDVnd0dXa0tIUHlTT1p4M0ZzSWZjNWhvcFlJd0k1TFR4TVA4bHN6Vko?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-02T07:23:27Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "OILERS TODAY | Post-Game vs BUF",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX1pTbnQtNnBueVNmYmUwYVhNQjIyUVI5eFNKdF9hVjlZUlRteUdaMHNWQ1hQSWROdUp0blZzYWtCNGE1UlNHb3owOUl3OFhKUDN5eGNqOG1RUkdhX1BwLUs5U0JlOG8tc000OHp2UWZFNlBMNWlsTXdZcmc3OFRsVmFR?oc=5",
@@ -34,14 +50,6 @@
    "via": "google"
   },
   {
-   "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTkt3VklPR3hwSXR0dmlpSXJZWWVvZ3VDakFTQTFOSU9YcXpYQm50VGZHSV9Ndzg2ZEFnYlNJRHVqRUdMT2steG5TLUtZX2RWVGJIQzdJVGh4WWJRZXVsaXVwRDZoZlRFVDdOWGVxMEtfbFRiamFiV0N3OGlHN3hGY1ZUWGpKbWpRdnY1amswTGk3NzBSRk1VN1kwUQ?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-02T05:37:44Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Sabres collect point but come up short in tight affair with Oilers",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObDNqZ21YVTFxWmRVd00xSFlTTXpsSHlIeXVyQWU2di1hUkhkWlRjWnpZMFJ6ZkNySDZhU2RpTm9iT1hvZVFNRl9iSzJUY0hYdWpmdl95dTVKRDJKTjNYMXVGNFp4akpnemx3OTZSM3plNXBMT1Y1S1hvNmx0cFI0b0JMSkRPZFVLRnBnTUFKN0JxRl85QzVNVQ?oc=5",
    "source": "NHL.com",
@@ -54,14 +62,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNVR1U2F0WFoybmlneEkzVjdscjRoZkVmVi1xSjR2b1REYTZOQmlKYXVkazczQmhZU3NyZDZIbm5hZWhMMEpWbkltc0N3ZmJjVFkyNWtIYzBXU3l4VGY4Z0JvYzVPdXhYS1RTRENlUEY4NEJZSnR6MFdKalBfNFpRYnd4UWppbTZfODROcVZuYjlMaHF0NVpWSGJLaUEwaEVTVUlXQkt1OA?oc=5",
    "source": "Sportsnet.ca",
    "published": "2026-12-02T05:37:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Buffalo Sabres at Edmonton Oilers - NHL Game Summary - Dec 01, 2026",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUy1QQXVud0xpZGthcVU0WlQ4OGR4cnd0VnFISERvUUQwaTFBRHVjM2hrYXdWYVNPZm4waTZZS09DN05oZGFvMmJPNzhSci1VRjlMZFZMTEk0WHY0bVVFUmIyc1I5QUYzQ090M3lndWpxdHBhZ3dYcmR4YVZnbUpkdXNkTVhFVGhPaGtkbUNfLXJ5NXJDc1YwRlJBVExqQmkzLUNQV0FsQy1xUVlwd1g4Mm5kMDhWS1ZlcDFvU093MlhlNXdZVk1PTHNtb2ZQb3otTGJkelkzb05rVFNqOG5zSG5jY1k0TGFMOVpnUy13?oc=5",
-   "source": "USA Today",
-   "published": "2026-12-02T05:35:35Z",
    "snippet": "",
    "via": "google"
   },
@@ -109,7 +109,7 @@
    "title": "QUICK RECAP: Oilers 3, Sabres 2 (SO)",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xeGdZVHFCcWctWFg1Q1QxZUJFczJ5VF9iRXV0Wktyb0J3Vnl6TnBQbFA0Q2dqTm9ONi14VFctRkNITjl2NVNKenlwT3lDcWU2LWx1VTZMTVM1WVVEQ1ktSkVWaE5NX0JELWpZQWpnbkNKTTNHbF9JVXZB?oc=5",
    "source": "NHL.com",
-   "published": "2026-12-02T05:03:45Z",
+   "published": "2026-12-02T05:07:44Z",
    "snippet": "",
    "via": "google"
   },
@@ -122,18 +122,10 @@
    "via": "google"
   },
   {
-   "title": "Oilers dig out from another deficit",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOXzFmTG9BcDFxTTU3QkVPS3ljYnUyUGJGdVpxWmV3YkRRT0VSbnliTklFUDBmOUNZMGRQclBYdV9FR0FsX1hPU1d3cENkam93NGtqVUNxV0x0d2hfYXJpaV9oeTNmRHlzcGhJU2oycDcwc3c2dmxrNm1SYlpMbEd2RTN3UEdfUQ?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-02T04:56:24Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "McDavid scores shootout winner against Sabres",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ3pRUU1CZGFYSUpyVXFCZTZkM09POXAtSG1EU0xmaC1iZzhDZkpQbGRHR2hhWlRvYllscEJ1N1FtbEFnM0R5RVhmcGdiQlhfdnFHQzRIWW9NQVFBRmZDb0k0blpRdEtaUFI1S040YWVrQlo2ZVBOWVNfQ0R2Wmx5LU1leHFYaDNRTHNpWjRiaTFoem5UOHo1REV1Z25WRWxhX2lLR2RZVnJ4TjlPMGc?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-02T04:48:46Z",
+   "title": "Oilers 3-2 Sabres (Dec 1, 2026) Game Recap",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SbEhkN1FfUmQ3cjluUEZXMlNaWDBpVl9rNnRFRnEybUFETmtKS2ZVTG9pMnZCczBpMHNsdjBPbUlYMkZ6U0VqSEkzQUVfcTJYV2RoMDNGeEF1M0E?oc=5",
+   "source": "ESPN",
+   "published": "2026-12-02T04:42:54Z",
    "snippet": "",
    "via": "google"
   },
@@ -146,14 +138,6 @@
    "via": "google"
   },
   {
-   "title": "Oilers 3-2 Sabres (2 Dec, 2026) Game Recap",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FVlB4UjNhUExydmxPOW04MFpOUTM1OEQxX3k4eUVXaVYtOXN0Wm5id1JWUTVWTUw4d2ZJUG41eU9FY1p2dDhVRUdhejhCZ3F2Z3lSV2NlYU43c1V1amc?oc=5",
-   "source": "ESPN",
-   "published": "2026-12-02T04:36:24Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "McDavid shows off slick hands in shootout to deliver Oilers victory",
    "url": "https://www.sportsnet.ca/nhl/video/mcdavid-shows-off-slick-hands-in-shootout-to-deliver-oilers-victory/",
    "source": "Sportsnet",
@@ -161,11 +145,27 @@
    "snippet": "Watch as Edmonton Oilers captain Connor McDavid shows off the slick mitts to beat Colten Ellis. Ryan Nugent-Hopkins caps it off the shootout as they take down the Buffalo Sabres."
   },
   {
+   "title": "McDavid leads Oilers comeback in 3-2 shootout win over Sabres",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmt3N3dsRGJOUURlWTZzdENrMXpRVlQ1VmN2T2g0MlN4aE1TRzh6R09VV0Jxa0NuT3VWQllnd1lfbmx3R255M1JBVFJDa3JNUnFkYWNVYWU4Z1AtYUFKaEM0OHpzTmhLeE1SUnBCb1NpazB3RXp1b3lKQXd0bTY4V1IxMnh4MjJjdHhYS1JTOHhQcnpObHlQVnU2WWd2LWFXaGJKdHM1eV8?oc=5",
+   "source": "Castanet",
+   "published": "2026-12-02T04:21:19Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "‘Meant so much to me’: Oilers’ Levi on ‘incredible’ win over former team",
    "url": "https://www.sportsnet.ca/nhl/video/meant-so-much-to-me-oilers-levi-on-incredible-win-over-former-team/",
    "source": "Sportsnet",
    "published": "2026-12-02T04:14:25Z",
    "snippet": "Edmonton Oilers goalie Devon Levi joins Gene Principe to discuss his team’s win over the Buffalo Sabres, saying the victory “meant so much” to him considering he used to play for the Sabres."
+  },
+  {
+   "title": "Devon Levi Revives NHL Career With Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NcmMwZTBPTzlCM28yTm5hR3I1NjFqWEVHQ0ZLRXJTaEdyREtLSDE1WGZrRnFhNUR1VHUyeXlhaEZ5QzZHR2pmV3JUeWNHZFR2dUhzMFgwS2lUOGtWRVJnbjJpYmNZaF82ZU03SnhEWQ?oc=5",
+   "source": "cwibc.co.id",
+   "published": "2026-12-02T04:11:59Z",
+   "snippet": "",
+   "via": "google"
   },
   {
    "title": "NHL Highlights: Oilers 3, Sabres 2 (SO)",
@@ -232,8 +232,8 @@
   },
   {
    "title": "McDavid, Oilers making most of captain's increased ice time",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time-x8089",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time",
+   "source": "NHL.com",
    "published": "2026-11-30T21:11:07.784Z",
    "snippet": "EDMONTON -- Mike Babcock had an idea of how he was going to deploy Connor McDavid this season and an estimate on the number of minutes the Edmonton Oilers star forward would play per game."
   },
