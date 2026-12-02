@@ -1,14 +1,38 @@
 {
- "updated": "2026-12-02T20:42:32Z",
+ "updated": "2026-12-02T22:57:18Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (1)",
-  "Google News (85)"
+  "Google News (87)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Former Oilers GM Questions Team For Handling of Matt Savoie",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWRpbDBHdTRiZ19DSjVqdXY0QU02S25iWFhVS2hqeGVqcmhYUEFBOFo3U01uS1M2ZzF0eFZkQU9GaEhmQXRsd0MxYkNHTFNxcTNjWThvc09IVXhzQkpsSjZ3WEY5NHN5LUVxRzc4ZmhsR19pZjR3S0xwQlVTeFlaUC1KZnhnSWRRc1A1Z2s3bU1jek1mY1Z2NkFab05hdjZ2cVZ4bDVWNXRVSW9fRjVZUGxiN20zUUV2?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-02T22:26:53Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers took a risk hiring Mike Babcock as coach. So far, it is paying off big time",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzdhRXdpajVmcXNqNEw3SHlvek41U1VMRG9qcXJub1VFNUxoNzNlSTlraEI1TUROOE9OMVhlRUdEeUt3WHpLcXhKLUdHSFBIX0ZaalQ4QkNSWTdJWXZUNnFLb3FwWVZkRS1TQ1RoZVN6UjZTYXBhU2hCc05tbkpiQWtRRFRZT2Z4Nnd1SlNDZzNMd3IzT3EzMUFTUS1WaGlsT0xpVVZoQ0Mtc251VHdWOWx1ajY?oc=5",
+   "source": "CFJC Today Kamloops",
+   "published": "2026-12-02T22:08:33Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Devon Levi set an Edmonton Oilers franchise goalie record",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YaC1rY09faTE5ek14S0RqZlp6dHBjYmlPNWx4dEJRdkFUZF83eHpMcnlYRVA2S0pwNmZZMVRYVjhsNW50eTRWVmJ0VUwyQVZTbFMwTmljd2pHdU9wTGNBZHlJamhxVzJ5XzRhcDIydVo4NkNUSGVWLUQ3U2I?oc=5",
+   "source": "Daily Hive",
+   "published": "2026-12-02T21:39:00Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Oilers notebook: Draisaitl praises Levi’s work in win over Buffalo",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb2F5eFNLOXBnSWhlWW5NWnlqQUdFSjFOcHFvblJzTWQyTWpuMDNZY1FQNjBvX05IcFRJQnFMejBEYVRoaHdLM2VDcGxIRTljX2toUlpFQTRnWUpBd1g4OHdtckM1bF90Z2k1UXB6RmVoZmpCRXR6U204QS1IZURDaFl3bE5xS1NXQUtDNmZHMl8ycVphaFE?oc=5",
@@ -34,6 +58,14 @@
    "via": "google"
   },
   {
+   "title": "Is the Oilers’ Shea-Murphy pairing starting to turn a corner?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM3pMUWV1MlJFdDJ1RDh5LTFkeW5iNTZUNmVVRXpiTU80b1VZNkdBMF9oaXNoWjB3NTRYWjJJLUFZQWVFSWF5RVZwaExUdE1rbmpLMHZEY3JuQ2wzX01qNmpwdWRoUFp4ZnFvZHU4V3YxejJ2YUhWQV9ibXRaZ0dHNHZiM1pxUGNVV3dYaw?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-02T20:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Ovechkin farewell tour hits Edmonton for matchup vs. McDavid",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWI4U0xYVF81aG04OHFZTnRZLWM1YTlwajdUNEhZVjI2VXRONmRlYl81M1lhY1hHYWpLTzl0N0lBOW9kaXBxV0JaSGZ4YTRWUUlBM0VXZEJvMDdGQkZ2R0k5cExHS1plS191OFRQUXEzbGZzdXY1dFE4OUJ1aTJBU0VCTXdNa1RWNUhLRnBoMlZSbDhZQVdoRlpmLWg?oc=5",
    "source": "NHL.com",
@@ -50,6 +82,22 @@
    "via": "google"
   },
   {
+   "title": "Washington Capitals - Edmonton Oilers - Dec 3, 2026",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53YTZrTXpNNzMyWTFlejYyX3lvek51bGJrWnlrREltZnl2SHVZV001cUpybDM0MmhkRlg1Y3FJSFpBeWx3d09SdTM2NV9DSVQtY3o2SlI2dm1DekZuUG1pS3pWSGlSZGY4TF8zZFAzcHc?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-02T18:55:08Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Capitals vs. Oilers NHL Odds, Prediction and Picks: Ovechkin’s Edmonton Farewell",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEhSOENCNWpOdFk5UzR2eThHRS16b3FjNnk1dDFOaDhtMXQ0aUs4ZFQyREZwNnRoMkh3OG5RWTJjZkxqT19lNW1fVUNaNjNIc0dwa05sc2VWZy1LbVdDREIwMW1xQzJ2QUkyeVBXMGdrTndJYkJLbVJvSGx6VTc0a1NOZllUZlJtQnNzb2pielZGMlJrMUJSbg?oc=5",
+   "source": "Sports Interaction",
+   "published": "2026-12-02T18:16:19Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "McDavid and Draisaitl just surpassed Crosby and Malkin on an impressive NHL list",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORS1vbE9YNllGd2dRS1RLYVgwV2FFYmVnVTNodW5MMzdWaTE2MFNXc2pYMFppM3RHbUZjQzJBajNjSzZkMnNaemNhSXdQTUdTeVNhelNURDRaZW5kM1F2d1F3TFk4X1l3RHBlTDRJdzdib0JXY1JZS2QwZVNwbXZuVkFFNE51SEds?oc=5",
    "source": "Daily Hive",
@@ -58,34 +106,10 @@
    "via": "google"
   },
   {
-   "title": "Edmonton Oilers Line Combinations & Starting Goalies",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jMEdNaHFVb0tUTDdtdHNWSEFqWGdraDg1WElGV3BtTENZb1gxT3NnLVJ0X3NRdjFzTkVCSm1yaVdkTHZQOXh6MHh1NU1uWWlhN2Q1c2ZQY3JGQVp2a3dkVk9NU1BHNHFFOWNZRA?oc=5",
-   "source": "Elite Prospects",
-   "published": "2026-12-02T17:59:26Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "WWYDW: With Edvinsson off the board, what’s next for the Oilers?",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdkVZX2s4cmExSkxqM0wtRnA1TE9OamhKMnBOXzM4eENGUDhlTk1FUjBQdzRoc0JObkZzM0hEN0FEZlBWYU9qdW5ILUN2VlFCTF9wVzhBZExlTXpfQUcyaXJkRmpYZmV3N2dwYXk5enR5VE8xNmp5c2tLdjJPYzZOVkNwWGt4TzByWUFnZXN4dmRFZ0U5?oc=5",
    "source": "Oilers Nation",
    "published": "2026-12-02T17:56:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Leon Draisaitl, Connor McDavid score in the Oilers’ 3-2 shootout win over the Sabres",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQXzBFZGNMNW4xWVFrZHhaaXFLVDZlQk9xX3Z1UkVzQUtfc1p1MVYwSEhuMnJQU0psYnRFdjhIQnZoc25BWUl6UWhyaFNZcTBMTk5PcUczR0JQM3RvcXV0X1JZd1FtekdKTkFKb3FmampkckhHYXRGem92YnFSQ1lGQl9FQzlyRHotM1haV2ltcDhCbEZuRGJ2N1FoTC1zanJyb3oxWkNob1NQZnl5YXpEVzFVZnpSdkVxSGk2ajJ0al9adVp6ZExZQ09JaVF5NzNmNnFOVzB2Z2Y4aVF3MkVYZkczUzk2RHfSAecBQVVfeXFMUF8wRWRjTDVuMVlRa2R4WmlxS1Q2ZUJPcV92dVJFc0FLX3NadTFWMEhIbjJyUFNKbGJ0RXY4SEJ2aHNuQVlJelFocmhTWXEwTE5OT3FHM0dCUDN0b3F1dF9SWXdRbXpHSk5BSm9xZmpqZHJIR2F0RnpvdmJxUkNZRkJfRUM5ckR6LTNYWldpbXA4QmxGbkRidjdRaEwtc2pycm96MVpDaG9TUGZ5eWF6RFcxVWZ6UnZFcUhpNmoydGpfWnVaemRMWUNPSWlReTczZjZxTlcwdmdmOGlRdzJFWGZHM1M5NkR3?oc=5",
-   "source": "myMotherLode.com",
-   "published": "2026-12-02T17:35:55Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Watch NHL Mini: Buffalo Sabres vs Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkxWejFrMWNCSjEwNF95RHlTbTQ2S05rb1NnOHBFQkt3S2tZbjVCeG84Z3hxdGpTVlRFMWFHSEcwUkZibVJhWXJwNjUza1FpN19BQUhjUFVlNm9VVGs1NUVsTm1LakdIQ0I3RjhVVGRQOUJKUmJ1SjlNSVR1MUpMMkRYWXN3S29Zd1ZN?oc=5",
-   "source": "Disney Plus",
-   "published": "2026-12-02T17:33:52Z",
    "snippet": "",
    "via": "google"
   },
@@ -106,50 +130,26 @@
    "via": "google"
   },
   {
-   "title": "Oilers forward Zach Hyman’s return remains uncertain after concerning injury update",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeG1SSkVSSjZSOHNTM0p6VU9ZSklzbW05d0xGZHZQM3hJaFd4eHpFX1I4amYzVHlGa1N1OHRURm12MlRMdW5teXNobUxVanBQaGNzS1hXdi1EYm5SWjJUVmw5ZXBUQUUzVVVBeHBvVUZBVkJPS0dna0FRN0RCQUZhZk04bmxqN3Z0MTZxWnpR?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-02T16:09:09Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Sabres left frustrated after letting Oilers off the hook",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDdVb2NBWld5Zzc3RWwwYXN3bm5jVXVRVVMtSG5fSENib1h1b3ctWHFwYU01R1F4ZDRlc1RWdW1wZHJVcGhrYTd6aUVaU0dVM0dTVXI4bDd1d1lBSjltY3NWZWI3OTFrLWhONWNRQXFURXZZZDltcW5XU3NCSjhCYy1DcWl5UzFsd01aZ0FVSEpvVXpWTWNoWkVxSWIzU2lJNFpXXzJkeHpEOXg0MzQ2d2ZJRDV0MTE3S1pOT3RhS0ZCbmgwaGlvUWZhTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdGdNQWNLNnppY2gtQXZTQVJkS0NNZlFkVThBOERTbFhNNnJVdEdRdldnRjllWUFNM2s2R1NiNDRFS0Vib282TGhIT2JwbWUtakt0STdKMXk4OEpQbjNZZlItcHZNNVRkaDgwUWwzYnZaV21zZ2FBNlRPeV9FazQ4bHdBanA5LS1ISnllbWFPVnFVbEF1bF9OT0Y0X0dobFZfRXFnT0pIR3hjNmwtTlJlZFZ6QWFidC1zakVZWWMyWERNelVPR2c?oc=5",
    "source": "DAZN",
    "published": "2026-12-02T15:55:05Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Connor McDavid leaves NHL fans in awe with insane shootout goal vs. Sabres",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQXzd6c0RKeTFrZXJ0MWx3WmM5dF9Dc0pxc0ZHZm5Nc05yRFBsS0c5dmttdTROSUM3aW82Y3hPSGloVGlXbmh4NzFVTmlTc3k4MUV1ekVuYjhRNXZOUGd6SzU0Vk9qM3JhZko4ZFpkZFdPWUc4NGlKcWo0Skk5cUVlY0NhblhQUmZYU3BZ?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-02T15:53:25Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "3 Takeaways From Oilers’ 3-2 Shootout Win Against the Sabres",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSzFyeGNHbEx5R0J1RnhWU28yMmZObGFuVndPRlFXVjhtSkJwUXhJMmo3RTkyNkZnUm9sRk0yWU5vMTZFcXVwVC1kd1JWMG5sa2JtaUFtZ0dfVGVOaEhpOEdLMDlFOUpHR0dDR1ZXdzE3MktrLUNRV092U2dYaDRuNkVjWGVRSFVubkJKVG9kUzJzM1k?oc=5",
+   "title": "3 Takeaways From the Sabres’ 3-2 Loss to the Oilers",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYW9rbVdvNFJfZGlxdVlGY0UtTy1hVThsZlJHRmlDYlVrS0ZOcUpCcEE1enJHX3lYN2dEMFlra1hFS1Q2eEVzRWM3VUtHQ1NRdElPN1hOUWhlMHNvX2hyQkpicWQyakY3LVlBdVoyZ3BVOU5Td2Y1X3gzMFJRU3NpRU4yZjNPeUE?oc=5",
    "source": "The Hockey Writers",
-   "published": "2026-12-02T15:25:00Z",
+   "published": "2026-12-02T15:45:00Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Smiling Assassin could be the answer to Edmonton Oilers 10-year search",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HeC1GeU5BNnJ3Y3k4d1htdUlYdjdfOTZOREhfRGdiTUM0eDhDamlaN1hxV0hIRzlRR2NlTjdobFUyTVR4SEJDZGNnMGlZeks2dzdIVVlxVUE4Xzl6d0VodEw2a19RTTZGOVktcnZTajE2TFFnY2lYalhXZkZaNkU?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-02T15:17:28Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers once again overcome 2-goal deficit to win",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjFyQ1J5QzVrZkJkbzk3dXlnZnJzYkhyN2dJNzRtZzFKRnYwV2VoZmhxUm9nUzZlZk9jQ3NPWjZaa21QUXlwRkI5YUJaOVJxd0hrUVY5QVR5Uk44Y2trN3RyUmIyczRrN3VNMnRqTEJNSHNMNzlxUXd1TXhJOVlXUEE0MEMwczdHTEhlUGpnV0h3TWRaMzRqaTVvNFlKajg?oc=5",
-   "source": "CTV News",
-   "published": "2026-12-02T14:47:35Z",
+   "title": "Oilers goalie Devon Levi shares honest reaction to beating ex-team Sabres",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nZTMtVV9nUDdmUFpnU1F5Sm1sM2doQmNCUmU5RnZ0Zk1sWUFfOW9vNGtDLUtPZVJZdFVPRnpYbVB6QUdFR1JhWXU0MS1xbDFNbXU4?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "published": "2026-12-02T15:25:41Z",
    "snippet": "",
    "via": "google"
   },
@@ -162,8 +162,8 @@
   },
   {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
-   "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026-x9284",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-02T05:34:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
   },
@@ -232,8 +232,8 @@
   },
   {
    "title": "Draisaitl scores in OT, Oilers stun Kraken with late rally",
-   "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026-x7659",
+   "source": "EdmontonOilers.com",
    "published": "2026-11-29T07:07:00Z",
    "snippet": "SEATTLE — Leon Draisaitl scored 10 seconds into overtime, and the Edmonton Oilers rallied back from a two-goal deficit in the third period for a 3-2 win against the Seattle Kraken at…"
   },
@@ -253,8 +253,8 @@
   },
   {
    "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
-   "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026-x2526",
+   "source": "EdmontonOilers.com",
    "published": "2026-11-28T05:23:00Z",
    "snippet": "EDMONTON -- Kaapo Kakko scored twice in the third period, and the Seattle Kraken rallied to hand the Edmonton Oilers their season-high fifth straight loss with a 4-2 win at Rogers Place on…"
   },
