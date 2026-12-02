@@ -1,14 +1,30 @@
 {
- "updated": "2026-12-02T11:22:09Z",
+ "updated": "2026-12-02T12:45:54Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (5)",
-  "Google News (84)"
+  "Google News (87)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Devon Levi inspired as Oilers top Sabres: ‘They didn’t want him. We’re happy to have him’",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN3FGeEdzZFZsM1FWa2FGQ0hKalhsc0RQSFpqbUlVNU1FVTVSODlBNGRrU2I5aURIdC1BdkNmQWc0UzVZWGZhb2pLRl9FTVczQXBNNTVXd01iaHhhZW1xODZWeE5QN09tVUpiWnVkWnlVMkpIT3g5NEg5Q2F3OTMtYVlPdE1tRy1kVWVLZHFmS0o?oc=5",
+   "source": "The New York Times",
+   "published": "2026-12-02T12:00:24Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers' Devon Levi couldn't stop smiling after beating former team",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGs4cUZEbVpHczZCN3dtb1FVY0laQVlSRl9NOE9DSERoUlZyTlBQZDY5MnFOWkJ2NFZvNkZZZV9CT3lfdnV5aDJSamhrUkxHR2dFRUtrTnNfbUxpbEFSWHAxVjVVbFVCUkJ2bUlOanRNTFlpY2tSRTUyakJ4ZXNKbXA5eE5idE9wRE5IaF9CVkRZV2s?oc=5",
+   "source": "Daily Hive",
+   "published": "2026-12-02T12:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "First period struggles turn into a mid-game comeback and an Oilers overtime victory",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNU1nZDRtY2pPeFdhU2ZNVWJidnVMcjZNNFY3TFV1LUhReVdqR3A2Y0pqOEF3TlpTOVVHM0xPV01OUmNRWWFuSmpQUzNnSktETkxkejlJR2xfNENxd3Nzc2V1Mkhxb2ZtNmd6dTRJR0JHQnBqT2NwQW4wdnU2TndPcmFKZjczazdJbWQ1dVpuM3RGcGdRNkkwelRKbUlhelpaekZwWDhQM0pqWEs5U01SZDRydHZsdHByeWpJ?oc=5",
@@ -46,6 +62,14 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd05DNEY1WGQ0UzZJUVBoRDB6TWZqV0c0d0VsdmxNcXJKdGZINWw2QXhpU3d3Zi1tcWZYdUcxbWtCU1FuUXJhREdqdUNKSHJZNnhPOUhva0tUNlBLVVFjdW4wMVZwZG83YVd5VU56NTVXTXVaZnFLdVdzbW8tTUhlNw?oc=5",
    "source": "NHL.com",
    "published": "2026-12-02T06:41:03Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers' Levi felt the love beating former Buffalo teammates",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMVRHZExHeE1IMzhwRGhWTlo2YzRhbVB0TG5tNEFPbThvQkw4TjVBVXRXYzg2UXliLXNiNktqRFlQZzMtS3JwcTQ4MjlPWmpNc0ZLVkljRklfRm1rWG5Rbm1pTjBndXhxdmZkMUkxM3o5VndnT2NwVWJ6WlhsOHVTNk9td1RodU5mQm04Y2NqUU5PYTN2Qk94cjlpRm5sRVNwLTRSUg?oc=5",
+   "source": "Castanet",
+   "published": "2026-12-02T06:20:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -98,14 +122,6 @@
    "via": "google"
   },
   {
-   "title": "Oilers’ Levi felt the love beating former Buffalo teammates",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM3ZXUkJlWFlqUTVqNGp1dDVoeklVNHR2UXlPSmlfcl9NaHRPd0xxZnhpLWU5bkRiS3J0SW5vTk9TVFZPN0U1SFpTOVYzUVpqemZWQmJFWFJBWnIya1BvSWtoOXFhMWN1d0Zqb2NIVEpBWkFZTDkyWFZDV3lEU2IwYnZzRlZ3MWVvMzNLZjhnYnFOLUlPX0ZTQlNWajUtRV8xbERsZEJZSGlKZXBPeTlsYU1vVk8wNkd2NGNYbktXY3VxVFlLQkRuVU8ybkp3OW1PVW9taXBMMlNpVEhvdlIw?oc=5",
-   "source": "Toronto Star",
-   "published": "2026-12-02T05:20:12Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Former Oiler Adam Henrique set to retire from the NHL",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYU5BUEl2OEJINEloSmtQM0RwcmJyRjhSRzdRQUpDMWpSM295V2RjNTBEVzRRTC1oX0p3U1AzMkdVdjIzLThUUW1uRVVlOUYxVllYVFhWMW55ZVNqRUl2ZGtGdmxFM2xobi1sQVNRUkV4YlFGZEV3OGZEYTkzYmFKREYzRXJqdmJ2ZlA3RFNKX1RhQkk?oc=5",
    "source": "Oil On Whyte",
@@ -138,22 +154,6 @@
    "via": "google"
   },
   {
-   "title": "QUICK RECAP: Oilers 3, Sabres 2 (SO)",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xeGdZVHFCcWctWFg1Q1QxZUJFczJ5VF9iRXV0Wktyb0J3Vnl6TnBQbFA0Q2dqTm9ONi14VFctRkNITjl2NVNKenlwT3lDcWU2LWx1VTZMTVM1WVVEQ1ktSkVWaE5NX0JELWpZQWpnbkNKTTNHbF9JVXZB?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-02T05:07:44Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Draisaitl, McDavid score in Oilers' shootout win over Sabres",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05bVJ1V1pLTGtRRE9BOUFoWFh2c09qTUQwVFdaeldiX1l0VC10TlZIdjd0Y2JkX0IwOWVrS05MZTVkNXZadTB1ekl2YUotUQ?oc=5",
-   "source": "theScore",
-   "published": "2026-12-02T05:02:18Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "McDavid shows off slick hands in shootout to deliver Oilers victory",
    "url": "https://www.sportsnet.ca/nhl/video/mcdavid-shows-off-slick-hands-in-shootout-to-deliver-oilers-victory/",
    "source": "Sportsnet",
@@ -173,6 +173,13 @@
    "source": "Sportsnet",
    "published": "2026-12-02T04:03:50Z",
    "snippet": "Leon Draisaitl scored for Edmonton, while Connor McDavid had a goal and an assist, as well as the opening goal of the shootout, as the Oilers took it 3-2 over the Buffalo Sabres."
+  },
+  {
+   "title": "QUICK RECAP: Oilers 3, Sabres 2 (SO)",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-sabres-12-01-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-02T00:58:56.327Z",
+   "snippet": "EDMONTON, AB – The cutting edge of victory. Goalie Devon Levi earned the win against his former team by making 29 saves, while Connor McDavid & Leon Draisaitl each contributed goals for the…"
   },
   {
    "title": "Sabres at Oilers projected lineups",
@@ -271,13 +278,6 @@
    "source": "NHL.com",
    "published": "2026-11-28T05:00:00Z",
    "snippet": "NHL.com's fantasy staff continues to cover the latest trends and storylines in the League through the lens of NHL EDGE puck and player tracker stats. Today, we look at three advanced stats…"
-  },
-  {
-   "title": "QUICK RECAP: Kraken 4, Oilers 2",
-   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-kraken-11-27-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-11-28T01:01:23.762Z",
-   "snippet": "EDMONTON, AB – Another Krack at 'em tomorrow. Forward Kaapo Kakko scored a pair of late goals just two minutes apart for the Seattle Kraken, who rallied to hand the Edmonton Oilers their…"
   }
  ]
 }
