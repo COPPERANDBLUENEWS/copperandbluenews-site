@@ -1,27 +1,35 @@
 {
- "updated": "2026-12-03T20:02:50Z",
+ "updated": "2026-12-03T20:42:17Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (1)",
-  "Google News (90)"
+  "Google News (91)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Capitals star Ovechkin opens farewell tour of Western Canada against Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLVFrUksxbDhqU2huSzc1QjV5TXZkYjM3a2ZMTWdmVndqMzR6S3NiSjgybEstdkRZRXF4SFFST1VaZnlkUmhVaEV2eGJkUlZvZmFmOWpLeWpyQVJKbzV3UkNUaHlycmY1dzJNVG9mM3pDZ1NxRllsTUg3SzlmWUZTQmxDdXptNEdienBOTzc1eU5pM2ZJZXE0aFlVYVl0cnVMM1ltLTNvbllHT0lHZ2YzSzh2YVozS0twN2Fr?oc=5",
-   "source": "CTV News",
-   "published": "2026-12-03T19:53:50Z",
+   "title": "Oilers Showing the Love to Ovechkin Ahead of Matchup vs. Capitals",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUTlRdDBkU2NvbFVwb2dLeW9Oa3liR1lOMld6cmdSZ0xXMzh4cVVCRk5xbzcyOVBnazRTbTBuYmM3VUZxeDhORi03eEx0ZWRULWFlbkJqYVB4akhJVFI0bnRldFE3WU10aU5ZalJXOTVwV3FxajJqejZMUUppZEtoamZDN3RjcmtCQVFfM0hNNi15SGNWRGlqTjNiUFZBTVZ6TGJrSmplVE5mUTNjWHdvaUxQYVhZc3d2MjZIWjhxcw?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-03T20:30:24Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Oilers give Alex Ovechkin a farewell eight-pack in Edmonton",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN1g3QVpVc0VZOFJWRHZnRHZZNGU5aW9uMm5naGhlYU1CbzlPZEs1MEZVZzF2VUlOR2tyNkVjMmt6VFNfaXBVVXQ2d0VmakNCZkp5NDVXNWxocUdCSm5mUGZrM0tjQThuX2tKT0JHTmJFNFQyYlQ0LUdXcE50d0pJSm54NTFNR2pDNUVVLWt6d2hNaFlycFNGaE5B?oc=5",
-   "source": "Hockey.com",
-   "published": "2026-12-03T19:50:38Z",
+   "title": "The Edmonton Oilers are winning. Why are so many seats empty?",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xX3FRTDBrU2wxWEhoYWVZWjRrOHIwWnhaV3piNVdrUU9rcDNic20tZGNDOTF0UHM2OUREQk5pMXZ3TmpEVXA1NnJFMnpacEI3QnQtYkFBM054TnZXZHRyT0RZNmhWRzI1SUljdWt1T0FCWnppaEhN?oc=5",
+   "source": "CBC",
+   "published": "2026-12-03T20:20:59Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Capitals star Ovechkin opens farewell tour of Western Canada against Oilers",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON0M1dGJmOFl1bEpsSWR5R0FvSnNuYXo2NGhGSmFXMlVrM0c3akNrR2xDVzFHN0NmOUwwY0RXZmw0LXJhMGI5MHhXZ0Z0U0lxWkVROVZmS0lPWlhrQlN5X2ZRdXdiQzh2UTg2V2Y3SURFZTlWaVZuR0JWWHJLM08yYXh4OXc2TzB4ZWNxSTNfR19ZYW9NbWdZNXpITGpQTEZSQnpUTDJRV0Y3NHFwV2lqeTFFRU82WVU?oc=5",
+   "source": "CTV News",
+   "published": "2026-12-03T19:53:50Z",
    "snippet": "",
    "via": "google"
   },
@@ -49,10 +57,10 @@
    "via": "google"
   },
   {
-   "title": "The Edmonton Oilers are winning. Why are so many seats empty?",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xX3FRTDBrU2wxWEhoYWVZWjRrOHIwWnhaV3piNVdrUU9rcDNic20tZGNDOTF0UHM2OUREQk5pMXZ3TmpEVXA1NnJFMnpacEI3QnQtYkFBM054TnZXZHRyT0RZNmhWRzI1SUljdWt1T0FCWnppaEhN?oc=5",
-   "source": "CBC",
-   "published": "2026-12-03T19:05:29Z",
+   "title": "GDB 31.0: Ovechkin’s final game in Edmonton (7 pm, SNW)",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHk2Y0JMNGVpV0Z0SGk0R2t4anpSLWVHRGlhN3QybTVzQVZFbXB6SER1QUJ1ckNUMVVhQUJWNXNLY0J2SVBmdHR4cEVHak8tUzc2SXYwM1doMVNIZ25BeVBadzVCeGxfU3N4dFN5aHUwVGo3dm12WTlUTC1Ya3c5M2xkdmxPUTZHSG94Wlpmd0hWUWNoemJLQ0hjZHJBdw?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-03T19:18:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -137,18 +145,10 @@
    "via": "google"
   },
   {
-   "title": "Washington Capitals - Edmonton Oilers - Dec 3, 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53YTZrTXpNNzMyWTFlejYyX3lvek51bGJrWnlrREltZnl2SHVZV001cUpybDM0MmhkRlg1Y3FJSFpBeWx3d09SdTM2NV9DSVQtY3o2SlI2dm1DekZuUG1pS3pWSGlSZGY4TF8zZFAzcHc?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-03T16:12:02Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "NHL Best Bets Today: Capitals vs Oilers & Wild vs Kings Expert Picks",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYVBhNlVtX3lpeWkwTGRkQXdHU0doQ0d6QmFGVUM0ejZ2amNfamlRaUpNWmhWSjRNUnBMNG4zRExDa3lpRVMzSWdJblgwNHJWQ1ZoMlFiMEdKdzNudHhfUVpkVlFoWUtvdXhrM3RwN01hSWVrQzJCY1BBZF9YcjRnc0daRmtPRHVYUWNMRWRB?oc=5",
-   "source": "RotoWire",
-   "published": "2026-12-03T16:02:00Z",
+   "title": "Washington Capitals @ Edmonton Oilers: Live game updates, stats, play-by-play",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVWJRaDlBeXRENHBBaEhuVGlVTkhnY1FlVHpUQzNpamZFamlRRDh3VkhUc3p6SGVOQ29HcUZPYWZNSkplUUx1YlMwN1o1RnVUSVpRRE5JRGNEX1BreDZPdXQySVN3MGxuZHJzX0lzdjNjSFppMmdVeWJNaTFfRGlPSVpUYWNRZW9EdEtPRUVvMUs0VkJhaUxn?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-03T15:50:52Z",
    "snippet": "",
    "via": "google"
   },
@@ -225,15 +225,15 @@
   },
   {
    "title": "McDavid, Oilers making most of captain's increased ice time",
-   "url": "https://www.nhl.com/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time-x8089",
+   "source": "EdmontonOilers.com",
    "published": "2026-11-30T21:11:07.784Z",
    "snippet": "EDMONTON -- Mike Babcock had an idea of how he was going to deploy Connor McDavid this season and an estimate on the number of minutes the Edmonton Oilers star forward would play per game."
   },
   {
    "title": "Draisaitl scores in OT, Oilers stun Kraken with late rally",
-   "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026-x7659",
+   "source": "EdmontonOilers.com",
    "published": "2026-11-29T07:07:00Z",
    "snippet": "SEATTLE — Leon Draisaitl scored 10 seconds into overtime, and the Edmonton Oilers rallied back from a two-goal deficit in the third period for a 3-2 win against the Seattle Kraken at…"
   },
@@ -253,8 +253,8 @@
   },
   {
    "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
-   "url": "https://www.nhl.com/oilers/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026-x2526",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
+   "source": "NHL.com",
    "published": "2026-11-28T05:23:00Z",
    "snippet": "EDMONTON -- Kaapo Kakko scored twice in the third period, and the Seattle Kraken rallied to hand the Edmonton Oilers their season-high fifth straight loss with a 4-2 win at Rogers Place on…"
   },
