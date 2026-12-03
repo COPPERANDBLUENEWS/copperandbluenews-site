@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T05:18:51Z",
+ "updated": "2026-12-03T07:05:07Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (1)",
-  "Google News (88)"
+  "Sportsnet (0)",
+  "Google News (87)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -42,6 +42,14 @@
    "via": "google"
   },
   {
+   "title": "PREVIEW: Oilers vs. Capitals",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DbElCT0Q0a0p3Vm01M1ZGVFVxaFdDV215NkJIR0pCY0VpYVBmbzY2S0NGYnV5QWc3ODZQRlpZQjdWWHBHZnV6aVV2cDc2Q1pucXI4OFhjc0lwbTVjN0sxRk5MZTRiNWtnNkppY3J3NjZSTHpJbnc?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-03T01:51:09Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Capitals begin 6-game, 2-week road trip against McDavid, Oilers",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNakNaajNuWTRHOVREOFF4UkJJM2VmeW9mY2lBRHZkTXl3SDFQUjhEUzdxeWpNdTRldm1CRjQzSU0wNHhWaXNhQ3g5V2Q1b1hsRm5lb1h2Ukt1OF9ScUs3Z2o1Zk02Z2Z5alI0MWhKbTBzTUNILVJwSzF4YWZoTWpabjc3OTA1dVpSTlJfLWIxNGZ1WnFjZGgxTV93VEt2cWRCNzdxZk1GaEoyWmFrMy1pektLQUpQbzJOcTNFX3VUNjI?oc=5",
    "source": "The Hockey News",
@@ -58,14 +66,6 @@
    "via": "google"
   },
   {
-   "title": "PREVIEW: Oilers vs. Capitals",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DbElCT0Q0a0p3Vm01M1ZGVFVxaFdDV215NkJIR0pCY0VpYVBmbzY2S0NGYnV5QWc3ODZQRlpZQjdWWHBHZnV6aVV2cDc2Q1pucXI4OFhjc0lwbTVjN0sxRk5MZTRiNWtnNkppY3J3NjZSTHpJbnc?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-03T01:42:01Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Caps Open Long Trip vs. Oilers",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyRi1NekdjNE9QVE93TDhad2JTdnJub3dBU3pLQ2MycGQzNGhYZFNZbTVlWDJLaTRsQ3ZyUXBybVFRNkZpeXlNdy1GcFZ3WWtlX1RRN2NzQzZLdFZTTEV4TWd1bnlVTEM1cWprTXpNWGw?oc=5",
    "source": "NHL.com",
@@ -78,6 +78,14 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53YTZrTXpNNzMyWTFlejYyX3lvek51bGJrWnlrREltZnl2SHVZV001cUpybDM0MmhkRlg1Y3FJSFpBeWx3d09SdTM2NV9DSVQtY3o2SlI2dm1DekZuUG1pS3pWSGlSZGY4TF8zZFAzcHc?oc=5",
    "source": "NHL.com",
    "published": "2026-12-03T00:55:08Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Can Connor McDavid Reach 175 Points This Season?",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlN3JlbzgzNmd5YVNsM2FCQldoVURKWXRwZTZqbV9XRUtaV2RLQm4ya3NQRE5vVWd1bXVYYWNpOS1panRJb0diNy1SanhjTkJfMG1QM1lNaWxEdVNaVXcwNENFV1Jncy1sRkNIcWhyZm5sd2tGaXFjM3V5Mnp5MEU?oc=5",
+   "source": "Inside The Rink",
+   "published": "2026-12-02T23:45:25Z",
    "snippet": "",
    "via": "google"
   },
@@ -144,21 +152,6 @@
    "published": "2026-12-02T20:00:00Z",
    "snippet": "",
    "via": "google"
-  },
-  {
-   "title": "Ovechkin farewell tour hits Edmonton for matchup vs. McDavid",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWI4U0xYVF81aG04OHFZTnRZLWM1YTlwajdUNEhZVjI2VXRONmRlYl81M1lhY1hHYWpLTzl0N0lBOW9kaXBxV0JaSGZ4YTRWUUlBM0VXZEJvMDdGQkZ2R0k5cExHS1plS191OFRQUXEzbGZzdXY1dFE4OUJ1aTJBU0VCTXdNa1RWNUhLRnBoMlZSbDhZQVdoRlpmLWg?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-02T19:25:09Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Canucks prospect Adam Novotny headlines Czechia’s world-juniors roster",
-   "url": "https://www.sportsnet.ca/world-juniors/article/canucks-prospect-adam-novotny-headlines-czechias-world-juniors-roster/",
-   "source": "Sportsnet",
-   "published": "2026-12-02T14:24:59Z",
-   "snippet": "The Vancouver Canucks prospect is one of 10 returnees on Czechia’s team for the world junior hockey championship. The country announced its 25-player roster for the Dec. 26-Jan. 5 event in…"
   },
   {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
@@ -278,6 +271,13 @@
    "source": "EdmontonOilers.com",
    "published": "2026-11-27T18:13:39.827Z",
    "snippet": "EDMONTON, AB - Time to get Krackin'. Goaltender Tristan Jarry will get the start for the Edmonton Oilers in tonight's first leg of a back-to-back with the Seattle Kraken, while forward…"
+  },
+  {
+   "title": "Golden Knights topple Oilers in battle of best teams in Pacific Division",
+   "url": "https://www.nhl.com/news/vegas-golden-knights-topple-edmonton-oilers-in-battle-of-pacific-division-best",
+   "source": "NHL.com",
+   "published": "2026-11-25T05:54:36.619Z",
+   "snippet": "EDMONTON -- The battle between the top two teams in the Pacific Division lived up to its billing on Tuesday in what was the first encounter between the Vegas Golden Knights and Edmonton…"
   }
  ]
 }
