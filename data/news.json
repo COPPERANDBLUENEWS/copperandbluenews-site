@@ -1,19 +1,35 @@
 {
- "updated": "2026-12-03T04:13:01Z",
+ "updated": "2026-12-03T05:18:51Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (1)",
-  "Google News (89)"
+  "Google News (88)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Capitals look to topple juggernaut Oilers as they start six-game road trip",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNelkyVWh0TFZ6VkpENUhFYnV6dlJzU3FCdzdRLXBaNWpxLXhkTV9TaHVqUDAwa3dycEcwR1ZYUzl1aDQzWHMtblpHRXNSUmd6UldXeXNzRVZVTEM1LVlLT2xEUFpMZ2FCM3NfSlJfNS02YzNyMHpIdjctajJUbjMta2tVSDFkUzVxMmRHNG8xQXRGSDRPeEltZUZaVVNNTjJldmpfTUx0WVZOMlAxUU1FS3VzazQzTGZPTzlQbGFYQQ?oc=5",
-   "source": "Flashscore.com",
-   "published": "2026-12-03T02:52:32Z",
+   "title": "A one-time Edmonton Oiler is behind the Chicago Blackhawks' recent resurgence",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3FrZlRpSlgxWjdvNFlyTW1CMFhBNlVhN2ktN2lJUTIxTXZFQ3NJd1BILXd5S2Nfd0tTMDJBVkJLU1RhUzJzMGw1eUlVN1l3UU11WWpLakpSX1FUNm94NlUwZUZ6ZDRrclZva1pCZUw1dnlhV3BUZmtuZ2xZQk0wMUdXemFJbjIzNENIRnJGNkxuU0EwRFZLT1hTUkROTFFyVmRZSXlzTjJFTDlBMkFiVDNn?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-03T04:44:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers would be wise to fear offer sheet threat",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUTdBa0FEamdlelVFVjliYVhyMl84Qlp5RjFEUUp2TnpDeWhuMzJ3cElDdzhQUlU4UmJpSXB2eFY5b1A1bWttZHdYanQya0owdjN1VWRseTF6c2hPMWJFb0xfakV1WFF4dG9sQUFQcUFaTUNxUkJ1VHBiMGFfX3psOWhvSndvQTlvdEloWmRPVFhkYmJuQ2dj?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-03T04:41:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Capitals face stiff test from Oilers to start road trip",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPanpkMEZEZ3ZZYVBYYXEtSjhXMW1ORlB6RzdiZEJjSW1HR1JkenJTTGJaZEFrRlBtdWZxclRRNkZGa1VTNnBkUjZEU2RTODQ1OFJyVFhNWVpUcFg5c19VOU1kaWZOeDZaOXN4MU1tMlJxdDNvekU2XzcwWUVQa0thNHQwOE5DOHN4bkVTYmVrbHd4ZlRwckVDb09weTdSYXBlbndBOS1B?oc=5",
+   "source": "Southern Sports Today",
+   "published": "2026-12-03T02:31:05Z",
    "snippet": "",
    "via": "google"
   },
@@ -50,22 +66,6 @@
    "via": "google"
   },
   {
-   "title": "Capitals face stiff test from Oilers to start road trip",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhaExRSTJOSGJicXV2NFFBRk1KeVZqZkxDUHJ1LWJvdjNWVllOSE5lYXdSa3Q4VUJrVUFBT0RnU2s5UGFGdFZ0M1VfU3I0YXgzU3FCNWRaNUF2QXJkejd5dDlvOXJhelFVYS1BYzJ3?oc=5",
-   "source": "Raleigh News & Observer",
-   "published": "2026-12-03T01:39:09Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Capitals face Connor McDavid, Oilers to open six-game trip",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXVKYTZhV2NGNllUYkpSMFlMRWR1NTQxQUVPZjZnVUwzWUZNdGdhQU5WdUpXNzBwS3dhWFhZWXAwdzNxOHRTMjBteDcxUzFEdkdCcVRPaHdQSDBieFBZOHBQUUkxUzJBTDJWc2xJbEFFX3RCNnY3NFNaZWlaZ1ozaUNyNFJEUVFPVHR1Sm4zRUZIbWpya0NOeA?oc=5",
-   "source": "CBS Sports",
-   "published": "2026-12-03T01:05:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Caps Open Long Trip vs. Oilers",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyRi1NekdjNE9QVE93TDhad2JTdnJub3dBU3pLQ2MycGQzNGhYZFNZbTVlWDJLaTRsQ3ZyUXBybVFRNkZpeXlNdy1GcFZ3WWtlX1RRN2NzQzZLdFZTTEV4TWd1bnlVTEM1cWprTXpNWGw?oc=5",
    "source": "NHL.com",
@@ -74,10 +74,10 @@
    "via": "google"
   },
   {
-   "title": "Can Connor McDavid Reach 175 Points This Season?",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlN3JlbzgzNmd5YVNsM2FCQldoVURKWXRwZTZqbV9XRUtaV2RLQm4ya3NQRE5vVWd1bXVYYWNpOS1panRJb0diNy1SanhjTkJfMG1QM1lNaWxEdVNaVXcwNENFV1Jncy1sRkNIcWhyZm5sd2tGaXFjM3V5Mnp5MEU?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-02T23:45:25Z",
+   "title": "Washington Capitals - Edmonton Oilers - Dec 3, 2026",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53YTZrTXpNNzMyWTFlejYyX3lvek51bGJrWnlrREltZnl2SHVZV001cUpybDM0MmhkRlg1Y3FJSFpBeWx3d09SdTM2NV9DSVQtY3o2SlI2dm1DekZuUG1pS3pWSGlSZGY4TF8zZFAzcHc?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-03T00:55:08Z",
    "snippet": "",
    "via": "google"
   },
@@ -114,14 +114,6 @@
    "via": "google"
   },
   {
-   "title": "Nashville Predators vs. Edmonton Oilers | 1st Round, 2027 Stanley Cup Playoffs",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWU9RMGlWT21hSlRYdi04OWdiSTBSdDZBTzZ1Q2xkVGhrN0JvMUUteFdidlh6RjV1RjE1b1JpZnRtWUlFTnBPS3FoSk1ScnBJZXNhTm1VUmNkU2thLU1VeFdFVmwwcG45dzJyN2QyY3h3U3BZSTFLRjFmS3ZmaHlKZ25Rbw?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-02T21:16:12Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Outlook Ice Hawks fundraiser offers world junior and Oilers tickets",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFU1S2NwZ0dXdk9sLXgxWGFtclQ2U2ZFSllhZjBVMngzSWJDSnRldXNJamtwQzc5WFRZTThVdHprcHRkQTYzcC1DU3hKakJEQlJzNmxfekVOUkRxaS1GQkIzMWlGbkhIVVlkeVItaU40bDhUdnZhLXM0cGlxV19nNUVvaTdqR3JhTkNNOTVtdGVKb1pxSW5wTXNZNXlsNFNxSVFaT0RuRVBPNWktSWt6ckt2Q2xDc0Q2MlhEbEZnRlBVN1h0OGk0?oc=5",
    "source": "SaskToday.ca",
@@ -150,6 +142,14 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM3pMUWV1MlJFdDJ1RDh5LTFkeW5iNTZUNmVVRXpiTU80b1VZNkdBMF9oaXNoWjB3NTRYWjJJLUFZQWVFSWF5RVZwaExUdE1rbmpLMHZEY3JuQ2wzX01qNmpwdWRoUFp4ZnFvZHU4V3YxejJ2YUhWQV9ibXRaZ0dHNHZiM1pxUGNVV3dYaw?oc=5",
    "source": "Oilers Nation",
    "published": "2026-12-02T20:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Ovechkin farewell tour hits Edmonton for matchup vs. McDavid",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWI4U0xYVF81aG04OHFZTnRZLWM1YTlwajdUNEhZVjI2VXRONmRlYl81M1lhY1hHYWpLTzl0N0lBOW9kaXBxV0JaSGZ4YTRWUUlBM0VXZEJvMDdGQkZ2R0k5cExHS1plS191OFRQUXEzbGZzdXY1dFE4OUJ1aTJBU0VCTXdNa1RWNUhLRnBoMlZSbDhZQVdoRlpmLWg?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-02T19:25:09Z",
    "snippet": "",
    "via": "google"
   },
@@ -225,15 +225,15 @@
   },
   {
    "title": "McDavid, Oilers making most of captain's increased ice time",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time-x8089",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time",
+   "source": "NHL.com",
    "published": "2026-11-30T21:11:07.784Z",
    "snippet": "EDMONTON -- Mike Babcock had an idea of how he was going to deploy Connor McDavid this season and an estimate on the number of minutes the Edmonton Oilers star forward would play per game."
   },
   {
    "title": "Draisaitl scores in OT, Oilers stun Kraken with late rally",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026-x7659",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
+   "source": "NHL.com",
    "published": "2026-11-29T07:07:00Z",
    "snippet": "SEATTLE — Leon Draisaitl scored 10 seconds into overtime, and the Edmonton Oilers rallied back from a two-goal deficit in the third period for a 3-2 win against the Seattle Kraken at…"
   },
