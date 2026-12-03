@@ -1,14 +1,30 @@
 {
- "updated": "2026-12-03T16:05:14Z",
+ "updated": "2026-12-03T16:59:44Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (0)",
-  "Google News (87)"
+  "Google News (90)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Edmonton’s tarnished goalie might come up huge once again for the Oilers",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOERMcG5ldi1CQV9ONm9VYnJuMjc1THgweVpRYXNyMWZKRVV5dkNhNEs1Q0Z3LUxmcHN0UG4yaVR6LV9GSUoyQ29qOWZxNTVtS3JnbGpEVmZ1RGRTZkwyMnZ2dGJ6LXBzT3dDb2xXVktpQlVxcE1sOWVRSlEtbktTc1VscFZCWEVjeVBBTi0yUVcydVZXMkcybENzR2NxSHM?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-03T16:17:17Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "NHL Best Bets Today: Capitals vs Oilers & Wild vs Kings Expert Picks",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYVBhNlVtX3lpeWkwTGRkQXdHU0doQ0d6QmFGVUM0ejZ2amNfamlRaUpNWmhWSjRNUnBMNG4zRExDa3lpRVMzSWdJblgwNHJWQ1ZoMlFiMEdKdzNudHhfUVpkVlFoWUtvdXhrM3RwN01hSWVrQzJCY1BBZF9YcjRnc0daRmtPRHVYUWNMRWRB?oc=5",
+   "source": "RotoWire",
+   "published": "2026-12-03T16:02:00Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Most Memorable Games Between Connor McDavid and Alex Ovechkin",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnRPanRkcU5WTTQzeWJvdURmYVMyei1EYUw2WjdNZVlTOENmS054SGtwZHZWZDVvR3J3WEpkSlVjMklmNmt3Z3ZWeTF1MVV0ZnhSTTdnQzdFVG44WHFSZG9MUmZKREtiUS01M3daQkhTUk01TlVadjh5SGFEeHlOSmV0ZGROWTRNSDVaWWRLNHdDQ3FQN1E?oc=5",
@@ -50,18 +66,10 @@
    "via": "google"
   },
   {
-   "title": "Capitals vs Oilers, Prediction, Odds & Best Bets Today - NHL, Dec. 3",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMjhQTkhlMTAtOUtTTWlCeUpjc25wLVJvczJKZ0dPWnR3S0stMmZ5ckRBcU1CQzQtaG9ldGhKMThLSEtSbDN1VDU3WWNTcnVDZVY4S1lpVEdoOG1LNTRUVmxKRHk5andfMGdmN2NqcTdVV1NzUWRWZFQwbHFUcXZ5dlZqaWgwejduZzR2VktwengyVDlQUHc?oc=5",
-   "source": "sports.betmgm.com",
-   "published": "2026-12-03T13:12:49Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Washington Capitals - Edmonton Oilers - Dec 3, 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53YTZrTXpNNzMyWTFlejYyX3lvek51bGJrWnlrREltZnl2SHVZV001cUpybDM0MmhkRlg1Y3FJSFpBeWx3d09SdTM2NV9DSVQtY3o2SlI2dm1DekZuUG1pS3pWSGlSZGY4TF8zZFAzcHc?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-03T12:55:09Z",
+   "title": "Can Isaac Howard finally become a factor for the Oilers?",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTGlnb2RTeDRsWVhJQ0djVlhDZ0NNZC1BMXpLS0hVTG9QdmdNWTBlaVljUkRKRy15NkJzc0Y2NS01RGx4ZTNaVE5Qa1NvLTZ5OXNOdWI1ZVhqbG95TVpESjI5ejlUZXRUbnBCbF9YcXVYdndzRTNkT3JvZ19MZkdVelVaSHdIajlpbnl3WFpFSk5fUTZwVDJieGQxODFFRWNyRUNPRWRDQjJES3M?oc=5",
+   "source": "MSN",
+   "published": "2026-12-03T13:05:12Z",
    "snippet": "",
    "via": "google"
   },
@@ -98,6 +106,14 @@
    "via": "google"
   },
   {
+   "title": "Oilers Takeaways From Win vs. Sabres & Suggested Matvei Michkov Trade",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkp4MUJaUlFONHBZS3pqZTZKd2hMUS1LRUdUNUUtNXZuT1I2RU50U0UtZnIxZGw1cXM4OGdqLXU1NEJ4SFptbldSY0l2UUFQSkRhdG5yM3lnUzZ4Si12WDg1ZHlTREc0S0k2dnJVeGdzYWd0UTJyTjd6OW9WU05wYw?oc=5",
+   "source": "Substack",
+   "published": "2026-12-03T11:35:32Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Oilers vs Capitals: Prediction, Odds, Team News and the Goalie Call",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcmd2ZndhYXh3VDNPaVpkNDlyamFjVHB0NXdHVUpfQzBEdmxYT0Y1U21samJ6RW8wOUlWazdFM1dfLWpJRkpPcFVjaUdOb0hxQzFZdEhBNG5xc3ZwRXRZWGUxVnBkVF9ZbUhfYVpUZjBwNVlHeWozcmJORnM3WmRMXzl3?oc=5",
    "source": "Squawka",
@@ -122,34 +138,18 @@
    "via": "google"
   },
   {
+   "title": "Watch Seattle Kraken vs. Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY1FyNk0yak9FbW41aEdBWE5hTnN6bFVub3YyMUR6Sjl3bkRLZEpRcHB5MW1FUW04X25KUHNNNXlvYnl1YmtFTDJBcUFpQ1FlYzBsTFZ4RDU5aEpzdm4zNnB2Mm8ycDBNME0yQkxmSmo3MjBINmhOQ2ZGYW5iTHl1eTdwbU1CQkJmUUg4?oc=5",
+   "source": "Disney Plus",
+   "published": "2026-12-03T07:31:12Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Where to watch Capitals vs. Oilers today: Channel, live stream, time, TV schedule for Wednesday NHL game",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT0RobHlLYXFQdGtWWDZlSU9YdXFxU1RXWk1kanJGd3c2WUdFN0x2MVRKUTVTTE1TcjcxQTNGRmU5dzg1UDZRNEZDelVkQk5UNHEyS1BqcEFaMWVKdGVRNVNLcExDRy1GWG5STHBiNFNIUkV4WXh4dnh1d2RtS1FiVjFfcm0?oc=5",
    "source": "Yahoo",
    "published": "2026-12-03T07:30:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers Lines & Line Combinations (Updated Dec 1)",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TTDBtRDFzYTJ5cEVtQWRHblZHSG9GUkJsYmxCNGZaRk9lbzhsNzZoNElhbnhoSWNGZENmWmRjQlhXOTJxZHo5QXRaMTcyc19QWks1QjVTNHVqRkxKNTA3dWlB?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-03T07:05:08Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "A one-time Edmonton Oiler is behind the Chicago Blackhawks' recent resurgence",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3FrZlRpSlgxWjdvNFlyTW1CMFhBNlVhN2ktN2lJUTIxTXZFQ3NJd1BILXd5S2Nfd0tTMDJBVkJLU1RhUzJzMGw1eUlVN1l3UU11WWpLakpSX1FUNm94NlUwZUZ6ZDRrclZva1pCZUw1dnlhV3BUZmtuZ2xZQk0wMUdXemFJbjIzNENIRnJGNkxuU0EwRFZLT1hTUkROTFFyVmRZSXlzTjJFTDlBMkFiVDNn?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-03T04:44:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers would be wise to fear offer sheet threat",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUTdBa0FEamdlelVFVjliYVhyMl84Qlp5RjFEUUp2TnpDeWhuMzJ3cElDdzhQUlU4UmJpSXB2eFY5b1A1bWttZHdYanQya0owdjN1VWRseTF6c2hPMWJFb0xfakV1WFF4dG9sQUFQcUFaTUNxUkJ1VHBiMGFfX3psOWhvSndvQTlvdEloWmRPVFhkYmJuQ2dj?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-03T04:41:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -162,8 +162,8 @@
   },
   {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
-   "url": "https://www.nhl.com/oilers/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026-x9284",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
+   "source": "NHL.com",
    "published": "2026-12-02T05:34:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
   },
@@ -225,8 +225,8 @@
   },
   {
    "title": "McDavid, Oilers making most of captain's increased ice time",
-   "url": "https://www.nhl.com/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time-x8089",
+   "source": "EdmontonOilers.com",
    "published": "2026-11-30T21:11:07.784Z",
    "snippet": "EDMONTON -- Mike Babcock had an idea of how he was going to deploy Connor McDavid this season and an estimate on the number of minutes the Edmonton Oilers star forward would play per game."
   },
@@ -253,8 +253,8 @@
   },
   {
    "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
-   "url": "https://www.nhl.com/oilers/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026-x2526",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
+   "source": "NHL.com",
    "published": "2026-11-28T05:23:00Z",
    "snippet": "EDMONTON -- Kaapo Kakko scored twice in the third period, and the Seattle Kraken rallied to hand the Edmonton Oilers their season-high fifth straight loss with a 4-2 win at Rogers Place on…"
   },
