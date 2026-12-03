@@ -1,14 +1,53 @@
 {
- "updated": "2026-12-03T20:42:17Z",
+ "updated": "2026-12-03T22:50:38Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (1)",
-  "Google News (91)"
+  "Google News (92)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Capitals’ Alex Ovechkin opens farewell tour of Western Canada against Oilers",
+   "url": "https://www.sportsnet.ca/nhl/article/capitals-alex-ovechkin-opens-farewell-tour-of-western-canada-against-oilers/",
+   "source": "Sportsnet",
+   "published": "2026-12-03T22:44:12Z",
+   "snippet": "Twenty years after Alex Ovechkin first played in Edmonton, the NHL’s all-time leading goal-scorer returned to the Alberta capital Thursday to say goodbye."
+  },
+  {
+   "title": "Leon Draisaitl unpacks what makes Devon Levi so formidable in shootouts",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxON0RsMldMWU9xdVRaY1hmNFV0bkwxNE1oSzVxMEpDbmxKOXI2WG52NVVFVElGcXg4UGMxNUNBZ0N6X0ZyOTVvSndlWjB2RG81amJJUDlwQmN6aVZQeWFBYW1aV3hocjNaT2sxWWN0VnBUUmpyOWRtUFd5WVN0elY5OXVnTU1veXkzSUFYU2E1UXVDOHh2OTlsUU1ncElkMlA4bkFoWEs0RExnNHJjUDhIUjhOWE5pc1djbmpYdG1IT3o1ZjZCN3BlZkxrZ0hkNW5RQ3l5MHNxN1BfdVRzYnFHd3hEenhHZTBXelF1M2lwYzJVcXhvSkJLZnJqVnYtTEZZT29vOW5iSzc0MEY2bDBDWnZmWQ?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-03T22:05:09Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers players mark Washington Capitals star Alexander Ovechkin’s final regular-season stop in Edmonton",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOXlZSEtpMmhqbkhTSDNOdnVRTUI0YnRZRlVia0oxXzhCdzZ0X1A1Z3BaWGt4d2xFQUZITW1TSTVUMHJpbm16OF9YQUJUeGxHdGlBTF9sdXRyMVJDLUhuYnpTQW1BMEloVGlpUnRpb0F6bThYbC0tWVFGTjBjLUhLQnlRZHV4MFJfbzByVjRJWFB6b2VVZGhHejg3ZVNlSE9iSTRDVWtnUEhHNnlYdndBc3lwdnl5RklxUWJIcmxxOElINms?oc=5",
+   "source": "Telegraph-Journal",
+   "published": "2026-12-03T21:54:38Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "PROJECTED LINEUP: Oilers vs. Capitals",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORTl1MzZTUHVQMW10ZmQ5NkE2REVKR1d5X3pCVUdrU1lnamZTZnplZEZpY0xvbzBpbjJxN3RPbnRMOTRBRHVqOE5Gb25jSWdncERKbHk1ZGlkSVZNdkFQcTFuMUpWYTRHQTg5cUJLY2h0ZHlFbUJnUGdjWE1hdlZNZHVn?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-03T21:45:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers players gave Ovechkin beer as farewell gift",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTC0tYlZCUmJxc2g5NnFGVUdrU00yaTc0TTZ4VHNheGl0dzZFb2laVndWWXZQb1BaOWNwdEp0TlF6RlZ5M3Utby0tN0VRN3VVSDVoZl9vdGd0QTBvOFZCeVgyTmh2c0ZfNEJsdjIyclEzSnNXcUo3YTZ2QVBSUDhNQjhBSnk?oc=5",
+   "source": "Daily Hive",
+   "published": "2026-12-03T20:46:00Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Oilers Showing the Love to Ovechkin Ahead of Matchup vs. Capitals",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUTlRdDBkU2NvbFVwb2dLeW9Oa3liR1lOMld6cmdSZ0xXMzh4cVVCRk5xbzcyOVBnazRTbTBuYmM3VUZxeDhORi03eEx0ZWRULWFlbkJqYVB4akhJVFI0bnRldFE3WU10aU5ZalJXOTVwV3FxajJqejZMUUppZEtoamZDN3RjcmtCQVFfM0hNNi15SGNWRGlqTjNiUFZBTVZ6TGJrSmplVE5mUTNjWHdvaUxQYVhZc3d2MjZIWjhxcw?oc=5",
@@ -24,21 +63,6 @@
    "published": "2026-12-03T20:20:59Z",
    "snippet": "",
    "via": "google"
-  },
-  {
-   "title": "Capitals star Ovechkin opens farewell tour of Western Canada against Oilers",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON0M1dGJmOFl1bEpsSWR5R0FvSnNuYXo2NGhGSmFXMlVrM0c3akNrR2xDVzFHN0NmOUwwY0RXZmw0LXJhMGI5MHhXZ0Z0U0lxWkVROVZmS0lPWlhrQlN5X2ZRdXdiQzh2UTg2V2Y3SURFZTlWaVZuR0JWWHJLM08yYXh4OXc2TzB4ZWNxSTNfR19ZYW9NbWdZNXpITGpQTEZSQnpUTDJRV0Y3NHFwV2lqeTFFRU82WVU?oc=5",
-   "source": "CTV News",
-   "published": "2026-12-03T19:53:50Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "‘Such a legendary career’: Oilers on respect for Ovechkin’s legacy",
-   "url": "https://www.sportsnet.ca/nhl/video/such-a-legendary-career-oilers-on-respect-for-ovechkins-legacy/",
-   "source": "Sportsnet",
-   "published": "2026-12-03T19:29:27Z",
-   "snippet": "Edmonton Oilers players Connor McDavid and Vasily Podkolzin as well as head coach Mike Babcock speak to the media ahead of their game against the Washington Capitals and show respect to…"
   },
   {
    "title": "Edmonton gets one last look at Ovechkin",
@@ -61,6 +85,14 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHk2Y0JMNGVpV0Z0SGk0R2t4anpSLWVHRGlhN3QybTVzQVZFbXB6SER1QUJ1ckNUMVVhQUJWNXNLY0J2SVBmdHR4cEVHak8tUzc2SXYwM1doMVNIZ25BeVBadzVCeGxfU3N4dFN5aHUwVGo3dm12WTlUTC1Ya3c5M2xkdmxPUTZHSG94Wlpmd0hWUWNoemJLQ0hjZHJBdw?oc=5",
    "source": "Oilers Nation",
    "published": "2026-12-03T19:18:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "PRE-RAW | Connor McDavid 12.03.26",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUHA0MlNSUzd4Zi01UVAzWnBVVXNHdUJGQnJfT3Q3MFNsQXp3VU1YTGJUcjVLdy0wNks0UHJRZ3l0T3h3aVV0WTUtbTZaN0ZaOHVDanZJNVJmOFZvR0xaLW1yR0hNZEw5d0tvLTg4Y3FubnJ2MkNkRHNxZ3NvVVVCdG5ob1I?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-03T19:04:31Z",
    "snippet": "",
    "via": "google"
   },
@@ -89,14 +121,6 @@
    "via": "google"
   },
   {
-   "title": "PROJECTED LINEUP: Oilers vs. Capitals",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORTl1MzZTUHVQMW10ZmQ5NkE2REVKR1d5X3pCVUdrU1lnamZTZnplZEZpY0xvbzBpbjJxN3RPbnRMOTRBRHVqOE5Gb25jSWdncERKbHk1ZGlkSVZNdkFQcTFuMUpWYTRHQTg5cUJLY2h0ZHlFbUJnUGdjWE1hdlZNZHVn?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-03T18:38:32Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "RYAN NUGENT-HOPKINS WE HARDLY KNOW YE",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0hsSlkwVkcwcERSSVJXaG1YNDBFZE5kbW9OUlZ3Qm4xVnRFdkg2V2dEcUFaS0VRY1pQbHhDYVowOVh6Q1VVRV9URnRWVmF0cWVXVFFGQUZzUS1hTEpWNWFEbVJaRU52b1VLYUtSb1YxczB3Vko3RWg2UGtMQ3B1X2ZMcFg1S2g4d1Q4M2s2cURMUU5mNTdRYg?oc=5",
    "source": "Oilers Nation",
@@ -105,18 +129,18 @@
    "via": "google"
   },
   {
-   "title": "Oilers serve holiday dinner for Hope Mission families",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhb0Z1dHdBaEs5UGEtR1VLTnBKRVJqd1FxczFWS0kweHJxUzZSaVpvYk90SFo2eFg2Q2l3MERnbkc0RGJ3MU9iT2ZITGl5MHRuWmdhNWxjRmQ2MHdvS3pUeXpLbGNnV1VQWDktdGR5R0c?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-03T17:11:50Z",
+   "title": "Washington Capitals vs. Edmonton Oilers - NHL Expert Picks - December 3, 2026",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNlRPODFFc19KazFmOUZRaDlOMEUzWUhCa0E3bEtFckhEeGtyNVpLTkI5aXRtdEdCSzlFRmxsM1h4cklva1NJYi1sNGJiR0lXS1pjMVhSOFg5MWNsWV9TTnNJUVRIV0h2RF8tR21tTklZemRzNWpISVQzbWtzckFzWl93?oc=5",
+   "source": "CBS Sports",
+   "published": "2026-12-03T17:26:48Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Puck Picks: Verhaeghe and Bennett’s Scoring Streak; Nylander’s Buy-Low Spot; Fading Edmonton’s Shots, and More",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeFpOYVgxRGJlVGNUWjI1aFpLeFNST3E4YlBlQWhJNGNhY1Vpa1AtLTZkN3RiTDZuSVFkMEIxblVSbXNpalVnTlhwYTc1aG03ZlFlaGpUMUd0RGdpbGlhWkRMVnpCWVpfTjJIN0lpaHdiRkY0djVsYVZYNWpSQTBrQ1hLb2swdHRua1l2WTNpNDY3V0RYVy1hMjBKOHNDYnhJQzN3dkRYcmZKNlRTLUk2UVNHTC1lRlJPczBjU2RiWmtoaTBRc0d0S1pHMWNWSWxBYmlMcDFrZw?oc=5",
-   "source": "DobberHockey",
-   "published": "2026-12-03T17:00:53Z",
+   "title": "Oilers serve holiday dinner for Hope Mission families",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhb0Z1dHdBaEs5UGEtR1VLTnBKRVJqd1FxczFWS0kweHJxUzZSaVpvYk90SFo2eFg2Q2l3MERnbkc0RGJ3MU9iT2ZITGl5MHRuWmdhNWxjRmQ2MHdvS3pUeXpLbGNnV1VQWDktdGR5R0c?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-03T17:11:50Z",
    "snippet": "",
    "via": "google"
   },
@@ -137,30 +161,6 @@
    "via": "google"
   },
   {
-   "title": "Edmonton’s tarnished goalie might come up huge once again for the Oilers",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOERMcG5ldi1CQV9ONm9VYnJuMjc1THgweVpRYXNyMWZKRVV5dkNhNEs1Q0Z3LUxmcHN0UG4yaVR6LV9GSUoyQ29qOWZxNTVtS3JnbGpEVmZ1RGRTZkwyMnZ2dGJ6LXBzT3dDb2xXVktpQlVxcE1sOWVRSlEtbktTc1VscFZCWEVjeVBBTi0yUVcydVZXMkcybENzR2NxSHM?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-03T16:17:17Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Washington Capitals @ Edmonton Oilers: Live game updates, stats, play-by-play",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVWJRaDlBeXRENHBBaEhuVGlVTkhnY1FlVHpUQzNpamZFamlRRDh3VkhUc3p6SGVOQ29HcUZPYWZNSkplUUx1YlMwN1o1RnVUSVpRRE5JRGNEX1BreDZPdXQySVN3MGxuZHJzX0lzdjNjSFppMmdVeWJNaTFfRGlPSVpUYWNRZW9EdEtPRUVvMUs0VkJhaUxn?oc=5",
-   "source": "Yahoo",
-   "published": "2026-12-03T15:50:52Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Most Memorable Games Between Connor McDavid and Alex Ovechkin",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbnRPanRkcU5WTTQzeWJvdURmYVMyei1EYUw2WjdNZVlTOENmS054SGtwZHZWZDVvR3J3WEpkSlVjMklmNmt3Z3ZWeTF1MVV0ZnhSTTdnQzdFVG44WHFSZG9MUmZKREtiUS01M3daQkhTUk01TlVadjh5SGFEeHlOSmV0ZGROWTRNSDVaWWRLNHdDQ3FQN1E?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-03T14:35:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "PREVIEW: Oilers vs. Capitals",
    "url": "https://www.nhl.com/oilers/news/preview-oilers-vs-capitals-12-03-26",
    "source": "EdmontonOilers.com",
@@ -169,8 +169,8 @@
   },
   {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
-   "url": "https://www.nhl.com/oilers/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026-x9284",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
+   "source": "NHL.com",
    "published": "2026-12-02T05:34:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
   },
@@ -225,15 +225,15 @@
   },
   {
    "title": "McDavid, Oilers making most of captain's increased ice time",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time-x8089",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time",
+   "source": "NHL.com",
    "published": "2026-11-30T21:11:07.784Z",
    "snippet": "EDMONTON -- Mike Babcock had an idea of how he was going to deploy Connor McDavid this season and an estimate on the number of minutes the Edmonton Oilers star forward would play per game."
   },
   {
    "title": "Draisaitl scores in OT, Oilers stun Kraken with late rally",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026-x7659",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
+   "source": "NHL.com",
    "published": "2026-11-29T07:07:00Z",
    "snippet": "SEATTLE — Leon Draisaitl scored 10 seconds into overtime, and the Edmonton Oilers rallied back from a two-goal deficit in the third period for a 3-2 win against the Seattle Kraken at…"
   },
