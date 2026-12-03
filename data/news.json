@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:29:06Z",
+ "updated": "2026-12-03T12:57:18Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (0)",
@@ -9,6 +9,30 @@
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Is Evan Bouchard delivering the best season by an Edmonton Oilers defenceman?",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSnN4bzUzcTlVYXNVejNOSEhSbUtBdXZocFMwcXNnbk9ZazR0NTgtdTB6UGRUSmZza1dmSjBaUjJNMi1qaW1QRmx1S3NNVmEzU1ZjQWJObVM3aUk2OWdCRXUzVkRJamd1QlhuTmVxR1Uyc09UOU56SHNBbmpUT2FxN2Rjb24zaUwzSk5VLVZDM3dvY0JmRG5nRTI0aDc?oc=5",
+   "source": "The New York Times",
+   "published": "2026-12-03T12:08:15Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers' Bouchard shot a puck so hard it broke a player's kneecap",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYNksyWGlnZXNuNzR2dEdkR2ZMV3pNMEhleFFBdHJvY3VYYzRZa0FCNW9vbXFYMFhGODVJc3paUFdsc1NqaFBlX04wS0htOVNFaWZrSWU4ek5GTHJHa2s2TTl4cW5Obk9wZUlFeWtjMEh6MkZWcmV5ZWZn?oc=5",
+   "source": "Daily Hive",
+   "published": "2026-12-03T12:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers Takeaways From Win vs. Sabres & Suggested Matvei Michkov Trade",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkp4MUJaUlFONHBZS3pqZTZKd2hMUS1LRUdUNUUtNXZuT1I2RU50U0UtZnIxZGw1cXM4OGdqLXU1NEJ4SFptbldSY0l2UUFQSkRhdG5yM3lnUzZ4Si12WDg1ZHlTREc0S0k2dnJVeGdzYWd0UTJyTjd6OW9WU05wYw?oc=5",
+   "source": "Substack",
+   "published": "2026-12-03T11:35:32Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "One of the Vancouver Goldeneyes' new players has ties to an Edmonton Oilers legend",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcEZGdFh2TGo3c09nSHFKY2JDUzVBMzJKMmsxTGc3OFhCWDdDN3VDMlZLWkk3Yl9adGVlTGI1RjNKRFBBUXBtRzJrN0o5b2dzLUpqeHhMd0w2azFWTWxwc2d6QmZJMDFZeEhtUE5XbzMtNEdNREllWHV3Qy0yRFI0QWwyNHctOHVZemFINng4QlVlSXU2M0lzbnVXc2MwNjJsQ0pUVlE4Z0liOEc2MDdTYVB1SUtKSWhP?oc=5",
@@ -122,14 +146,6 @@
    "via": "google"
   },
   {
-   "title": "Can Connor McDavid Reach 175 Points This Season?",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlN3JlbzgzNmd5YVNsM2FCQldoVURKWXRwZTZqbV9XRUtaV2RLQm4ya3NQRE5vVWd1bXVYYWNpOS1panRJb0diNy1SanhjTkJfMG1QM1lNaWxEdVNaVXcwNENFV1Jncy1sRkNIcWhyZm5sd2tGaXFjM3V5Mnp5MEU?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-02T23:45:25Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Oilers took a risk hiring Mike Babcock as coach. So far, it is paying off big time",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0lmQ0JPaC1haHZaMFhrNzNRVGlMaksyb1dNdXlEVTNYcDRxYy1LT29ibWw4UGFMQ1BVUVhNMFN0QXgtT0diRW5mZTRhTS1GRUtUXzNfdDlTanQwVXhtZ0s2S21HRUVnMmRPU3ZTXzNGeVVoTWxzNmtGVS02Z2JCRWpKV2VTcnZHSXlGVmZCUFZQMzBoQU9GUmhSeENLV3VoNFhueENKeUZEejJ1dGpyTGZ3MDlyUE10b1dMRzFjSDBnZw?oc=5",
    "source": "Castanet",
@@ -138,25 +154,9 @@
    "via": "google"
   },
   {
-   "title": "Former Oilers GM Questions Team For Handling of Matt Savoie",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWRpbDBHdTRiZ19DSjVqdXY0QU02S25iWFhVS2hqeGVqcmhYUEFBOFo3U01uS1M2ZzF0eFZkQU9GaEhmQXRsd0MxYkNHTFNxcTNjWThvc09IVXhzQkpsSjZ3WEY5NHN5LUVxRzc4ZmhsR19pZjR3S0xwQlVTeFlaUC1KZnhnSWRRc1A1Z2s3bU1jek1mY1Z2NkFab05hdjZ2cVZ4bDVWNXRVSW9fRjVZUGxiN20zUUV2?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-02T22:26:53Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Devon Levi set an Edmonton Oilers franchise goalie record",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YaC1rY09faTE5ek14S0RqZlp6dHBjYmlPNWx4dEJRdkFUZF83eHpMcnlYRVA2S0pwNmZZMVRYVjhsNW50eTRWVmJ0VUwyQVZTbFMwTmljd2pHdU9wTGNBZHlJamhxVzJ5XzRhcDIydVo4NkNUSGVWLUQ3U2I?oc=5",
-   "source": "Daily Hive",
-   "published": "2026-12-02T21:39:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
-   "url": "https://www.nhl.com/oilers/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026-x9284",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
+   "source": "NHL.com",
    "published": "2026-12-02T05:34:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
   },
@@ -218,8 +218,8 @@
   },
   {
    "title": "McDavid, Oilers making most of captain's increased ice time",
-   "url": "https://www.nhl.com/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time-x8089",
+   "source": "EdmontonOilers.com",
    "published": "2026-11-30T21:11:07.784Z",
    "snippet": "EDMONTON -- Mike Babcock had an idea of how he was going to deploy Connor McDavid this season and an estimate on the number of minutes the Edmonton Oilers star forward would play per game."
   },
@@ -246,8 +246,8 @@
   },
   {
    "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
-   "url": "https://www.nhl.com/oilers/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026-x2526",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
+   "source": "NHL.com",
    "published": "2026-11-28T05:23:00Z",
    "snippet": "EDMONTON -- Kaapo Kakko scored twice in the third period, and the Seattle Kraken rallied to hand the Edmonton Oilers their season-high fifth straight loss with a 4-2 win at Rogers Place on…"
   },
