@@ -63,9 +63,9 @@
     "pos": "LW"
    },
    {
-    "id": 8486161,
-    "name": "Owen Michaels",
-    "num": 43,
+    "id": 8477450,
+    "name": "Jason Dickinson",
+    "num": 16,
     "pos": "C"
    },
    {
@@ -83,10 +83,16 @@
     "pos": "LW"
    },
    {
+    "id": 8486161,
+    "name": "Owen Michaels",
+    "num": 43,
+    "pos": "C"
+   },
+   {
     "id": 8479365,
     "name": "Trent Frederic",
     "num": 10,
-    "pos": "C"
+    "pos": "RW"
    }
   ]
  ],
@@ -237,16 +243,14 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Projection is based on the Last Game (2026-12-01) lineup until morning skate or practice updates."
- ],
+ "notes": [],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Last Game (2026-12-01)",
-   "updatedAt": "2026-12-02T15:04:02.261Z"
+   "basis": "Jason Gregor",
+   "updatedAt": "2026-12-03T17:44:37.832Z"
   },
   {
    "name": "DailyFaceoff",
@@ -271,12 +275,6 @@
   "note": null
  },
  "scratches": [
-  {
-   "id": 8477450,
-   "name": "Jason Dickinson",
-   "num": 16,
-   "pos": "C"
-  },
   {
    "id": 8483512,
    "name": "Matt Savoie",
@@ -482,5 +480,5 @@
    "note": null
   }
  },
- "updated": "2026-12-02T17:00:31Z"
+ "updated": "2026-12-03T17:54:10Z"
 }
