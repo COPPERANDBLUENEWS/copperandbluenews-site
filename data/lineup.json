@@ -265,14 +265,14 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Unconfirmed",
+  "status": "Confirmed",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
    "num": 35,
    "pos": "G"
   },
-  "note": null
+  "note": "Levi will start vs. Washington on Thursday. "
  },
  "scratches": [
   {
@@ -470,15 +470,15 @@
     "num": 48,
     "pos": "G"
    },
-   "status": "Unconfirmed",
+   "status": "Confirmed",
    "backup": {
     "id": 8479292,
     "name": "Charlie Lindgren",
     "num": 79,
     "pos": "G"
    },
-   "note": null
+   "note": "Thompson will start in Edmonton on Thursday. "
   }
  },
- "updated": "2026-12-03T17:54:10Z"
+ "updated": "2026-12-03T18:35:57Z"
 }
