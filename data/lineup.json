@@ -412,15 +412,15 @@
    ],
    [
     {
-     "id": null,
-     "name": "Justin Holl",
-     "num": 3,
-     "pos": "LD"
-    },
-    {
      "id": 8480043,
      "name": "Timothy Liljegren",
      "num": 27,
+     "pos": "LD"
+    },
+    {
+     "id": 8479576,
+     "name": "Vincent Desharnais",
+     "num": 73,
      "pos": "RD"
     }
    ]
@@ -454,8 +454,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
     "what": "line combinations",
-    "basis": "Last Game (2026-12-01)",
-    "updatedAt": "2026-12-02T15:00:19.121Z"
+    "basis": "Projected",
+    "updatedAt": "2026-12-03T18:40:19.863Z"
    },
    {
     "name": "DailyFaceoff",
@@ -480,5 +480,5 @@
    "note": "Thompson will start in Edmonton on Thursday. "
   }
  },
- "updated": "2026-12-03T18:35:57Z"
+ "updated": "2026-12-03T19:04:32Z"
 }
