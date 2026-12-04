@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:02:51Z",
+ "updated": "2026-12-04T04:25:57Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -17,6 +17,54 @@
  ],
  "errors": [],
  "videos": [
+  {
+   "id": "xx4Kr6j008g",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Mike Babcock 12.03.26",
+   "published": "2026-12-04T04:19:12Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/xx4Kr6j008g/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=xx4Kr6j008g",
+   "embed": "https://www.youtube-nocookie.com/embed/xx4Kr6j008g",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "Q-i-JuHUjDY",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Devon Levi 12.03.26",
+   "published": "2026-12-04T04:17:32Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/Q-i-JuHUjDY/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Q-i-JuHUjDY",
+   "embed": "https://www.youtube-nocookie.com/embed/Q-i-JuHUjDY",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "-vWOlkzRExA",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Vasily Podkolzin 12.03.26",
+   "published": "2026-12-04T04:15:38Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/-vWOlkzRExA/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=-vWOlkzRExA",
+   "embed": "https://www.youtube-nocookie.com/embed/-vWOlkzRExA",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "SkuizacwAeQ",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Leon Draisaitl 12.03.26",
+   "published": "2026-12-04T04:12:41Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/SkuizacwAeQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=SkuizacwAeQ",
+   "embed": "https://www.youtube-nocookie.com/embed/SkuizacwAeQ",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "1a80-RWVB-8",
    "type": "Pre-Raw",
@@ -734,54 +782,6 @@
    "thumbnail": "https://i.ytimg.com/vi/OGxx0s03UWc/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=OGxx0s03UWc",
    "embed": "https://www.youtube-nocookie.com/embed/OGxx0s03UWc",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "yBqIj30ngOc",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Zach Hyman 11.11.26",
-   "published": "2026-11-11T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/yBqIj30ngOc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=yBqIj30ngOc",
-   "embed": "https://www.youtube-nocookie.com/embed/yBqIj30ngOc",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "krLiRvHo07s",
-   "type": "Pre-Raw",
-   "title": "PRE-RAW | Mike Babcock 11.11.26",
-   "published": "2026-11-11T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/krLiRvHo07s/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=krLiRvHo07s",
-   "embed": "https://www.youtube-nocookie.com/embed/krLiRvHo07s",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "GChlmdrQLIk",
-   "type": "Pre-Raw",
-   "title": "PRE-RAW | Connor McDavid 11.11.26",
-   "published": "2026-11-11T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/GChlmdrQLIk/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=GChlmdrQLIk",
-   "embed": "https://www.youtube-nocookie.com/embed/GChlmdrQLIk",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "v02px5azaIM",
-   "type": "Pre-Raw",
-   "title": "PRE-RAW | Mattias Ekholm 11.11.26",
-   "published": "2026-11-11T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/v02px5azaIM/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=v02px5azaIM",
-   "embed": "https://www.youtube-nocookie.com/embed/v02px5azaIM",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }
