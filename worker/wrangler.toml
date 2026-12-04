@@ -12,7 +12,11 @@ GAME_ALERTS_SINCE = "2026-11-08T03:00:00Z"
 VAPID_PUBLIC_KEY = "BKZoaKWaPmx65jY1P9Jpm5O5CbBnsMq4l1DPUob_pHIxkaJGqBP3uywE0H-RUvl3yWqoSt_F5PNYkyJ7g9OMFmY"
 # Contact for push services (a mailto: address or the site URL).
 VAPID_SUBJECT = "https://copperandbluenews.com"   # or "mailto:you@example.com"
-# Secrets (NOT here): wrangler secret put VAPID_PRIVATE_KEY / NOTIFY_SECRET / ADMIN_SECRET
+# Weekly email (POST /newsletter/send). Sender must be on a domain verified in Resend.
+NEWSLETTER_FROM = "The Copper & Blue News <news@copperandbluenews.com>"
+# NEWSLETTER_MAILING_ADDRESS (a street address or PO box, required by anti-spam law) is deliberately NOT set here yet.
+# Sending to subscribers is refused until it is set: wrangler secret put NEWSLETTER_MAILING_ADDRESS
+# Secrets (NOT here): wrangler secret put VAPID_PRIVATE_KEY / NOTIFY_SECRET / ADMIN_SECRET / RESEND_API_KEY / NEWSLETTER_MAILING_ADDRESS
 
 [[kv_namespaces]]
 binding = "ALERTS_KV"

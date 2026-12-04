@@ -1,0 +1,198 @@
+{
+  "id": "weekly-2026-12-03",
+  "week_label": "Fri Nov 27 to Thu Dec 3",
+  "intro": "Edmonton went 3-1 this week.",
+  "record": {
+    "wins": 20,
+    "losses": 7,
+    "ot_losses": 4,
+    "points": 44,
+    "division_rank": 1,
+    "streak": "W3"
+  },
+  "results": [
+    {
+      "date": "Fri Nov 27",
+      "opponent": "Kraken",
+      "home": true,
+      "outcome": "L",
+      "score": "2-4"
+    },
+    {
+      "date": "Sat Nov 28",
+      "opponent": "Kraken",
+      "home": false,
+      "outcome": "W",
+      "score": "3-2 (OT)"
+    },
+    {
+      "date": "Tue Dec 1",
+      "opponent": "Sabres",
+      "home": true,
+      "outcome": "W",
+      "score": "3-2 (SO)"
+    },
+    {
+      "date": "Thu Dec 3",
+      "opponent": "Capitals",
+      "home": true,
+      "outcome": "W",
+      "score": "4-2"
+    }
+  ],
+  "scorers": [
+    {
+      "name": "Connor McDavid",
+      "gp": 31,
+      "g": 18,
+      "a": 49,
+      "pts": 67
+    },
+    {
+      "name": "Leon Draisaitl",
+      "gp": 31,
+      "g": 27,
+      "a": 26,
+      "pts": 53
+    },
+    {
+      "name": "Evan Bouchard",
+      "gp": 31,
+      "g": 13,
+      "a": 35,
+      "pts": 48
+    },
+    {
+      "name": "Vasily Podkolzin",
+      "gp": 31,
+      "g": 16,
+      "a": 11,
+      "pts": 27
+    },
+    {
+      "name": "Kasperi Kapanen",
+      "gp": 31,
+      "g": 7,
+      "a": 9,
+      "pts": 16
+    }
+  ],
+  "goalies": [
+    {
+      "name": "Devon Levi",
+      "gp": 17,
+      "saves": 411,
+      "shots": 457,
+      "ga": 47
+    },
+    {
+      "name": "Tristan Jarry",
+      "gp": 12,
+      "saves": 301,
+      "shots": 332,
+      "ga": 32
+    }
+  ],
+  "next_games": [
+    {
+      "date": "Sun Dec 6",
+      "home": false,
+      "opponent": "Blackhawks",
+      "time": "5:00 PM PT"
+    },
+    {
+      "date": "Tue Dec 8",
+      "home": false,
+      "opponent": "Wild",
+      "time": "6:00 PM PT"
+    },
+    {
+      "date": "Thu Dec 10",
+      "home": false,
+      "opponent": "Sabres",
+      "time": "5:00 PM PT"
+    }
+  ],
+  "standings": [
+    {
+      "rank": 1,
+      "team": "Oilers",
+      "gp": 31,
+      "w": 20,
+      "l": 7,
+      "otl": 4,
+      "pts": 44,
+      "us": true
+    },
+    {
+      "rank": 2,
+      "team": "Golden Knights",
+      "gp": 29,
+      "w": 16,
+      "l": 7,
+      "otl": 6,
+      "pts": 38,
+      "us": false
+    },
+    {
+      "rank": 3,
+      "team": "Kraken",
+      "gp": 25,
+      "w": 12,
+      "l": 11,
+      "otl": 2,
+      "pts": 26,
+      "us": false
+    },
+    {
+      "rank": 4,
+      "team": "Ducks",
+      "gp": 29,
+      "w": 12,
+      "l": 15,
+      "otl": 2,
+      "pts": 26,
+      "us": false
+    },
+    {
+      "rank": 5,
+      "team": "Flames",
+      "gp": 30,
+      "w": 12,
+      "l": 16,
+      "otl": 2,
+      "pts": 26,
+      "us": false
+    },
+    {
+      "rank": 6,
+      "team": "Sharks",
+      "gp": 31,
+      "w": 12,
+      "l": 17,
+      "otl": 2,
+      "pts": 26,
+      "us": false
+    },
+    {
+      "rank": 7,
+      "team": "Kings",
+      "gp": 25,
+      "w": 11,
+      "l": 12,
+      "otl": 2,
+      "pts": 24,
+      "us": false
+    },
+    {
+      "rank": 8,
+      "team": "Canucks",
+      "gp": 30,
+      "w": 6,
+      "l": 22,
+      "otl": 2,
+      "pts": 14,
+      "us": false
+    }
+  ]
+}

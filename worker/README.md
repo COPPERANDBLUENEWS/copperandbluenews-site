@@ -292,3 +292,28 @@ Each delivery batch (one queue message of up to 40 subscribers, or one inline se
 `evt:<id>` keys carry `{t, at, r}` metadata. `/stats` only uses `list()` (no per-key reads). That's one extra
 KV write per batch, so a full game night (~30 events) is ~30 writes with today's list size, well inside the
 Free plan's 1,000 writes/day.
+
+
+## Weekly email (Resend)
+
+`POST /newsletter/send` (Bearer `ADMIN_SECRET`) renders the weekly Oilers stats email and sends it through [Resend](https://resend.com). It never runs on a schedule: nothing is sent unless an admin calls it with `mode: "send"` and the exact phrase `SEND <issue id>`.
+
+| Mode | What it does |
+|---|---|
+| `dry-run` (default) | Validates the issue, reports subscriber count and whether the API key and mailing address are configured. Sends nothing, returns no addresses. |
+| `test` | `{"mode":"test","to":"you@example.com"}` sends one `[TEST]` email to that address only. |
+| `send` | `{"mode":"send","confirm":"SEND weekly-2026-12-07"}` sends to each subscriber who has not yet received this issue, with their own signed unsubscribe link plus `List-Unsubscribe` / one-click headers. Capped at 100 per call (Resend free plan: 100 emails per UTC day); repeat after 00:00 UTC to reach the rest. Progress is stored in `nlsent:<issue id>` so nobody gets an issue twice. |
+
+Requires: secret `RESEND_API_KEY`, secret `NEWSLETTER_MAILING_ADDRESS` (shown in every footer; sends are refused without it), and `news@copperandbluenews.com` on a Resend-verified domain. `NEWSLETTER_FROM` and optional `NEWSLETTER_REPLY_TO` are vars.
+
+Build an issue and preview it without sending anything:
+
+```bash
+python3 scripts/build_weekly_newsletter.py --out issue.json       # NHL API: results, record, scorers, goalies, next games, Pacific standings
+node scripts/render_newsletter_preview.mjs issue.json preview.html
+curl -s -X POST https://cbn-alerts.copperandbluenews.workers.dev/newsletter/send \
+  -H "Authorization: Bearer $ADMIN_SECRET" -H 'Content-Type: application/json' \
+  -d "{\"mode\":\"dry-run\",\"issue\":$(cat issue.json)}"
+```
+
+`POST /newsletter/unsubscribe?token=...` now also works (mail apps use it for one-click unsubscribe). `npm test` includes `test/newsletter-send.test.mjs` (Resend fully mocked).
