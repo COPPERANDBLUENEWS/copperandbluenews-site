@@ -3,7 +3,7 @@
   "id": 2026020456,
   "startTimeUTC": "2026-12-04T01:00:00Z",
   "gameDate": "2026-12-03",
-  "state": "LIVE",
+  "state": "FINAL",
   "home": true,
   "venue": "Rogers Place",
   "opponent": {
@@ -486,5 +486,5 @@
    "note": "Thompson will start in Edmonton on Thursday. "
   }
  },
- "updated": "2026-12-04T01:42:55Z"
+ "updated": "2026-12-04T03:58:49Z"
 }
