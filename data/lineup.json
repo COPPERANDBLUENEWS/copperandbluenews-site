@@ -193,10 +193,10 @@
     "pos": "C"
    },
    {
-    "id": 8475218,
-    "name": "Mattias Ekholm",
-    "num": 14,
-    "pos": "D"
+    "id": 8482703,
+    "name": "Colton Dach",
+    "num": 34,
+    "pos": "C"
    },
    {
     "id": 8478854,
@@ -243,14 +243,16 @@
    "status": "Out"
   }
  ],
- "notes": [],
+ "notes": [
+  "Projection is based on the Last Game (2026-12-03) lineup until morning skate or practice updates."
+ ],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Jason Gregor",
-   "updatedAt": "2026-12-03T17:44:37.832Z"
+   "basis": "Last Game (2026-12-03)",
+   "updatedAt": "2026-12-04T15:47:32.223Z"
   },
   {
    "name": "DailyFaceoff",
@@ -384,17 +386,17 @@
      "pos": "LD"
     },
     {
-     "id": 8483506,
-     "name": "Sam Rinzel",
-     "num": 6,
+     "id": 8482176,
+     "name": "Wyatt Kaiser",
+     "num": 44,
      "pos": "RD"
     }
    ],
    [
     {
-     "id": 8482176,
-     "name": "Wyatt Kaiser",
-     "num": 44,
+     "id": 8484783,
+     "name": "Artyom Levshunov",
+     "num": 55,
      "pos": "LD"
     },
     {
@@ -412,9 +414,9 @@
      "pos": "LD"
     },
     {
-     "id": 8484783,
-     "name": "Artyom Levshunov",
-     "num": 55,
+     "id": 8483506,
+     "name": "Sam Rinzel",
+     "num": 6,
      "pos": "RD"
     }
    ]
@@ -448,8 +450,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
     "what": "line combinations",
-    "basis": "Ben Pope",
-    "updatedAt": "2026-12-03T17:52:35.608Z"
+    "basis": "Last Game (2026-12-03)",
+    "updatedAt": "2026-12-04T15:25:07.001Z"
    },
    {
     "name": "DailyFaceoff",
@@ -474,5 +476,5 @@
    "note": null
   }
  },
- "updated": "2026-12-04T07:32:25Z"
+ "updated": "2026-12-04T16:00:29Z"
 }
