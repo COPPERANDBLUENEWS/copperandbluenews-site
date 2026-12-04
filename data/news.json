@@ -1,14 +1,22 @@
 {
- "updated": "2026-12-04T09:47:53Z",
+ "updated": "2026-12-04T10:17:18Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (3)",
-  "Google News (91)"
+  "Google News (90)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Some Fine Tuning: Edmonton Oilers still winning despite falling behind early again",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkpLUlViYWtqV0VRbTNmTnFfM1RBQmJ2aW1BWDF3S2FhTkJ3cnczbWlQYVI1Sk9jNnRlM2tqMUJsVGk3OFpjUXpBbElYSl9mYVZXcEpqVlN0SUVuYWI1bXFJbVZRMkZHR1lLOG9qTEhFYjVKVFNxOUttMDVHZVNYNDZDeW1rNXhzQVp2T1FwT1A4bjZLdUFwNDZoLWJhd1lVWW1ESS11ZTNLTlMxdFRkRg?oc=5",
+   "source": "paNOW",
+   "published": "2026-12-04T10:14:20Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Oilers vs. Capitals (Dec. 3)",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUlfZlRPX3gwSW9HeHdPY2JOd3F5V3BQLVJGTDYxelZVTGtsYzBMZUdwWkNjQUpZWC1VNkdQTzZON0dQNmJaWFpKRkpxSWFUTnh2N2o1V2RmbUhwRmVtdU5uWFBkUGx4cERtSElDWmx5TU9ORTFFM2dTazktXzFfLUM4cw?oc=5",
@@ -153,14 +161,6 @@
    "via": "google"
   },
   {
-   "title": "a Spectacular Goalie Save from Edmonton Oilers vs. Washington Capitals",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdFBNbXVwR21saFQ1T3cwdTN5eXRLaGp3OWV2WU1wSEJWOUFWVmJYSGw3UV9RQW95WUtUQUd5em4waDVqMlZERElBWEJqRnBTZXMyUmpyTHVpa1A2UXFzLTVSODRQRkxXVE1Zd25GOXAzdGNIbEgtcWVyLTJVWDRPYTA1Y3BvSk9zcVdZdU5ibktDcGJZSnA5Y2V3?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-04T03:44:17Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Oilers’ McDavid shows off speed to score slick goal",
    "url": "https://www.sportsnet.ca/nhl/video/oilers-mcdavid-shows-off-speed-to-score-slick-goal/",
    "source": "Sportsnet",
@@ -176,8 +176,8 @@
   },
   {
    "title": "McDavid, Oilers pay tribute to Ovechkin's 'legendary career'",
-   "url": "https://www.nhl.com/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career-x1718",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-03T19:16:04.16Z",
    "snippet": "EDMONTON -- Edmonton Oilers forwards Connor McDavid, Leon Draisaitl, Vasily Podkolzin and defenseman Shakir Mukhamadullin presented Alex Ovechkin with a gift package prior to his final game…"
   },
@@ -204,8 +204,8 @@
   },
   {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
-   "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026-x9284",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-02T05:34:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
   },
