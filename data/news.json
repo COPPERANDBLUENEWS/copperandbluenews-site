@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T08:05:38Z",
+ "updated": "2026-12-04T09:47:53Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (3)",
-  "Google News (89)"
+  "Google News (91)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -14,6 +14,14 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUlfZlRPX3gwSW9HeHdPY2JOd3F5V3BQLVJGTDYxelZVTGtsYzBMZUdwWkNjQUpZWC1VNkdQTzZON0dQNmJaWFpKRkpxSWFUTnh2N2o1V2RmbUhwRmVtdU5uWFBkUGx4cERtSElDWmx5TU9ORTFFM2dTazktXzFfLUM4cw?oc=5",
    "source": "NHL.com",
    "published": "2026-12-04T07:25:17Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Washington Capitals - Edmonton Oilers - Dec 3, 2026",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53YTZrTXpNNzMyWTFlejYyX3lvek51bGJrWnlrREltZnl2SHVZV001cUpybDM0MmhkRlg1Y3FJSFpBeWx3d09SdTM2NV9DSVQtY3o2SlI2dm1DekZuUG1pS3pWSGlSZGY4TF8zZFAzcHc?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-04T07:01:09Z",
    "snippet": "",
    "via": "google"
   },
@@ -34,14 +42,6 @@
    "via": "google"
   },
   {
-   "title": "Levi Comes Up Big in Oilers' Bend-But-Don't-Break 4-2 Win Over Capitals",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaVZPWmxYbG9tcl9taHNDaGE1dUpuSnhWMzc2UWdIQjZia2VvU3RyVWt3STFhOVhoVG1ORXAzQVUwMnV6NTBqNmN5aWJMWTFkZ1p5cm9SZ1FMaG5Eem5lZFFJa0N1WTdDQTlDejduSUJqbVFUNDVQdmlPQlZ2YVhEcXhnemxKLW1QSzNNMzFmN0FJMkZJdTFsYWZIcUNrUm1aUFBkQlVfc3hHNnlZaV9HUXZLZkxqaWM0czNRZnA3dkRBX2tQTmc?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-04T06:29:59Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "NHL: Capitals 2, Oilers 4",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94c1BhcndwZndtMVpwOFFtX3ZTZDZfWThTay1Icmx4YVYxdGY4YnBLLTc2WF8xcEFLQmhYMkZmMlVkTG9iWXNDVnRZa1FRNXNsYW8zRkFIcTEwZzRzT05fUVphU1hCX1hmYWR1RFpZRVNSUQ?oc=5",
    "source": "TSN",
@@ -58,10 +58,10 @@
    "via": "google"
   },
   {
-   "title": "NHL scoring leader Connor McDavid has a goal and 2 assists in Oilers' 4-2 win over Capitals",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sTENBX2d4QmFxUnFfRHVBd3YyaXYycG41LWVxcXNOclZzWEdhaWhGMUJoYV8xZVFQOUN0TWtsVUtobndnZ0VZMVRkYjlvTWZZRkY4N2tnRFBwQQ?oc=5",
-   "source": "theScore",
-   "published": "2026-12-04T05:37:15Z",
+   "title": "Levi Comes Up Big in Oilers' Bend-But-Don't-Break 4-2 Win Over Capitals",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PZ2RPMnJPTjZoTk9tbTRENGdTTmpjVzc1VlgtajEwSUxvX043TWhOZXRWRHdZanNUN25IaERPajV1elpMQXZ0ZHlCR1k1azBhMWNqMmRybDl6cnZPZDZXNVlqRmM0ZVBieUYzVGxtTnBiRkcxc0NYdU9EUzBoU0E?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-04T06:01:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -90,18 +90,10 @@
    "via": "google"
   },
   {
-   "title": "Oilers 4-2 Capitals (4 Dec, 2026) Game Stats",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93cEZsVjBDcV9VYjJHZHpBZEItMTI1TzhyUlNNQ0wyNjhGYjFoZ0k2Z25WWTdWZkNJMnlTRS1qdGpZc2tyck1sWERiYUx2QWQwdnMxSWlWa25Damt6M3hmX0M4OGk?oc=5",
-   "source": "ESPN Singapore",
-   "published": "2026-12-04T05:00:52Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Leon Draisaitl, Connor McDavid spark Oilers over Capitals",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CUHJGZDJCZk5aaWRxQk1id3k3RlVHX2R6MnJOREs5Q0VNLVJNUTU0VjFreXhrNjdIZGRuajF3NElYcVRKSDM5ZFhfY2JPYnFQbG9ZYjF2ZWhIN2JuWWNNN3NGaUp6OTR6c0hnUHh3?oc=5",
-   "source": "Raleigh News & Observer",
-   "published": "2026-12-04T04:34:11Z",
+   "title": "Washington Capitals vs. Edmonton Oilers: Game Highlights",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NNGdLRTRFX1kxSVcwOVZ6TUR3VHRLXzhQOTBsWDZnV1IxdVhjVXBENkU1U1c4MWRMTXJJRVdDYmVhNXAtS0xVb1g0NUlrTHNSY3U0Z0pqellDQQ?oc=5",
+   "source": "ESPN",
+   "published": "2026-12-04T04:28:53Z",
    "snippet": "",
    "via": "google"
   },
@@ -114,10 +106,18 @@
    "via": "google"
   },
   {
-   "title": "Washington Capitals - Edmonton Oilers - Dec 3, 2026",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qU2lOd2lLcE5sQmNXUFNHTXZjYWxNd3FhUVdmbFBCUVN3Q0c1NzBod29IVVMxb1ljQjZ0SDVoV3FuVElfYmFCU0VhTVJrN0FXTkVvNDEybkZnUDZyaUhlU1lQcV80RUtvYmt1MzJYNy05c3BJZXNoS3BaYUE?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-04T04:16:33Z",
+   "title": "Oilers 4-2 Capitals (Dec 3, 2026) Game Recap",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FakJsX3RhVGotLU9hWTYyQ1l1aWdLS2NoYS1JSjRCZTNQUkRpdU5wSzlWWlg4U1Z3MS1qdU14cDZfM182ZEZlSmkyOVdBam1WTmFYSFVwVHBiZDQ?oc=5",
+   "source": "ESPN",
+   "published": "2026-12-04T04:13:15Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Leon Draisaitl, Connor McDavid spark Oilers to win over Caps",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFA2SWJmOGQ4ZHY3UEppcFRXX0JBenRNOTFZa08xenlwTnhoRjFWUml0QjNFbTBOQU80bTFxVHlNMWdiSGVXb2FUeHhfZVJRc0JUZXl3YXlPVXFRZXJBbzhBMXVzLXdKdjUzRXNuZElPRzc5RHQ3YjZpdWVYTkVnd1dubjVsZ2NOYXdYWHFoeG5iUURWVE4wLTUyVFJrMTRJc0tPbHdpMmtTcjVp?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-04T04:08:11Z",
    "snippet": "",
    "via": "google"
   },
@@ -145,18 +145,18 @@
    "snippet": "Vasily Podkolzin found the back of the net twice and added an assist, Connor McDavid recorded a three-point night, and Leon Draisaitl chipped in with a pair of points as the Edmonton Oilers…"
   },
   {
-   "title": "HIGHLIGHTS | McDavid Goal",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQclp4Rm9ub25PeUhRcTdVRnJRdlBBNnl1cUdlNG5fdlBzeEZlZDlGN25uejRXWGNPYjBEQ2ZWeEVOMGZuZVJWZVhyTk1PQVU0Vm1EOHc2QWN3QndFVjFnUWdodkxpZTBoNkNVNlZoVHBrOUFtRVFwYWVETHdWazhyb25zcnRkQ0dhV182N1FDblpNOFlrN25YaEFKd1RaN0JfeTVMeFVXT01EWXhmZVo3OC1ZNnk?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-04T03:50:23Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Edmonton Oilers vs. Washington Capitals - Game Highlights",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaVY4MW8xVVl0WVltSjBzZmVub1NNQ1ZXcTFhakxsLWpaSDNyQVMxQUVhb04xNi1SYmhxOW9SZXR0LTVTTlVfaTBrNEpXTDAwc2ljd2RnOW4yWXcyNDlzUkxCN3hjTGxvZjNwdkR5Ulkxdzc0ekZsQTk5aE9HcHRtRnVEWmJSeUloWmJ3ZW10S1duUkE2elg5Ug?oc=5",
    "source": "Yahoo Sports",
    "published": "2026-12-04T03:45:55Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "a Spectacular Goalie Save from Edmonton Oilers vs. Washington Capitals",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdFBNbXVwR21saFQ1T3cwdTN5eXRLaGp3OWV2WU1wSEJWOUFWVmJYSGw3UV9RQW95WUtUQUd5em4waDVqMlZERElBWEJqRnBTZXMyUmpyTHVpa1A2UXFzLTVSODRQRkxXVE1Zd25GOXAzdGNIbEgtcWVyLTJVWDRPYTA1Y3BvSk9zcVdZdU5ibktDcGJZSnA5Y2V3?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-04T03:44:17Z",
    "snippet": "",
    "via": "google"
   },
@@ -172,12 +172,12 @@
    "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-capitals-12-03-26",
    "source": "EdmontonOilers.com",
    "published": "2026-12-04T00:45:19.302Z",
-   "snippet": "EDMONTON, AB – No 'O-Vation' necessary. Vasily Podkolzin recorded two goals & an assist, Connor McDavid added a goal & two assists, and Devon Levi made 31 saves for the Edmonton Oilers, who…"
+   "snippet": "EDMONTON, AB – Vasily Podkolzin recorded two goals & an assist, Connor McDavid added a goal & two assists, and Devon Levi made 31 saves for the Edmonton Oilers, who extended their win…"
   },
   {
    "title": "McDavid, Oilers pay tribute to Ovechkin's 'legendary career'",
-   "url": "https://www.nhl.com/oilers/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career-x1718",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career",
+   "source": "NHL.com",
    "published": "2026-12-03T19:16:04.16Z",
    "snippet": "EDMONTON -- Edmonton Oilers forwards Connor McDavid, Leon Draisaitl, Vasily Podkolzin and defenseman Shakir Mukhamadullin presented Alex Ovechkin with a gift package prior to his final game…"
   },
@@ -204,8 +204,8 @@
   },
   {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
-   "url": "https://www.nhl.com/oilers/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026-x9284",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
+   "source": "NHL.com",
    "published": "2026-12-02T05:34:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
   },
