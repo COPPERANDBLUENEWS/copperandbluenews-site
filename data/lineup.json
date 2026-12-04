@@ -1,19 +1,19 @@
 {
  "game": {
-  "id": 2026020456,
-  "startTimeUTC": "2026-12-04T01:00:00Z",
-  "gameDate": "2026-12-03",
-  "state": "OFF",
-  "home": true,
-  "venue": "Rogers Place",
+  "id": 2026020479,
+  "startTimeUTC": "2026-12-07T00:00:00Z",
+  "gameDate": "2026-12-06",
+  "state": "FUT",
+  "home": false,
+  "venue": "United Center",
   "opponent": {
-   "abbrev": "WSH",
-   "name": "Capitals",
-   "place": "Washington"
+   "abbrev": "CHI",
+   "name": "Blackhawks",
+   "place": "Chicago"
   },
-  "puckDropPT": "Thu Dec 3, 6 PM PT"
+  "puckDropPT": "Sun Dec 6, 5 PM PT"
  },
- "status": "Confirmed",
+ "status": "Projected",
  "forwards": [
   [
    {
@@ -243,15 +243,8 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Dressed players and starting goalie are official (NHL game sheet). Line combinations are DailyFaceoff's; the NHL doesn't publish lines."
- ],
+ "notes": [],
  "sources": [
-  {
-   "name": "NHL.com Gamecenter",
-   "url": "https://www.nhl.com/gamecenter/2026020456",
-   "what": "official dressed lineup"
-  },
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
@@ -261,7 +254,7 @@
   },
   {
    "name": "DailyFaceoff",
-   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-03",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-06",
    "what": "starting goalie"
   }
  ],
@@ -272,7 +265,7 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Confirmed",
+  "status": "Unconfirmed",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
@@ -296,88 +289,88 @@
   }
  ],
  "opponent": {
-  "abbrev": "WSH",
-  "name": "Capitals",
-  "place": "Washington",
-  "status": "Confirmed",
+  "abbrev": "CHI",
+  "name": "Blackhawks",
+  "place": "Chicago",
+  "status": "Projected",
   "forwards": [
    [
     {
-     "id": 8481656,
-     "name": "Aliaksei Protas",
-     "num": 21,
+     "id": 8477479,
+     "name": "Tyler Bertuzzi",
+     "num": 59,
      "pos": "LW"
     },
     {
-     "id": 8479400,
-     "name": "Pierre-Luc Dubois",
+     "id": 8484390,
+     "name": "Roman Kantserov",
      "num": 80,
      "pos": "C"
     },
     {
-     "id": 8476880,
-     "name": "Tom Wilson",
-     "num": 43,
+     "id": 8485391,
+     "name": "Anton Frondell",
+     "num": 16,
      "pos": "RW"
     }
    ],
    [
     {
-     "id": 8484186,
-     "name": "Ryan Leonard",
-     "num": 9,
+     "id": 8484197,
+     "name": "Oliver Moore",
+     "num": 11,
      "pos": "LW"
     },
     {
-     "id": 8484999,
-     "name": "Ilya Protas",
-     "num": 62,
+     "id": 8483493,
+     "name": "Frank Nazar",
+     "num": 91,
      "pos": "C"
     },
     {
-     "id": 8477949,
-     "name": "Alex Tuch",
-     "num": 89,
-     "pos": "RW"
-    }
-   ],
-   [
-    {
-     "id": 8471214,
-     "name": "Alex Ovechkin",
+     "id": 8477987,
+     "name": "Ryan Donato",
      "num": 8,
-     "pos": "LW"
-    },
-    {
-     "id": 8478440,
-     "name": "Dylan Strome",
-     "num": 17,
-     "pos": "C"
-    },
-    {
-     "id": 8478463,
-     "name": "Anthony Beauvillier",
-     "num": 72,
      "pos": "RW"
     }
    ],
    [
     {
-     "id": 8483491,
-     "name": "Ivan Miroshnichenko",
-     "num": 63,
+     "id": 8478413,
+     "name": "Jordan Greenway",
+     "num": 12,
      "pos": "LW"
     },
     {
-     "id": 8476432,
-     "name": "Boone Jenner",
-     "num": 22,
+     "id": 8483450,
+     "name": "Ryan Greene",
+     "num": 20,
      "pos": "C"
     },
     {
-     "id": 8482088,
-     "name": "Justin Sourdif",
-     "num": 34,
+     "id": 8476882,
+     "name": "Teuvo Teravainen",
+     "num": 86,
+     "pos": "RW"
+    }
+   ],
+   [
+    {
+     "id": 8482062,
+     "name": "Cole Smith",
+     "num": 22,
+     "pos": "LW"
+    },
+    {
+     "id": 8476822,
+     "name": "Luke Glendening",
+     "num": 23,
+     "pos": "C"
+    },
+    {
+     "id": 8478233,
+     "name": "Andrew Mangiapane",
+     "num": 26,
      "pos": "RW"
     }
    ]
@@ -385,66 +378,66 @@
   "defence": [
    [
     {
-     "id": 8478911,
-     "name": "Matt Roy",
-     "num": 3,
-     "pos": "RD"
+     "id": 8481568,
+     "name": "Alex Vlasic",
+     "num": 72,
+     "pos": "LD"
     },
     {
-     "id": 8480796,
-     "name": "Martin Fehérváry",
-     "num": 42,
-     "pos": "D"
+     "id": 8483506,
+     "name": "Sam Rinzel",
+     "num": 6,
+     "pos": "RD"
     }
    ],
    [
     {
-     "id": 8484873,
-     "name": "Cole Hutson",
+     "id": 8482176,
+     "name": "Wyatt Kaiser",
      "num": 44,
      "pos": "LD"
     },
     {
-     "id": 8481030,
-     "name": "Jack St. Ivany",
-     "num": 29,
+     "id": 8474013,
+     "name": "Ian Cole",
+     "num": 28,
      "pos": "RD"
     }
    ],
    [
     {
-     "id": 8480043,
-     "name": "Timothy Liljegren",
-     "num": 27,
+     "id": 8482807,
+     "name": "Ethan Del Mastro",
+     "num": 38,
      "pos": "LD"
     },
     {
-     "id": 8479576,
-     "name": "Vincent Desharnais",
-     "num": 73,
+     "id": 8484783,
+     "name": "Artyom Levshunov",
+     "num": 55,
      "pos": "RD"
     }
    ]
   ],
   "injured": [
    {
-    "id": 8480873,
-    "name": "Rasmus Sandin",
-    "num": 38,
+    "id": 8481524,
+    "name": "Bowen Byram",
+    "num": 24,
     "pos": "D",
     "status": "IR"
    },
    {
-    "id": 8479345,
-    "name": "Jakob Chychrun",
-    "num": 6,
-    "pos": "D",
-    "status": "IR"
+    "id": 8484144,
+    "name": "Connor Bedard",
+    "num": 98,
+    "pos": "C",
+    "status": "Out"
    },
    {
-    "id": 8479385,
-    "name": "Jordan Kyrou",
-    "num": 25,
+    "id": 8474141,
+    "name": "Patrick Kane",
+    "num": 88,
     "pos": "RW",
     "status": "Out"
    }
@@ -452,39 +445,34 @@
   "notes": [],
   "sources": [
    {
-    "name": "NHL.com Gamecenter",
-    "url": "https://www.nhl.com/gamecenter/2026020456",
-    "what": "official dressed lineup"
-   },
-   {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
+    "url": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
     "what": "line combinations",
-    "basis": "Projected",
-    "updatedAt": "2026-12-03T18:40:19.863Z"
+    "basis": "Ben Pope",
+    "updatedAt": "2026-12-03T17:52:35.608Z"
    },
    {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-03",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-06",
     "what": "starting goalie"
    }
   ],
   "goalie": {
    "starter": {
-    "id": 8480313,
-    "name": "Logan Thompson",
-    "num": 48,
+    "id": 8481519,
+    "name": "Spencer Knight",
+    "num": 30,
     "pos": "G"
    },
-   "status": "Confirmed",
+   "status": "Unconfirmed",
    "backup": {
-    "id": 8479292,
-    "name": "Charlie Lindgren",
-    "num": 79,
+    "id": 8482123,
+    "name": "Drew Commesso",
+    "num": 33,
     "pos": "G"
    },
    "note": null
   }
  },
- "updated": "2026-12-04T04:25:57Z"
+ "updated": "2026-12-04T07:32:25Z"
 }
