@@ -1,0 +1,497 @@
+{
+  "id": "monthly-2026-11",
+  "kind": "monthly",
+  "label": "November 2026",
+  "start": "2026-11-01",
+  "end": "2026-11-30",
+  "title": "Oilers month in review",
+  "published": "2026-12-03",
+  "intro": "Edmonton went 8-5-2 in November, earning 18 of 30 points and outscoring opponents 49-45. They finished the month 1st in the Pacific at 18-7-4 (40 pts).",
+  "period": {
+    "gp": 15,
+    "w": 8,
+    "l": 5,
+    "otl": 2,
+    "pts": 18,
+    "pts_avail": 30,
+    "gf": 49,
+    "ga": 45
+  },
+  "season": {
+    "w": 18,
+    "l": 7,
+    "otl": 4,
+    "pts": 40,
+    "gp": 29,
+    "rank": 1,
+    "league_rank": 3,
+    "streak": "W1",
+    "pace": 113
+  },
+  "movement": {
+    "rank_start": 1,
+    "rank_end": 1,
+    "pts_start": 22,
+    "pts_end": 40,
+    "pace_start": 129,
+    "pace_end": 113,
+    "league_rank_start": 2,
+    "league_rank_end": 3
+  },
+  "results": [
+    {
+      "date": "Sun Nov 1",
+      "opponent": "Rangers",
+      "home": false,
+      "outcome": "W",
+      "score": "4-1",
+      "gf": 4,
+      "ga": 1
+    },
+    {
+      "date": "Tue Nov 3",
+      "opponent": "Devils",
+      "home": false,
+      "outcome": "OTL",
+      "score": "3-4 (SO)",
+      "gf": 3,
+      "ga": 4
+    },
+    {
+      "date": "Thu Nov 5",
+      "opponent": "Ducks",
+      "home": true,
+      "outcome": "L",
+      "score": "4-5",
+      "gf": 4,
+      "ga": 5
+    },
+    {
+      "date": "Sat Nov 7",
+      "opponent": "Canucks",
+      "home": true,
+      "outcome": "W",
+      "score": "4-2",
+      "gf": 4,
+      "ga": 2
+    },
+    {
+      "date": "Mon Nov 9",
+      "opponent": "Rangers",
+      "home": true,
+      "outcome": "W",
+      "score": "3-1",
+      "gf": 3,
+      "ga": 1
+    },
+    {
+      "date": "Wed Nov 11",
+      "opponent": "Flyers",
+      "home": true,
+      "outcome": "W",
+      "score": "3-2 (OT)",
+      "gf": 3,
+      "ga": 2
+    },
+    {
+      "date": "Sat Nov 14",
+      "opponent": "Maple Leafs",
+      "home": false,
+      "outcome": "W",
+      "score": "1-0",
+      "gf": 1,
+      "ga": 0
+    },
+    {
+      "date": "Sun Nov 15",
+      "opponent": "Flyers",
+      "home": false,
+      "outcome": "W",
+      "score": "5-2",
+      "gf": 5,
+      "ga": 2
+    },
+    {
+      "date": "Tue Nov 17",
+      "opponent": "Panthers",
+      "home": false,
+      "outcome": "W",
+      "score": "5-2",
+      "gf": 5,
+      "ga": 2
+    },
+    {
+      "date": "Thu Nov 19",
+      "opponent": "Lightning",
+      "home": false,
+      "outcome": "L",
+      "score": "1-3",
+      "gf": 1,
+      "ga": 3
+    },
+    {
+      "date": "Sat Nov 21",
+      "opponent": "Hurricanes",
+      "home": false,
+      "outcome": "L",
+      "score": "4-7",
+      "gf": 4,
+      "ga": 7
+    },
+    {
+      "date": "Sun Nov 22",
+      "opponent": "Blues",
+      "home": false,
+      "outcome": "OTL",
+      "score": "4-5 (SO)",
+      "gf": 4,
+      "ga": 5
+    },
+    {
+      "date": "Tue Nov 24",
+      "opponent": "Golden Knights",
+      "home": true,
+      "outcome": "L",
+      "score": "3-5",
+      "gf": 3,
+      "ga": 5
+    },
+    {
+      "date": "Fri Nov 27",
+      "opponent": "Kraken",
+      "home": true,
+      "outcome": "L",
+      "score": "2-4",
+      "gf": 2,
+      "ga": 4
+    },
+    {
+      "date": "Sat Nov 28",
+      "opponent": "Kraken",
+      "home": false,
+      "outcome": "W",
+      "score": "3-2 (OT)",
+      "gf": 3,
+      "ga": 2
+    }
+  ],
+  "period_leaders": [
+    {
+      "name": "Connor McDavid",
+      "gp": 15,
+      "g": 8,
+      "a": 17,
+      "pts": 25
+    },
+    {
+      "name": "Leon Draisaitl",
+      "gp": 15,
+      "g": 13,
+      "a": 11,
+      "pts": 24
+    },
+    {
+      "name": "Evan Bouchard",
+      "gp": 15,
+      "g": 6,
+      "a": 16,
+      "pts": 22
+    },
+    {
+      "name": "Vasily Podkolzin",
+      "gp": 15,
+      "g": 5,
+      "a": 5,
+      "pts": 10
+    },
+    {
+      "name": "Kasperi Kapanen",
+      "gp": 15,
+      "g": 3,
+      "a": 6,
+      "pts": 9
+    }
+  ],
+  "period_goal_scorers": [
+    {
+      "name": "Leon Draisaitl",
+      "g": 13
+    },
+    {
+      "name": "Connor McDavid",
+      "g": 8
+    },
+    {
+      "name": "Evan Bouchard",
+      "g": 6
+    }
+  ],
+  "season_leaders": [
+    {
+      "name": "Connor McDavid",
+      "gp": 29,
+      "g": 16,
+      "a": 46,
+      "pts": 62
+    },
+    {
+      "name": "Leon Draisaitl",
+      "gp": 29,
+      "g": 25,
+      "a": 25,
+      "pts": 50
+    },
+    {
+      "name": "Evan Bouchard",
+      "gp": 29,
+      "g": 13,
+      "a": 32,
+      "pts": 45
+    },
+    {
+      "name": "Vasily Podkolzin",
+      "gp": 29,
+      "g": 14,
+      "a": 10,
+      "pts": 24
+    },
+    {
+      "name": "Kasperi Kapanen",
+      "gp": 29,
+      "g": 7,
+      "a": 9,
+      "pts": 16
+    }
+  ],
+  "goalies_period": [
+    {
+      "name": "Devon Levi",
+      "gp": 8,
+      "w": 5,
+      "l": 3,
+      "otl": 0,
+      "saves": 179,
+      "shots": 199,
+      "ga": 21,
+      "so": 1,
+      "svpct": 0.899,
+      "gaa": 2.65
+    },
+    {
+      "name": "Tristan Jarry",
+      "gp": 5,
+      "w": 2,
+      "l": 1,
+      "otl": 2,
+      "saves": 147,
+      "shots": 161,
+      "ga": 14,
+      "so": 0,
+      "svpct": 0.913,
+      "gaa": 2.73
+    },
+    {
+      "name": "Matt Tomkins",
+      "gp": 2,
+      "w": 1,
+      "l": 1,
+      "otl": 0,
+      "saves": 44,
+      "shots": 50,
+      "ga": 6,
+      "so": 0,
+      "svpct": 0.88,
+      "gaa": 3.09
+    }
+  ],
+  "goalies_season": [
+    {
+      "name": "Devon Levi",
+      "gp": 15,
+      "w": 11,
+      "l": 4,
+      "otl": 0,
+      "saves": 351,
+      "shots": 393,
+      "ga": 43,
+      "so": 1,
+      "svpct": 0.893,
+      "gaa": 2.87
+    },
+    {
+      "name": "Tristan Jarry",
+      "gp": 12,
+      "w": 6,
+      "l": 2,
+      "otl": 4,
+      "saves": 301,
+      "shots": 332,
+      "ga": 32,
+      "so": 2,
+      "svpct": 0.907,
+      "gaa": 2.62
+    }
+  ],
+  "next_games": [
+    {
+      "date": "Sun Dec 6",
+      "dow": "Sun",
+      "home": false,
+      "abbrev": "CHI",
+      "opponent": "Blackhawks",
+      "time": "5 PM PT"
+    },
+    {
+      "date": "Tue Dec 8",
+      "dow": "Tue",
+      "home": false,
+      "abbrev": "MIN",
+      "opponent": "Wild",
+      "time": "6 PM PT"
+    },
+    {
+      "date": "Thu Dec 10",
+      "dow": "Thu",
+      "home": false,
+      "abbrev": "BUF",
+      "opponent": "Sabres",
+      "time": "5 PM PT"
+    },
+    {
+      "date": "Sat Dec 12",
+      "dow": "Sat",
+      "home": false,
+      "abbrev": "OTT",
+      "opponent": "Senators",
+      "time": "5 PM PT"
+    }
+  ],
+  "standings": [
+    {
+      "abbrev": "EDM",
+      "team": "Oilers",
+      "rank": 1,
+      "gp": 29,
+      "w": 18,
+      "l": 7,
+      "otl": 4,
+      "pts": 40,
+      "league_rank": 3,
+      "streak": "W1",
+      "us": true,
+      "pts_gained": 18,
+      "rank_start": 1
+    },
+    {
+      "abbrev": "VGK",
+      "team": "Golden Knights",
+      "rank": 2,
+      "gp": 28,
+      "w": 16,
+      "l": 7,
+      "otl": 5,
+      "pts": 37,
+      "league_rank": 6,
+      "streak": "W1",
+      "us": false,
+      "pts_gained": 18,
+      "rank_start": 2
+    },
+    {
+      "abbrev": "SEA",
+      "team": "Kraken",
+      "rank": 3,
+      "gp": 24,
+      "w": 12,
+      "l": 10,
+      "otl": 2,
+      "pts": 26,
+      "league_rank": 19,
+      "streak": "OT1",
+      "us": false,
+      "pts_gained": 9,
+      "rank_start": 3
+    },
+    {
+      "abbrev": "SJS",
+      "team": "Sharks",
+      "rank": 4,
+      "gp": 29,
+      "w": 12,
+      "l": 15,
+      "otl": 2,
+      "pts": 26,
+      "league_rank": 23,
+      "streak": "L1",
+      "us": false,
+      "pts_gained": 11,
+      "rank_start": 4
+    },
+    {
+      "abbrev": "ANA",
+      "team": "Ducks",
+      "rank": 5,
+      "gp": 28,
+      "w": 12,
+      "l": 15,
+      "otl": 1,
+      "pts": 25,
+      "league_rank": 25,
+      "streak": "L2",
+      "us": false,
+      "pts_gained": 14,
+      "rank_start": 6
+    },
+    {
+      "abbrev": "CGY",
+      "team": "Flames",
+      "rank": 6,
+      "gp": 28,
+      "w": 11,
+      "l": 15,
+      "otl": 2,
+      "pts": 24,
+      "league_rank": 27,
+      "streak": "L2",
+      "us": false,
+      "pts_gained": 12,
+      "rank_start": 5
+    },
+    {
+      "abbrev": "LAK",
+      "team": "Kings",
+      "rank": 7,
+      "gp": 24,
+      "w": 10,
+      "l": 12,
+      "otl": 2,
+      "pts": 22,
+      "league_rank": 29,
+      "streak": "W3",
+      "us": false,
+      "pts_gained": 12,
+      "rank_start": 7
+    },
+    {
+      "abbrev": "VAN",
+      "team": "Canucks",
+      "rank": 8,
+      "gp": 29,
+      "w": 6,
+      "l": 21,
+      "otl": 2,
+      "pts": 14,
+      "league_rank": 32,
+      "streak": "OT1",
+      "us": false,
+      "pts_gained": 7,
+      "rank_start": 8
+    }
+  ],
+  "push": {
+    "title": "November stats update",
+    "body": "Oilers November: 8-5-2, now 18-7-4, 1st in Pacific. McDavid led the month with 25 pts. 113-pt pace. Next: Sun @ CHI 5 PM PT.",
+    "url": "/stats-updates/monthly-2026-11.html",
+    "id": "stats:monthly-2026-11"
+  }
+}

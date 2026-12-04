@@ -1,0 +1,109 @@
+# Weekly and monthly Oilers Stats Updates (News > Stats Updates).
+#   Weekly:  every Monday 8 AM PT, covers the Mon-Sun week before  -> weekly-<Sunday>.
+#   Monthly: the 1st of the month, 8:30 AM PT, covers the month before -> monthly-YYYY-MM.
+# Pacific time is UTC-7 year-round (BC), so 8 AM PT = 15:00 UTC. A second run a few hours later is a safety
+# net for a skipped or failed GitHub schedule: it does nothing if the update already exists.
+# The job builds the update from the public NHL API, commits it, deploys the site, and only then sends one
+# push (scripts/notify_stats.py) that opens the new page. The Worker dedupes by id, so a repeat sends nothing.
+# Manual runs (Actions > Stats updates > Run workflow) never send a push unless "Send the push" is ticked.
+name: Stats updates
+on:
+  schedule:
+    - cron: "0 15 * * 1"
+    - cron: "0 18 * * 1"
+    - cron: "30 15 1 * *"
+    - cron: "30 18 1 * *"
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "weekly or monthly"
+        required: true
+        default: weekly
+        type: choice
+        options: [weekly, monthly]
+      period:
+        description: "Optional. Weekly: the Sunday that ends the week (YYYY-MM-DD). Monthly: the month (YYYY-MM). Blank = the last complete one."
+        required: false
+        default: ""
+      push:
+        description: "Send the push alert to subscribers"
+        required: false
+        default: false
+        type: boolean
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: site
+  cancel-in-progress: false
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Work out what to build
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          IN_KIND: ${{ inputs.kind }}
+          IN_PERIOD: ${{ inputs.period }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            kind="$IN_KIND"
+            case "$IN_PERIOD" in "") extra="";; *) if [ "$kind" = weekly ]; then extra="--end $IN_PERIOD"; else extra="--month $IN_PERIOD"; fi;; esac
+          else
+            case "$SCHEDULE" in "0 15 * * 1"|"0 18 * * 1") kind=weekly;; *) kind=monthly;; esac
+            extra=""
+          fi
+          echo "kind=$kind" >> "$GITHUB_OUTPUT"
+          echo "extra=$extra" >> "$GITHUB_OUTPUT"
+      - name: Build the update
+        id: build
+        env:
+          KIND: ${{ steps.plan.outputs.kind }}
+          EXTRA: ${{ steps.plan.outputs.extra }}
+        run: python3 scripts/build_stats_update.py "$KIND" $EXTRA
+      - name: Commit if new
+        if: steps.build.outputs.new != ''
+        env:
+          UPDATE_ID: ${{ steps.build.outputs.new }}
+        run: |
+          git add data/stats-updates.json data/stats-updates stats-updates
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add $UPDATE_ID stats update"
+          git pull --rebase -X theirs origin main || true
+          git push
+      - name: Assemble site
+        if: steps.build.outputs.new != ''
+        run: rsync -a --exclude .git --exclude .github --exclude scripts --exclude screenshots --exclude README.md --exclude worker ./ _site/
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.build.outputs.new != ''
+      # deploy-pages sometimes runs before GitHub lists the artifact uploaded a moment ago, so retry once.
+      - id: deploy
+        if: steps.build.outputs.new != ''
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait for the Pages artifact to be listed
+        if: steps.build.outputs.new != '' && steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: deploy_retry
+        if: steps.build.outputs.new != '' && steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+      - name: Stats update push
+        # After the page is live. Scheduled runs always push; manual runs only if "Send the push" was ticked.
+        if: steps.build.outputs.new != '' && (steps.deploy.outcome == 'success' || steps.deploy_retry.outcome == 'success') && (github.event_name == 'schedule' || inputs.push == true)
+        run: python3 scripts/notify_stats.py "$UPDATE_ID" || true
+        env:
+          UPDATE_ID: ${{ steps.build.outputs.new }}
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          NOTIFY_SECRET: ${{ secrets.NOTIFY_SECRET }}
