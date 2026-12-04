@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:25:57Z",
+ "updated": "2026-12-04T19:16:04Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,11 +12,36 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
-  "rss (7)",
-  "uploads playlist (55)"
+  "rss (9)"
  ],
- "errors": [],
+ "errors": [
+  "uploads playlist: uploads playlist page had no ytInitialData"
+ ],
  "videos": [
+  {
+   "id": "LLJFDjXUchc",
+   "type": "Raw",
+   "title": "RAW | Frederik Andersen 12.04.26",
+   "published": "2026-12-04T19:04:05Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/LLJFDjXUchc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=LLJFDjXUchc",
+   "embed": "https://www.youtube-nocookie.com/embed/LLJFDjXUchc",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "qQE2RjiZUIw",
+   "type": "Raw",
+   "title": "RAW | Mike Babcock 12.04.26",
+   "published": "2026-12-04T18:48:55Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/qQE2RjiZUIw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=qQE2RjiZUIw",
+   "embed": "https://www.youtube-nocookie.com/embed/qQE2RjiZUIw",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "xx4Kr6j008g",
    "type": "Post-Raw",
@@ -758,30 +783,6 @@
    "thumbnail": "https://i.ytimg.com/vi/Gt61AixcfiA/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=Gt61AixcfiA",
    "embed": "https://www.youtube-nocookie.com/embed/Gt61AixcfiA",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "693p66EprBk",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Mike Babcock 11.11.26",
-   "published": "2026-11-11T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/693p66EprBk/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=693p66EprBk",
-   "embed": "https://www.youtube-nocookie.com/embed/693p66EprBk",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "OGxx0s03UWc",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Tristan Jarry 11.11.26",
-   "published": "2026-11-11T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/OGxx0s03UWc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=OGxx0s03UWc",
-   "embed": "https://www.youtube-nocookie.com/embed/OGxx0s03UWc",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }
