@@ -10,6 +10,8 @@
 //   POST /fgs {game, voter, player} / GET /fgs?game=ID          first-goal poll (browser, CORS), see fgs.js
 //   POST /newsletter {email, consent, source, website(honeypot)}  game day email sign-up (browser, CORS), see newsletter.js
 //   GET  /newsletter/unsubscribe?token=TOKEN   one-click unsubscribe; GET /export?list=newsletter for the email list CSV
+//   POST /newsletter/unsubscribe?token=TOKEN   same, for mail apps' List-Unsubscribe-Post one-click (no Origin needed)
+//   POST /newsletter/send (Bearer ADMIN_SECRET) {issue, mode: dry-run|test|send, to, confirm}  weekly email via Resend, see newsletter-send.js
 //   GET  /alerts/log   newest-first list of sent alerts (public, read-only, site CORS)
 //   GET  /health
 //   POST /airhockey/signup|login|quick|room|join   username accounts and matchmaking (browser, CORS)
@@ -39,6 +41,7 @@ import * as pickem from "./pickem.js";
 import * as fgs from "./fgs.js";
 import * as live from "./live.js";
 import * as newsletter from "./newsletter.js";
+import * as newsletterSend from "./newsletter-send.js";
 import * as interviews from "./interviews.js";
 
 const TYPES = store.TYPES; // puck_drop, goal, period_end, final, lineup, odds, gameday, pregame_60, pregame_15, close_game, special_teams, interviews
@@ -247,8 +250,12 @@ export default {
         if (browserRoute && c["Access-Control-Allow-Origin"]) return new Response(null, {status: 204, headers: c});
         return new Response(null, {status: 403});
       }
+      if (pathname === "/newsletter/send" && req.method === "POST") {
+        if (!(await safeEqual(bearer(req), env.ADMIN_SECRET))) throw new HttpError(401, "unauthorized");
+        return json(await newsletterSend.handle(await readJson(req, 65536), env), 200, {"Cache-Control": "no-store"});
+      }
       if (pathname === "/newsletter/unsubscribe") {
-        if (req.method !== "GET") throw new HttpError(405, "method not allowed");
+        if (req.method !== "GET" && req.method !== "POST") throw new HttpError(405, "method not allowed");
         if (req.headers.get("Origin") && !c["Access-Control-Allow-Origin"]) throw new HttpError(403, "origin not allowed");
         let ok = false;
         try { await newsletter.unsubscribe(new URL(req.url).searchParams.get("token"), env); ok = true; }
@@ -306,7 +313,7 @@ export default {
       if (pathname === "/health") return json({ok: true});
       return json({error: "not found"}, 404);
     } catch (e) {
-      const status = e instanceof HttpError || e instanceof pickem.PickemError || e instanceof fgs.FgsError || e instanceof live.LiveError || e instanceof newsletter.NewsletterError ? e.status : 500;
+      const status = e instanceof HttpError || e instanceof pickem.PickemError || e instanceof fgs.FgsError || e instanceof live.LiveError || e instanceof newsletter.NewsletterError || e instanceof newsletterSend.SendError ? e.status : 500;
       if (status === 500) console.log("error", e && e.stack || String(e));
       return json({error: status === 500 ? "server error" : e.message}, status, browserRoute ? {...c, "Cache-Control":"no-store", ...(status === 429 ? {"Retry-After":"60"} : {})} : {});
     }
