@@ -1,27 +1,65 @@
 {
- "updated": "2026-12-04T19:46:37Z",
+ "updated": "2026-12-04T21:30:16Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (3)",
-  "Google News (90)"
+  "Sportsnet (6)",
+  "Google News (92)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Oilers Still On Track to Win Their First Division Title in 40 Years",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPczhDUnF5TGU5S1ZnSkhsaWhTd2tVbXA5bUtOYWR3OUxocFp5N1VYaFdQREVsZXd5OWI4Q1g1XzN2ZE9PXzRTNG5wOEtXT2Vxb3lFSjkzRDFNc1FOalV4UUNkaHFucHBtOWtwWUhERlByTjBBaXlKNDQwaDFsbEE2d24ybkIxaUx5Qi1lb19BV2FOSVhjTlRCd2NDWWwzZw?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-04T19:25:00Z",
+   "title": "CFL roundup: Elks re-sign Robustelli, Argos extend Canadian lineman Kongbo",
+   "url": "https://www.sportsnet.ca/cfl/article/cfl-roundup-elks-re-sign-robustelli-argos-extend-canadian-lineman-kongbo/",
+   "source": "Sportsnet",
+   "published": "2026-12-04T20:59:28Z",
+   "snippet": "The Edmonton Elks have signed American wide receiver Joe Robustelli to a contract extension through the 2028 season, the CFL club announced Friday."
+  },
+  {
+   "title": "Oilers goalie Frederik Andersen returns to practice",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVDhPRUxNdFhnTjQyUTg0MkFKU1FvZFJnWjMtMDNUTnBnTldQdjlRMGdZRmt4ckdJQXBZa0hwSzRBYS1OSkczWGd5aFZ5ZVgtX3M1VjBwU2p5QzdQZzZBajRxVWJFbk1PWGhIWUZLTW1HbTFnY25ZUFgtYy1fMzdjM0RJQUtQNWk5TVpGSk9FSWhfeU0?oc=5",
+   "source": "Sportsnet.ca",
+   "published": "2026-12-04T20:56:00Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Oilers’ Mike Babcock points out Edmonton’s weakness despite 4-2 win over Capitals",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkFwaEpVUzBYUnhkOHhwY010aTA0OTRsazlvelFiT2pNTjc3M1g1NzRUcUhBbWFfYzdLNUs3Y2lxdGtsd19icWNwMk1iRE9TSUoyOW9ZQW1tSDFmdHlnbjBLT1VNbjFRNlJVS1YtR0xzSlotQlYwTmc5dXdfNEdCMnA2Y18zOVZUb0J4UVNjQUpCdw?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-04T19:11:37Z",
+   "title": "Capitals Look To Bounce Back From Edmonton Loss Against Struggling Flames",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVjk4U3F4SDhsbXViQlpzWTRuTS11SFhybmpOV2ZlVnc5RWY5WFZWTnNrNXV0UjdaejlvaWo5REJ1eWRsQ0NjLWJOUHR3ZHM4Mlc3VGhFd2w4NWVKZHJKUlppYUxPeXd5aGM3R3AwWmFVZVJUN0M4bnBuMENUeTFkWjdGcXlVQUVKSTlzTlJwRGVuRmJhbHFIa3pQdzU2MEhwSUpINlcwTkZqMlJ2NDRsTERYR0lLMXVFZ3kyNkt3bko2b25IaXNaYjNQenU?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-04T20:47:56Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "‘He brings a lot to our group’: Babcock on Andersen nearing return",
+   "url": "https://www.sportsnet.ca/nhl/video/he-brings-a-lot-to-our-group-babcock-on-andersen-nearing-return/",
+   "source": "Sportsnet",
+   "published": "2026-12-04T20:28:27Z",
+   "snippet": "Edmonton Oilers head coach Mike Babcock and goaltender Frederik Andersen speak to the media after practice on the the status of Andersen."
+  },
+  {
+   "title": "Edmonton Oilers Hire Maki Jenner to Fill Tony Brar's Spot",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYWRIRHFxRUVzcW5rV3c3eXNhU2Y1LXJDVkJrYU5BRTdiU2t5UlMyQmVIdlBLRWxHV25uTENTYTZMYmpjU1g5aVJiOThSTVBRX1QtdDhXWTFMUEVnOEpPVmpIVnpyQ21XUm1Fa3Z4Nk9oQnphYkZ2bm9KdG1YaDRSNk1Ia2NSTFhYZWlaT3VsZVI2LVRsRTBfUjFkdUZLMU5TbXRNWVlWSjBrUVNsOWhZM3BWRHgtX2NUc1B3M1JjeVZqS0NhRTYxSkRvM2VTR2QxbzdzRFlLVQ?oc=5",
+   "source": "Culture Alberta",
+   "published": "2026-12-04T20:14:34Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers' Zach Hyman will not travel with team on road trip",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdEdhOVJBVkFUTDI4NXBKcGp3OU5RYlI3dzlWTHU2bklxNXU5UEtmcDVkYWlXaW9jYzVMdkg5WklrT3kzdHJkdW1zTHBVZnRDbkRVejRHYnBJVGhDam5WS2N4U0FQSm9OOTRQZWYyMzl4QWlrVzQ0azY2WkpucWtndENXV0V6M1AxaDdjZE4xSHlPTlhwLVkwMDZR?oc=5",
+   "source": "Sportsnet.ca",
+   "published": "2026-12-04T20:07:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers Still On Track to Win Their First Division Title in 40 Years",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPczhDUnF5TGU5S1ZnSkhsaWhTd2tVbXA5bUtOYWR3OUxocFp5N1VYaFdQREVsZXd5OWI4Q1g1XzN2ZE9PXzRTNG5wOEtXT2Vxb3lFSjkzRDFNc1FOalV4UUNkaHFucHBtOWtwWUhERlByTjBBaXlKNDQwaDFsbEE2d24ybkIxaUx5Qi1lb19BV2FOSVhjTlRCd2NDWWwzZw?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-04T19:25:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -74,10 +112,10 @@
    "via": "google"
   },
   {
-   "title": "NHL Rumors: Oilers and Levi, Red Wings Address Edvinsson Drama, Bruins Receive $4 Billion Offer",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnY4N2pHY1g4VWpwUU0wUWJoWG9yR3lXQzk2NkI4WC05RnJneHdZYUNuOFZoQ01QMTA0THR2Y2JMU3B3R3JIbFphNDV0dmdpTEI4SG1jTjltYjZoX2tTZGNZUFdLUGxkV0VHX1JXOV9sQ2ZreFk1WXp4dHBsLXhyTm14eFZZNnRHSm4wMVhRR0JzN09YeE94OS16Wk9PaWlibEVzeHRCTXpZQQ?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-04T17:20:00Z",
+   "title": "3 takeaways from the Caps loss Oilers and Ovi's gift",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcE1zRm1ObmlfSEFod2Z1WGxQbEFQYzBHMDhYeF9uWUVQaHd6bExVTkVrbm16X005SFF5WXpoX0VkT1VXZXRDNExkc1ZZdG8yYWc1aTVJN0E2aEFIX05UZ1RCRDVHT0REczJsRnNBQXZWU1g2OW53M2cyYlZCcVNCSFFabzNMUjdxTURkR2N5djF1eDRuMVhv?oc=5",
+   "source": "Stars and Sticks",
+   "published": "2026-12-04T17:44:39Z",
    "snippet": "",
    "via": "google"
   },
@@ -129,34 +167,10 @@
    "via": "google"
   },
   {
-   "title": "3 takeaways from the Caps loss Oilers and Ovi's gift",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcE1zRm1ObmlfSEFod2Z1WGxQbEFQYzBHMDhYeF9uWUVQaHd6bExVTkVrbm16X005SFF5WXpoX0VkT1VXZXRDNExkc1ZZdG8yYWc1aTVJN0E2aEFIX05UZ1RCRDVHT0REczJsRnNBQXZWU1g2OW53M2cyYlZCcVNCSFFabzNMUjdxTURkR2N5djF1eDRuMVhv?oc=5",
-   "source": "Stars and Sticks",
-   "published": "2026-12-04T14:11:06Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Connor McDavid is on fire, Vasily Podkolzin on a 40-goal pace, and a goodbye to Alex Ovechkin",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZVUzYXBDa2JhRUQ1anZxNWRTNVJQb2tDWGp1VG9TN2lWMkptTENPYTNieFNuNzZlX2stZ2F0UkdGQjM4MTdKWFE3MWM4eFY3Y2t0S2N0bVJUYkhFN0ttTkVxU0xMdWo2a1NreERMUG1fajE3OTZhS3ktS1hxNXRPaDVnZm1HZWpkZWs3ZlpUYjRVV3dxcXpXdUstdjAtUDJralhvRFYtMjJ1ZkxXM2h1RXJSMVVmYno5UG5sZg?oc=5",
    "source": "Oilers Nation",
    "published": "2026-12-04T14:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Should Target Vladimir Tarasenko & Andrei Kuzmenko",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc1FEVzI2RzNzcWtPN2s4VnV6ei1nREx0VmFobnRWUnp0NXJBcGpUTzk2WElTNUcwMXJwSEFNd2JudU9malJKd18tSWRaWC1DMndRdzBDaWZoTy1CaHBaWGl5ZWNQTE8wa282SlhrSEJBR3hoa3Fld2hVQWRZcGRLVEo3RWtrbDJhM0ZNV3lR?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-04T13:55:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers are going to be a very dangerous team when they get their game sorted out",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEZnM29TNlFSSWJZdWQtVEpXREZob1RjTm9KSFJqQkZ0aTh6Nmt2QmNlUTAzWWJYRUp3NWJsVDdrTk9TNjlpa08tWWtDVVByMGRPUWZTRnNDdThNcC13Z3pIMmZCVVZRelJYb1Q2aEloM2N3RzJ1NGpiVFIwYm02TVZpQkVncEQ2NkZUWmMxV1lPM3hfMU9pRldjNGpBRUE?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-04T13:49:01Z",
    "snippet": "",
    "via": "google"
   },
@@ -175,13 +189,6 @@
    "snippet": "There’s something to be said about a team that is piling up points while still working out the kinks."
   },
   {
-   "title": "Oilers’ McDavid shows off speed to score slick goal",
-   "url": "https://www.sportsnet.ca/nhl/video/oilers-mcdavid-shows-off-speed-to-score-slick-goal/",
-   "source": "Sportsnet",
-   "published": "2026-12-04T03:27:44Z",
-   "snippet": "Watch as Edmonton Oilers forward Connor McDavid shows off his speed by cruising around Washington Capitals Tom Wilson and Martin Fehervary to score a slick goal during the third period."
-  },
-  {
    "title": "QUICK RECAP: Oilers 4, Capitals 2",
    "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-capitals-12-03-26",
    "source": "EdmontonOilers.com",
@@ -190,8 +197,8 @@
   },
   {
    "title": "McDavid, Oilers pay tribute to Ovechkin's 'legendary career'",
-   "url": "https://www.nhl.com/oilers/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career-x1718",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career",
+   "source": "NHL.com",
    "published": "2026-12-03T19:16:04.16Z",
    "snippet": "EDMONTON -- Edmonton Oilers forwards Connor McDavid, Leon Draisaitl, Vasily Podkolzin and defenseman Shakir Mukhamadullin presented Alex Ovechkin with a gift package prior to his final game…"
   },
@@ -218,8 +225,8 @@
   },
   {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
-   "url": "https://www.nhl.com/oilers/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026-x9284",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
+   "source": "NHL.com",
    "published": "2026-12-02T05:34:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
   },
@@ -271,13 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-11-30T21:26:42.833Z",
    "snippet": "EDMONTON, AB – From the moment he stepped on the ice with his new Oilers teammates this past summer during Captain's Skates, the competitiveness and ability of goalie Devon Levi was on…"
-  },
-  {
-   "title": "McDavid, Oilers making most of captain's increased ice time",
-   "url": "https://www.nhl.com/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time",
-   "source": "NHL.com",
-   "published": "2026-11-30T21:11:07.784Z",
-   "snippet": "EDMONTON -- Mike Babcock had an idea of how he was going to deploy Connor McDavid this season and an estimate on the number of minutes the Edmonton Oilers star forward would play per game."
   }
  ]
 }
