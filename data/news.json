@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T05:42:47Z",
+ "updated": "2026-12-04T05:49:32Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (3)",
-  "Google News (87)"
+  "Google News (89)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -42,10 +42,10 @@
    "via": "google"
   },
   {
-   "title": "Oilers 4-2 Capitals (4 Dec, 2026) Game Recap",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LTlk4cUQ5STV4RlpZaEdGV21YWDRkdFhYS3NvOFlsNjAxQ2E1R3gyZERnRVRrZzNDbWhJcnVMZXJ5NVhxTHpHVUFDZUxqQzg2RU5nczAxQ19fclJn?oc=5",
+   "title": "Oilers 4-2 Capitals (Dec 3, 2026) Game Recap",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FakJsX3RhVGotLU9hWTYyQ1l1aWdLS2NoYS1JSjRCZTNQUkRpdU5wSzlWWlg4U1Z3MS1qdU14cDZfM182ZEZlSmkyOVdBam1WTmFYSFVwVHBiZDQ?oc=5",
    "source": "ESPN",
-   "published": "2026-12-04T04:16:04Z",
+   "published": "2026-12-04T04:13:15Z",
    "snippet": "",
    "via": "google"
   },
@@ -54,14 +54,6 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94c1BhcndwZndtMVpwOFFtX3ZTZDZfWThTay1Icmx4YVYxdGY4YnBLLTc2WF8xcEFLQmhYMkZmMlVkTG9iWXNDVnRZa1FRNXNsYW8zRkFIcTEwZzRzT05fUVphU1hCX1hmYWR1RFpZRVNSUQ?oc=5",
    "source": "TSN",
    "published": "2026-12-04T04:12:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Connor McDavid leads Oilers past Capitals for third straight win",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZi1uV3BCVlhlQ2I3enNKM3lWMktEa21icTBQNzVjS08tdDA1NElSc1N6WXRZME5mbW1pTl9jVzRRU1RWY1dKYi1KT3dvS2tQNVZBMVRvSzJ5dkpsMVNmX0wzNWcxMWtEZVY3NkxuRDlaUlJiNzMzaGtGdlZfS0k0cVFQOVJQalBINmlkSnRxbXI5ZktrU2RmdVBaMml4cGdNZlE?oc=5",
-   "source": "CBS Sports",
-   "published": "2026-12-04T04:11:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -164,6 +156,14 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUi1BNVAzQnRXUGxpRFI1cDdNdzVlc2VzZlk5dElHaHlUXzVKWE1fNmdvUElZdmxzQk8zcUlZa0ZidzYyTnJmYm5IOVdfRWtPNnREZzZVWkdTT1NNSV8ydG5EajNfdnZWTl9VTDhDXzF0OG5TdnEwLXdXTlpOcllhSWhwR1RheUFiS093RUlTX01sYmo1dWZYVWFNdkdkMVBUX1o3eGEwUG9UNFU?oc=5",
    "source": "Oilers Nation",
    "published": "2026-12-04T03:11:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Capitals vs. Oilers live updates: Connor McDavid and Leon Draisaitl score as Edmonton defeats Washington 4-2",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObkN3LTUyWFNiZ2NlODJnYk1MeWhPVkliN18tcW0zYm5EVmlrVUdOZ1lrcklPNWFKZEM0dHNyM0V1aVdrWGFBWFpZWnktZlItUWd1VjVwcW82QnVLXzhCY0dfRHhyTnQxaFZ1VHVJWFM2dnhlTkp1eEFES0RidzduQ0MwWEZMRHlpRVVkUXBvRUdBajl2S0l1aGxscWlvY0lVMHJscVJmbkpZbWRRUXhQYl9CcnlJckkwajJKQnhJUGtxVDl3Zl9Ha0t3?oc=5",
+   "source": "RMNB",
+   "published": "2026-12-04T01:01:00Z",
    "snippet": "",
    "via": "google"
   },
