@@ -131,6 +131,18 @@ giveaways, plus a scorebug (score, SOG, period, clock, live/intermission/final) 
 - **McDavid Chase** (Home card and the Chase tab next to Scores): `mcdavid.html` and `data/mcdavid.json`. See below. No Worker route. The browser still cannot call the NHL API.
 - **Notifications inbox:** the header bell (top left) opens `notifications.html`. Unread ids are in `localStorage` key `cbn-alerts-read`. The list is `GET /alerts/log` on the alerts Worker. That Worker change is in `worker/` and is **not** deployed by GitHub Pages. See `worker/README.md`. Until it is deployed the page is empty; `?sample=1` shows labeled examples.
 
+## Stats Updates (News > Stats Updates)
+
+A weekly and a monthly Oilers stats / team-success update, each with its own page.
+
+- **List:** `stats-updates.html` (a News sub-tab) reads `data/stats-updates.json`, newest first. **Pages:** `stats-updates/<id>.html`, static, one per update (`weekly-YYYY-MM-DD` = the Sunday that ends the week, `monthly-YYYY-MM`). Full data per update: `data/stats-updates/<id>.json`.
+- **Weekly** (Mondays 8 AM PT, covers the Mon-Sun before): record and points for the week, results, weekly leaders, season leaders, goalies for the week, games coming up, Pacific Division standings. **Monthly** (the 1st, 8:30 AM PT, covers the month before) adds standings movement (rank, points, 82-game points pace at the start and end of the month), the month's leaders, goalies for the month and for the season, and each Pacific team's points gained in the month.
+- **Builder:** `python3 scripts/build_stats_update.py weekly|monthly [--end YYYY-MM-DD | --month YYYY-MM] [--dry-run] [--force]`. Public NHL API only (reuses the helpers in `scripts/build_weekly_newsletter.py`). Everything is computed from regular-season box scores up to the end of the period and `standings/<date>`, so a past week or month rebuilds exactly as it was.
+- **Automation:** `.github/workflows/stats-updates.yml` (GitHub Actions, free). Cron `0 15 * * 1` and `30 15 1 * *` (UTC; Pacific is UTC-7 year-round), each repeated 3 hours later as a safety net that does nothing if the update already exists. It builds, commits, deploys Pages, and only then sends the push. Run it by hand from Actions > Stats updates: manual runs **never push** unless "Send the push" is ticked.
+- **Push:** alert type `stats` ("Weekly & monthly stats updates" in the alerts panel, on by default like the other alerts, and sign-ups saved before it existed stay opted in; anyone can untick it). `scripts/notify_stats.py <id>` POSTs to `WORKER_URL/notify` (`id: stats:<id>`, so a repeat is ignored by the Worker for 45 days). Tapping it opens `/stats-updates/<id>.html`. Example: `Weekly stats update: Oilers week: 3-1-0, now 21-8-4, 1st in Pacific. McDavid 70 pts. Next: Sun @ CHI 5 PM PT.` `--dry-run` prints the payload without sending.
+- Needs the Worker redeployed (`cd worker && npx wrangler deploy`) so it accepts `type: stats`. Until then the page still publishes and the push step just logs a 400.
+- Tests: `python3 scripts/test_stats_update.py` (offline) and `node worker/test/stats-alerts.test.mjs`.
+
 ## McDavid Chase (`mcdavid.html`)
 
 Connor McDavid's 2026-27 points against Wayne Gretzky's NHL single-season record of 215 (1985-86: 52 goals, 163 assists, 80 games). The home page has a compact card (points to go and a progress bar). Scores, Stats, Standings and Leaders link it as the Chase tab.

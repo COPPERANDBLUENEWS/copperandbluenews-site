@@ -45,6 +45,7 @@
     if (a.type === "lineup") return "Lineup";
     if (a.type === "special_teams") return a.detail?.kind === "penalty_kill" ? "Penalty kill" : "Power play";
     if (a.type === "interviews") return a.detail?.interviewType || "Interview";
+    if (a.type === "stats") return a.detail?.period === "monthly" ? "Monthly stats" : "Weekly stats";
     return {puck_drop: "Puck drop", goal: "Goal", period_end: "Period", close_game: "Close game", final: "Final", odds: "Odds", gameday: "Game day", pregame_60: "1 hour", pregame_15: "15 min"}[a.type] || "Alert";
   }
   function gameHref(a) {
@@ -54,6 +55,7 @@
   }
   function gameLabel(a) {
     if (a.type === "interviews") return a.detail?.count > 1 ? "All interviews" : "Watch interview";
+    if (a.type === "stats") return "Read the update";
     return a.type === "final" ? "Box score" : "Live rink";
   }
   function extraHref(a) {
@@ -156,7 +158,7 @@
       root.innerHTML = `${banner}<p>Couldn't load notifications. Try again in a minute.</p><button type="button" class="btn" id="inboxRetry">Retry</button>${settings}`;
       $("inboxRetry").onclick = () => load(true);
     } else if (!alerts.length) {
-      root.innerHTML = `${banner}<p class="inbox-empty">No alerts yet. 1 hour and 15 minute reminders, puck drop, goals, period ends, close games, power plays, penalty kills, finals, confirmed starting goalies, lineups, and new Pre-Raw and Post-Raw interviews show up here after they're sent.</p>${settings}`;
+      root.innerHTML = `${banner}<p class="inbox-empty">No alerts yet. 1 hour and 15 minute reminders, puck drop, goals, period ends, close games, power plays, penalty kills, finals, confirmed starting goalies, lineups, new Pre-Raw and Post-Raw interviews, and weekly and monthly stats updates show up here after they're sent.</p>${settings}`;
     } else {
       const seen = readIds();
       root.innerHTML = `${banner}<p class="meta inbox-lead">Newest first, grouped by game. Tap one for the details.</p>` + groups(alerts).map(([, items]) => {

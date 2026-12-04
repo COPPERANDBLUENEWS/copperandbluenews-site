@@ -708,3 +708,29 @@ a.lg-chip:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
 .card.game-hub h2{font-size:clamp(1.6rem,4vw,2rem);margin-bottom:8px}
 .game-hub p{margin:0 0 14px;color:#d6deeb}
 .game-hub .btn{color:#fff}
+/* Stats Updates (stats-updates.html and stats-updates/<id>.html) */
+.su-kicker{margin:0 0 4px;color:var(--copper);font:800 11px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.su-title{margin:0 0 2px}.su-sub{margin:0 0 14px;color:var(--muted);font-size:.9rem}
+.su-hero{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:0 0 12px}
+.su-hero div{background:var(--navy2);border:1px solid var(--line);border-top:3px solid var(--copper);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.su-hero b{font:700 1.7rem Oswald,sans-serif;color:var(--orange);line-height:1.1}.su-hero span{color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.05em}
+.su-intro{margin:0 0 16px;color:#d6deeb}
+.su-card{margin-bottom:14px}.su-card .tbl-wrap{margin-bottom:0}
+.su-res{display:inline-block;min-width:2.2rem;padding:1px 7px;border-radius:999px;font:800 .72rem Inter,sans-serif;background:#1c3158;color:var(--text)}
+.su-res.w{background:#1f5a3a;color:#d8ffe8}.su-res.l{background:#5a2323;color:#ffdede}.su-res.o{background:#5a4a1f;color:#ffeec2}
+.su-stand tr.edm td b{color:#fff}
+.su-page .meta{color:var(--muted);font-size:.8rem}.su-back{margin:18px 0 0}.su-back .btn{color:#fff}
+.su-list{display:grid;gap:12px;margin:0 0 14px}
+.su-item{display:block;color:inherit;text-decoration:none;background:var(--navy2);border:1px solid var(--line);border-left:4px solid var(--copper);border-radius:12px;padding:12px 14px}
+.su-item:hover,.su-item:focus-visible{border-color:var(--orange)}
+.su-item.monthly{border-left-color:var(--orange)}
+.su-item .su-badge{display:inline-block;margin-right:8px;padding:1px 8px;border-radius:999px;background:var(--copper);color:#fff;font:800 10px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.su-item.monthly .su-badge{background:var(--orange)}
+.su-item h2{margin:6px 0 2px;font-size:1.15rem;color:var(--text)}
+.su-item .su-meta{color:var(--muted);font-size:.8rem}
+.su-item .su-nums{display:flex;flex-wrap:wrap;gap:6px 16px;margin:8px 0 4px;font-size:.85rem;color:var(--muted)}.su-item .su-nums b{color:var(--text);font:700 1.05rem Oswald,sans-serif}
+.su-item p{margin:6px 0 0;color:#d6deeb;font-size:.9rem}
+.su-lede{color:var(--muted);margin:0 0 14px}.su-filters{margin:0 0 14px}
+.su-empty{color:var(--muted)}
+@media(min-width:760px){.su-hero{grid-template-columns:repeat(5,1fr)}.su-list{grid-template-columns:repeat(2,1fr)}}
+.subtabs{flex-wrap:wrap}

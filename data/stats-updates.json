@@ -1,0 +1,53 @@
+{
+  "updated": "2026-12-03T22:40:51-07:00",
+  "items": [
+    {
+      "id": "monthly-2026-11",
+      "kind": "monthly",
+      "label": "November 2026",
+      "title": "Oilers month in review",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "published": "2026-12-03",
+      "record": "8-5-2",
+      "points": "18/30",
+      "gp": 15,
+      "season": "18-7-4",
+      "rank": 1,
+      "summary": "Oilers November: 8-5-2, now 18-7-4, 1st in Pacific. McDavid led the month with 25 pts. 113-pt pace. Next: Sun @ CHI 5 PM PT.",
+      "url": "stats-updates/monthly-2026-11.html"
+    },
+    {
+      "id": "weekly-2026-11-29",
+      "kind": "weekly",
+      "label": "Nov 23 to Nov 29",
+      "title": "Oilers week in review",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "published": "2026-12-03",
+      "record": "1-2-0",
+      "points": "2/6",
+      "gp": 3,
+      "season": "18-7-4",
+      "rank": 1,
+      "summary": "Oilers week: 1-2-0, now 18-7-4, 1st in Pacific. McDavid 62 pts. Next: Sun @ CHI 5 PM PT.",
+      "url": "stats-updates/weekly-2026-11-29.html"
+    },
+    {
+      "id": "weekly-2026-11-22",
+      "kind": "weekly",
+      "label": "Nov 16 to Nov 22",
+      "title": "Oilers week in review",
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "published": "2026-12-03",
+      "record": "1-2-1",
+      "points": "3/8",
+      "gp": 4,
+      "season": "17-5-4",
+      "rank": 1,
+      "summary": "Oilers week: 1-2-1, now 17-5-4, 1st in Pacific. McDavid 58 pts.",
+      "url": "stats-updates/weekly-2026-11-22.html"
+    }
+  ]
+}

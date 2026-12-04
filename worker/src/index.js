@@ -44,7 +44,7 @@ import * as newsletter from "./newsletter.js";
 import * as newsletterSend from "./newsletter-send.js";
 import * as interviews from "./interviews.js";
 
-const TYPES = store.TYPES; // puck_drop, goal, period_end, final, lineup, odds, gameday, pregame_60, pregame_15, close_game, special_teams, interviews
+const TYPES = store.TYPES; // puck_drop, goal, period_end, final, lineup, odds, gameday, pregame_60, pregame_15, close_game, special_teams, interviews, stats
 const ORIGINS = ["https://copperandbluenews.com", "https://www.copperandbluenews.com"];
 // Known browser push services. Anything else is refused so the Worker can't be used to POST to arbitrary URLs.
 const PUSH_HOSTS = [/(^|\.)fcm\.googleapis\.com$/, /(^|\.)android\.googleapis\.com$/, /(^|\.)push\.services\.mozilla\.com$/,

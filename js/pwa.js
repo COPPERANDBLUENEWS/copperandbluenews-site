@@ -62,6 +62,7 @@
     ["close_game", "Close game (final 5 min)", true], ["special_teams", "Power play / penalty kill", true],
     ["final", "Final score", true],
     ["interviews", "Raw interviews (Pre-Raw, Post-Raw, practice)", true],
+    ["stats", "Weekly &amp; monthly stats updates", true],
     ["odds", "Betting odds <small>(pre-game, 19+ · Play responsibly)</small>", false]];
   const STORE = "cbn-alerts";
   const saved = () => ls.get(STORE) || {};
@@ -96,7 +97,7 @@
         </fieldset>
         <label class="cs-email">Name or email <small>(optional)</small>
           <input type="text" name="email" maxlength="120" autocomplete="email" placeholder="e.g. Connor or you@example.com" value="${(s.email || "").replace(/"/g, "&quot;")}"></label>
-        <p class="cs-consent">You'll get Oilers alerts from The Copper &amp; Blue News, including game alerts and new Pre-Raw and Post-Raw interviews. Turn off anytime. <a href="/privacy.html">Privacy</a></p>
+        <p class="cs-consent">You'll get Oilers alerts from The Copper &amp; Blue News, including game alerts, new Pre-Raw and Post-Raw interviews, and weekly and monthly stats updates. Turn off anytime. <a href="/privacy.html">Privacy</a></p>
         <div class="cs-actions">
           <button type="button" class="btn cs-on">Turn on alerts</button>
           <button type="button" class="cs-off" hidden>Unsubscribe</button>
