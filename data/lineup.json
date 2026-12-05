@@ -292,9 +292,9 @@
   "forwards": [
    [
     {
-     "id": 8477479,
-     "name": "Tyler Bertuzzi",
-     "num": 59,
+     "id": 8478233,
+     "name": "Andrew Mangiapane",
+     "num": 26,
      "pos": "LW"
     },
     {
@@ -304,9 +304,9 @@
      "pos": "C"
     },
     {
-     "id": 8485391,
-     "name": "Anton Frondell",
-     "num": 16,
+     "id": 8477479,
+     "name": "Tyler Bertuzzi",
+     "num": 59,
      "pos": "RW"
     }
    ],
@@ -338,9 +338,9 @@
      "pos": "LW"
     },
     {
-     "id": 8483450,
-     "name": "Ryan Greene",
-     "num": 20,
+     "id": 8485391,
+     "name": "Anton Frondell",
+     "num": 16,
      "pos": "C"
     },
     {
@@ -364,9 +364,9 @@
      "pos": "C"
     },
     {
-     "id": 8478233,
-     "name": "Andrew Mangiapane",
-     "num": 26,
+     "id": 8485554,
+     "name": "Dillon Boucher",
+     "num": 36,
      "pos": "RW"
     }
    ]
@@ -388,29 +388,29 @@
    ],
    [
     {
-     "id": 8484783,
-     "name": "Artyom Levshunov",
-     "num": 55,
-     "pos": "LD"
-    },
-    {
      "id": 8474013,
      "name": "Ian Cole",
      "num": 28,
-     "pos": "RD"
-    }
-   ],
-   [
-    {
-     "id": 8482807,
-     "name": "Ethan Del Mastro",
-     "num": 38,
      "pos": "LD"
     },
     {
      "id": 8483506,
      "name": "Sam Rinzel",
      "num": 6,
+     "pos": "RD"
+    }
+   ],
+   [
+    {
+     "id": 8483466,
+     "name": "Kevin Korchinski",
+     "num": 14,
+     "pos": "LD"
+    },
+    {
+     "id": 8484783,
+     "name": "Artyom Levshunov",
+     "num": 55,
      "pos": "RD"
     }
    ]
@@ -444,8 +444,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
     "what": "line combinations",
-    "basis": "Last Game (2026-12-03)",
-    "updatedAt": "2026-12-04T15:25:07.001Z"
+    "basis": "Kalen Lumpkins",
+    "updatedAt": "2026-12-05T00:41:47.886Z"
    },
    {
     "name": "DailyFaceoff",
@@ -455,20 +455,20 @@
   ],
   "goalie": {
    "starter": {
-    "id": 8481519,
-    "name": "Spencer Knight",
-    "num": 30,
-    "pos": "G"
-   },
-   "status": "Unconfirmed",
-   "backup": {
     "id": 8482123,
     "name": "Drew Commesso",
     "num": 33,
     "pos": "G"
    },
+   "status": "Unconfirmed",
+   "backup": {
+    "id": 8481519,
+    "name": "Spencer Knight",
+    "num": 30,
+    "pos": "G"
+   },
    "note": null
   }
  },
- "updated": "2026-12-04T19:46:38Z"
+ "updated": "2026-12-05T02:09:45Z"
 }
