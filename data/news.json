@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T02:09:41Z",
+ "updated": "2026-12-05T03:40:52Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (6)",
-  "Google News (93)"
+  "Sportsnet (5)",
+  "Google News (94)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -50,7 +50,7 @@
    "via": "google"
   },
   {
-   "title": "BLOG: Andersen takes part in practice, making strides towards returning with Oilers",
+   "title": "BLOG: Andersen takes part in practice, making strides towards returning with Oilers | Edmonton Oilers",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbDQtTGhxNjI2ZFVmbTJsZjd3Zl9kRHBmV2JkQmUzMlc4cnJkdjJUUkRMazMzRHZzeXpNNDhWaEtFcm1YdWhZa2pxcGhEVzJQMVVXS3JXYVJQNEVfUDhES3lWODQxVU1PMnhEOGdaRm5wT0g1LTdVUmgxcEpGUk82RTBnSXB3cUxfRGNvY2pGX29OUWF6Sjh2TXc2ZHpvcEFlbDI1SVNMOEhPQkpxVllVaEhMSQ?oc=5",
    "source": "NHL.com",
    "published": "2026-12-04T22:41:15Z",
@@ -70,6 +70,14 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2Y2NQdjJWSzMzdHIzRWxJc3M3VEZIMlRxWU9qeXo0VDdYczJJeHVGM252NUpGN2t5UmRYSV9UcU40dzlkem5qMkxwTWJWVktobUNR?oc=5",
    "source": "شبكة تواصل الإخبارية",
    "published": "2026-12-04T22:28:46Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Reports reveal two failed Oilers moves to bolster forward group",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVndhRTlUQzBxN2FPVnl4RVFlRkUyR2szOHBNajJFeDFRVlpKM2VXVnZrZWFnZ0s2LUNvaTh6cWFRYUJPaXIyMUo0TWczVU52dWZrcW42SDhSalZ4dktYT2o4S2tacksyNzFRVjBSd2JNaXR0MzAtdU5CcnQxV2ZtT3lRVDlZWlhEVXlnWGM3dHZfOTVBTXhEQWllZU5KMDZu?oc=5",
+   "source": "HockeyFeed",
+   "published": "2026-12-04T22:13:34Z",
    "snippet": "",
    "via": "google"
   },
@@ -106,14 +114,6 @@
    "via": "google"
   },
   {
-   "title": "New York Rangers at Edmonton Oilers - NHL Game Summary - Nov 09, 2026 | USA TODAY",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLVFRVkU2UmFUTGwyMWNmVUw0Z3lmUUpDYm9kZmxjRUYtUDkzaTlsWHdNS09oTDV5a0NMRzBzSVFrUEJGb043LXBleG1CbktNcUxkb1hHeFp1RnJVdi04NkpZZ2xGOFd2YVB2R1duTzhUQjVEcnprWjFzNUpMdFJoaTNvc25CbUh5OVFYWnpSclNKS01RSWxGZURfQ2VRRzBiUm92a3NqQ3RPMmJ6OE5KUk9vUHNwT2JDa0Zid1pqd293X0FkMndfVG1NX1lVU0NObC1Uc2RaRTA2Zw?oc=5",
-   "source": "Cincinnati Enquirer",
-   "published": "2026-12-04T21:05:32Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "CFL roundup: Elks re-sign Robustelli, Argos extend Canadian lineman Kongbo",
    "url": "https://www.sportsnet.ca/cfl/article/cfl-roundup-elks-re-sign-robustelli-argos-extend-canadian-lineman-kongbo/",
    "source": "Sportsnet",
@@ -130,18 +130,11 @@
   },
   {
    "title": "Capitals Look To Bounce Back From Edmonton Loss Against Struggling Flames",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVjk4U3F4SDhsbXViQlpzWTRuTS11SFhybmpOV2ZlVnc5RWY5WFZWTnNrNXV0UjdaejlvaWo5REJ1eWRsQ0NjLWJOUHR3ZHM4Mlc3VGhFd2w4NWVKZHJKUlppYUxPeXd5aGM3R3AwWmFVZVJUN0M4bnBuMENUeTFkWjdGcXlVQUVKSTlzTlJwRGVuRmJhbHFIa3pQdzU2MEhwSUpINlcwTkZqMlJ2NDRsTERYR0lLMXVFZ3kyNkt3bko2b25IaXNaYjNQenU?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-04T20:47:56Z",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY2xtaXBTaTJoS2IxWU9meEtYbnlycUkwa0tfdlhYbTN4MVpxM0lKZ0UyZ0s1WlZlaDQwNkNfLVJYVWtKUWNQb2h1RHYzLWRXWHVzaWUyNU9hZGZvYmthZTNlM1hfWURJd2plcU9Vc19DMDFKYmJyZXl3NG5UeGQxdVNqWVFONUtFc3c?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-04T20:45:04Z",
    "snippet": "",
    "via": "google"
-  },
-  {
-   "title": "‘He brings a lot to our group’: Babcock on Andersen nearing return",
-   "url": "https://www.sportsnet.ca/nhl/video/he-brings-a-lot-to-our-group-babcock-on-andersen-nearing-return/",
-   "source": "Sportsnet",
-   "published": "2026-12-04T20:28:27Z",
-   "snippet": "Edmonton Oilers head coach Mike Babcock and goaltender Frederik Andersen speak to the media after practice on the the status of Andersen."
   },
   {
    "title": "Edmonton Oilers Hire Maki Jenner to Fill Tony Brar's Spot",
@@ -190,8 +183,8 @@
   },
   {
    "title": "McDavid, Oilers pay tribute to Ovechkin's 'legendary career'",
-   "url": "https://www.nhl.com/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career-x1718",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-03T19:16:04.16Z",
    "snippet": "EDMONTON -- Edmonton Oilers forwards Connor McDavid, Leon Draisaitl, Vasily Podkolzin and defenseman Shakir Mukhamadullin presented Alex Ovechkin with a gift package prior to his final game…"
   },
@@ -218,8 +211,8 @@
   },
   {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
-   "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026-x9284",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-02T05:34:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
   },
@@ -278,6 +271,13 @@
    "source": "NHL.com",
    "published": "2026-11-30T21:11:07.784Z",
    "snippet": "EDMONTON -- Mike Babcock had an idea of how he was going to deploy Connor McDavid this season and an estimate on the number of minutes the Edmonton Oilers star forward would play per game."
+  },
+  {
+   "title": "Draisaitl scores in OT, Oilers stun Kraken with late rally",
+   "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026",
+   "source": "NHL.com",
+   "published": "2026-11-29T07:07:00Z",
+   "snippet": "SEATTLE — Leon Draisaitl scored 10 seconds into overtime, and the Edmonton Oilers rallied back from a two-goal deficit in the third period for a 3-2 win against the Seattle Kraken at…"
   }
  ]
 }
