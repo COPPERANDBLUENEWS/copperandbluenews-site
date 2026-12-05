@@ -278,6 +278,12 @@
  },
  "scratches": [
   {
+   "id": 8482759,
+   "name": "Viljami Marjala",
+   "num": 57,
+   "pos": "L"
+  },
+  {
    "id": 8478013,
    "name": "Jake Walman",
    "num": 96,
@@ -470,5 +476,5 @@
    "note": null
   }
  },
- "updated": "2026-12-05T02:09:45Z"
+ "updated": "2026-12-05T20:26:03Z"
 }
