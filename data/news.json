@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T20:26:01Z",
+ "updated": "2026-12-05T20:55:33Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (2)",
-  "Google News (89)"
+  "Google News (88)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -66,6 +66,14 @@
    "via": "google"
   },
   {
+   "title": "Bold move from Edmonton Oilers, skilled centre brought up to help stop bottom line bleeding",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2lpSnFsV1o3T3JZeDJRUUZjOXpkTXAtLVFqQ3BITF9qZHgyXzBDdll6RnFfbnJ1MGpQeE4xVW5md1A3WnFmdmtwTC04eDZneDFNM1Q1LUtxeUs4MkVMd3p2Tzk5MWRoZjhPci1nNDEySWgzMTFka2ViMHdnYzZLWE5kRWpoZldLOXNTMkN6OFpXM3RKQThkcTNlUGJha1dIeUFaVlpnUUlxVnhZUnEtVFMxcUVDbDA?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-05T17:48:34Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Former Edmonton Oilers Stanley Cup Champion Joe Murphy",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaVdzejBjRXJJVWdwTzFlU3FNdC1YUmJrX1hDSWg1aVhSc3dxTExnd2s3NmNfQXRwV1l5dEdnTHM4ZkJhTVFIWW9COTNIT0oxSThDcWQ2UEU4WE1MMVB5UHpBZElOLUI5Uy16aDJYVzFsOEk4cUYxNnVSd210REhZdUdDcXA1UFlrVWtaUkNteTRHZ0dTU2xmeEEyRm04VlJMczFSNGgzZFR4U3VsV1dNNTM4QkQ1SzRfQzZ3YWNtcnJ1RFljMU4ydG12ZmlLcjJUR1Nwamln?oc=5",
    "source": "Culture Alberta",
@@ -86,14 +94,6 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZzAxLUtLbklqeVB1OHQtQXVUb2lqc012UkM5QmRTdE15RHdXZml6cDFsVlZXZnFjMTdVSTh6bHYtalMtWldQUFpUbVZObGo2N2tFZ1pVZjhId2YyYml0cjdzX1o0b1NnVHBFMUlyYnVmZzV3a2hjYjVRUlJCTHR5Z0taWE9TR1RoZUItdw?oc=5",
    "source": "Yahoo Sports",
    "published": "2026-12-05T17:11:04Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Bold move from Edmonton Oilers, skilled centre brought up to help stop bottom line bleeding",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jMDE3S0U2RWxjRm15Mi00S255SzdvT2RlTGxxZFBMRU15N19UN1hrSGUzV0JsNlRneV9KMy03U3VMNWRQa0FtM3JWNDNlMlo4b0p6SVlvVkRuZWtrRmNpRWp4MkZsVzBIUnotNUNWMUtTbVdEQ1p4QVkwR1hJYVU?oc=5",
-   "source": "Yahoo News Canada",
-   "published": "2026-12-05T17:07:33Z",
    "snippet": "",
    "via": "google"
   },
@@ -211,8 +211,8 @@
   },
   {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
-   "url": "https://www.nhl.com/oilers/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026-x9284",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
+   "source": "NHL.com",
    "published": "2026-12-02T05:34:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
   },
