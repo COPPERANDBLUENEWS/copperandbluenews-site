@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T12:38:51Z",
+ "updated": "2026-12-05T15:45:09Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (4)",
+  "Sportsnet (1)",
   "Google News (97)"
  ],
  "errors": [
@@ -10,10 +10,82 @@
  ],
  "items": [
   {
+   "title": "Connor McDavid welcomed Russia’s hockey reinstatement as Edmonton Oilers teammate Vasily Podkolzin shares",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQa0FzLWVQLVRZSUlaSm1GT0YtVlJKZ182MVZrcG5lTXo2QmRHOFcyblZ5OFM3Rk12SmR0cHRiRzhuYkt5N1pHbTZBcXllX2FCemNma29XVXAzYlJoUFdjZk56YUpGcnlLa1pNbHBuaFBWTmhkQmpyT3JRVk1EbWRkQnBSUzRSX3Y1LWZoZVlNVC1fbk5jUzI5N24tRUFpYnNCdWV3VW5qTmx0VkRTN2RwX3dxRVhpZ1Z3Mi0xN0QzNlpMQk5HQ2o3S3dxcEhEQ1BITWdEZklJNEtBN3F0U2p5SEJxRmtVcHlWdENtSWxsUVFWalVZYTFhY205dVBfcXYwZjFheVFHRlhaVzNTMjNOY09DY3hfcldRa051ZUtiWHJyS1lRNEHSAasCQVVfeXFMT1dCZmJseGZhVlFLbmZSem8zdTAtTmxMb2dydjAzWF9KQnlpU0pBRGgtVnY0aGtaWFhGSVpiR2g1ckdadHdGNlM3dTlxRFppUG9yVHRfMTVXWTNaWXhBMi1DbUd5dG0zUEdpX0F2WU5WZlNDaWtnTTNZSjEzRHpfRlBvNVVFQzNicGVXVTJfaEF3b25Xdm5MSE5yMDJsdkVRYzhUWWU0ZDRvcUc2V3VhZkhydkhKX1BZNVFnMzM0NUxWZ2NDeUIzd0RhNjd5bjFyUDk5amZIUDhfWUR4Z0tCTnB6dGhFdUJDUmJuRTNITndvRVBjS1c3d0NJNEo1UjlJeFRqaWotSmw1QVVlbDRHdUl0MUphNVVSMFJoRjYySDJrRnNIUHhROHJBTGc?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-05T14:44:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "3 Things: Goaltending the name of the game in Edmonton Oilers’ rise to prominence",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT1UyWVpLVnZDWi1NSXBCWVRkcWwzQlpnR3AtOFlWejhPanNzSlQ0MnBCZVVCSW14bWtWSjNQRVJLZXhNS3ZNeEdESVA4bTlvcXdFOVRUc2JmWmx1NF8wX0JFSG9BdkRiNXY3aFBZeVBYRzlCUThzM2MtNmZyTVQ1M1U3RW1PZ1NPY1J5LUVJc2Z5ZlgzYmM3X0ZwNUFEYng2R1JzSmdXMTF0YUd5aUNMaGNodUJXSTU3UFVLVlpBYVlyeUZzanY1N1NBbURiZXVnUy1LTQ?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-05T14:11:43Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Two trades by Stan Bowman are saving the Edmonton Oilers’ bacon just now",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1RPQ1FhdG1WbE5saEtVZFdYU1VLZVBJcHFqeENPcjRzMFBxVDJnVlNtdW1INFVaZDhrdDgzbWZCRTdxZk9iRzhPLTVOSW03azZGZ19Sc0lNUUdjOXRoNHd1OEZCd3lVeG9QcTZPalNtNVZSOUstTkRHZjNQLTNtdldOQ0FFcDhkM21GcURlUjdVY0hhWmNLUGlNM2dBeDhBU0E?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-05T14:00:20Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "How the Blackhawks’ rebuild compares to the Oilers’ Decade of Darkness",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeW4zMUlxNUlaU01Va2lPTndGQXM1NFcxQ3B0azJlNXdYblV4c3dBMU9rOVhpMExPYTZ2RlpncXFlOS1ZSjVCSWxqaTdFRXQtTUtiVVV2eWxxWFJ0SW1BQ25hbTZjLVdBRnM1R3BrNFEzQXA0ZjJWcHhwZjFZNFFnTXFqekUtb21tdk1zRHJpZTU4ZkEwWVE?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-05T14:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Dear Santa: Edmonton Oilers 2026 Christmas Wish List",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSGVoWHhjQXR1WTF0elREdXVrblRmRnNLbVFkQ3gwNHZqempvT2cyT0JzbHZOWURDc2ZMaTljR2VYeWhYaHJKSExxSFVyMko4cFJvOVBvUkRCWU1CdzhuMVlzdlF5NDVQaFN6UmstcUdWQS00clF4SjdEZ2F4MGRVSnVCeXFqd28x?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-05T13:45:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Former Bruins Fan Favorite Is Ice-Cold With The Oilers",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbzhiUzI3TUFzQ0xzRXJ4Wlk4OG50NGRHZ0FYWXlBTWxxTkRTeUtMTmlLanJXZkpuRVIwc1hvM3dqSXJMM2szcm9zOEJrdk1IUU9GOFd3QWFSemlMWjJ4VjZ4OWpXbG05N1pGLVdjTXE4eHAwa05kTHFFLUZsRnp6Mjg5ZWdlVmdVdDU4UTNIR2RReU5zam5rYXIwMUxuSzMzclVfckc1RmFyTmhCSGNV?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-05T13:19:29Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "What Frederik Andersen’s Return Could Mean for the Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXpELXFhUnY1QjRycmFfYzdmUk9PVVo3T0Rfd2hPeEpHTThPTlgzaDR2dENKMFlkUHU0OG52VjFUYTd3U2ZtQ2ZVR2t6dEZES0FINjg2Y1kwNWNCRjRjbmFDOUpVVVZwLXNNTE9ic3Qta1hJTG45b3Q5LTBHNmdJYXpoY3ZWNHRMbWk4?oc=5",
+   "source": "Inside The Rink",
+   "published": "2026-12-05T12:47:11Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Edmonton Oilers top 20 prospects: Isaac Howard tops winter 2026 ranking",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdVNib09SejdWM2FfbnpOX1MyemFrbjVUV21hbnBiZVN2a0xXX1NSaVhteWE5UHFNR1k1SWU1NzVsb21ZSnJzN3NfeU54VnZzYkM1VmNvYjUxUDQzeHBuQ1JBTVlUUnFaOHBUSHVUOW1TQmlLZEJ3UE1XNlN6eTY0X0VtbXI0VVdtU3NrTFNtOEVYd1Qwc3AwN09yS0dsc3FlSklya1U1aDI?oc=5",
    "source": "The New York Times",
    "published": "2026-12-05T12:20:19Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Five Oilers questions ahead of their five-game road trip",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWVVUeU5CV0o5RU1JZngzMHpwSFVzZTluWlBqQ0RtSmZwQV93RUhKd24xbTBRVk81RWx3VVk2Und3eTFWWlh5Rmwwem5PWHJRZFRVM005Um9KcjZGcDA2eUdFRXh3Yzd0OXlnN21vcjNTTndCVUxIS244OHZkWHZYMkVWMzlQRUVVVjdsNmFHN0o2dw?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-05T12:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers on Track to Win Division & Latest News and Rumours",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQkxLM2wzWEV0enhRNzFiVGYyU0Q1VDgxQ0FQOW9hbFNremlXdVFuMTBTdEc2cDVrZTJBTzNnRWVscm13Z3dpbzJ4RkNmRlBUUUgzbkM3NGNrMTM1bENEWlEtMktIMTlDMmxJdndicHd3YXR1UE5lTWdZMlpsQlVsMg?oc=5",
+   "source": "Substack",
+   "published": "2026-12-05T11:32:30Z",
    "snippet": "",
    "via": "google"
   },
@@ -58,22 +130,6 @@
    "via": "google"
   },
   {
-   "title": "Watch Chicago Blackhawks vs Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tRllqVHlUVVZEYjZjUE01SkhpY21sUjFxN211R3FxalR0eWNzRVFjMGpvUTFhTEJTc1dVX05uUFM4OHUzbEIwb2w1UnVza1E5cGZFaDM0SHN4XzdGSmhzdmxwdnhwWXhwVlJ1Ulp2eF9nN2hUb3NhTnU2VWI?oc=5",
-   "source": "Fubo",
-   "published": "2026-12-05T08:12:25Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Two trades by Stan Bowman are saving the Edmonton Oilers’ bacon just now",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1RPQ1FhdG1WbE5saEtVZFdYU1VLZVBJcHFqeENPcjRzMFBxVDJnVlNtdW1INFVaZDhrdDgzbWZCRTdxZk9iRzhPLTVOSW03azZGZ19Sc0lNUUdjOXRoNHd1OEZCd3lVeG9QcTZPalNtNVZSOUstTkRHZjNQLTNtdldOQ0FFcDhkM21GcURlUjdVY0hhWmNLUGlNM2dBeDhBU0E?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-05T05:35:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Why the Edmonton Oilers could move Trent Frederic to the Montreal Canadiens",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX29WWEh4WFJSQzhRakVKMmY2T1dibGFIb0tpSTExaDdTOERUZm9BMmRkcnA1anQzVktjZ2F4ZTVaQ0tzMUJTTXVtZ1FLRllsbXo5VjZITHh5aXdkVWc0S1lVbVBTWF9PbmFCd2Z1Z3YtMDZmR0sxU1hkODRrQkhod0VPTDN3TjFhVzdXdXpKYS1SbXB6UVQ4eUJzeThDRUFwb3BjTVJyekxQVk8xQ0l5cg?oc=5",
    "source": "Oil On Whyte",
@@ -98,88 +154,25 @@
    "via": "google"
   },
   {
-   "title": "Fewer fans attending Oilers home games",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Vc29Bb1hheXgxb0lrdnA3bk5zeWJlSnVRQ0gzdmlJdDNLNWxpaUZ3akJQcmFVbEdlS2Rkc2FCY01rSElTZlBDdER0YlpFQTlpaTBZYzRMLTVhZlhPMmh2clF0UkNicDljVWx4Wkk1LUFKTFFIc0JZUmtfVFdmdw?oc=5",
-   "source": "Yahoo News Canada",
-   "published": "2026-12-04T23:02:08Z",
-   "snippet": "",
-   "via": "google"
+   "title": "Oilers’ depth aiming to defend, defer as top guns drive offence",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-depth-aiming-to-defend-defer-as-top-guns-drive-offence/",
+   "source": "Sportsnet",
+   "published": "2026-12-04T22:37:15Z",
+   "snippet": "Of late, the Oilers’ plan has been to defend and defer until the big boys come to the rescue. But when your big boys are named Connor McDavid and Leon Draisaitl, maybe that’s a feasible…"
   },
   {
-   "title": "Baby step: Goalie Frederik Andersen joins Oilers practice for first time this season",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkU5LWhjelZBem5UX08xQmtkbVdvRHRqSHgwT04wcVJDbjU5SDdLZWdfZEsxTGZDQXBlT0prWFhKN21NMzlNVW92Tkt2WVBrU1dzM0U2RElILXFiUEVOdVNoQzJsZjNvbzJYckstNnJIVlpleUpDMEpLOEp5UU40aGV6emY4MWd5UDVtSmVfakI5RkxYLXVfNlFmNEZmbk5tTTdoRFhoOVlTUQ?oc=5",
-   "source": "Telegraph-Journal",
-   "published": "2026-12-04T22:53:20Z",
-   "snippet": "",
-   "via": "google"
+   "title": "BLOG: Andersen takes part in practice, making strides towards returning with Oilers",
+   "url": "https://www.nhl.com/oilers/news/blog-andersen-takes-part-in-practice-making-strides-towards-returning-with-oilers",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-04T22:20:49.676Z",
+   "snippet": "EDMONTON, AB – The recovery process for Frederik Andersen this season hasn’t been straight forward, but the ‘Great Dane’ finally feels like he’s in a spot to make some real progress toward…"
   },
   {
-   "title": "BLOG: Andersen takes part in practice, making strides towards returning with Oilers | Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbDQtTGhxNjI2ZFVmbTJsZjd3Zl9kRHBmV2JkQmUzMlc4cnJkdjJUUkRMazMzRHZzeXpNNDhWaEtFcm1YdWhZa2pxcGhEVzJQMVVXS3JXYVJQNEVfUDhES3lWODQxVU1PMnhEOGdaRm5wT0g1LTdVUmgxcEpGUk82RTBnSXB3cUxfRGNvY2pGX29OUWF6Sjh2TXc2ZHpvcEFlbDI1SVNMOEhPQkpxVllVaEhMSQ?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-04T22:50:24Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Connor McDavid reportedly buys nearly $7M home near Newmarket",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaC1pUnBjZ2lvcEhwNGtaNnREWjlXOUUtYmhGTXByNjQtSlJKOS1VUmdOSzNWWDNrWW1DaHJxY0hkUXliZEhhaGd5ZkozTWhramNES3hVUVVTT281emVkSV9waDlUUU4tTlljOHkxNEhIbjNRZ1Zfb2ZqR28yUzdvOEk4U0luZFZGNC11V1dxZWd6b0huYWVaempFREo0VENXSk5hNjRjZnRoaG9hWnFHWg?oc=5",
-   "source": "OrilliaMatters.com",
-   "published": "2026-12-04T22:48:26Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers' depth aiming to defend, defer as top guns drive offence",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT25Nc3BiZFJMemlkWFN5N1c5NWJkN2xaOHpYbU5mZXFYclFrTDRCNjZkUVJ2aUd6OE9hWWFURzVFOVE2ZXllWWl3Rk5Nckt3QTVXZGxLdUZvNHQyRUNtMktrMXJybUNQc2RvejdaVS13MnBHd3FidVdXNnZKNXptZ1dVeEJxTktxcDkzZXd2cXplc3pnQTRnRV9BZ0gzckl6?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-12-04T22:41:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers’ Mike Babcock points out Edmonton’s weakness despite 4-2 win over Capitals",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2Y2NQdjJWSzMzdHIzRWxJc3M3VEZIMlRxWU9qeXo0VDdYczJJeHVGM252NUpGN2t5UmRYSV9UcU40dzlkem5qMkxwTWJWVktobUNR?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "published": "2026-12-04T22:28:46Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Reports reveal two failed Oilers moves to bolster forward group",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVndhRTlUQzBxN2FPVnl4RVFlRkUyR2szOHBNajJFeDFRVlpKM2VXVnZrZWFnZ0s2LUNvaTh6cWFRYUJPaXIyMUo0TWczVU52dWZrcW42SDhSalZ4dktYT2o4S2tacksyNzFRVjBSd2JNaXR0MzAtdU5CcnQxV2ZtT3lRVDlZWlhEVXlnWGM3dHZfOTVBTXhEQWllZU5KMDZu?oc=5",
-   "source": "HockeyFeed",
-   "published": "2026-12-04T22:13:34Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Andersen back on ice practicing with Oilers; no timetable for return",
+   "title": "Andersen back on ice practicing with Oilers, no timetable for return",
    "url": "https://www.nhl.com/news/edmonton-oilers-frederik-andersen-injury-status-report-december-4-2026",
    "source": "NHL.com",
    "published": "2026-12-04T21:37:29.207Z",
    "snippet": "EDMONTON -- Frederik Andersen took part in practice with the Edmonton Oilers on Friday for the first time since having offseason knee and hip surgeries. The 37-year-old goalie, who signed a…"
-  },
-  {
-   "title": "Oilers goalie Frederik Andersen returns to practice",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-goalie-frederik-andersen-returns-to-practice/",
-   "source": "Sportsnet",
-   "published": "2026-12-04T20:55:55Z",
-   "snippet": ""
-  },
-  {
-   "title": "Oilers’ Zach Hyman will not travel with team on road trip",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-zach-hyman-will-not-travel-with-team-on-road-trip/",
-   "source": "Sportsnet",
-   "published": "2026-12-04T20:06:16Z",
-   "snippet": ""
-  },
-  {
-   "title": "Three Jets prospects named to Sweden’s world-juniors roster",
-   "url": "https://www.sportsnet.ca/world-juniors/article/three-jets-prospects-named-to-swedens-world-juniors-roster/",
-   "source": "Sportsnet",
-   "published": "2026-12-04T14:40:24Z",
-   "snippet": "Sweden has announced the roster that will look to repeat as gold medalists at the 2027 World Junior Championship in Edmonton and Red Deer later this month."
   },
   {
    "title": "McDavid extends goal streak to five, Oilers hang on to defeat Capitals",
@@ -197,8 +190,8 @@
   },
   {
    "title": "McDavid, Oilers pay tribute to Ovechkin's 'legendary career'",
-   "url": "https://www.nhl.com/oilers/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career-x1718",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career",
+   "source": "NHL.com",
    "published": "2026-12-03T19:16:04.16Z",
    "snippet": "EDMONTON -- Edmonton Oilers forwards Connor McDavid, Leon Draisaitl, Vasily Podkolzin and defenseman Shakir Mukhamadullin presented Alex Ovechkin with a gift package prior to his final game…"
   },
@@ -225,8 +218,8 @@
   },
   {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
-   "url": "https://www.nhl.com/oilers/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026-x9284",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
+   "source": "NHL.com",
    "published": "2026-12-02T05:34:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
   },
@@ -278,6 +271,13 @@
    "source": "EdmontonOilers.com",
    "published": "2026-11-30T21:26:42.833Z",
    "snippet": "EDMONTON, AB – From the moment he stepped on the ice with his new Oilers teammates this past summer during Captain's Skates, the competitiveness and ability of goalie Devon Levi was on…"
+  },
+  {
+   "title": "McDavid, Oilers making most of captain's increased ice time",
+   "url": "https://www.nhl.com/news/edmonton-oilers-making-most-of-connor-mcdavids-increased-ice-time",
+   "source": "NHL.com",
+   "published": "2026-11-30T21:11:07.784Z",
+   "snippet": "EDMONTON -- Mike Babcock had an idea of how he was going to deploy Connor McDavid this season and an estimate on the number of minutes the Edmonton Oilers star forward would play per game."
   }
  ]
 }
