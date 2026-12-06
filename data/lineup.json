@@ -77,21 +77,21 @@
   ],
   [
    {
-    "id": 8483455,
-    "name": "Isaac Howard",
-    "num": 53,
+    "id": 8479365,
+    "name": "Trent Frederic",
+    "num": 10,
     "pos": "LW"
+   },
+   {
+    "id": 8482759,
+    "name": "Viljami Marjala",
+    "num": 57,
+    "pos": "C"
    },
    {
     "id": 8486161,
     "name": "Owen Michaels",
     "num": 43,
-    "pos": "C"
-   },
-   {
-    "id": 8479365,
-    "name": "Trent Frederic",
-    "num": 10,
     "pos": "RW"
    }
   ]
@@ -181,10 +181,10 @@
     "pos": "R"
    },
    {
-    "id": 8483455,
-    "name": "Isaac Howard",
-    "num": 53,
-    "pos": "L"
+    "id": 8482703,
+    "name": "Colton Dach",
+    "num": 34,
+    "pos": "C"
    },
    {
     "id": 8479365,
@@ -193,10 +193,10 @@
     "pos": "C"
    },
    {
-    "id": 8482703,
-    "name": "Colton Dach",
-    "num": 34,
-    "pos": "C"
+    "id": 8475218,
+    "name": "Mattias Ekholm",
+    "num": 14,
+    "pos": "D"
    },
    {
     "id": 8478854,
@@ -243,16 +243,14 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Projection is based on the Last Game (2026-12-03) lineup until morning skate or practice updates."
- ],
+ "notes": [],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Last Game (2026-12-03)",
-   "updatedAt": "2026-12-04T15:47:32.223Z"
+   "basis": "Bob Stauffer",
+   "updatedAt": "2026-12-06T16:47:38.600Z"
   },
   {
    "name": "DailyFaceoff",
@@ -267,20 +265,20 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Unconfirmed",
+  "status": "Confirmed",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
    "num": 35,
    "pos": "G"
   },
-  "note": null
+  "note": "Levi will start Sunday in Chicago. "
  },
  "scratches": [
   {
-   "id": 8482759,
-   "name": "Viljami Marjala",
-   "num": 57,
+   "id": 8483455,
+   "name": "Isaac Howard",
+   "num": 53,
    "pos": "L"
   },
   {
@@ -298,9 +296,9 @@
   "forwards": [
    [
     {
-     "id": 8478233,
-     "name": "Andrew Mangiapane",
-     "num": 26,
+     "id": 8485391,
+     "name": "Anton Frondell",
+     "num": 16,
      "pos": "LW"
     },
     {
@@ -344,9 +342,9 @@
      "pos": "LW"
     },
     {
-     "id": 8485391,
-     "name": "Anton Frondell",
-     "num": 16,
+     "id": 8482172,
+     "name": "Landon Slaggert",
+     "num": 84,
      "pos": "C"
     },
     {
@@ -370,9 +368,9 @@
      "pos": "C"
     },
     {
-     "id": 8485554,
-     "name": "Dillon Boucher",
-     "num": 36,
+     "id": 8478233,
+     "name": "Andrew Mangiapane",
+     "num": 26,
      "pos": "RW"
     }
    ]
@@ -408,9 +406,9 @@
    ],
    [
     {
-     "id": 8483466,
-     "name": "Kevin Korchinski",
-     "num": 14,
+     "id": 8482807,
+     "name": "Ethan Del Mastro",
+     "num": 38,
      "pos": "LD"
     },
     {
@@ -457,8 +455,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
     "what": "line combinations",
-    "basis": "Kalen Lumpkins",
-    "updatedAt": "2026-12-06T02:54:36.686Z"
+    "basis": "Charlie Roumeliotis",
+    "updatedAt": "2026-12-06T15:54:30.124Z"
    },
    {
     "name": "DailyFaceoff",
@@ -473,15 +471,15 @@
     "num": 30,
     "pos": "G"
    },
-   "status": "Unconfirmed",
+   "status": "Likely",
    "backup": {
     "id": 8482123,
     "name": "Drew Commesso",
     "num": 33,
     "pos": "G"
    },
-   "note": null
+   "note": "Knight is expected to start vs. Edmonton on Sunday. "
   }
  },
- "updated": "2026-12-06T11:49:09Z"
+ "updated": "2026-12-06T20:27:52Z"
 }
