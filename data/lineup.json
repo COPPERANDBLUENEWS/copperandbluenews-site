@@ -461,20 +461,20 @@
   ],
   "goalie": {
    "starter": {
-    "id": 8482123,
-    "name": "Drew Commesso",
-    "num": 33,
-    "pos": "G"
-   },
-   "status": "Unconfirmed",
-   "backup": {
     "id": 8481519,
     "name": "Spencer Knight",
     "num": 30,
     "pos": "G"
    },
+   "status": "Unconfirmed",
+   "backup": {
+    "id": 8482123,
+    "name": "Drew Commesso",
+    "num": 33,
+    "pos": "G"
+   },
    "note": null
   }
  },
- "updated": "2026-12-05T20:26:03Z"
+ "updated": "2026-12-06T02:43:57Z"
 }

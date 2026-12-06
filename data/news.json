@@ -1,14 +1,22 @@
 {
- "updated": "2026-12-06T02:19:16Z",
+ "updated": "2026-12-06T02:43:53Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (2)",
-  "Google News (88)"
+  "Google News (89)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Oilers being carried by stars entering Blackhawks clash",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTkJxTk9FVXl0YmprTmgwX3Ytc1gwc2t6WmkxTUs3blA1U01kYzY5UmdwdU5ERUJzV2F3WURyYWk2WlZTZFZ1RW1qQkJqTkN0UzRfamxMdmxNXzJpZVZOajNIcE9yM1dzNndUUFBKQlFzRGhXNFJBemlqbHdacEpaVHU3VG9IMWhzbGJ2akV3YkxVY2c?oc=5",
+   "source": "Field Level Media",
+   "published": "2026-12-06T02:38:42Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Matheson: Edmonton Oilers are a one-line team and they know it",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMzY3eV9DMlRBNmZRWTVQdDZOeE9sZkFWa2U1SEZLdzB6QV9wSko5cjdvQXRya2w2WlJaMGFTT0VEWWhxcXZGUGdaRlVxV1dXOUVWYUFNSmJOS3hUSUxUR250X1UwRVlObjV5UFE1YUk4ZnJJWTVvS29xMFp2dEx2cW01Q1VFU3ZXY2pTWjJacUlZMkFwZWJmMENla3V1QQ?oc=5",
@@ -146,14 +154,6 @@
    "via": "google"
   },
   {
-   "title": "Connor McDavid welcomed Russia’s hockey reinstatement as Edmonton Oilers teammate Vasily Podkolzin shares",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQa0FzLWVQLVRZSUlaSm1GT0YtVlJKZ182MVZrcG5lTXo2QmRHOFcyblZ5OFM3Rk12SmR0cHRiRzhuYkt5N1pHbTZBcXllX2FCemNma29XVXAzYlJoUFdjZk56YUpGcnlLa1pNbHBuaFBWTmhkQmpyT3JRVk1EbWRkQnBSUzRSX3Y1LWZoZVlNVC1fbk5jUzI5N24tRUFpYnNCdWV3VW5qTmx0VkRTN2RwX3dxRVhpZ1Z3Mi0xN0QzNlpMQk5HQ2o3S3dxcEhEQ1BITWdEZklJNEtBN3F0U2p5SEJxRmtVcHlWdENtSWxsUVFWalVZYTFhY205dVBfcXYwZjFheVFHRlhaVzNTMjNOY09DY3hfcldRa051ZUtiWHJyS1lRNEHSAasCQVVfeXFMT1dCZmJseGZhVlFLbmZSem8zdTAtTmxMb2dydjAzWF9KQnlpU0pBRGgtVnY0aGtaWFhGSVpiR2g1ckdadHdGNlM3dTlxRFppUG9yVHRfMTVXWTNaWXhBMi1DbUd5dG0zUEdpX0F2WU5WZlNDaWtnTTNZSjEzRHpfRlBvNVVFQzNicGVXVTJfaEF3b25Xdm5MSE5yMDJsdkVRYzhUWWU0ZDRvcUc2V3VhZkhydkhKX1BZNVFnMzM0NUxWZ2NDeUIzd0RhNjd5bjFyUDk5amZIUDhfWUR4Z0tCTnB6dGhFdUJDUmJuRTNITndvRVBjS1c3d0NJNEo1UjlJeFRqaWotSmw1QVVlbDRHdUl0MUphNVVSMFJoRjYySDJrRnNIUHhROHJBTGc?oc=5",
-   "source": "The Times of India",
-   "published": "2026-12-05T14:44:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "BLOG: Andersen takes part in practice, making strides towards returning with Oilers",
    "url": "https://www.nhl.com/oilers/news/blog-andersen-takes-part-in-practice-making-strides-towards-returning-with-oilers",
    "source": "EdmontonOilers.com",
@@ -211,8 +211,8 @@
   },
   {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
-   "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026-x9284",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-02T05:34:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
   },
