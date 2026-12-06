@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:49:08Z",
+ "updated": "2026-12-06T12:36:03Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (1)",
@@ -9,6 +9,22 @@
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Blackhawks Vs Oilers: Projected Lineup, How To Watch, & More Ahead Of Game 31",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcDVTeEJ3UVZ1Sk1Jcnc0Qm1NWW5nN0h3NC0xOW5JSWRCbUZjbkh1eTFScDc4bkNYYm9lQWw4WTh2Q2x5cjEwZnloUHZSR1A0M2VuTzRTQnBiWmlqb3Izd3lweWF6dkNEc0Rtc3ZMaHdhdEIyZnk3S2xKbThlTFhmQk5OUHd6UDRVNlhxM2Q4ZjlpXzZQNFRYbUhtdmNROE9YVk5lV0pOektiNG5XbHhNclJFYnNGbW0xUjF6ZngyMkI2dUlNMVZSQml3?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-06T12:01:41Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Yesterday's Scores, Canadiens’ Bright Spots During Slide, Nino Niederreiter Trade & Oilers’ Christmas Wish List",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGllT201djM4Ynl4V2l4MmVrQXEyclRuR2lFczdmUHhodWpnSEZwTEZiRVZoQ2VGYUJhdkRtdmtaNmhzcm9kUFpyMFBtVzNWTWdzVHh5OFR6LVVwZy0zMEhGSnNaeHE4OUZxYmQxQlZrb1k3alJlLWQ5dzI2Y0JzWGRIb2h2Zw?oc=5",
+   "source": "Substack",
+   "published": "2026-12-06T11:30:54Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "NHL Game Preview: Edmonton Oilers at Chicago Blackhawks with Line Combinations 12/06/2026",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN1hzaWxCTXZncEQtdDJfUDhFWnlYQlgwX0c4RjhQYk1fYVNPWWt3UjZTbkVpZXpIVEJvVGpMMDl1Ry1FODExelRGUFZXMndDVWwzVEV5c0syRGdTYjYzSkdqN21IN2l5UEJnVEJSQXdSVjFpRlR2c3llcC0ydk5aQmpFRWVNRzFmb0pXRVE3bjdsa09tSlRjYmgzOTl0eVVRNTJ2UUtWWGVFNWxoTmRHS0J4TU9tQQ?oc=5",
@@ -145,22 +161,6 @@
    "via": "google"
   },
   {
-   "title": "Oilers playing safe under Mike Babcock's system",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeTBTU2YybERXd0FrcjZwak85emtld21iQmxqaDAwYnhwNk5DX0RMVE96alJ2MDEyNXFpb1dhV19rUS1uX0FkbGltYW9jV3JhcmZPcUJDaWxXR0tsdTZXVmtReWFfT3JHU2VTcnZsX3Y0SmM0RnZ0N09rNDFSb2lZN2Myakw5YkJQYmJj?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-05T18:06:55Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Former Edmonton Oilers Stanley Cup Champion Joe Murphy",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaVdzejBjRXJJVWdwTzFlU3FNdC1YUmJrX1hDSWg1aVhSc3dxTExnd2s3NmNfQXRwV1l5dEdnTHM4ZkJhTVFIWW9COTNIT0oxSThDcWQ2UEU4WE1MMVB5UHpBZElOLUI5Uy16aDJYVzFsOEk4cUYxNnVSd210REhZdUdDcXA1UFlrVWtaUkNteTRHZ0dTU2xmeEEyRm04VlJMczFSNGgzZFR4U3VsV1dNNTM4QkQ1SzRfQzZ3YWNtcnJ1RFljMU4ydG12ZmlLcjJUR1Nwamln?oc=5",
-   "source": "Culture Alberta",
-   "published": "2026-12-05T17:39:47Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Oilers place Zach Hyman on IR, recall Viljami Marjala",
    "url": "https://www.sportsnet.ca/nhl/article/oilers-place-zach-hyman-on-ir-recall-viljami-marjala/",
    "source": "Sportsnet",
@@ -204,8 +204,8 @@
   },
   {
    "title": "McDavid, Oilers pay tribute to Ovechkin's 'legendary career'",
-   "url": "https://www.nhl.com/oilers/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career-x1718",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career",
+   "source": "NHL.com",
    "published": "2026-12-03T19:16:04.16Z",
    "snippet": "EDMONTON -- Edmonton Oilers forwards Connor McDavid, Leon Draisaitl, Vasily Podkolzin and defenseman Shakir Mukhamadullin presented Alex Ovechkin with a gift package prior to his final game…"
   },
@@ -232,8 +232,8 @@
   },
   {
    "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
-   "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026-x9284",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-02T05:34:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
   },
