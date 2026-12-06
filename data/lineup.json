@@ -442,6 +442,13 @@
     "num": 88,
     "pos": "RW",
     "status": "Out"
+   },
+   {
+    "id": 8483466,
+    "name": "Kevin Korchinski",
+    "num": 14,
+    "pos": "D",
+    "status": "Day-to-day"
    }
   ],
   "notes": [],
@@ -451,7 +458,7 @@
     "url": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
     "what": "line combinations",
     "basis": "Kalen Lumpkins",
-    "updatedAt": "2026-12-05T00:41:47.886Z"
+    "updatedAt": "2026-12-06T02:54:36.686Z"
    },
    {
     "name": "DailyFaceoff",
@@ -476,5 +483,5 @@
    "note": null
   }
  },
- "updated": "2026-12-06T02:43:57Z"
+ "updated": "2026-12-06T11:49:09Z"
 }
