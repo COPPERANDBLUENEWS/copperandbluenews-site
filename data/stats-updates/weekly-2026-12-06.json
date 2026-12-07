@@ -1,0 +1,330 @@
+{
+  "id": "weekly-2026-12-06",
+  "kind": "weekly",
+  "label": "Nov 30 to Dec 6",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "title": "Oilers week in review",
+  "published": "2026-12-07",
+  "intro": "Edmonton went 3-0-0 this week, earning 6 of 6 points and outscoring opponents 11-6. They finished the week 1st in the Pacific at 21-7-4 (46 pts).",
+  "period": {
+    "gp": 3,
+    "w": 3,
+    "l": 0,
+    "otl": 0,
+    "pts": 6,
+    "pts_avail": 6,
+    "gf": 11,
+    "ga": 6
+  },
+  "season": {
+    "w": 21,
+    "l": 7,
+    "otl": 4,
+    "pts": 46,
+    "gp": 32,
+    "rank": 1,
+    "league_rank": 3,
+    "streak": "W4",
+    "pace": 118
+  },
+  "movement": null,
+  "results": [
+    {
+      "date": "Tue Dec 1",
+      "opponent": "Sabres",
+      "home": true,
+      "outcome": "W",
+      "score": "3-2 (SO)",
+      "gf": 3,
+      "ga": 2
+    },
+    {
+      "date": "Thu Dec 3",
+      "opponent": "Capitals",
+      "home": true,
+      "outcome": "W",
+      "score": "4-2",
+      "gf": 4,
+      "ga": 2
+    },
+    {
+      "date": "Sun Dec 6",
+      "opponent": "Blackhawks",
+      "home": false,
+      "outcome": "W",
+      "score": "4-2",
+      "gf": 4,
+      "ga": 2
+    }
+  ],
+  "period_leaders": [
+    {
+      "name": "Connor McDavid",
+      "gp": 3,
+      "g": 2,
+      "a": 5,
+      "pts": 7
+    },
+    {
+      "name": "Leon Draisaitl",
+      "gp": 3,
+      "g": 3,
+      "a": 3,
+      "pts": 6
+    },
+    {
+      "name": "Vasily Podkolzin",
+      "gp": 3,
+      "g": 3,
+      "a": 1,
+      "pts": 4
+    },
+    {
+      "name": "Evan Bouchard",
+      "gp": 3,
+      "g": 0,
+      "a": 4,
+      "pts": 4
+    },
+    {
+      "name": "Mattias Ekholm",
+      "gp": 3,
+      "g": 1,
+      "a": 2,
+      "pts": 3
+    }
+  ],
+  "period_goal_scorers": [
+    {
+      "name": "Leon Draisaitl",
+      "g": 3
+    },
+    {
+      "name": "Vasily Podkolzin",
+      "g": 3
+    },
+    {
+      "name": "Connor McDavid",
+      "g": 2
+    }
+  ],
+  "season_leaders": [
+    {
+      "name": "Connor McDavid",
+      "gp": 32,
+      "g": 18,
+      "a": 51,
+      "pts": 69
+    },
+    {
+      "name": "Leon Draisaitl",
+      "gp": 32,
+      "g": 28,
+      "a": 28,
+      "pts": 56
+    },
+    {
+      "name": "Evan Bouchard",
+      "gp": 32,
+      "g": 13,
+      "a": 36,
+      "pts": 49
+    },
+    {
+      "name": "Vasily Podkolzin",
+      "gp": 32,
+      "g": 17,
+      "a": 11,
+      "pts": 28
+    },
+    {
+      "name": "Kasperi Kapanen",
+      "gp": 32,
+      "g": 7,
+      "a": 9,
+      "pts": 16
+    }
+  ],
+  "goalies_period": [
+    {
+      "name": "Devon Levi",
+      "gp": 3,
+      "w": 3,
+      "l": 0,
+      "otl": 0,
+      "saves": 86,
+      "shots": 92,
+      "ga": 6,
+      "so": 0,
+      "svpct": 0.935,
+      "gaa": 1.95
+    }
+  ],
+  "goalies_season": [
+    {
+      "name": "Devon Levi",
+      "gp": 18,
+      "w": 14,
+      "l": 4,
+      "otl": 0,
+      "saves": 437,
+      "shots": 485,
+      "ga": 49,
+      "so": 1,
+      "svpct": 0.901,
+      "gaa": 2.71
+    },
+    {
+      "name": "Tristan Jarry",
+      "gp": 12,
+      "w": 6,
+      "l": 2,
+      "otl": 4,
+      "saves": 301,
+      "shots": 332,
+      "ga": 32,
+      "so": 2,
+      "svpct": 0.907,
+      "gaa": 2.62
+    }
+  ],
+  "next_games": [
+    {
+      "date": "Tue Dec 8",
+      "dow": "Tue",
+      "home": false,
+      "abbrev": "MIN",
+      "opponent": "Wild",
+      "time": "6 PM PT"
+    },
+    {
+      "date": "Thu Dec 10",
+      "dow": "Thu",
+      "home": false,
+      "abbrev": "BUF",
+      "opponent": "Sabres",
+      "time": "5 PM PT"
+    },
+    {
+      "date": "Sat Dec 12",
+      "dow": "Sat",
+      "home": false,
+      "abbrev": "OTT",
+      "opponent": "Senators",
+      "time": "5 PM PT"
+    }
+  ],
+  "standings": [
+    {
+      "abbrev": "EDM",
+      "team": "Oilers",
+      "rank": 1,
+      "gp": 32,
+      "w": 21,
+      "l": 7,
+      "otl": 4,
+      "pts": 46,
+      "league_rank": 3,
+      "streak": "W4",
+      "us": true
+    },
+    {
+      "abbrev": "VGK",
+      "team": "Golden Knights",
+      "rank": 2,
+      "gp": 31,
+      "w": 18,
+      "l": 7,
+      "otl": 6,
+      "pts": 42,
+      "league_rank": 6,
+      "streak": "W2",
+      "us": false
+    },
+    {
+      "abbrev": "SEA",
+      "team": "Kraken",
+      "rank": 3,
+      "gp": 28,
+      "w": 14,
+      "l": 12,
+      "otl": 2,
+      "pts": 30,
+      "league_rank": 20,
+      "streak": "W1",
+      "us": false
+    },
+    {
+      "abbrev": "ANA",
+      "team": "Ducks",
+      "rank": 4,
+      "gp": 31,
+      "w": 14,
+      "l": 15,
+      "otl": 2,
+      "pts": 30,
+      "league_rank": 21,
+      "streak": "W2",
+      "us": false
+    },
+    {
+      "abbrev": "SJS",
+      "team": "Sharks",
+      "rank": 5,
+      "gp": 33,
+      "w": 13,
+      "l": 17,
+      "otl": 3,
+      "pts": 29,
+      "league_rank": 22,
+      "streak": "OT1",
+      "us": false
+    },
+    {
+      "abbrev": "LAK",
+      "team": "Kings",
+      "rank": 6,
+      "gp": 27,
+      "w": 12,
+      "l": 13,
+      "otl": 2,
+      "pts": 26,
+      "league_rank": 25,
+      "streak": "W1",
+      "us": false
+    },
+    {
+      "abbrev": "CGY",
+      "team": "Flames",
+      "rank": 7,
+      "gp": 31,
+      "w": 12,
+      "l": 17,
+      "otl": 2,
+      "pts": 26,
+      "league_rank": 26,
+      "streak": "L2",
+      "us": false
+    },
+    {
+      "abbrev": "VAN",
+      "team": "Canucks",
+      "rank": 8,
+      "gp": 32,
+      "w": 6,
+      "l": 24,
+      "otl": 2,
+      "pts": 14,
+      "league_rank": 32,
+      "streak": "L3",
+      "us": false
+    }
+  ],
+  "push": {
+    "title": "Weekly stats update",
+    "body": "Oilers week: 3-0-0, now 21-7-4, 1st in Pacific. McDavid 69 pts. Next: Tue @ MIN 6 PM PT.",
+    "url": "/stats-updates/weekly-2026-12-06.html",
+    "id": "stats:weekly-2026-12-06"
+  }
+}
