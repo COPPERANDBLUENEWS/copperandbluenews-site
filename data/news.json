@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T13:14:32Z",
+ "updated": "2026-12-07T14:11:51Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (3)",
-  "Google News (88)"
+  "Google News (90)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -14,6 +14,14 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX2VtbEJGOUZMUGJDT010UXRYZlMyanNDTGlCVGhMTDZvdWU5NXNJNWdnczdLb3FXWDVoWm1pMndvN3F2eUN1U0lKdWN5c3laSjlLR3laQWtIRTU0VHdrMEZRV0pIZnZlRFRZYVpwd01zY2x0OFBXYUZkUkJHTUdJZTFYbmQxRGFNZUVoaDUydVI1cnNfQWMwS29GQnk3MVNFVEx3?oc=5",
    "source": "The New York Times",
    "published": "2026-12-07T13:01:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "The Oilers have more assets to offer than you might think",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHRGU2xlbjNBd2FNbHJXTkZscFdKRndzSEhqZjViVEtjR2JFbTZwLWdMV0Q1Yjd2LXVRMFlSaHlpOXUxczJtYjE5dWVaWGNRY2Z2NVBvdGFGTGE4UEVod3V0TVZSdklHOGQ3dnFIZlhLSmNTU3kxSkoyV1VqQmJJWlhkVk5fVlhZRHVwenVzdElqQ2xBQ2RUcA?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-07T13:00:02Z",
    "snippet": "",
    "via": "google"
   },
@@ -50,6 +58,14 @@
    "via": "google"
   },
   {
+   "title": "Oilers Beat Blackhawks, Challenging Month & Week Ahead",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zRjdXYy03bERFLU5jaUJBNHlicFRWVFk2X1BIRnQ2dkZBSm5XWG8zUE84bUhmWUp3MkZxNnJQakt6RTBGSjJNRDlRcllFcE9COTBEMVlzSmgxcUF2Wjl6eVlNcXdQVm51aHlndS1iUzJKdWFuMWdYYWQxMG1qTjA?oc=5",
+   "source": "Substack",
+   "published": "2026-12-07T11:35:31Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Mama Stanley issues tearful plea to Edmonton Oilers: 'People are waking up and noticing the hockey culture'",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMlR1Wjh2Um1NNTVwRFFZQktpdThtX0t2OTlLajZpTEgyY2ZLNHBEQ1NGX2x4Q25zSmJSWFNiYUlTLXgtaTVoWVV4MU82RVlJNWRJNmZMM19YU3ZzT20wbkxKaDFuYWFNcGpLSS1MUk9nWDV1eGVQRlAwT2ZWcXBBUkdfYw?oc=5",
    "source": "Edmonton Journal",
@@ -78,6 +94,22 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUtuOF9vVktwOWxTT29PU2FsUWpSUkxfTGIxV3JRQmNLRmxSQmNjR3E2U0VUWS14d2R6dnRMQ09YV1RaVGpQQk9YaUVYdXBsYkY3cE44cFY4WDFIOHpaVkd2NXlLLU1BMmxmZ084c19nMTU1eUs5bVllMlNjUHNfbVpsdEE0aHZFTml2Ym4xUk5hVi1TZGdPa0dFU1VrRms?oc=5",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "published": "2026-12-07T10:10:04Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers vs Canadiens: Puck Drop Time, TV Channel & Preview | NHL",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxWHV3SmE5aXotMmh4aW9ULXpTY2R2OUxBakVLTndSblhrbzkwbXRua1Y0ZkNKMl9IMW9XekYwNHktNk9zU1B4TGVtVzZOVHBXTEFsU1RKU3pDbHIzSllMUW95czRqVlh6c0MtY2gxSGg1RTQ?oc=5",
+   "source": "懂球帝",
+   "published": "2026-12-07T08:59:44Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Sunday Scramble: It’s not fans who overrate Isaac Howard — it’s the Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT21YOTUycWxUTWNRWDloa0ZSeEp1QTJ0N253Y0ZYUExWT3lDWWxwM2JBWFBvWHBfdUdjc2pCMUs1R3JNMW5YMjZUS0xMY2xkUHcxaDFjdFJra1pDTlhQaUhNZnN5SVR4QjRsSVFNemw3bWNDaE5zbU55WjJXeHNGdmhsZG1WVko4YkpRX2JFdzBQdFhXZHphY0dWZVNyN1VTRlE?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-07T08:38:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -114,18 +146,10 @@
    "via": "google"
   },
   {
-   "title": "Chicago Blackhawks fall 4-2 to Edmonton Oilers after giving up a multi-goal lead in their 3rd straight loss",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPemZ3NHkxSEhfcmdjZnFyMlJKNGgyOWItTmwxYnVtbzRLMkR6OVhUUnlxN3BQWnZ3dkU5LTZRdTU3S2N6TUlSZTRkQjZtY053NDRtVXlNRjJFVjZWUHV6SEpsMm9XcE5EUW13eVlHQUc3WW5wQ3VQTjh2bF9ZRk9Qb2piTlNnaWhPS0tTeUU5ZHRyM3NZNzJWbA?oc=5",
-   "source": "Chicago Tribune",
-   "published": "2026-12-07T05:22:27Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers' depth key to another comeback victory",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaERHR1lVNFd6aG1aV0lMeGV1VnBFSXR3MU00ZVRmU01kQ19yMmlULTNJQUZrbHRiSjQ5QUdEaUJPTXlyMnlSRHc2SmFKb3VBZFA1R2VabmVfZGkzM2Q2UlZIYUVtRXJaTHpubnFiYkxvYTFwZUI4UUlpTnE4MHRESzdZczZhOXFjSnc?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-12-07T05:01:00Z",
+   "title": "Draisaitl's 3-point game, Oilers' 4th straight win",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUWM1dmlNcHkxcnRTLTlQekRpWjBLLUN0YUE0VlZYMk1hcnlYdjhaWlIxajdwbXY3X3NBcVhFclF6ZjY3Vk5LXzUyeG1pakRZTWxJQkpITFBTU1M0SjZXTE5YRjVnSzFTc09OdTdCNTVnd1RMTjNkUnVESzdDTXRVcFduZnZFTFRFemxYRmJWdzE4Zw?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-07T05:26:15Z",
    "snippet": "",
    "via": "google"
   },
@@ -137,28 +161,11 @@
    "snippet": "Welcome to the NHL Chat Room, NHL.com's weekly Q&A feature where we talk to key figures in the game, gaining insight into their lives on and off the ice. This week, we feature St. Louis…"
   },
   {
-   "title": "INSIDE THE LOCKER ROOM: Jeff Blashill & Alex Vlasic REACT to Blown 2-0 Lead vs Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGdYVkI1a214djVBZkFDOXdVc09lUEVmbmxpaFNJWndESWUtdnhLcUV4VzVOUjAwdEltZVE1c1YyOElDRjRfS1g3MzVPdkhaT0hWb0EzYmJuNURxVWxFejJKYVBmOFo3Z0tlQVoxR2RRZnNRdjVaWHFveHBOcm8zY0cyQ1VyMEI2aGNzZWFWNXVMQ0dHTFNhXzBBay1vRGVpRUE2TGFoNUp3Mllhb3ZybWVaNlhLWm9PVkp6dEU0UGJUdVE?oc=5",
-   "source": "BVM Sports",
-   "published": "2026-12-07T04:31:17Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers suffer another slow start, but recover for their fourth-straight win",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONjV5a0VXcXZFOHZ6Ul9SWkZ2X0FqUllONlNWT0gtTEVqTHRUNlpZNGpSZGh0MGh4ZjNqelBOdEtCbzdpa3hiQk1oWFFLTGR4Y2dxVW5abW8xVzlKMWs3aWtHMnZSZTZMdjAyaHhxVGo1aVkxSXprM2Y0RnIxSHdlbjd5NmdGSVlYd0RhRi14dWFwdEtGQ0U4dEpYNnY2eGlyVkNJU1hpLW5oU2dPV3JJ?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-07T04:22:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "RECAP: Nazar and Frondell Score 29 Seconds Apart in Blackhawks Loss to Oilers",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc3VMRnBaVlM2SlNjbkhrS2g0N1BCUHNheVotaFJoQ3VCOVliZ0VNTTZUNi1aUW1GTGxONEZWZmVrUFZmR1BoUHdfT0tydWlQbXhDdlhtRml6ZW1MVnNTbzFlc1M5c29XZHZQaVAzTEcxZ1hGTkM0UGV2OXdoSU1jN1B0U1k1ZkpSb0NGSWNUWmN5bmlweDZHV0JwSHVBSFQ0OTZJWnhRNXBlbU5kRTc4VGFR?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-07T04:20:51Z",
-   "snippet": "",
-   "via": "google"
+   "title": "Oilers’ depth key to another comeback victory",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-depth-key-to-another-comeback-victory/",
+   "source": "Sportsnet",
+   "published": "2026-12-07T04:42:10Z",
+   "snippet": "For the third time in their past four games, the Oilers spotted their opponents a 2-0 lead but came back to win. But on Sunday, the depth guys were the biggest story."
   },
   {
    "title": "NHL Highlights: Oilers 4, Blackhawks 2",
@@ -271,13 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-03T18:05:59.318Z",
    "snippet": "EDMONTON, AB – One last ride at home against Ovi. The Edmonton Oilers will turn back to Devon Levi to make the start in goal on Thursday night for Alex Ovechkin's final trip to Rogers Place…"
-  },
-  {
-   "title": "PREVIEW: Oilers vs. Capitals",
-   "url": "https://www.nhl.com/oilers/news/preview-oilers-vs-capitals-12-03-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-03T01:13:49.587Z",
-   "snippet": "Alex Ovechkin will make his final visit to Rogers Place & Oil Country on Thursday night when the Edmonton Oilers host the Washington Capitals to close their homestand. You can watch the…"
   }
  ]
 }
