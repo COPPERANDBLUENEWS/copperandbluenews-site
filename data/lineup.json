@@ -3,7 +3,7 @@
   "id": 2026020479,
   "startTimeUTC": "2026-12-07T00:00:00Z",
   "gameDate": "2026-12-06",
-  "state": "FINAL",
+  "state": "OFF",
   "home": false,
   "venue": "United Center",
   "opponent": {
@@ -279,7 +279,7 @@
    "num": 35,
    "pos": "G"
   },
-  "note": "Levi will start Sunday in Chicago. "
+  "note": null
  },
  "scratches": [
   {
@@ -490,8 +490,8 @@
     "num": 33,
     "pos": "G"
    },
-   "note": "Knight will start Sunday vs. the Oilers. "
+   "note": null
   }
  },
- "updated": "2026-12-07T02:52:46Z"
+ "updated": "2026-12-07T03:22:55Z"
 }
