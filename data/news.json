@@ -1,14 +1,29 @@
 {
- "updated": "2026-12-07T02:31:29Z",
+ "updated": "2026-12-07T02:52:45Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (3)",
-  "Google News (85)"
+  "Google News (84)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Andersen back on ice practicing with Oilers, no timetable for return",
+   "url": "https://www.nhl.com/news/edmonton-oilers-frederik-andersen-injury-status-report-december-4-2026",
+   "source": "NHL.com",
+   "published": "2026-12-07T02:45:00Z",
+   "snippet": "EDMONTON -- Frederik Andersen took part in practice with the Edmonton Oilers on Friday for the first time since having offseason knee and hip surgeries. The 37-year-old goalie, who signed a…"
+  },
+  {
+   "title": "Player grades: Draisaitl and McDavid with 79-seconds-of-pressure goal lead Edmonton Oilers over Chicago Blackhawks",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHZGV3hZZ2RUWFdHRE9oUnVpMG9BZmc4dzB6Vy03NGdqY2t1bmR1U09FcFQ1QktWdzRFcFhHXy1famxtMEZ3U0J5LTJOdWdIdS1DLTRpSk5CX09LUDNoVnQ0U3hacHpfSzF4VGtZSlZqMkV0V2Nad0V5MWtkLTFqNnIzQ3JtYVNUdzIwck9xZWxtYXMzdVU5TGdPamE3NlFOYlVXSkNpd0ZfdFRhZDVJcE90cF90MHhvM0Z1QnBGa3NOYUhsZHV4S1FqX1dITld2UGc?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-07T02:41:26Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Connor McDavid’s wife Lauren Kyle shares an update on the Oilers' captain as the two turn heads at the te",
    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQOEhNTEs3aWwwaGRVdHNxOTRsRDBiMVFXOTVhMXBrOUFmYTlmNUpsWVJ2UzJGV3hkRGpFR1FrNU51YzZXWE5YeGxNNWxYWmlFbmpxZjRBRWJTR0VhY1JnMEQ4SDhNcFBwbnRyS3Y2UktoUC1KVm9fWUpycWhhc0NudlNDZkdsY0FLdnRfQy1KMnBzbFJHQm9zUzRTajg0MURaSmJLTEt5TFRGdXJYUk4xVURHYURCWENNWWc1Y1ZSUkJCVWtpNjhydzBlQUNUd2F5OUcyVmtjTFE0TnBVeDE3LV9rOGgzY3lGU2lSRklLeWc5YlExRlJtaUhfMV9ZbTNOWEIzWkY2TzJ6TnFwRTZNLU1SMnlIOUlPbUItUHVuc3FNWU9HLUlv0gGsAkFVX3lxTFBQUERCMkNTT0g3eU1TQzFZd3BLOExmQlBHQ0psdnJEUWRhRkZNMFk2T0p3Zmp5dVlfdHI4ZEV4M1V4dHNXOEp0VGhoY0RPbG1KUGMxUV82ajctcWtzUlRtR1ZuOVBxZG5mS2VrNHJKY0x1bTBJRUJnN19iQks1MkNFT3VBelphUlJZaXl6RnVOa2ZjYTVIblBlMS1fRFRkLVhENnpSMllTWlIwcUQ2Tks5V1ZOMVNjR1dZOE9QeXMwVFFjWTRyZk0wODMxVzEzNHl2aEpTVFRvblVXakV3VU1SeE9KcXRoek5SNXV6eW02QXVDdm84UHljejd4V3dnbWxNUDRwdkFYUmNlWkVmdzZaMWg5V3lyby1pb29Oa0tsTWRrc09HeHR3azJzZg?oc=5",
@@ -88,6 +103,13 @@
    "via": "google"
   },
   {
+   "title": "QUICK RECAP: Oilers 4, Blackhawks 2",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-at-blackhawks-12-06-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-06T23:59:47.906Z",
+   "snippet": "The Edmonton Oilers begin their five-game road trip at United Center against the Chicago Blackhawks on Sunday. Follow along for live updates, highlights, stats and more, then check back…"
+  },
+  {
    "title": "Oilers on Sportsnet: Edmonton vs. Chicago",
    "url": "https://www.sportsnet.ca/hockey/nhl/games/70385689-f63f-487f-965f-2ed34fc3668b",
    "source": "Sportsnet",
@@ -146,14 +168,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSXo0bDlGUXRCcTVGZWg5WmFFcVB3RUpXOGZKNzlhV0QydU9FSjZmSHVvdEFOd0x4LWlzNjlpRHlEaWNMakV3bkRRZjFYUUYtZ3NCVmI2QnN4YjgxcHBldXlVd25VM21KM0pLY1pQWmUxOUdTT2hvWk5Bd3VURGk1M2pDU3BZWGdrbVNwWlBjYW4zMExldlV0dGlxVGk2cGpldERYYWMySGI?oc=5",
    "source": "Chicago Hockey Now",
    "published": "2026-12-06T20:57:34Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers vs Blackhawks Prediction, Puck Line & Sunday NHL Picks",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnFyclJoNHFVcUMwZjNhOXNvZmFGZmpIeVlWQ2ZXYnhWYnRHMU1oNnRXcVdabk5CMWZqOGJKeTVlbzY0WEdIUUdvTWQzNXMwY1dWM05ESGQ1ckFZUEJsNzQ5Rl9XOTFNaTNvdjdCbmstaERoOTJDOEZjQjJQOEkyVXh1bU9ta2wtd0JnUkJ3WnFETHNFbWJhYUhGUjlBczRKVGV1ZjdyNjVNYnpK?oc=5",
-   "source": "Sports Betting Dime",
-   "published": "2026-12-06T20:47:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -224,25 +238,11 @@
    "snippet": "EDMONTON, AB – The recovery process for Frederik Andersen this season hasn’t been straight forward, but the ‘Great Dane’ finally feels like he’s in a spot to make some real progress toward…"
   },
   {
-   "title": "Andersen back on ice practicing with Oilers, no timetable for return",
-   "url": "https://www.nhl.com/news/edmonton-oilers-frederik-andersen-injury-status-report-december-4-2026",
-   "source": "NHL.com",
-   "published": "2026-12-04T21:37:29.207Z",
-   "snippet": "EDMONTON -- Frederik Andersen took part in practice with the Edmonton Oilers on Friday for the first time since having offseason knee and hip surgeries. The 37-year-old goalie, who signed a…"
-  },
-  {
    "title": "McDavid extends goal streak to five, Oilers hang on to defeat Capitals",
    "url": "https://www.nhl.com/news/washington-capitals-edmonton-oilers-game-recap-december-3-2026",
    "source": "NHL.com",
    "published": "2026-12-04T05:22:00Z",
    "snippet": "EDMONTON -- Connor McDavid extended his goal streak to five games and also had two assists for the Edmonton Oilers in a 4-2 win against the Washington Capitals at Rogers Place on Thursday."
-  },
-  {
-   "title": "QUICK RECAP: Oilers 4, Capitals 2",
-   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-capitals-12-03-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-04T00:45:19.302Z",
-   "snippet": "EDMONTON, AB – Vasily Podkolzin recorded two goals & an assist, Connor McDavid added a goal & two assists, and Devon Levi made 31 saves for the Edmonton Oilers, who extended their win…"
   },
   {
    "title": "McDavid, Oilers pay tribute to Ovechkin's 'legendary career'",

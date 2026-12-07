@@ -3,7 +3,7 @@
   "id": 2026020479,
   "startTimeUTC": "2026-12-07T00:00:00Z",
   "gameDate": "2026-12-06",
-  "state": "CRIT",
+  "state": "FINAL",
   "home": false,
   "venue": "United Center",
   "opponent": {
@@ -493,5 +493,5 @@
    "note": "Knight will start Sunday vs. the Oilers. "
   }
  },
- "updated": "2026-12-07T02:31:30Z"
+ "updated": "2026-12-07T02:52:46Z"
 }
