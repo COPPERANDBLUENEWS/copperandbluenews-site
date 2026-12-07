@@ -1,19 +1,19 @@
 {
  "game": {
-  "id": 2026020479,
-  "startTimeUTC": "2026-12-07T00:00:00Z",
-  "gameDate": "2026-12-06",
-  "state": "OFF",
+  "id": 2026020494,
+  "startTimeUTC": "2026-12-09T01:00:00Z",
+  "gameDate": "2026-12-08",
+  "state": "FUT",
   "home": false,
-  "venue": "United Center",
+  "venue": "Grand Casino Arena",
   "opponent": {
-   "abbrev": "CHI",
-   "name": "Blackhawks",
-   "place": "Chicago"
+   "abbrev": "MIN",
+   "name": "Wild",
+   "place": "Minnesota"
   },
-  "puckDropPT": "Sun Dec 6, 5 PM PT"
+  "puckDropPT": "Tue Dec 8, 6 PM PT"
  },
- "status": "Confirmed",
+ "status": "Projected",
  "forwards": [
   [
    {
@@ -243,15 +243,8 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Dressed players and starting goalie are official (NHL game sheet). Line combinations are DailyFaceoff's; the NHL doesn't publish lines."
- ],
+ "notes": [],
  "sources": [
-  {
-   "name": "NHL.com Gamecenter",
-   "url": "https://www.nhl.com/gamecenter/2026020479",
-   "what": "official dressed lineup"
-  },
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
@@ -261,7 +254,7 @@
   },
   {
    "name": "DailyFaceoff",
-   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-06",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-08",
    "what": "starting goalie"
   }
  ],
@@ -272,7 +265,7 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Confirmed",
+  "status": "Unconfirmed",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
@@ -296,88 +289,88 @@
   }
  ],
  "opponent": {
-  "abbrev": "CHI",
-  "name": "Blackhawks",
-  "place": "Chicago",
-  "status": "Confirmed",
+  "abbrev": "MIN",
+  "name": "Wild",
+  "place": "Minnesota",
+  "status": "Projected",
   "forwards": [
    [
     {
-     "id": 8485391,
-     "name": "Anton Frondell",
-     "num": 16,
+     "id": 8478864,
+     "name": "Kirill Kaprizov",
+     "num": 97,
      "pos": "LW"
     },
     {
-     "id": 8484390,
-     "name": "Roman Kantserov",
-     "num": 80,
+     "id": 8478493,
+     "name": "Joel Eriksson Ek",
+     "num": 14,
      "pos": "C"
     },
     {
-     "id": 8477479,
-     "name": "Tyler Bertuzzi",
-     "num": 59,
-     "pos": "RW"
-    }
-   ],
-   [
-    {
-     "id": 8484197,
-     "name": "Oliver Moore",
-     "num": 11,
-     "pos": "LW"
-    },
-    {
-     "id": 8483493,
-     "name": "Frank Nazar",
-     "num": 91,
-     "pos": "C"
-    },
-    {
-     "id": 8477987,
-     "name": "Ryan Donato",
-     "num": 8,
-     "pos": "RW"
-    }
-   ],
-   [
-    {
-     "id": 8478413,
-     "name": "Jordan Greenway",
+     "id": 8481557,
+     "name": "Matt Boldy",
      "num": 12,
-     "pos": "LW"
-    },
-    {
-     "id": 8482172,
-     "name": "Landon Slaggert",
-     "num": 84,
-     "pos": "C"
-    },
-    {
-     "id": 8476882,
-     "name": "Teuvo Teravainen",
-     "num": 86,
      "pos": "RW"
     }
    ],
    [
     {
-     "id": 8482062,
-     "name": "Cole Smith",
-     "num": 22,
+     "id": 8476399,
+     "name": "Blake Coleman",
+     "num": 20,
      "pos": "LW"
     },
     {
-     "id": 8476822,
-     "name": "Luke Glendening",
-     "num": 23,
+     "id": 8477451,
+     "name": "Ryan Hartman",
+     "num": 38,
      "pos": "C"
     },
     {
-     "id": 8478233,
-     "name": "Andrew Mangiapane",
-     "num": 26,
+     "id": 8485702,
+     "name": "Maxim Shabanov",
+     "num": 49,
+     "pos": "RW"
+    }
+   ],
+   [
+    {
+     "id": 8475220,
+     "name": "Marcus Foligno",
+     "num": 17,
+     "pos": "LW"
+    },
+    {
+     "id": 8477446,
+     "name": "Michael McCarron",
+     "num": 47,
+     "pos": "C"
+    },
+    {
+     "id": 8481553,
+     "name": "Bobby Brink",
+     "num": 10,
+     "pos": "RW"
+    }
+   ],
+   [
+    {
+     "id": 8475220,
+     "name": "Marcus Foligno",
+     "num": 17,
+     "pos": "LW"
+    },
+    {
+     "id": 8481477,
+     "name": "Nico Sturm",
+     "num": 78,
+     "pos": "C"
+    },
+    {
+     "id": 8475752,
+     "name": "Tyler Pitlick",
+     "num": 19,
      "pos": "RW"
     }
    ]
@@ -385,113 +378,87 @@
   "defence": [
    [
     {
-     "id": 8481568,
-     "name": "Alex Vlasic",
-     "num": 72,
+     "id": 8480800,
+     "name": "Quinn Hughes",
+     "num": 43,
      "pos": "LD"
     },
     {
-     "id": 8483506,
-     "name": "Sam Rinzel",
-     "num": 6,
+     "id": 8482122,
+     "name": "Brock Faber",
+     "num": 7,
      "pos": "RD"
     }
    ],
    [
     {
-     "id": 8482176,
-     "name": "Wyatt Kaiser",
-     "num": 44,
+     "id": 8476463,
+     "name": "Jonas Brodin",
+     "num": 25,
      "pos": "LD"
     },
     {
-     "id": 8474013,
-     "name": "Ian Cole",
-     "num": 28,
+     "id": 8474716,
+     "name": "Jared Spurgeon",
+     "num": 46,
      "pos": "RD"
     }
    ],
    [
     {
-     "id": 8482807,
-     "name": "Ethan Del Mastro",
-     "num": 38,
+     "id": 8482641,
+     "name": "Matt Kiersted",
+     "num": 26,
      "pos": "LD"
     },
     {
-     "id": 8484783,
-     "name": "Artyom Levshunov",
-     "num": 55,
+     "id": 8474567,
+     "name": "Zach Bogosian",
+     "num": 24,
      "pos": "RD"
     }
    ]
   ],
   "injured": [
    {
-    "id": 8481524,
-    "name": "Bowen Byram",
-    "num": 24,
+    "id": 8476874,
+    "name": "Olli Maatta",
+    "num": 3,
     "pos": "D",
     "status": "IR"
-   },
-   {
-    "id": 8484144,
-    "name": "Connor Bedard",
-    "num": 98,
-    "pos": "C",
-    "status": "Out"
-   },
-   {
-    "id": 8474141,
-    "name": "Patrick Kane",
-    "num": 88,
-    "pos": "RW",
-    "status": "Out"
-   },
-   {
-    "id": 8483466,
-    "name": "Kevin Korchinski",
-    "num": 14,
-    "pos": "D",
-    "status": "Day-to-day"
    }
   ],
   "notes": [],
   "sources": [
    {
-    "name": "NHL.com Gamecenter",
-    "url": "https://www.nhl.com/gamecenter/2026020479",
-    "what": "official dressed lineup"
-   },
-   {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
+    "url": "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations",
     "what": "line combinations",
-    "basis": "Mark Lazerus",
-    "updatedAt": "2026-12-06T23:38:54.073Z"
+    "basis": "Last Game (2026-12-05)",
+    "updatedAt": "2026-12-06T15:31:05.482Z"
    },
    {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-06",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-08",
     "what": "starting goalie"
    }
   ],
   "goalie": {
    "starter": {
-    "id": 8481519,
-    "name": "Spencer Knight",
+    "id": 8482661,
+    "name": "Jesper Wallstedt",
     "num": 30,
     "pos": "G"
    },
-   "status": "Confirmed",
+   "status": "Unconfirmed",
    "backup": {
-    "id": 8482123,
-    "name": "Drew Commesso",
-    "num": 33,
+    "id": 8479406,
+    "name": "Filip Gustavsson",
+    "num": 32,
     "pos": "G"
    },
    "note": null
   }
  },
- "updated": "2026-12-07T03:22:55Z"
+ "updated": "2026-12-07T13:14:36Z"
 }

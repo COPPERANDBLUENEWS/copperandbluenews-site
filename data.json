@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-07T02:31:21+00:00",
+  "updated": "2026-12-07T13:14:22+00:00",
   "next": {
+    "id": 2026020494,
+    "gameType": 2,
+    "startTimeUTC": "2026-12-09T01:00:00Z",
+    "dateMT": "Tue Dec 8",
+    "timeMT": "7 PM MT",
+    "timePT": "6 PM PT",
+    "venue": "Grand Casino Arena",
+    "state": "FUT",
+    "scheduleState": "OK",
+    "lastPeriod": null,
+    "away": {
+      "abbrev": "EDM",
+      "name": "Oilers",
+      "place": "Edmonton",
+      "score": null
+    },
+    "home": {
+      "abbrev": "MIN",
+      "name": "Wild",
+      "place": "Minnesota",
+      "score": null
+    }
+  },
+  "last": {
     "id": 2026020479,
     "gameType": 2,
     "startTimeUTC": "2026-12-07T00:00:00Z",
@@ -8,14 +32,14 @@
     "timeMT": "6 PM MT",
     "timePT": "5 PM PT",
     "venue": "United Center",
-    "state": "CRIT",
+    "state": "OFF",
     "scheduleState": "OK",
-    "lastPeriod": null,
+    "lastPeriod": "REG",
     "away": {
       "abbrev": "EDM",
       "name": "Oilers",
       "place": "Edmonton",
-      "score": 3
+      "score": 4
     },
     "home": {
       "abbrev": "CHI",
@@ -24,39 +48,15 @@
       "score": 2
     }
   },
-  "last": {
-    "id": 2026020456,
-    "gameType": 2,
-    "startTimeUTC": "2026-12-04T01:00:00Z",
-    "dateMT": "Thu Dec 3",
-    "timeMT": "7 PM MT",
-    "timePT": "6 PM PT",
-    "venue": "Rogers Place",
-    "state": "OFF",
-    "scheduleState": "OK",
-    "lastPeriod": "REG",
-    "away": {
-      "abbrev": "WSH",
-      "name": "Capitals",
-      "place": "Washington",
-      "score": 2
-    },
-    "home": {
-      "abbrev": "EDM",
-      "name": "Oilers",
-      "place": "Edmonton",
-      "score": 4
-    }
-  },
   "standings": {
-    "wins": 20,
+    "wins": 21,
     "losses": 7,
     "otLosses": 4,
-    "points": 44,
-    "gamesPlayed": 31,
+    "points": 46,
+    "gamesPlayed": 32,
     "divisionSequence": 1,
     "divisionName": "Pacific",
     "streakCode": "W",
-    "streakCount": 3
+    "streakCount": 4
   }
 }
