@@ -3,7 +3,7 @@
   "id": 2026020479,
   "startTimeUTC": "2026-12-07T00:00:00Z",
   "gameDate": "2026-12-06",
-  "state": "FUT",
+  "state": "CRIT",
   "home": false,
   "venue": "United Center",
   "opponent": {
@@ -13,7 +13,7 @@
   },
   "puckDropPT": "Sun Dec 6, 5 PM PT"
  },
- "status": "Projected",
+ "status": "Confirmed",
  "forwards": [
   [
    {
@@ -243,8 +243,15 @@
    "status": "Out"
   }
  ],
- "notes": [],
+ "notes": [
+  "Dressed players and starting goalie are official (NHL game sheet). Line combinations are DailyFaceoff's; the NHL doesn't publish lines."
+ ],
  "sources": [
+  {
+   "name": "NHL.com Gamecenter",
+   "url": "https://www.nhl.com/gamecenter/2026020479",
+   "what": "official dressed lineup"
+  },
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
@@ -292,7 +299,7 @@
   "abbrev": "CHI",
   "name": "Blackhawks",
   "place": "Chicago",
-  "status": "Projected",
+  "status": "Confirmed",
   "forwards": [
    [
     {
@@ -384,23 +391,23 @@
      "pos": "LD"
     },
     {
-     "id": 8482176,
-     "name": "Wyatt Kaiser",
-     "num": 44,
+     "id": 8483506,
+     "name": "Sam Rinzel",
+     "num": 6,
      "pos": "RD"
     }
    ],
    [
     {
-     "id": 8474013,
-     "name": "Ian Cole",
-     "num": 28,
+     "id": 8482176,
+     "name": "Wyatt Kaiser",
+     "num": 44,
      "pos": "LD"
     },
     {
-     "id": 8483506,
-     "name": "Sam Rinzel",
-     "num": 6,
+     "id": 8474013,
+     "name": "Ian Cole",
+     "num": 28,
      "pos": "RD"
     }
    ],
@@ -452,11 +459,16 @@
   "notes": [],
   "sources": [
    {
+    "name": "NHL.com Gamecenter",
+    "url": "https://www.nhl.com/gamecenter/2026020479",
+    "what": "official dressed lineup"
+   },
+   {
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
     "what": "line combinations",
-    "basis": "Charlie Roumeliotis",
-    "updatedAt": "2026-12-06T15:54:30.124Z"
+    "basis": "Mark Lazerus",
+    "updatedAt": "2026-12-06T23:38:54.073Z"
    },
    {
     "name": "DailyFaceoff",
@@ -471,15 +483,15 @@
     "num": 30,
     "pos": "G"
    },
-   "status": "Likely",
+   "status": "Confirmed",
    "backup": {
     "id": 8482123,
     "name": "Drew Commesso",
     "num": 33,
     "pos": "G"
    },
-   "note": "Knight is expected to start vs. Edmonton on Sunday. "
+   "note": "Knight will start Sunday vs. the Oilers. "
   }
  },
- "updated": "2026-12-06T20:27:52Z"
+ "updated": "2026-12-07T02:31:30Z"
 }

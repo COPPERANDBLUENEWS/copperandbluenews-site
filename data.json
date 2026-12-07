@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:27:37+00:00",
+  "updated": "2026-12-07T02:31:21+00:00",
   "next": {
     "id": 2026020479,
     "gameType": 2,
@@ -8,20 +8,20 @@
     "timeMT": "6 PM MT",
     "timePT": "5 PM PT",
     "venue": "United Center",
-    "state": "FUT",
+    "state": "CRIT",
     "scheduleState": "OK",
     "lastPeriod": null,
     "away": {
       "abbrev": "EDM",
       "name": "Oilers",
       "place": "Edmonton",
-      "score": null
+      "score": 3
     },
     "home": {
       "abbrev": "CHI",
       "name": "Blackhawks",
       "place": "Chicago",
-      "score": null
+      "score": 2
     }
   },
   "last": {
