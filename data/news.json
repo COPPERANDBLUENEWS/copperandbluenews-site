@@ -1,157 +1,48 @@
 {
- "updated": "2026-12-07T14:11:51Z",
+ "updated": "2026-12-08T03:46:57Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (3)",
-  "Google News (90)"
+  "Sportsnet (4)"
  ],
  "errors": [
-  "Edmonton Journal: syntax error: line 1, column 0"
+  "Edmonton Journal: syntax error: line 1, column 0",
+  "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
   {
-   "title": "Evaluating the Oilers at the one-third mark: The good, the bad and the ugly",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX2VtbEJGOUZMUGJDT010UXRYZlMyanNDTGlCVGhMTDZvdWU5NXNJNWdnczdLb3FXWDVoWm1pMndvN3F2eUN1U0lKdWN5c3laSjlLR3laQWtIRTU0VHdrMEZRV0pIZnZlRFRZYVpwd01zY2x0OFBXYUZkUkJHTUdJZTFYbmQxRGFNZUVoaDUydVI1cnNfQWMwS29GQnk3MVNFVEx3?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-07T13:01:00Z",
-   "snippet": "",
-   "via": "google"
+   "title": "‘Great to have options’: Amber breaks down Oilers potential goaltending tandem",
+   "url": "https://www.sportsnet.ca/nhl/video/great-to-have-options-amber-breaks-down-oilers-potential-goaltending-tandem/",
+   "source": "Sportsnet",
+   "published": "2026-12-07T22:54:53Z",
+   "snippet": "David Amber joins Kyper and Bourne and discusses the Edmonton Oilers goaltending situation with Devon Levi’s success, and what happens when Frederik Anderson returns from injury."
   },
   {
-   "title": "The Oilers have more assets to offer than you might think",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHRGU2xlbjNBd2FNbHJXTkZscFdKRndzSEhqZjViVEtjR2JFbTZwLWdMV0Q1Yjd2LXVRMFlSaHlpOXUxczJtYjE5dWVaWGNRY2Z2NVBvdGFGTGE4UEVod3V0TVZSdklHOGQ3dnFIZlhLSmNTU3kxSkoyV1VqQmJJWlhkVk5fVlhZRHVwenVzdElqQ2xBQ2RUcA?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-07T13:00:02Z",
-   "snippet": "",
-   "via": "google"
+   "title": "RELEASE: Holidays in Oil Country 50/50 returns",
+   "url": "https://www.nhl.com/oilers/news/release-holidays-in-oil-country-50-50-returns",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-07T22:48:06.485Z",
+   "snippet": "EDMONTON, AB – The Edmonton Oilers Community Foundation (EOCF) announced the return of its Oilers “Holidays in Oil Country” 50/50 raffle, running from now until December 20. The raffle is…"
   },
   {
-   "title": "Oilers overcome 2-0 deficit at Blackhawks to win 4th straight",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTk11c24zRXBlZGZvQS1EajJnVGNya1k2VlN5alJ3OGU2bERTVTUtdlh4enlrbnNkTEl4U1JuSUFrdzhSWko2RWlxLTk4dFhhTzN6TEJ2RHZSU2NqdDNzcUExYWNlVzF1MDJkRHJ1MHUzc2hLWFFITFJyaGQ3dlhHMzVOVXk4Qjk5UFVZQnR4N2FSV3o5VEFua0F6Vmd0RkswVkE4QQ?oc=5",
-   "source": "CTV News",
-   "published": "2026-12-07T12:41:35Z",
-   "snippet": "",
-   "via": "google"
+   "title": "BLOG: Oilers compete in outdoor 3-on-3 tournament on Monday in Minnesota",
+   "url": "https://www.nhl.com/oilers/news/blog-oilers-compete-in-outdoor-3-on-3-tournament-on-monday-in-minnesota",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-07T21:40:57.055Z",
+   "snippet": "ST. LOUIS PARK, MN – The great outdoors and great times. It was the perfect setting, the ideal temperatures, and the vibes were immaculate for the Edmonton Oilers to take part in a little…"
   },
   {
-   "title": "Monday Mailbag: Should the Oilers let Isaac Howard keep developing in Bakersfield?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMFg0SmNlWmtCc1V3Z25FQmIzZVRpbHROd0hfSjJ0S3k1T0xJQk5JUXZoenM3R21UTFFGZktPSDc4cjhSSUxkclVFenJXWHA5SS1xM1RnMnBkT1FCOF9RcElZNUhvRVVHYUg4THdTMnUxV0FQX1c4SDVxdlFBazdJM3I4MlFrMHdzc2JWbk9BbURHbmVGbWVHZE5sei1sWDFNUGNoMUlLZDc?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-07T12:00:00Z",
-   "snippet": "",
-   "via": "google"
+   "title": "Things we (think we) know: Isaac Howard still searching for right fit in Oilers lineup",
+   "url": "https://www.sportsnet.ca/nhl/article/things-we-think-we-know-isaac-howard-still-searching-for-right-fit-in-oilers-lineup/",
+   "source": "Sportsnet",
+   "published": "2026-12-07T18:56:48Z",
+   "snippet": "A certain faction of the Oilers fan base is pushing for Isaac Howard to get more top-six minutes. But, as Sportsnet’s Mark Spector writes, that increased role must be earned."
   },
   {
-   "title": "What Edmonton Oilers players said after another multi-goal comeback win",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkhHMWg2VEowR01VVGY5UXF4YVE4RVZzOXRuTXlfdExCSFM4V05wRGtHcGtzNm9CT0ZWUmk3cmpkdzIwYjBpdjZzaFV6WU9XMGx2Wk53eThXOURfeGFwNHhUVHAxN1p2dWFnYUxSQ3JwSTBqVmFxMGJPbkpqMWRGZUgyTi1xUQ?oc=5",
-   "source": "Daily Hive",
-   "published": "2026-12-07T12:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers are mixing in enough good to cover the bad games",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORmcxOXB0YVl6aGV4QUtmbGZIdWxhS0c4SUlFclkwU2tYcUhsUXFYSFJVZ2czc0Z4UDhfNFJ5ZG5WYXYwMWJra0dEVk81QWlmTlpBajZDMFVjU3E2TFJ5ZGxhSWppakE4Mk5QRzFMT29ud3dkc0F5MFd2T3RrcTdwNWRtTm44RmhCZmNvYjF0Ukx6NzV4elE?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-07T12:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Beat Blackhawks, Challenging Month & Week Ahead",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zRjdXYy03bERFLU5jaUJBNHlicFRWVFk2X1BIRnQ2dkZBSm5XWG8zUE84bUhmWUp3MkZxNnJQakt6RTBGSjJNRDlRcllFcE9COTBEMVlzSmgxcUF2Wjl6eVlNcXdQVm51aHlndS1iUzJKdWFuMWdYYWQxMG1qTjA?oc=5",
-   "source": "Substack",
-   "published": "2026-12-07T11:35:31Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Mama Stanley issues tearful plea to Edmonton Oilers: 'People are waking up and noticing the hockey culture'",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMlR1Wjh2Um1NNTVwRFFZQktpdThtX0t2OTlLajZpTEgyY2ZLNHBEQ1NGX2x4Q25zSmJSWFNiYUlTLXgtaTVoWVV4MU82RVlJNWRJNmZMM19YU3ZzT20wbkxKaDFuYWFNcGpLSS1MUk9nWDV1eGVQRlAwT2ZWcXBBUkdfYw?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-07T11:32:20Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Why Blackhawks’ young core hopes to emulate Oilers’ connection amid chaos",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFNqRDFodjc3ckhoUUZlMHY0b3BLMkxHalkxRThHVTBjM1hrcjNRbmpHTFYxLW9oRGlab0tQa2Fqb2lTN3k4Rloya2ltZ0ZJQmRSTHZBNnhqWnpoWGFVOW9XMkhnaU8wdVVhUkZVay0xT2hFTVY3MTZNd0dDaU5DT01BdFI3bzJVd3Q5dTZSMlliZWNLNDZFZ3Vn?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-07T11:02:18Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers finally getting some positive injury news",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUU9kc0ZHQVphRHNzVlloMzJtVEVnQWNra1V4MnFjTTB5VDlZREgyeU5aMFZ1TmY3ZmU3cHhKcFZSSXoxRWxSOHl6U28za2JHMDZiOThLYWlvOUdmZUp4R1Jac2JwR1hRc1dhYlhjREY2MEI5Q0JjNWpWbzktLVRRQkRQZVhaSzFVU1Ftag?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-07T11:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton brings 4-game win streak into matchup against Minnesota",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUtuOF9vVktwOWxTT29PU2FsUWpSUkxfTGIxV3JRQmNLRmxSQmNjR3E2U0VUWS14d2R6dnRMQ09YV1RaVGpQQk9YaUVYdXBsYkY3cE44cFY4WDFIOHpaVkd2NXlLLU1BMmxmZ084c19nMTU1eUs5bVllMlNjUHNfbVpsdEE0aHZFTml2Ym4xUk5hVi1TZGdPa0dFU1VrRms?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "published": "2026-12-07T10:10:04Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers vs Canadiens: Puck Drop Time, TV Channel & Preview | NHL",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxWHV3SmE5aXotMmh4aW9ULXpTY2R2OUxBakVLTndSblhrbzkwbXRua1Y0ZkNKMl9IMW9XekYwNHktNk9zU1B4TGVtVzZOVHBXTEFsU1RKU3pDbHIzSllMUW95czRqVlh6c0MtY2gxSGg1RTQ?oc=5",
-   "source": "懂球帝",
-   "published": "2026-12-07T08:59:44Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Sunday Scramble: It’s not fans who overrate Isaac Howard — it’s the Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT21YOTUycWxUTWNRWDloa0ZSeEp1QTJ0N253Y0ZYUExWT3lDWWxwM2JBWFBvWHBfdUdjc2pCMUs1R3JNMW5YMjZUS0xMY2xkUHcxaDFjdFJra1pDTlhQaUhNZnN5SVR4QjRsSVFNemw3bWNDaE5zbU55WjJXeHNGdmhsZG1WVko4YkpRX2JFdzBQdFhXZHphY0dWZVNyN1VTRlE?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-07T08:38:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "QUICK RECAP: Oilers 4, Blackhawks 2 | Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hSTlYVXM5T3ZBQkgxM0FqY1dNZ2drSW5qVDBQcG5VUzhER2NNcVhDMFJUY2NKdEZ3WnAyN1U0ZHdyM1N4NkgzWmc3RUlzRlRCck5fU1ZIdTdmTkFIb3docWNfR3FwdHRwdG14eUdtemwyTFhxakYtRmh5bHNxNms?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-07T06:49:52Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Watch NHL Mini: Edmonton Oilers vs. Chicago Blackhawks",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTktRMFRJeWRHNEpWX1ZEbEJBYlZlQW45bnJ3eEZpNFdpWWVpWHVZZnZFcGpnRWltQ1VqU1NxM3JNdkJJVlBUMWZHYjhDSGFqdW1DNzVxTjY4Y3phX09IaXhZMjc4M3NJbjRIdXlNc1NVWDZfSDFrZjRJdGlCdFNhRnp6STVxbXhnSGln?oc=5",
-   "source": "Disney Plus",
-   "published": "2026-12-07T06:48:50Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers score four unanswered goals, stay hot against Blackhawks",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSmFDdzZEXzR3WW1iSmNCSHd6UEx1YTFJLUxwaFhWRTJHRS1fV0c0MnA3aE9NWkk2bjJUQnRxdFpKLTdZMmhJVktTaENvUkVPQWloMHZvMVlWUTJ4R0ZZTURCSU80bzAxbGNfM2xiZUwySGljTG5oTlotSHc2NF91UFIwYzJUZGJmSDJmbTRjOA?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-07T05:51:43Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Player grades: Draisaitl and McDavid bring 79 seconds of terror as Edmonton Oilers beat Chicago Blackhawks",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHZGV3hZZ2RUWFdHRE9oUnVpMG9BZmc4dzB6Vy03NGdqY2t1bmR1U09FcFQ1QktWdzRFcFhHXy1famxtMEZ3U0J5LTJOdWdIdS1DLTRpSk5CX09LUDNoVnQ0U3hacHpfSzF4VGtZSlZqMkV0V2Nad0V5MWtkLTFqNnIzQ3JtYVNUdzIwck9xZWxtYXMzdVU5TGdPamE3NlFOYlVXSkNpd0ZfdFRhZDVJcE90cF90MHhvM0Z1QnBGa3NOYUhsZHV4S1FqX1dITld2UGc?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-07T05:34:36Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Draisaitl's 3-point game, Oilers' 4th straight win",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUWM1dmlNcHkxcnRTLTlQekRpWjBLLUN0YUE0VlZYMk1hcnlYdjhaWlIxajdwbXY3X3NBcVhFclF6ZjY3Vk5LXzUyeG1pakRZTWxJQkpITFBTU1M0SjZXTE5YRjVnSzFTc09OdTdCNTVnd1RMTjNkUnVESzdDTXRVcFduZnZFTFRFemxYRmJWdzE4Zw?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-07T05:26:15Z",
-   "snippet": "",
-   "via": "google"
+   "title": "Tempo to play regular-season games in Edmonton, Montreal",
+   "url": "https://www.sportsnet.ca/wnba/article/tempo-to-play-regular-season-games-in-edmonton-montreal/",
+   "source": "Sportsnet",
+   "published": "2026-12-07T16:07:26Z",
+   "snippet": "The Toronto Tempo will play regular-season games in Edmonton and Montreal during the 2027 season, the team announced Monday."
   },
   {
    "title": "Holloway talks life on road with Blues, playing alongside McDavid on Oilers",
@@ -168,11 +59,11 @@
    "snippet": "For the third time in their past four games, the Oilers spotted their opponents a 2-0 lead but came back to win. But on Sunday, the depth guys were the biggest story."
   },
   {
-   "title": "NHL Highlights: Oilers 4, Blackhawks 2",
-   "url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-oilers-4-blackhawks-2/",
-   "source": "Sportsnet",
-   "published": "2026-12-07T03:11:44Z",
-   "snippet": "Leon Draisaitl had a three-point night and Connor McDavid added two assists as the Edmonton Oilers took down the Chicago Blackhawks 4-2."
+   "title": "Oilers score four unanswered goals, stay hot against Blackhawks",
+   "url": "https://www.nhl.com/news/edmonton-oilers-chicago-blackhawks-game-recap-december-6-2026",
+   "source": "NHL.com",
+   "published": "2026-12-07T04:25:00Z",
+   "snippet": "CHICAGO -- The Edmonton Oilers scored four unanswered goals for a 4-2 victory against the Chicago Blackhawks at United Center on Sunday."
   },
   {
    "title": "Andersen back on ice practicing with Oilers, no timetable for return",
@@ -180,13 +71,6 @@
    "source": "NHL.com",
    "published": "2026-12-07T02:45:00Z",
    "snippet": "EDMONTON -- Frederik Andersen took part in practice with the Edmonton Oilers on Friday for the first time since having offseason knee and hip surgeries. The 37-year-old goalie, who signed a…"
-  },
-  {
-   "title": "Joseph, Ekholm rip two quick goals to get Oilers on scoreboard",
-   "url": "https://www.sportsnet.ca/nhl/video/joseph-ekholm-rip-two-quick-goals-to-get-oilers-on-scoreboard/",
-   "source": "Sportsnet",
-   "published": "2026-12-07T01:29:14Z",
-   "snippet": "Watch as Mathieu Joseph and Mattias Ekholm score goals 1:32 apart to get the Oilers on the scoreboard and tie the game in the second period against the Blackhawks."
   },
   {
    "title": "QUICK RECAP: Oilers 4, Blackhawks 2",
@@ -278,6 +162,48 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-03T18:05:59.318Z",
    "snippet": "EDMONTON, AB – One last ride at home against Ovi. The Edmonton Oilers will turn back to Devon Levi to make the start in goal on Thursday night for Alex Ovechkin's final trip to Rogers Place…"
+  },
+  {
+   "title": "PREVIEW: Oilers vs. Capitals",
+   "url": "https://www.nhl.com/oilers/news/preview-oilers-vs-capitals-12-03-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-03T01:13:49.587Z",
+   "snippet": "Alex Ovechkin will make his final visit to Rogers Place & Oil Country on Thursday night when the Edmonton Oilers host the Washington Capitals to close their homestand. You can watch the…"
+  },
+  {
+   "title": "McDavid pushes point streak to six, Oilers defeat Sabres in shootout",
+   "url": "https://www.nhl.com/oilers/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026-x9284",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-02T05:34:00Z",
+   "snippet": "EDMONTON -- Connor McDavid had a goal and an assist, and scored in the shootout for the Edmonton Oilers, who rallied for a 3-2 win against the Buffalo Sabres at Rogers Place on Tuesday."
+  },
+  {
+   "title": "QUICK RECAP: Oilers 3, Sabres 2 (SO)",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-sabres-12-01-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-02T00:58:56.327Z",
+   "snippet": "EDMONTON, AB – The cutting edge of victory. Goalie Devon Levi earned the win against his former team by making 29 saves, while Connor McDavid & Leon Draisaitl each contributed goals for the…"
+  },
+  {
+   "title": "RELEASE: Draisaitl named NHL's Third Star of the Month",
+   "url": "https://www.nhl.com/oilers/news/release-draisaitl-named-nhl-s-third-star-of-the-month-12-01-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-01T19:05:43.218Z",
+   "snippet": "EDMONTON, AB – Edmonton Oilers forward Leon Draisaitl has been named the NHL's Third Star of the Month for November, the League announced on Tuesday. Anaheim Ducks left wing Cutter Gauthier…"
+  },
+  {
+   "title": "Gauthier leads 3 Stars of the Month for November",
+   "url": "https://www.nhl.com/news/gauthier-kaprizov-draisaitl-named-3-stars-of-month-for-november-2026",
+   "source": "NHL.com",
+   "published": "2026-12-01T19:01:15.198Z",
+   "snippet": "NEW YORK – Anaheim Ducks left wing Cutter Gauthier, Minnesota Wild left wing Kirill Kaprizov and Edmonton Oilers center Leon Draisaitl have been named the NHL’s “Three Stars” for the month…"
+  },
+  {
+   "title": "Levi thriving for Oilers after traveling long road back to NHL ",
+   "url": "https://www.nhl.com/news/devon-levi-thriving-for-edmonton-oilers-after-long-road-back-to-nhl",
+   "source": "NHL.com",
+   "published": "2026-12-01T05:00:00Z",
+   "snippet": "EDMONTON -- Devon Levi considered himself an NHL goalie even while playing in the American Hockey League the past two seasons. All he needed was an opportunity. He's received one with the…"
   }
  ]
 }
