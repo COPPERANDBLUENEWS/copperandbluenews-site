@@ -1,14 +1,22 @@
 {
- "updated": "2026-12-08T04:13:13Z",
+ "updated": "2026-12-08T04:20:40Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (4)",
+  "Sportsnet (3)",
   "Google News (86)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Wild, Oilers offer notable contrast in roster construction",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHV2QUtzTDB1am5lUklEU1FKRlExMEkzNWVSR3VZTE1XbkFjeHhHZU9DUGZVS0RIRmk0MHdTYlRDQldEcGFMSjYwNzJCQ1pmY3RNUWRZZXRvUWlvbWhXbXNrU2E4bnUtVlUyVlNsRzFkZ19OUmZPOHdMTkQ1X2dFNkFPZUZFODFlV2U5bDZmTGRlS1BuM1VubWFndW0?oc=5",
+   "source": "Cloquet Pine Journal",
+   "published": "2026-12-08T03:11:41Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Recap: Oilers roll over the Blackhawks 4-2",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oQ1VaM1VxR1EtUVlOeHFkMUptVFZYVlpyYWZDNXpqeDlNWmNSRmg5bE5MSTBmU195d1htc3NCbGFfLUF6Q1E5R2ptMGM1TEJBcVltVGkybzZvQnhvRDQzcms1RkZGMDdsc1ZOWEtTbGQwb2FNSUE?oc=5",
@@ -160,14 +168,6 @@
    "via": "google"
   },
   {
-   "title": "Oilers Urged To Look At 4 Trade Targets At Forward",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMXhlRlZVeXItTDRJMXJCandRUE40R2ZZT3oyUVI3NnMwVm9GTzF2LVlqV19kdlYzbVQ5Z1ROc3NPMGkyQmVSY204RDNvRGNRSlMyUUdHdzJqY1dXUXdRcEZldV9mVkg2QUV4TmpCR0g2M2dqcF9yWmdjaDU3WjBXU3lNZVViRXBNVUE?oc=5",
-   "source": "NHL Trade Rumors",
-   "published": "2026-12-07T21:07:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Things we (think we) know: Isaac Howard still searching for right fit in Oilers lineup",
    "url": "https://www.sportsnet.ca/nhl/article/things-we-think-we-know-isaac-howard-still-searching-for-right-fit-in-oilers-lineup/",
    "source": "Sportsnet",
@@ -187,13 +187,6 @@
    "source": "NHL.com",
    "published": "2026-12-07T05:00:00Z",
    "snippet": "Welcome to the NHL Chat Room, NHL.com's weekly Q&A feature where we talk to key figures in the game, gaining insight into their lives on and off the ice. This week, we feature St. Louis…"
-  },
-  {
-   "title": "Oilers’ depth key to another comeback victory",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-depth-key-to-another-comeback-victory/",
-   "source": "Sportsnet",
-   "published": "2026-12-07T04:42:10Z",
-   "snippet": "For the third time in their past four games, the Oilers spotted their opponents a 2-0 lead but came back to win. But on Sunday, the depth guys were the biggest story."
   },
   {
    "title": "Oilers score four unanswered goals, stay hot against Blackhawks",
@@ -278,6 +271,13 @@
    "source": "NHL.com",
    "published": "2026-12-04T05:22:00Z",
    "snippet": "EDMONTON -- Connor McDavid extended his goal streak to five games and also had two assists for the Edmonton Oilers in a 4-2 win against the Washington Capitals at Rogers Place on Thursday."
+  },
+  {
+   "title": "McDavid, Oilers pay tribute to Ovechkin's 'legendary career'",
+   "url": "https://www.nhl.com/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career",
+   "source": "NHL.com",
+   "published": "2026-12-03T19:16:04.16Z",
+   "snippet": "EDMONTON -- Edmonton Oilers forwards Connor McDavid, Leon Draisaitl, Vasily Podkolzin and defenseman Shakir Mukhamadullin presented Alex Ovechkin with a gift package prior to his final game…"
   }
  ]
 }
