@@ -1,19 +1,43 @@
 {
- "updated": "2026-12-08T15:54:09Z",
+ "updated": "2026-12-08T18:15:59Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (3)",
-  "Google News (86)"
+  "Sportsnet (2)",
+  "Google News (81)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Watch NHL Mini: Edmonton Oilers vs. Chicago Blackhawks",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGpqSXZHbmhHUkhTeUVvalpXblhZTnMyM1FXSzlhakhFeW01UlJIcmU3ZWRBODZxR2dhZjBnZEVITU5wVGhkOUFyV3pyNmpJTGZoV2UwaFc4NXg5Mk9kVWRqdjhZMTd0c09PTTI2UmFFdmRHLU5pdTdpMjJ1UkFxS09ZN19TN0hWaFI4?oc=5",
-   "source": "Disney Plus",
-   "published": "2026-12-08T14:58:35Z",
+   "title": "Oilers' Leon Draisaitl shares heartfelt Edmonton message in new GQ feature",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV1JKeDE1OWpScDBNSWRSWTdDRjFYMlAzNkhLYmd3VjR6NHBpbDVLRXJ4LVlYS2ZuMzViRzc0VU16ZDVJRVlzV2g4R1BlckNwQ1pEd3dRTTR0bG9iMXQ3WWd3VTZOSHliR1BNRVRPTWxhUlpuN2Q4LWhpX3ZWYms3WENrZFlSUjFZSTJMSW9n?oc=5",
+   "source": "Daily Hive",
+   "published": "2026-12-08T17:29:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Devils, Hurricanes, Oilers adept at working every inch of ice",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa1liS3Y4RTRyVUw1WWY5eHlVWjBvMEp1aGpZaXV3WlZWWThsRTcyc1pwU3ZzTmZ4ajV3RmlQcEFwbV9yRmp0bi1ONkpEWHg1dzcxR0dzV0U3YldmVjB4VDd2ZVE4c1lrRzltdzU2ZjVqYkFIV28wVk1Md3dKX2JMZ1RNVXd1Z05NNmUxa1FCSlJiZnRmemVUQ1hsY08xUQ?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-08T17:04:33Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Minnesota Wild, Edmonton Oilers Set For Battle Atop Western Conference",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZE9DTy1TdTdLVTBtYWJld04zNXA0Ync3VkdYVTRhc19tSk8yS21kV0NuYWhvNEJNeGZfRmhWOU9LNC1oenVDdVF5d2Njb2NsVDlxODUzTS1iSlFVN21pNUpKb2FleXR6LVZwSXk4YWNnbTc2ZWJLVWlya2x3WDI3czA2SFFGWlg1NFhJQXFlQnJPQmc5UTBYTmMtalExN2tQSExNdEV2WHlJVWhkdDBhamxlSkVRNlNqYzdZV3R6d3NXMGJPUVYyaw?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-08T16:01:44Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "‘This is where I want to spend my life’: Oilers superstar happy in Edmonton",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZGFxOTgtWnNNWEpMcF85R1VMU25PS3RzZTZ4MWNwREJUdE5WdVQ4TFAya1dBd29ZaHBWOUFITFBQSjQtYlZfUjRMZFZ4MUxfWXRhVjM3RllycGdVbXNpZTJGM2lZQmhQQm93WTltQW84Y0dmaUZFcjU2Z3dMS3NZa3hXS2QwQUJscEdTd3U4alEwVTZZWmFuekM5Skxwcm50cmQ5LW1R?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-08T16:01:30Z",
    "snippet": "",
    "via": "google"
   },
@@ -21,7 +45,15 @@
    "title": "'Season ending': New season has gone from bad to worse to worst for Edmonton's top centre prospect",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZlE0bmRreVd0WFAyTm5nYmEyX3oxWWotQkp5YXl1el9HQmRVMVNWdkFJU2RQRGhRaUJBZHRuV3ptelFaWFB4U01RM2tWV281bThNTUpxTW9ldHRzaWs3cGdtVk1YZUNHUjRoUnBsT1htV0FEeWRlYno0TmVEa21XTWhXQi1laHc0U0hKZGFHa24xdkJJVzNnRlZXRjZreHF1VFRDWFdqOHY2RDhL?oc=5",
    "source": "Edmonton Journal",
-   "published": "2026-12-08T14:53:16Z",
+   "published": "2026-12-08T15:34:49Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Watch NHL Mini: Edmonton Oilers vs. Chicago Blackhawks",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGpqSXZHbmhHUkhTeUVvalpXblhZTnMyM1FXSzlhakhFeW01UlJIcmU3ZWRBODZxR2dhZjBnZEVITU5wVGhkOUFyV3pyNmpJTGZoV2UwaFc4NXg5Mk9kVWRqdjhZMTd0c09PTTI2UmFFdmRHLU5pdTdpMjJ1UkFxS09ZN19TN0hWaFI4?oc=5",
+   "source": "Disney Plus",
+   "published": "2026-12-08T14:58:35Z",
    "snippet": "",
    "via": "google"
   },
@@ -66,14 +98,6 @@
    "via": "google"
   },
   {
-   "title": "Oilers vs Wild, Prediction, Odds & Best Bets Today - NHL, Dec. 8",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNFZOQnlMaUZKYlNQMklVNTRMSmhSZldpNllPNXR2MFlEYlVNNGNSU0RNOWxqRmM5M1NXMEZxdU9DMHN0cnFPajhzMkItel93R1FqVjl6YkJQRHRrMk5yNmdjYlZuMnY0WlF5U0JKZ2ZXZXk4UWxxTVdzbl9SWi13S2dIRjNzZlJCUXdOM1lrOHg?oc=5",
-   "source": "sports.betmgm.com",
-   "published": "2026-12-08T13:12:46Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Pre-Scout: Oilers superstars streak into St. Paul versus first-place Wild",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNenBkeVhhZWE2dzNoZHYzTDgzekREZXI4Y2dCWkhERkpxUFlrVS11cUdlX1E1V2o3X0FqQmlYUXFETW1sZDdlZy15SFVxQ0FoYkVzLUt1dXJGY3ZYUTNhek96WnFOdTJNV2IwZTVMaUpsR0JqbUR1bUJocm5GQW1TWDc3SUwxUjYyelhjSXdR?oc=5",
    "source": "Oilers Nation",
@@ -86,14 +110,6 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHY1UFprRjRnTUVzYXNXT3BLWnJQRjhBSFBCc1gzSE1Ock0xdExKa2VSZ2w5ck5XeWgzdG5nVy1nTUlYb2dOZHBQUEN5Z0xWWFNoZG9RTnQxdzNSRHd0LTF2RDR2eXdBcWNOWmxucm9zdFVyS3NBMDhRM1Vhb3BRTDczZmg2UUlBVjNJa2UxQTN1clpyR1Z3ZmREdy1tRmlWUlpKMzlKeTI4aGJFNzMwQ3Q1UVU?oc=5",
    "source": "ESPN",
    "published": "2026-12-08T12:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers’ Takeaways From Win vs. Blackhawks & News Roundup",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnFSYW9DczRKN0pJN0VRY0owb0dpWUxmQ3VtMTlPR0sxdXJORHUtdXNIcGFBMmJsV2gyUmM3dzVoSkcxeXU1cWFNTWFqNTlSWXktMlBKMko0LUo0aEc5NFpNYXR4NGNkai1qc3Jlck1GTG53cG5xZk40WkQzSy11LXRMX3VHUQ?oc=5",
-   "source": "Substack",
-   "published": "2026-12-08T11:35:29Z",
    "snippet": "",
    "via": "google"
   },
@@ -137,35 +153,12 @@
    "snippet": "The Edmonton Oilers and Minnesota Wild have been two of the best teams in the NHL this season. The Oilers are led by Connor McDavid, who is having an otherworldly season with 69 points (18…"
   },
   {
-   "title": "Recap: Oilers roll over the Blackhawks 4-2",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oQ1VaM1VxR1EtUVlOeHFkMUptVFZYVlpyYWZDNXpqeDlNWmNSRmg5bE5MSTBmU195d1htc3NCbGFfLUF6Q1E5R2ptMGM1TEJBcVltVGkybzZvQnhvRDQzcms1RkZGMDdsc1ZOWEtTbGQwb2FNSUE?oc=5",
-   "source": "The Rink",
-   "published": "2026-12-08T02:26:48Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Monday Musings: Oilers ride defensive surge as Savoie and Janmark near returns",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWFo1Ulp4RE0wTHJnZUdyOHZvQ3dYcEIzLVJjV1VhcmxCZ3hyd21HbTdoRG9RWlljRnBjX196VkctaXU2VXp3ZFRrWVhlUmZkXzBZdkxWbkwycXhuX21rekY5SE92SGJVQ1Z3RXoxVl9WcjlRZUxpWUdvbkswUVl6VFp4cnM1LWlsR1E4RzFMelpGOVk4SzBMUGNwQXlxd2JpbWFCSlRRUzdxX3c?oc=5",
    "source": "Oilers Nation",
    "published": "2026-12-08T00:12:00Z",
    "snippet": "",
    "via": "google"
-  },
-  {
-   "title": "Oilers notebook: Prospect Tommy Lafreniere named to Canada’s world junior team; Edmonton climbs power rankings",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkMzUXhRLUlDenpVTXY5S3BheTVsd1FCMmo5dnVqZG15SmQwbmtZNnRFMlNUdXhXeERZOGp3ekx4elh2MEpsWmVRckVsamZDano0Z0NRRjZsajhFX3pzUlcwcGY2WUhyOXhHLTMteDQ4NW5qLTZERGdIUGtfbm5XczVWYXdIYVI1YnoxYVRzVVRfeEU?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-08T00:12:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "‘Great to have options’: Amber breaks down Oilers potential goaltending tandem",
-   "url": "https://www.sportsnet.ca/nhl/video/great-to-have-options-amber-breaks-down-oilers-potential-goaltending-tandem/",
-   "source": "Sportsnet",
-   "published": "2026-12-07T22:54:53Z",
-   "snippet": "David Amber joins Kyper and Bourne and discusses the Edmonton Oilers goaltending situation with Devon Levi’s success, and what happens when Frederik Anderson returns from injury."
   },
   {
    "title": "RELEASE: Holidays in Oil Country 50/50 returns",
@@ -278,6 +271,13 @@
    "source": "NHL.com",
    "published": "2026-12-04T05:22:00Z",
    "snippet": "EDMONTON -- Connor McDavid extended his goal streak to five games and also had two assists for the Edmonton Oilers in a 4-2 win against the Washington Capitals at Rogers Place on Thursday."
+  },
+  {
+   "title": "McDavid, Oilers pay tribute to Ovechkin's 'legendary career'",
+   "url": "https://www.nhl.com/news/oilers-mcdavid-honor-capitals-ovechkin-legendary-career",
+   "source": "NHL.com",
+   "published": "2026-12-03T19:16:04.16Z",
+   "snippet": "EDMONTON -- Edmonton Oilers forwards Connor McDavid, Leon Draisaitl, Vasily Podkolzin and defenseman Shakir Mukhamadullin presented Alex Ovechkin with a gift package prior to his final game…"
   }
  ]
 }
