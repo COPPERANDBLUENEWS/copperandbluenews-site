@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T15:28:31Z",
+ "updated": "2026-12-09T20:50:26Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (6)",
+  "Sportsnet (4)",
   "Google News (91)"
  ],
  "errors": [
@@ -10,74 +10,169 @@
  ],
  "items": [
   {
-   "title": "Oilers loan forward Isaac Howard to AHL Bakersfield",
+   "title": "Is There Still Room For Isaac Howard In Edmonton?",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcnA1N1dHTkdKYUNnN1VuM090blhrN2E5UWFWakUwWTRLMm5fOW1ieTB6cXhQcHNaS3ZHbTZISkhxWnBFaTdVZ21VWHFMb1N6SlpoeGt1RG1KUGQwV0owNjg4c01BR21RMzhFZVdFZGRYbUFXRTBtX180X19Lc1FIX1EyX2xDOTFFbjFjOE5rUlQ?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-09T20:30:41Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers Face a Difficult Decision With Isaac Howard",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaGV4aEVlR2t2STNnTnJkSkM2RExydjd2dmo3bllWSnZxRHVxcDFWdnJkVmd3SnRKb3pxMGg0aHd6dnU4b2NVMFlnWjBGa2F6RWh1NzJzRWxHeDJPQXo4SmFPUkU1YV9oTUM3RUo1RlJrY3VQdEdiREloajJzdW9RMWUzcnZLRzg?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-09T20:30:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor McDavid Named Canada’s Athlete of the Year for the First Time in His Career",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzBRTUVMQzctZmFsMGVIOC1ySzA0Ulk2LUVkRG5vMm05UERwb09LY1BoQ0haQVhxb2E1R1haQXd0Zzc0NUY1Y2lxbXZyc1J1VE1mbmhCNFdyZDZrZTY2OE5tMjZpczBEYlVhOS11VjBCU29UWmFhcmhpaDZZR3huazh3enlra3RJWWdPZTJVazVnUQ?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-09T20:09:17Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers’ Depth Powers 5-1 Statement Win Over Wild",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMGM3d2YyRDJ5T3hETk1MMGVkSC1QVFF5RmN2XzREcWRDbGVhYzMtdnhySTZCakJpUlFHUS1xQjI0Y2w5SXZGeWpNdzNuWHE2WUprMzhyc096V2pGckpFY21jR0pmbU1sd0hud21sbEN5Z2hMSlNYYlRWT3BiYjRIX1JRUFhlQ1Nt?oc=5",
+   "source": "BVM Sports",
+   "published": "2026-12-09T19:47:39Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "The Day After 33.0: Depth pushes Oilers over top of Wild in measuring-stick game",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNekxzVzYxWU9Gd002REItUi1yRmdqeklJOWdZWmZoaGxQUEwzZmhsLS1ROHBhUURPQk94Yms3djcxbVdPUlVEdGFoa0hud1M3NkMzWV84Snp1R0p6ak9IdDhsUjdTQVpaVWppR2NGbnRVYUYyV2VOX0dfdEtOQjVjX3hDZmtrX1U5Mnh6YmFLWkJhZG5kaVliTlJFd2dEZw?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-09T19:42:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers get big win from more than just the usual suspects",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONWtaZUw3VC1PeDM5V1AtaXdLQ0hNZWNkRy1rWTA5UVNCX1Y2NnlCb0hJaElqaUNwamloakFlR2pQdWhjZGFqRUM4MEo1T2ExZDNubVhXTEs0dG5hVUhMcDJfZWZyandGMTdTV0ZBNmtKb3MxSzlrTU50cW1PR3V5bXE1R3A4OXUwR0JNZERPVExhbHJHU1NFRHZJSXl5OTBTR3Q2NQ?oc=5",
+   "source": "Daily Faceoff",
+   "published": "2026-12-09T19:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers deliver best performance of the season in win over Wild",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHJiakdlX1FVNTg1SDJCdUp3QWE0WmZsa0VlUV9WczJMQzFsN1d4S1V2Y2xrRFBxQkI2WGFIUW00N1R4amJsdnRjaTk4SE1ZQTdnQUJBMUpqS0VVZlBtc0RBZHVBZGRRY0pRTWtkcFYyM294MzBBSnNUSGUybUkyUjM2d3prZC02VC05YkQ3WkdhZVU5c1E?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-09T18:54:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "'There wasn't a lot of jam': Veteran Oilers forward's comeback suddenly faces fierce internal competition",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX01oTmJBTU52eWQxSFppSmhtUEVVZDBNUENiNmZXMGNELUZzY3NkTjhWdnk5SWJvUWJGMlQ3NGEtWDBzQTlKX29MVDJicUpRMTE3S2JTREdmdGk0VTZEenhla0xHSlN0blNGOHhqUjJVR2E3c0tiVGltNklUTkozSTFUazFwZG9DWUpPdmpzQjVoNGxaXzAzNTE2QVJzblg1ZDdrN3VYNnZSTC1VRnIzZ2xOSlVMdFdvMHpN?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-09T18:49:42Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers loan Isaac Howard to AHL’s Condors",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQzNZRGFXeXBoRnROZnJVNEVOY3NWY0Q4cnlvcVZfNUlRNEs5Z2NVSWloanhFYXpEaElDTDZ1UFZvRjh4bnRXTjFZVG9Qbi1MZ2xpblJxOHR1aUowRHpCYmJhOWJJZ0ZKSzhVTTdiSGM4YUhHcmdobmpzRVowUk9qNTA0RmtEbGliOWtkNTRSa1c?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-09T18:48:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Flames prospect Reschny ‘can’t wait’ to get to Edmonton for world juniors",
+   "url": "https://www.sportsnet.ca/nhl/article/flames-prospect-reschny-cant-wait-to-get-to-edmonton-for-world-juniors/",
+   "source": "Sportsnet",
+   "published": "2026-12-09T18:44:50Z",
+   "snippet": "There are certain things a Flames prospect should never say. But Cole Reschny gets a one-time exemption for his excitement to return to Edmonton for the world juniors, writes Eric Francis."
+  },
+  {
+   "title": "Oilers fire on all cylinders in dominant win over Wild",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSDlxZHpKX1hhT0dZeXpFWGdqNjNSX2dwbjJ6QTRmRHNsQVc1MldYWkV5RDFSdXp3RGJvNk5nVzhhTDhOdEZFa0E5ZldqaS1iZm1qNm05Qks3TkdxYlZDN0pNb0hQcXd5V1p6WklZYl9Nai1FQ0xjcnpKUXRmZUlubkNseVpSRHhmVnp3RTF2SDF3azlBS2U0?oc=5",
+   "source": "Sportsnet.ca",
+   "published": "2026-12-09T18:41:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers’ Connor McDavid reaches 70 points at fastest pace since Mario Lemieux",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeG5SaDVULWk5Nndzdm9hTXI2UU5YeDV0MDNxS3FPSjZyYlV5WlRFQ1M4alV5d0hwU24xRW1wV19Ta2dWZF80M1otZFBxaUJBT1E0SS1zMEJtbzAycWNMR2hGa2JiZ1FIX3FLekFUUDA5WVhRWlQtR3lMRmtNaEdKOW1BcjBXbEJWbXFMLTVB?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-09T18:35:53Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "McDavid scores but star-studded showdown mostly fizzles as Oilers use depth to smother Wild",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS09MdUpwcGJKN2hYcllqTy0zaGpuR2tEeC1SOHJwTFV5c2FtWVpRMHIzVVd3eE9VbldDRl96Zm1HX0Q0b2ZXRzBQWjdaamZ0eUY2THc0ckcwSUFHVEcyWW5CY2s3cUVqcVhpamNrZ19seTU2b0d2LW5xUFR5eVVRR2xLWDBBQ0s5dnA3RU1yMFRGb3BrTmFDdW1sOEI4dHhLRURtNnNiZUVLeldz?oc=5",
+   "source": "Stamford Advocate",
+   "published": "2026-12-09T18:16:54Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers demote Howard, and it’s hard to argue with Babcock’s deployment strategy",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd0hJUjd3WHQxOW55Q21XbVJkSURtZk5ucUhPeTc1MkxBRWJwZG9BdVd0T0R4aTROcUptUmdDdElCZW5leGtVODVmUkhzSngwZ3hadXBDWTZPSTQ2RnFxbDFQcXV3Qnl1STZobEpJLXB4ajA5YXF0eUd2VXFnRGZSNUdkTHBtOU41UjZB?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-09T17:24:47Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor's McDavid 19th goal helps Oilers dominate the Wild to tie for top spot in the West",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaTI3S2kxc1BpY25kbTZLR3o4UllZT1g0RUJ2OVIxbEtTYUFjelVNZDlmclNsbFZRNHJsZXNxMkpwdGZCaDNXMG9BcVRHWGlfTnBQOF9Tc2JsdkVmM2FPQ0ZyQ3FjOUR0bGk4Y2QyZ2c1RXBtVmFsZXN1bF9kb1VIYi1hbElOcjhnZVNrY2hXdDRlWmFIYncxYTM5Y19aT0ZZc1JzZDUyNHByVFNrOEVDRTRPR0NoOTJ3Tjh0SQ?oc=5",
+   "source": "DAZN",
+   "published": "2026-12-09T17:16:03Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "NHL Power Rankings: Oilers Rising As Top Western Team With Latest Star-Powered Surge",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQVBPaG9ydU9Pa3E0NElucC1MZkV6b3l0MU5jc0lTMEJrU05CLWo0aC15UXB0cjVKejg5VVNmRTlzNm0tUTBFVnYtTFY5VmRha2NRWXJpZUY1YWctTk8waXFxZ1R6Vy1XakVYRDdfUUptV2xyT0lhRWJ1VDRYMGo5ck9SMDdvNkl3MHMtRklmcjRMUDUzUEw0SFAxbGdGU25DdTRQQTEwZmsxRDVCUDFNMTZEZUkzYzU4RnhLMXVhVnBSRkxj?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-09T17:14:35Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "3 Takeaways From Oilers’ 5-1 Victory Over the Wild",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdjdqeGo5NERYelJKS2R1QVZoZjBEYWRYMHZzM0tsb1g0SktuU1QtYXQwdExBQ1Z0TWVVRlg5bndmUVlfRG4ySTBNTUZISE1wRWI4TTN1WFcxX2lOanRqdHJqVGF6VU1CRWh1OXZNUllmWWhwYy1BR0RlVHZaZTVORW5jTXpuQQ?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-09T16:55:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers goalie Devon Levi has a VR pre-game routine",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLXBNazd3QmczbDRQSEd5b1ZPSUZmM3Z4VE5uN3dselBySEkyU2FtT1VsYWpMOURRQ2ppLVA4MUxYVks3ZmJ5SkZNOW0wZjFvS0NPR0hPeV9UQTRlV1hTTVF1QzdKdzJlX0hXMnBmcXc3LWw5MnppbklZUDdZUjRRSQ?oc=5",
+   "source": "Daily Hive",
+   "published": "2026-12-09T16:45:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "RELEASE: Oilers Skills Competition to be held Feb. 1",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZjh1TFdkLTlJc2IyVmdHWndSSnhHOEdLNnlpQUpUZFF5MmlvRFlrQ2tBZVcwTW1nbldVckl5Z1lPb3d1MlhseHlDcmg0NmJSQWN5SnhSU1FsLVRhSjFKVzZZcVpSdFlDT0R3b1lZa3UtUjJvZV9CVWJsbnhkV01jVVBfVjZxTlRRN2RmMkFmS3IyZmZ0cVE?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-09T16:41:15Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers send forward Isaac Howard to AHL Bakersfield",
    "url": "https://www.sportsnet.ca/nhl/article/oilers-loan-forward-isaac-howard-to-ahl-bakersfield/",
    "source": "Sportsnet",
    "published": "2026-12-09T15:24:28Z",
    "snippet": ""
   },
   {
-   "title": "RELEASE: Isaac Howard assigned to Condors",
+   "title": "RELEASE: Oilers assign Isaac Howard to Condors",
    "url": "https://www.nhl.com/oilers/news/release-isaac-howard-assigned-to-condors",
    "source": "EdmontonOilers.com",
    "published": "2026-12-09T15:13:41.239Z",
-   "snippet": "SAINT PAUL, MN – The Edmonton Oilers have assigned forward Isaac Howard to the Bakersfield Condors, the team announced on Thursday."
-  },
-  {
-   "title": "NHL Game Recap: Edmonton Oilers at Minnesota Wild with Line Combinations 12/08/2026",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSDNMbDFyanhKMVJqVU9wVER2dDZtV1dpVUQ4OVVydm53QzRVREltenpfeF9lZE5la3BRV09kMy1QakxQNXRoVEZlNi1SNWg1OEgyR3F4Y1Z1SUVZTEI0RWVrNHczSFQwNFVGS2lxNlF1Ql9FMG1ocnR2bkJVVjFMYkVvRlJaTmFJcV9pNFdQSENnbnk0YmwzZDRCaFEyR0IzUnFzaVRpMGZqQWZyVXc?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-09T14:46:53Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Should Send Down Filip Hallander Upon Return From Injury",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb3VKTWMxdUdGNTNfU2RxTXIybzI2NVo1ZWVPV1lUdDdhOHZOdS1vTTdLaUt2bzBuOHZWSnVvbzhjZHRXOVVDaVhYX0daeEtoVUduN09YbE03VVhPbm16R0tlb2dvbkRobkZaOVMtLVphbXF4WmFfeXF3MnNLYzluc1RrR3FoQmV4dzJwVEJvMXR6UXdqTEZaOA?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-09T14:25:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Wild’s top line struggles, team no-shows in loss to Oilers: Takeaways",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRUJLNFFyT1htSXlPSTFVbU5hMkdRam53UjludERoUjlmOVJMUW9KQkFWblZ6NDBvTF9MYVdiSVZwSE4xUmlMUjVNUjRMWldPUzFfWDdZYlVPZ3ZkT0pHYmJqclduQ2pOWTBQTnZQVm0yTzlCQlBnblMyeDhMdDdoRGFWSUFJblplX21j?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-09T14:01:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Prospect Update: How Tommy Lafreniere made the Canadian world junior team",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbjgwYnpCY0ZGUXpRSkxsTmVPQmN0YlVtYnlZaG0yTFNGMzNKNUNRT3VNNjRncXk2RVJ0TFNWcUhITFBZb1BZYnN5TGJFM1BZbFQ5bk1LbDVHb2dvN2tjaTBwTUxCZlZsbUNBNXB5b2pBbnJFTG44bU9zWDBramVNRWJrQldZcXJlQWQ5eXd3aGFfblE5ajJ4NlVBY3ZzOFUx?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-09T14:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "MN Wild Stars Nowhere to Be Found vs Oilers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSE1rc09UTzRlVTZZVFR5RjkzR1hpSWRmU0ZpLUJMRzZ0QzF1UG1uN1BqNHJ4SmZ3OWc1UjVRbmw4YlNqN3RCdi1lbDZMLWczVG1uQWFUOWFoX2ZvdG9kMl9SSmZLX3RrSmpEdjUzczJETkNsVVBSNGhoVWVhUU04YVVTcDI3QklqRlNkcnVUUmNfa2dUUi1Kaw?oc=5",
-   "source": "Minnesota Sports Fan",
-   "published": "2026-12-09T13:53:18Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Wild Had A Chance To Make A Statement, Instead The Oilers Made One",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNalMxX211Wm1YdkZuVTZGVHlvQnZjWU9OeHFDVWZ0WG1VaXpXbEUzNlpOQjVvVmthMmFfN2trLUU3aDlWZ3VHdW1wckpMMHQ3UFVfTVBrSEZBRi1FY2s5N0JTVjIwT1BwRUF0Z1dlRzNuTFl1eFh4ZUxnaXZ2QzdWNUxQVWtZRFN2bWcxNUNPVThMX1pvV3pGN1o1aWtfVHFsZ2p4OUItOVBuc2hYbldkdExYRFREeUgxdXhndTZxVQ?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-09T13:36:38Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "‘There wasn’t a lot of jam’: Veteran Oilers forward’s comeback suddenly faces fierce internal competition",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04Y0hOcEZXaS1Lb3JobERNbllJSGp5c01zcGFnNkNsTTIteUd5cFlTT2czc3hEZE9iZlFjUDFFVURyQ2t0ZklqQ3hDNVBETndGVTFOVEwtNUFUZ3hqNTNWRS1tbGM5Mzk2cF9VbW55M0w?oc=5",
-   "source": "Yahoo News Canada",
-   "published": "2026-12-09T13:22:11Z",
-   "snippet": "",
-   "via": "google"
+   "snippet": "SAINT PAUL, MN – The Edmonton Oilers have assigned forward Isaac Howard to the Bakersfield Condors, the team announced on Wednesday."
   },
   {
    "title": "Things get feisty as Canada and US renew rivalries in global lacrosse",
@@ -87,113 +182,25 @@
    "snippet": "Tim Micallef brings the best 60 seconds in sports with the latest edition of Central Sixty, including Connor McDavid winning his first Northern Star, Sean Durzi’s own goal, and Canada and…"
   },
   {
-   "title": "Oilers Prospect Viljami Marjala Scores First NHL Goal",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYV9tRDdmUWNfQ1ZBSnNqNUktai1FYjIwTC1QRmh3ZnFDVUVraHNYUjlpc1c0bVg3SWUtRU1mREJSSFZQVHFRaW9nVzQ3VUcyQm5RR3dGYVl6ZXUybGNfd2R1YmtzTWFMVkpteHlxV2FVVGJwRHpWTUdaTjVhMXh4M19JYldTTjQ?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-09T12:03:03Z",
-   "snippet": "",
-   "via": "google"
+   "title": "McDavid’s point streak hits nine, Oilers ease past Wild for fifth straight win",
+   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026",
+   "source": "NHL.com",
+   "published": "2026-12-09T05:32:00Z",
+   "snippet": "ST. PAUL, Minn. -- Connor McDavid scored to extend his point streak to nine games, and the Edmonton Oilers won their fifth straight game with a 5-1 victory against the Minnesota Wild at…"
   },
   {
-   "title": "Oilers’ most complete game of the season thumps Wild in top-of-conference drubbing",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM25NYndJYmNzVk13dHpmaTJHbURvdFNlU1VobUpVRllSYzFtbFBqN0dKbmNJZTRlNXVxZEljLUw5N25VOW1FYzNBQ0tBd0RZNzl3cjVESHpfaV9iSHNFQ3U0d0RIY0p4NHQ0aGdlTXVjUGZWa1U5c1lEd0lwalN5UWc4MW9YX21TV0IzR21sZw?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-09T12:00:34Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers play their best game, depth scoring leads the way, and Devon Levi is red hot",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUldpT1V0dUxMUTVNNVRSV0FORzYwTUJ3XzRnZFhlU2tPa1R4ZURzajBEZkp4cG5fUzgzZ2dNc3EycFFnU3FkaFdxbUtoUThvekpEbnhrODJNT05oQ0Zja0kwc2F3SzB3NGVBbHJXaEI2bzJydGNqeTg5azJFOHdRc2M4SmNnZFNfU2o4a2s5UzI1cnBWZlVLYlFSVnlvTkthMGJtU3hNYWl4elhHcVVtVA?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-09T12:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers bring 5-game win streak into matchup against the Sabres",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbnJ3bXduNUlNZ2hjXy0yYkxvVlRtdGNlN19HRFl6UzJDSlZpX3YzWDdBenp5QUExRS13SmJfazhxeWw5NUhSelpOMDA0NnFsZXpOLS10ZjBFdjYzd0VwZHBYZi1WZ1JCb3pWOWkyNVc1TzhoZENTSUdZblBKWjU4OTJObHFKeWdMaXg1bktRMWpzWUxMTnVF0gGcAUFVX3lxTE8wQ1ZQWkJldzVleDB2UWVKVW9hN0h0X2RLNFNiWjR4eWwyTkQtNHdTaHVRZXFRQ2x3MzYxVV9DVUFPdE45MGpxa1p6Z2VGeEdxNk1nSkNEcncxZmNjc0R3SWYtSm5KcExZVDlBRXpzT0Q2SmQ1amFZNkE3M1FZT09LSEt5dDI3NzFua1czSjNCTDFuam8yeV96Q3k2Yg?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "published": "2026-12-09T11:56:50Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "McDavid scores but star-studded showdown mostly fizzles as Oilers use depth to smother Wild",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOejNaVkg0Y3pWMHducWlMaXlJZjlvbkRvNW1pLVpvWmhtWnpkaElTaFAxQWdsaGZlSXZqTzd5Um04cEthenluQktzMmU3RWRjaEZZSFpkaVBUeHNWcUtaenNPSmNCdS1Tc0wzRGUxMFNaTUNtSWlSN19YWkFYZHBjWHc0RVdPYnl3Q04yWnZCRmZxajRtbTl5cVNCQ3Zxc3NCc19oNWVUajU?oc=5",
-   "source": "Greenwich Time",
-   "published": "2026-12-09T11:47:19Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers vs. Wild Game Recap, Tommy Lafreniere Surprise & Latest News and Rumours",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOU42MnJDekNyN0xYVmN3SG41dXNrc0gwanV1RkdJbmFnYVA5NWozR0Rvd3Y4M014RmN0YnR2c3NNTkYycmNjeGRHN08wV3RuZE5SOVBnbnQ0dVhNWTJrdXp4blhxcUJtOUJTSzMzMnhoT3Bab2tDaGpDTk1WUzVwMmY3bHpOZy1temc?oc=5",
-   "source": "Substack",
-   "published": "2026-12-09T11:35:27Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers @ Buffalo Sabres: Live game updates, stats, play-by-play",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaEZIYi1neUlKSjdMaGRic09pNWl2M2V0OVdjemMySzdhckp4RHRKdjNxZVJ6VzZCSGZLZlVTZEZOcllHT2htVHVQX0pMVUtZUGpQY19LSkQyemFYT0FRS0JzbkxQeVdkb3Bmb0sxTE85dlJpR1FCSUdSSmRqYTdTS01zc1RISW92b05tWXJxS1g?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-09T07:59:57Z",
-   "snippet": "",
-   "via": "google"
+   "title": "FINAL: Oilers 5, Wild 1",
+   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026-x8268",
+   "source": "NHL.com",
+   "published": "2026-12-09T05:32:00Z",
+   "snippet": "ST. PAUL, Minn. -- Connor McDavid scored to extend his point streak to nine games, and the Edmonton Oilers won their fifth straight game with a 5-1 victory against the Minnesota Wild at…"
   },
   {
    "title": "QUICK RECAP: Oilers 5, Wild 1",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jZWRtbkNiVUNuTXdnVVBta0NlUm9lVzNmZGVreEd2RXVHUG85eGFxTFBJbHBUU1drajFsaEQ2Q1ZUZ285M01sVGFMZTJVV05OUXhqeUtLWXlkeEdSSkJUV1NiVlNuLWZ5Zlk1dkQtTEFzOE5seVVJ?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-09T07:41:41Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "McDavid’s point streak hits nine, Oilers ease past Wild for fifth straight win",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWmdvc3ZvMTFRYUlBb2Vfc3dPN1FPOFBBN2J4YmdCNnBBdGFwWEIwU1dkb0VLbjRXNUtGRlRrY2JtUHpvSnU5YWtmT1lSNGpqNk9hVWRhQ2EwX1NhXy1TaWhVMHlwN1l5Umpqb2pxQ1hfOF9iYm1XX1haYWlKb1FhbmUyMkhDUVJCaHc?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-09T07:11:47Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "West's best on display in Minnesota as McDavid, Oilers cruise past Wild",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ0hCNFdMQWplWWhIemRpV0VrVjBXOTZKYTRjcnZvWllmYk4weXI0ZkxBZWdPanh1UjJ2MU1LME1wdkNPV3JacjNza1J3NExpcGhiQTdibHpyNE90ZGJoWm1EYjRnMl9jaTVwVTc0NnJzR3JHZXVEWkZIbDdHV1FyRjFwMmF5WERtZ19BOGloTVhNdHgyS1h3T0RB?oc=5",
-   "source": "ESPN",
-   "published": "2026-12-09T06:17:14Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "‘The Edmonton Oilers were simply brilliant’: Button on Oilers dominant win vs. Wild",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlk3SmNfLXRCS2FBa2hZQjVFaXFULTJTX2xDUVJTc2IwazZtaGVIZGNVNUVxQ3hnS2p0RFRFMm9vemxwZHI3Vjd0S1lPX2Nha1hoYnVVTGxFdnV4cjg1SWwtUjlveGRYYVZ2eHhMU01nOENTNThueTJDWXZJWnNob2tOUEZGLXZHR2IwNVBJY1lTMTVLdVBTSHppZjh5RTQ2UnFtb2Zzb1FoZTVweGFoTmJ1OA?oc=5",
-   "source": "BVM Sports",
-   "published": "2026-12-09T05:42:58Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers fire on all cylinders in dominant win over Wild",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-fire-on-all-cylinders-in-dominant-win-over-wild/",
-   "source": "Sportsnet",
-   "published": "2026-12-09T05:36:52Z",
-   "snippet": "The Wild are the best out West, they say. Well, maybe the Oilers are sparking a debate about that."
-  },
-  {
-   "title": "NHL Highlights: Oilers 5, Wild 1",
-   "url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-oilers-5-wild-1/",
-   "source": "Sportsnet",
-   "published": "2026-12-09T04:06:15Z",
-   "snippet": "Connor McDavid tallied his 19th of the season for his sixth goal in his last seven games, while Mathieu Joseph and Colton Dach pitched in with a pair of points each as the Edmonton Oilers…"
-  },
-  {
-   "title": "McDavid turns on the jets for slick breakaway finish to inflate Oilers’ lead",
-   "url": "https://www.sportsnet.ca/nhl/video/mcdavid-turns-on-the-jets-for-slick-breakaway-finish-to-inflate-oilers-lead/",
-   "source": "Sportsnet",
-   "published": "2026-12-09T02:45:54Z",
-   "snippet": "Watch as Connor McDavid flies in on a breakaway chance before tucking home his 19th goal of the season to hand the Edmonton Oilers a three-goal cushion in the second period against the…"
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-at-wild-12-08-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-09T01:18:15.108Z",
+   "snippet": "SAINT PAUL, MN – Shutdown in the State of Hockey. Forward Viljami scored his first NHL goal, and the Edmonton Oilers were too much to handle for the Western Conference leaders on Tuesday…"
   },
   {
    "title": "BLOG: McDavid wins Northern Star Award as Canada’s athlete of the year",
@@ -208,13 +215,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-08T21:11:49.572Z",
    "snippet": "SAINT PAUL, MN – Looking sharp, Leon. We know the impact of Leon Draisaitl as an Edmonton Oiler, but there's everything involved with being an ambassador of German hockey in the NHL and…"
-  },
-  {
-   "title": "Connor McDavid wins first Northern Star Award as Canada’s top athlete",
-   "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-wins-first-northern-star-award-as-canadas-top-athlete/",
-   "source": "Sportsnet",
-   "published": "2026-12-08T18:51:38Z",
-   "snippet": ""
   },
   {
    "title": "Oilers at Wild projected lineups",

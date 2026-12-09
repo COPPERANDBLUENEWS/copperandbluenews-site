@@ -277,12 +277,6 @@
    "pos": "C"
   },
   {
-   "id": 8483455,
-   "name": "Isaac Howard",
-   "num": 53,
-   "pos": "L"
-  },
-  {
    "id": 8478013,
    "name": "Jake Walman",
    "num": 96,
@@ -474,20 +468,20 @@
   ],
   "goalie": {
    "starter": {
+    "id": 8481551,
+    "name": "Colten Ellis",
+    "num": 92,
+    "pos": "G"
+   },
+   "status": "Unconfirmed",
+   "backup": {
     "id": 8480045,
     "name": "Ukko-Pekka Luukkonen",
     "num": 1,
     "pos": "G"
    },
-   "status": "Unconfirmed",
-   "backup": {
-    "id": 8479312,
-    "name": "Alex Lyon",
-    "num": 34,
-    "pos": "G"
-   },
    "note": null
   }
  },
- "updated": "2026-12-09T15:28:34Z"
+ "updated": "2026-12-09T20:50:26Z"
 }
