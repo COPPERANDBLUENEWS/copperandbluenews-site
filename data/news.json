@@ -1,14 +1,45 @@
 {
- "updated": "2026-12-09T02:06:45Z",
+ "updated": "2026-12-09T03:46:24Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (2)",
-  "Google News (85)"
+  "Sportsnet (3)",
+  "Google News (86)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Oilers 5-1 Wild (Dec 8, 2026) Game Recap",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDUGhLSm9obnI4S1ZWcGc5Q25HbU5aNksyWnZtdV9qdTN6U0o1bklGYkFWM3Y0Q1l5dXM0bGFQVUlzek84WkFrVjJfTUo0dmZGT1BjNU9fc0VGQ2s?oc=5",
+   "source": "ESPN",
+   "published": "2026-12-09T03:43:26Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers at Minnesota Wild - NHL Game Summary - Dec 08, 2026",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU0ZhU3ZFVlNMM1Vqc2JsUUd1RE1UX1ZlNW1neDA2ZFh5UHU1dDRSNDZVOEZROUtUblVWWHBTd1FvdUlTSUdJbGVNTXZQREtsaVhYU1k2V2hyNndvX000ODM3dFU4NnNja0Z1MWF4azhrY0g2SzV1c0RuZFNFMWVqV3ZWQkphMVptRGRGRFZUTVk2b0k3LVY4cHlEa19Bd0tYVldvNnoyLVFVY3UydURpdUxEYnhvSHFRUWxrQmlJY2NMb08tN283d1p1VnRSVFBYX3otRkhJWmxpUFhxRllGQ1VPMmpBTWFKVE9LU3d3?oc=5",
+   "source": "USA Today",
+   "published": "2026-12-09T03:38:41Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "EDM@MIN: McDavid scores goal against Jesper Wallstedt",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQakpHOEdpYXQ5NGxMbHNYalJnbVNyT2FDV0lJZVFaTkc4cWZsY0Q5LUtsVUtfZU5CdG9PN3BJSDloNXExRWZkT2tkYXI0MzRFVnBYN3FUYm5WVE0wc0NBRWtRU2NKT0R4U0RWZGljSEtXRFFiSklkV0pxZkJvSWo2Tm1jbXc1Y1FLQlgwRGI3VXAxVE1vUVY2U1lmVzFuNGJt?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-09T03:09:33Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "McDavid turns on the jets for slick breakaway finish to inflate Oilers’ lead",
+   "url": "https://www.sportsnet.ca/nhl/video/mcdavid-turns-on-the-jets-for-slick-breakaway-finish-to-inflate-oilers-lead/",
+   "source": "Sportsnet",
+   "published": "2026-12-09T02:45:54Z",
+   "snippet": "Watch as Connor McDavid flies in on a breakaway chance before tucking home his 19th goal of the season to hand the Edmonton Oilers a three-goal cushion in the second period against the…"
+  },
   {
    "title": "Edmonton Oilers rookie Viljami Marjala nets his first NHL goal",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWGM2WF9HbGMwUnZybWVLRk1nYmR6VlJDQldiWTlzbjNEQVZTLU84UlJPdUYyQUlXR3h6YmpreDNfa0NlMzlEd3FBZmE5aEVvUWQ1clcwQXItc21WY19Od2p6REJlc1JhUFJucDBMejVvYjhRbFpCLUNadnRtcGZxV0NOYVd3eDQ4N3lyQWtCMkkxRFlGYnNNNlpnUEVMZzQ?oc=5",
@@ -21,7 +52,7 @@
    "title": "LIVE UPDATES: Oilers at Wild",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jZWRtbkNiVUNuTXdnVVBta0NlUm9lVzNmZGVreEd2RXVHUG85eGFxTFBJbHBUU1drajFsaEQ2Q1ZUZ285M01sVGFMZTJVV05OUXhqeUtLWXlkeEdSSkJUV1NiVlNuLWZ5Zlk1dkQtTEFzOE5seVVJ?oc=5",
    "source": "NHL.com",
-   "published": "2026-12-09T01:41:15Z",
+   "published": "2026-12-09T01:43:02Z",
    "snippet": "",
    "via": "google"
   },
@@ -97,14 +128,6 @@
    "via": "google"
   },
   {
-   "title": "NHL Best Bets Today: Oilers vs Wild and Kraken vs Sharks Picks & Parlays",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeVAwTWUxeG1fdHlXcGNKZ3ozVFlDeUNEZGN2TWVYMjRkMElQV1R0QURnMUFfeDZPUFBjZ3BGQ296QjBtMGJlUjVUVlBDLU80QzVPWXVhOVo4M0FfZEgtWWV0YjlpTElyLVNybGJ1NUE1dzRWRmhSTDk5RkFyaFBwU0RkNmthZw?oc=5",
-   "source": "RotoWire",
-   "published": "2026-12-08T20:51:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Oilers' McDavid adds prestigious Canadian honour to already incredible résumé",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaU1zOVBERlJET3dJWDQ5cXRjc2l3RmUxMXdnVDNvSjc5NzFyLTl6R3lMQWpCV196WkEyWDJoT3RPT043X2NyVDA2QmhZSmtNeE1lbFZjWmdXX0VhRjBXcVJUeFpSMnVxZ1FVV1M3cFhaM1VmR1FoUDZNWEdjal9IWGZubG1pUQ?oc=5",
    "source": "Daily Hive",
@@ -145,20 +168,11 @@
    "via": "google"
   },
   {
-   "title": "Connor McDavid wins 2026 Northern Star Award as Canada’s top athlete",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSFdCV1M3akZmQTJiRHNoUWZ0U0g2NzJrY1pQTFFIMmdyQXFhT1JMU2hudFlVY1lIWjdyWFVQbUxOT3FOd0hsdzhHRk10R3kwYlB6ZjNRODRmbjZIN0NtTlltUWRrZXR4cmZCQWFGeXM2QVF2eVdlY1h0TElVWFN3UnRkRE1DNThXUE1EM3JNdkw5WjQ3aFJGUS1IV29IQQ?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-08T20:06:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Game Preview: Oilers vs. Wild",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyS2ktMFhNOEU0UW5uV0FZVmV6N0QzdUVERWduMkc1U0lUWXhyazgzV1d3SFJuZmE3enhXY2tSYnlWYk1qWmRiUmNySHlzVVpvbm1wVl96a0xQZDdyMDNfSWJCMDVDNkZCdGNVcng5TGYtdw?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-08T19:50:17Z",
-   "snippet": "",
-   "via": "google"
+   "title": "Connor McDavid wins first Northern Star Award as Canada’s top athlete",
+   "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-wins-first-northern-star-award-as-canadas-top-athlete/",
+   "source": "Sportsnet",
+   "published": "2026-12-08T18:51:38Z",
+   "snippet": ""
   },
   {
    "title": "Oilers at Wild projected lineups",
@@ -180,6 +194,13 @@
    "source": "NHL.com",
    "published": "2026-12-08T17:00:50.436Z",
    "snippet": "The Coaches Room is a regular feature throughout the 2026-27 season by former NHL coaches and assistants who turn their critical gaze to the game and explain it through the lens of a…"
+  },
+  {
+   "title": "PREVIEW: Oilers at Wild",
+   "url": "https://www.nhl.com/oilers/news/preview-oilers-at-wild-12-08-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-08T06:00:15.744Z",
+   "snippet": "The Edmonton Oilers continue their five-game road trip on Tuesday with a top of the Western Conference clash with the Minnesota Wild at Grand Casino Arena. You can watch the game live on…"
   },
   {
    "title": "State Your Case: Oilers or Wild as better equipped to reach Cup Final",
@@ -257,27 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-06T06:00:00Z",
    "snippet": "The Edmonton Oilers visit the United Center on Sunday night to begin a five-game road trip against the Chicago Blackhawks. You can watch the game live on Sportsnet at 6:00 PM MT or listen…"
-  },
-  {
-   "title": "Murphy, Dickinson, Dach have warm memories of playing for Blackhawks",
-   "url": "https://www.nhl.com/news/oilers-connor-murphy-jason-dickinson-colton-dach-have-warm-blackahwks-memories",
-   "source": "NHL.com",
-   "published": "2026-12-06T05:00:00Z",
-   "snippet": "Connor Murphy said he’s uncertain of the reception he’ll receive in his return to United Center with the Edmonton Oilers against the Chicago Blackhawks on Sunday (7 p.m. ET; CHSN, SN). The…"
-  },
-  {
-   "title": "RELEASE: Oilers place Hyman on IR; recall Marjala from Condors",
-   "url": "https://www.nhl.com/oilers/news/release-oilers-place-hyman-on-ir-recall-marjala-from-condors",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-05T16:17:24.678Z",
-   "snippet": "EDMONTON, AB – The Edmonton Oilers have placed forward Zach Hyman on Injured Reserve (IR) and recalled forward Viljami Marjala from the Bakersfield Condors, the team announced on Saturday.…"
-  },
-  {
-   "title": "BLOG: Andersen takes part in practice, making strides towards returning with Oilers",
-   "url": "https://www.nhl.com/oilers/news/blog-andersen-takes-part-in-practice-making-strides-towards-returning-with-oilers",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-04T22:20:49.676Z",
-   "snippet": "EDMONTON, AB – The recovery process for Frederik Andersen this season hasn’t been straight forward, but the ‘Great Dane’ finally feels like he’s in a spot to make some real progress toward…"
   }
  ]
 }
