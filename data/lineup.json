@@ -3,7 +3,7 @@
   "id": 2026020494,
   "startTimeUTC": "2026-12-09T01:00:00Z",
   "gameDate": "2026-12-08",
-  "state": "FUT",
+  "state": "LIVE",
   "home": false,
   "venue": "Grand Casino Arena",
   "opponent": {
@@ -13,7 +13,7 @@
   },
   "puckDropPT": "Tue Dec 8, 6 PM PT"
  },
- "status": "Projected",
+ "status": "Confirmed",
  "forwards": [
   [
    {
@@ -237,9 +237,14 @@
   }
  ],
  "notes": [
-  "Projection is based on the Last Game (2026-12-06) lineup until morning skate or practice updates."
+  "Dressed players and starting goalie are official (NHL game sheet). Line combinations are DailyFaceoff's; the NHL doesn't publish lines."
  ],
  "sources": [
+  {
+   "name": "NHL.com Gamecenter",
+   "url": "https://www.nhl.com/gamecenter/2026020494",
+   "what": "official dressed lineup"
+  },
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
@@ -260,14 +265,14 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Unconfirmed",
+  "status": "Confirmed",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
    "num": 35,
    "pos": "G"
   },
-  "note": null
+  "note": "Levi will start in Minnesota on Tuesday. "
  },
  "scratches": [
   {
@@ -293,7 +298,7 @@
   "abbrev": "MIN",
   "name": "Wild",
   "place": "Minnesota",
-  "status": "Projected",
+  "status": "Confirmed",
   "forwards": [
    [
     {
@@ -357,12 +362,6 @@
    ],
    [
     {
-     "id": 8475220,
-     "name": "Marcus Foligno",
-     "num": 17,
-     "pos": "LW"
-    },
-    {
      "id": 8481477,
      "name": "Nico Sturm",
      "num": 78,
@@ -373,6 +372,12 @@
      "name": "Tyler Pitlick",
      "num": 19,
      "pos": "RW"
+    },
+    {
+     "id": 8473422,
+     "name": "Nick Foligno",
+     "num": 71,
+     "pos": "LW"
     }
    ]
   ],
@@ -427,16 +432,35 @@
     "num": 3,
     "pos": "D",
     "status": "IR"
+   },
+   {
+    "id": 8483525,
+    "name": "Danila Yurov",
+    "num": 22,
+    "pos": "RW",
+    "status": "IR"
+   },
+   {
+    "id": 8478508,
+    "name": "Yakov Trenin",
+    "num": 13,
+    "pos": "C",
+    "status": "Out"
    }
   ],
   "notes": [],
   "sources": [
    {
+    "name": "NHL.com Gamecenter",
+    "url": "https://www.nhl.com/gamecenter/2026020494",
+    "what": "official dressed lineup"
+   },
+   {
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations",
     "what": "line combinations",
-    "basis": "Last Game (2026-12-05)",
-    "updatedAt": "2026-12-06T15:31:05.482Z"
+    "basis": "Dylan Loucks",
+    "updatedAt": "2026-12-08T17:48:44.931Z"
    },
    {
     "name": "DailyFaceoff",
@@ -451,15 +475,15 @@
     "num": 30,
     "pos": "G"
    },
-   "status": "Unconfirmed",
+   "status": "Confirmed",
    "backup": {
     "id": 8479406,
     "name": "Filip Gustavsson",
     "num": 32,
     "pos": "G"
    },
-   "note": null
+   "note": "Wallstedt will start vs. Edmonton on Tuesday. "
   }
  },
- "updated": "2026-12-08T07:38:24Z"
+ "updated": "2026-12-09T01:15:18Z"
 }
