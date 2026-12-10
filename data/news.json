@@ -1,29 +1,20 @@
 {
- "updated": "2026-12-10T05:56:08Z",
+ "updated": "2026-12-10T09:31:52Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (3)",
-  "Google News (96)"
+  "Sportsnet (2)"
  ],
  "errors": [
-  "Edmonton Journal: syntax error: line 1, column 0"
+  "Edmonton Journal: syntax error: line 1, column 0",
+  "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
   {
-   "title": "Trading Edmonton Oilers d-man to Toronto Maple Leafs could be a win-win-win",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSnNJdnlzVUhRSEQ3d3hBZTlvZlUtUmlsN0JXam9nYlpXT19ZWTh4cjNReGtTSnJnSEFUemYxXzdmVHFpMnM1UGJzSF9aMW1oS3hpRGFkLUU4TUExdkFIak0zSE0ydE5RVFdUQXJ5QTEwTDJUMjNQZG9hRW51TVZwOWVYUUtTNjBZS2NwWFV1MExTbGlvQ3VQcjVlTTFXZXFEVklrMDBsV25KLXJmRGlVcDNsc250RlhhbUdDcHZMeVk?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-10T04:29:15Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Beat Wild 5-1: Best Win of the Season",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaVREeGd2YlNGc3RsM2RLeWo4N3hyeVdDaHZFWWw5ZHp4TU9GOHVHSEw0bDlkRDJMMU92anM5OUpzZkxjTDE2eUpkZlcwSlNIZHBTUHN4UlFKd0VETDhnalJCSnVSdWdYcWpTRHVtc1Y4RmY2Vlp0OEJROWRKLV9kX3pPeXBhcXdBaHNnV3dfUldmYkRYSzhqRFMzdXdMNGZicndQMFBqM2JPbDAzbUlBWVNpOFVtNXdoTVl1ekpNbHo5bnFqNXJDTzhlR1Brc2xBWnZTTmFjN1lRTEtDVEVDMXl3ZnpzMXZY?oc=5",
-   "source": "THV11",
-   "published": "2026-12-10T03:43:59Z",
-   "snippet": "",
-   "via": "google"
+   "title": "PREVIEW: Oilers at Sabres",
+   "url": "https://www.nhl.com/oilers/news/preview-oilers-at-sabres-12-10-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-10T06:00:00Z",
+   "snippet": "The Edmonton Oilers look to make it six straight wins on Thursday at KeyBank Center against the Buffalo Sabres. You can watch the game live on Sportsnet at 6:00 PM MT or listen on the…"
   },
   {
    "title": "Should Cozens have answered the bell against Greer in rematch with Ducks?",
@@ -31,134 +22,6 @@
    "source": "Sportsnet",
    "published": "2026-12-10T03:34:11Z",
    "snippet": "NHL Network insider Devan Dubnyk joins Evanka Osmak to discuss the NHL’s biggest headlines, including whether Dylan Cozens should have fought AJ Greer, the Canadiens’ losing skid, and why…"
-  },
-  {
-   "title": "Is Rasmus Ristolainen Worth a First-Round Pick for the Oilers?",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcU1hYmpJY0RRTDFiTlcwb0ZuU0h2LVRHY0FjVzBUQm1SWVYwSzlWY2s3MlNDNGo5RWRoRWVsekR0NVE2c2FKanFiZkJucUVpX2NnUDVHbGxIMWhPZ0V2dk94SHlNcFVVSXBCVlN5djFKVkJWM2hCTWdDbjhpSXRpWU5sRXZ1UVRObTlyTmtUWDV0dw?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-10T02:36:48Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Hughes, Wallstedt, Boldy, Kaprizov & Hynes | Minnesota Wild Postgame | Edmonton Oilers | Dec. 8",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQTdlQUZUT1BIWVRRQ3UxeUVUTElSVmMzdHhhTE1XeEFJVHBlRkZCel9OYnRMSnYwSnZYU0plYjhPaEx5VndoWi1LSE5VckRZTU1EUmFhV1pUUmRLenl2UGlBV0FSVTJ1ZFBYN1piU2JSeUZHRWFvRjJvcE1GaVlsMlJhY0loaFkxVkxGYUNUWnFncG8xcFdoZFRsUUNSZmVSNnpLbXhJM2wzS2hvUS1kUXpjSEhFTDBp?oc=5",
-   "source": "BVM Sports",
-   "published": "2026-12-10T02:35:56Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Walman situation a dark cloud on Oilers’ sunny start to season",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHZ2bHN3ajQxNm5jQzZ0LUhLV2lnUWZuMEpyYnp1R2gtcDNCaktpbC1kckFhNTJVZDhGb2g1UDI5WEMxTktDZ2NFOXVsM3N3cFg5ZnRjdE9QY3FSblNpSUduS0ZqcUhweVRCeF9UT0h2YXptejl6cUt0dHdaa0R4ZVBqLXdOUk1tSTNxSktfMlhBdm5qWjZVSlF1RS1adw?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-10T01:40:03Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "‘Absolutely unacceptable’: Oilers prospect Roby Järventie suffers season-ending neck fractures after hit from behind",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObVJLckJqWk9hbEdUQWdaQzJZdkNiTmlXU2J0WUJzY2FzcWltY3JtYTUtSW9WM3ppbk91ZTN1Qzl5bFFPUi1zcklhcFFWaFMxZU1semUzYWx0SEIwaVFPMmRfaGJKbGJIRHFyZXlhaTlzWkc4TTR1TDR2VHFvVHdNRDU3MEo3YmVXRXFZVU9PbmJGZk9EUUt2LVZTRzhFa2c?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-10T00:39:51Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers crush Minnesota Wild 5-0 and achieve their fifth consecutive win in the hockey league",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV1V6M2Q5b0MtaTQzcUg0MUo3LW9hSEk4MWVRNWlha24yTWVnWTNuV2ZQSGxTQnVxZW1rNnFSZXBpRG02NkpiMDJOV3o4ODFIeUxnSmRuV3U2QkJQM01oYlFUOWlUSl82dUx3Y3M3amlyUmRfUTFXR3hhOTFoSU9EZ01YV0x3RjVxTV9fN3Q3VUNPSzAzZ01FRmwxZnZDOG1TS01SSDZJc3dzMmpfWVB4d2JSTGhfaXhlQ1RBcXVfbDNiZ0dpVmNJXzdMYi04UWFDTnhJMA?oc=5",
-   "source": "arabcanadanews.ca",
-   "published": "2026-12-09T23:40:42Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Rising Island broadcaster jumps from lacrosse to Oilers hockey coverage",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS1g4YU9yR0JWclJkdDIzN0xHQmRCTFRSNE5RejhoNU54SmdrNURtSzExMkE5bVZYd19TNmJlWFZqSWhzYmc5cFJNMjVPbWhTUUppbVUtaEpQdHY0dl91SWdUSFc5SWJONkpfRm84M1RHTjI0bjRVZXNEeWNDX201M1pIdW1iTGo4NWhFLVZIUmN5VVlOOEFGV0s1VS01dTJYUnRDUGJ1NjFXNUpiSDFxejJUUDAtWm13?oc=5",
-   "source": "Times Colonist",
-   "published": "2026-12-09T23:30:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "NHL Points Leaders: Connor McDavid, Leon Draisaitl, or Kirill Kaprizov?",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWDh4Z1VKbi1wdXYyUE1vckJvb1VkYURsVnpXc3pOQ1ZPRzcyX05HbkNYVnZkZEt2amZtaXBFSFNFM3FxSklZU0t5U0dHY1FOd0NOSU5HcTVLam9hYUFONFNuZ3Vza0ZJVHJJVlV6eWl2WXg3dmMwVXU4MS1hdVVQUExScmFkZmJvcVB6Ul83TVJvUkxYRkhGWm02MG9EZnVpYTFLWWkyb2pfVmNKMGhEX00td29hc3BfaDlTME5pMXhNNGtoU296U1lRemh0UQ?oc=5",
-   "source": "DAZN",
-   "published": "2026-12-09T22:47:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers might actually get punished for winning Pacific Division",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWHMzV3N4bkN2anBxNHVyOXEyLXg5T01EUXZmTkpodHByWGU1YVBraEJCLWt1dk9SWXNrMllPQXZ3dGhlSHpldnZkRHMxbHJpVzI2Z0FvMVBrZlc1RG5zN21HcFJoTmRZcTJ1RU9DZTc0d0g0UlVDVEttRE5Ddy1kLTdvSlZHa2hC?oc=5",
-   "source": "Daily Hive",
-   "published": "2026-12-09T22:39:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "A closer look at Mathieu Joseph’s emergence as a difference-maker in the Oilers’ bottom six",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdkRtTWdmVHhLYnc3ZkUzTUgyQTFhSllodWd6NmhHWmM5TzhMM25GdGwxSHFZZjBBaHJnaDY2d3Q3YjdIWG1WSzBMUEVrdVJiaEt3eXRqcjhudVJDUDhKOTl0T2hHdlBRbzhXbEFoa3JzSXdpVTVzcHVCVm1XR1RldHhnMmVxNkpxeGVPNW0xZndZX3RDR3pZQnl3LUNGWUk?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-09T22:14:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "The Oilers Liberated the Wild From \"The Bubble\"",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZjJhY1M0dGJLRFV1dTBZSDdCRXY5SHJvU1FEWU5vTnJwS3dBYnRqMzBaeXBqYVdYYlVtbXV0LThJRTI5Zjg2dUtOOHZZSGs5U0tzNUFaVU9EcVRYTlMxaThxdXVKLU9wSGhBZkhtZTF3Vk1YTmVZcUFfdm9UVjRMSkM5eV9iTWNSZ09femp5OHM3SHFuTnJzdG5yVDB0NmsxWnRNbEpmTmJJZFdUUWc?oc=5",
-   "source": "Hockey Wilderness",
-   "published": "2026-12-09T22:13:45Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Connor McDavid, Edmonton Oilers Earn Statement NHL Win Over Minnesota Wild + Are The Sens For Real?!",
-   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNd3hiM2IyQW1zMlZhTklIVnFqbHdsYy1wdVpOeG9QUlA1M2hjZ1NIYTgyQXFfb1lueWFHTFYtb1RCX1NFWDVDRnJpMWFsU1JHOVF3a1BrQ0drcEZGUWlFUUNBcGJESldESEcwUHljRjRmSGlkb1lialFoMW1wcVd0MlFOaUJmdHYxTmtFRXhOOFF5UFhBeHRaalBaUDhGNWxnNW5rQVFwMElpMzJIclY5d3ZkZlFSejJIOUNYaUh5d1JQX2kwbmFJbHZ3WGFmTHIxd25zS2xSOEpzWFZUUkxEQ3pJZ2ZoS3pWbF9zQ0VsUHdFeG0zcWZUVTdRUk5FZnB6R25FNllrQVRQajhyR0VXTUd6WGNKTTJKa2hNZEFDbGVNZ2liSWlhNnE2WTNuUlNJVWc?oc=5",
-   "source": "kiiitv.com",
-   "published": "2026-12-09T22:06:13Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers skills competition will return to Rogers Place next year",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ySlRHM1VCbldiSGtQeUJoTUZTeGh1cGZoTF9VUW50M2NWVjVweTRaME1FYlM3c1BhLVluZTJ2cU1iNi1mbFZkQ1RXbDVoLUYtSVdCZ2UtSi1TNHZqWmRJY0YyWVdud3Zmc3hsU2lLdU4xbFlrUVVIbk9Db2FLZw?oc=5",
-   "source": "Daily Hive",
-   "published": "2026-12-09T21:08:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "5 Trade Targets Who Would Thrive Alongside Connor McDavid",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObTh6MjhCX0FQTnFXZ0dJOVFRQmhBY3FNWGNQdnhlTmd2QnJoRFIzYmNmTm03S2k4ZERVbkhaVnBvalJxalpaVGl3RmxpNXh5UzZqdmJhSjN4V181blFKdzN2SWV3NmpkYjBGYzNVU19IZzRLZmk5WnNyUVR3MzdDOE5lZENwajYxSU9UVG80V3k?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-09T21:06:31Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Is There Still Room For Isaac Howard In Edmonton?",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMzFQRDJXb2otaVFSbTFDOGFvRF9nVE5jSUU0Q0ZvTnZkRElPcVNHNVo5NGxYZmM3MTRKMDI4TWY5bE13WVZ6MXA3bWZjX0ljaHdfUnZlbmhCaFRzMmpSdjZGOWpCZGZpSnN4T0h2d3lzSV9tcUdlS3g0Y2U1eHZJSFBwQXowMXNsb2hWazBhVHhETXJsQ2pxODF5SHN3dFowQnlvekZsSmZWUQ?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-09T21:00:43Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Face a Difficult Decision With Isaac Howard",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaGV4aEVlR2t2STNnTnJkSkM2RExydjd2dmo3bllWSnZxRHVxcDFWdnJkVmd3SnRKb3pxMGg0aHd6dnU4b2NVMFlnWjBGa2F6RWh1NzJzRWxHeDJPQXo4SmFPUkU1YV9oTUM3RUo1RlJrY3VQdEdiREloajJzdW9RMWUzcnZLRzg?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-09T20:30:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers loan Isaac Howard to AHL’s Condors",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQzNZRGFXeXBoRnROZnJVNEVOY3NWY0Q4cnlvcVZfNUlRNEs5Z2NVSWloanhFYXpEaElDTDZ1UFZvRjh4bnRXTjFZVG9Qbi1MZ2xpblJxOHR1aUowRHpCYmJhOWJJZ0ZKSzhVTTdiSGM4YUhHcmdobmpzRVowUk9qNTA0RmtEbGliOWtkNTRSa1c?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-09T20:17:00Z",
-   "snippet": "",
-   "via": "google"
   },
   {
    "title": "Flames prospect Reschny ‘can’t wait’ to get to Edmonton for world juniors",
@@ -175,13 +38,6 @@
    "snippet": "The Edmonton Oilers announced today that the team’s 2026-27 Skills Competition presented by Rogers will take place on Monday, February 1 at 6:30 PM at Rogers Place. One of the most…"
   },
   {
-   "title": "Oilers send forward Isaac Howard to AHL Bakersfield",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-loan-forward-isaac-howard-to-ahl-bakersfield/",
-   "source": "Sportsnet",
-   "published": "2026-12-09T15:24:28Z",
-   "snippet": ""
-  },
-  {
    "title": "RELEASE: Oilers assign Isaac Howard to Condors",
    "url": "https://www.nhl.com/oilers/news/release-isaac-howard-assigned-to-condors",
    "source": "EdmontonOilers.com",
@@ -190,8 +46,8 @@
   },
   {
    "title": "McDavid’s point streak hits nine, Oilers ease past Wild for fifth straight win",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026-x3996",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026",
+   "source": "NHL.com",
    "published": "2026-12-09T05:32:00Z",
    "snippet": "ST. PAUL, Minn. -- Connor McDavid scored to extend his point streak to nine games, and the Edmonton Oilers won their fifth straight game with a 5-1 victory against the Minnesota Wild at…"
   },
@@ -278,6 +134,83 @@
    "source": "NHL.com",
    "published": "2026-12-07T05:00:00Z",
    "snippet": "Welcome to the NHL Chat Room, NHL.com's weekly Q&A feature where we talk to key figures in the game, gaining insight into their lives on and off the ice. This week, we feature St. Louis…"
+  },
+  {
+   "title": "Oilers score four unanswered goals, stay hot against Blackhawks",
+   "url": "https://www.nhl.com/news/edmonton-oilers-chicago-blackhawks-game-recap-december-6-2026",
+   "source": "NHL.com",
+   "published": "2026-12-07T04:25:00Z",
+   "snippet": "CHICAGO -- The Edmonton Oilers scored four unanswered goals for a 4-2 victory against the Chicago Blackhawks at United Center on Sunday."
+  },
+  {
+   "title": "Andersen back on ice practicing with Oilers, no timetable for return",
+   "url": "https://www.nhl.com/news/edmonton-oilers-frederik-andersen-injury-status-report-december-4-2026",
+   "source": "NHL.com",
+   "published": "2026-12-07T02:45:00Z",
+   "snippet": "EDMONTON -- Frederik Andersen took part in practice with the Edmonton Oilers on Friday for the first time since having offseason knee and hip surgeries. The 37-year-old goalie, who signed a…"
+  },
+  {
+   "title": "QUICK RECAP: Oilers 4, Blackhawks 2",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-at-blackhawks-12-06-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-06T23:59:47.906Z",
+   "snippet": "CHICAGO, IL – Is there a breeze in here? Leon Draisaitl had a goal and two assists, Mattias Ekholm recorded a goal and assist, and Devon Levi made 26 saves as the Edmonton Oilers opened…"
+  },
+  {
+   "title": "RELEASE: Janmark loaned to Condors on conditioning assignment",
+   "url": "https://www.nhl.com/oilers/news/release-janmark-loaned-to-condors-on-conditioning-assignment",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-06T22:06:29.611Z",
+   "snippet": "CHICAGO, IL – The Edmonton Oilers have loaned forward Mattias Janmark to the Bakersfield Condors on a conditioning assignment, the team announced on Sunday."
+  },
+  {
+   "title": "BLOG: Marjala’s NHL debut sparks special family travel plans & passport mishap",
+   "url": "https://www.nhl.com/oilers/news/blog-marjala-s-debut-sparks-special-family-travel-plans-passport-mishap",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-06T20:29:40.63Z",
+   "snippet": "CHICAGO, IL – When call-ups come together this fast, there can always be hiccups. Luckily for Finnish forward Viljami Marjala, who was called up from the AHL’s Bakersfield Condors on…"
+  },
+  {
+   "title": "PROJECTED LINEUP: Marjala set to make NHL debut against Blackhawks on Sunday",
+   "url": "https://www.nhl.com/oilers/news/projected-lineup-marjala-set-to-make-nhl-debut-against-blackhawks-on-sunday",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-06T17:29:15.777Z",
+   "snippet": "CHICAGO, IL – Viljami Marjala will make his NHL debut on the fourth line for the Edmonton Oilers on Sunday night when they open up their five-game road trip at the United Center against the…"
+  },
+  {
+   "title": "PREVIEW: Oilers at Blackhawks ",
+   "url": "https://www.nhl.com/oilers/news/preview-oilers-at-blackhawks-12-06-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-06T06:00:00Z",
+   "snippet": "The Edmonton Oilers visit the United Center on Sunday night to begin a five-game road trip against the Chicago Blackhawks. You can watch the game live on Sportsnet at 6:00 PM MT or listen…"
+  },
+  {
+   "title": "Murphy, Dickinson, Dach have warm memories of playing for Blackhawks",
+   "url": "https://www.nhl.com/news/oilers-connor-murphy-jason-dickinson-colton-dach-have-warm-blackahwks-memories",
+   "source": "NHL.com",
+   "published": "2026-12-06T05:00:00Z",
+   "snippet": "Connor Murphy said he’s uncertain of the reception he’ll receive in his return to United Center with the Edmonton Oilers against the Chicago Blackhawks on Sunday (7 p.m. ET; CHSN, SN). The…"
+  },
+  {
+   "title": "RELEASE: Oilers place Hyman on IR; recall Marjala from Condors",
+   "url": "https://www.nhl.com/oilers/news/release-oilers-place-hyman-on-ir-recall-marjala-from-condors",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-05T16:17:24.678Z",
+   "snippet": "EDMONTON, AB – The Edmonton Oilers have placed forward Zach Hyman on Injured Reserve (IR) and recalled forward Viljami Marjala from the Bakersfield Condors, the team announced on Saturday.…"
+  },
+  {
+   "title": "BLOG: Andersen takes part in practice, making strides towards returning with Oilers",
+   "url": "https://www.nhl.com/oilers/news/blog-andersen-takes-part-in-practice-making-strides-towards-returning-with-oilers",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-04T22:20:49.676Z",
+   "snippet": "EDMONTON, AB – The recovery process for Frederik Andersen this season hasn’t been straight forward, but the ‘Great Dane’ finally feels like he’s in a spot to make some real progress toward…"
+  },
+  {
+   "title": "McDavid extends goal streak to five, Oilers hang on to defeat Capitals",
+   "url": "https://www.nhl.com/news/washington-capitals-edmonton-oilers-game-recap-december-3-2026",
+   "source": "NHL.com",
+   "published": "2026-12-04T05:22:00Z",
+   "snippet": "EDMONTON -- Connor McDavid extended his goal streak to five games and also had two assists for the Edmonton Oilers in a 4-2 win against the Washington Capitals at Rogers Place on Thursday."
   }
  ]
 }
