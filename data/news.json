@@ -1,34 +1,178 @@
 {
- "updated": "2026-12-10T09:31:52Z",
+ "updated": "2026-12-10T23:31:20Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (2)"
+  "Sportsnet (2)",
+  "Google News (84)"
  ],
  "errors": [
-  "Edmonton Journal: syntax error: line 1, column 0",
-  "Google News: HTTP Error 429: Too Many Requests"
+  "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "RELEASE: Women in Hockey Collective to bring women together to connect, grow, and lead",
+   "url": "https://www.nhl.com/oilers/news/release-women-in-hockey-collective-to-bring-women-together-to-connect-grow-and-lead",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-10T23:07:10.614Z",
+   "snippet": "EDMONTON, AB – Hockey Alberta is launching the Women in Hockey Collective, a new initiative designed to connect women across Alberta's hockey community and create meaningful opportunities…"
+  },
+  {
+   "title": "GDB 34.0: Oilers look to avoid another loss in Buffalo (6 p.m., SNW)",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR25UMFBpeFc5dFlhRkYyQ21YVjJTNkJLYjdPcnZrbnhLaG9TU25FZ1dvOU9JLUNyUXpxamVUSUQ2dUlCMkxDTVE1a09hOGt5TVlmTWhtMWt4bkJYaHpXQjJWRHdvVWVhc19TdnA3SVdqODUtOGVGM3lUd2lRVW5QT1hpZWxtSGI1SEQyNlE3X1J6eWJGeEhFTWpvQnQ?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-10T21:38:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Sabres vs. Oilers | How to watch, lineup notes, and storylines",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSldOU0NFSTFNdk5QY0pNd0ZnR2cwZkhaSGRXSG5fRjR1V3BxM1pNeWtZRWpjSWYwemx3dHE0YnpJeDZfRzdqbGVlRXkzNFJncW5qUzFLNk9zQl9yanJZQTNSZmhhV1BVTktFN09MVHd3MFNzaUFDYzIyZGdLXzZfb2o5eTYwSWZMWTNRbTRMbnB4MWhZZHc?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-10T21:29:18Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Before trade to Edmonton, Devon Levi considered calling GM to express desire to stay with Sabres",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRVRKakc4c2xvX09UcXQ2VnM3VUR6OWJBcVU5UWc0Mzh2dkxlMkxwcmJOOE1nUWh0Ym9ZS3NXRl9XbEVCX1dZN3lROUx4SlRScVo1MjY0YkJXem9ib3g0N0VUSHJ1aFJIYVQ5eVdDNVVBbms2cXUxWGc2RTQxMG1MZDFmOXU1R3NGeWx3c0FnaVpVT0YtMFJ4NXk3Z0xBYzh6TkdzUk9ZNFVBamRoWU8wamZjeXB2WmZ2YnZEVHJiNkVGcmlpY0d0UG13?oc=5",
+   "source": "Buffalo Hockey Beat",
+   "published": "2026-12-10T21:18:44Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers goalie Devon Levi doesn't know why Sabres traded him",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYWJjNVJpbnByckhXWk1ndnNSazRNaWNQM0s2OW9EalJ4SXNYdEhVaVhoM0dzYkZYOF9ndTJKS0g3MUhHa2REajhvRzYtel84dzdSZ0g1NFhmRld5cU9iSGVESlR2MGxJYXNGTDVBNWw1eV84SGNNbENxRVZvLU9MTTIxSQ?oc=5",
+   "source": "Daily Hive",
+   "published": "2026-12-10T20:46:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers’ Jake Walman a healthy scratch for the 16th time this season",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVpIeUU3UngzSW1fa3l4aUtMSDF5WVJPQ1BjV2UybEZsY0EzMUxFTi1hbFZtRXVmTWtFSUFVakM4cXpVejYyRmVaMmUxWDhKeTN0c3VTTDByR18ySGtNOTBXYWYtNFpQb1BQU3ZPRTVTQ210anhnRXU1RHMydzI4ZzQ4NWlyZzh1dVRORkNubkVNaUdCQkE?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-10T20:38:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "‘I didn’t understand why they didn’t like me’: Oilers’ Levi reflects on time with Sabres",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVV5NlhIa090VGFuRFhlek1VRUNTRFVnVkN3S3c0UVg4ZHNVUzcxaGd4S3BCZnM5aEFoSnJFanRtQVlveFlFRUVWbWhaalFqdGRWRDNDTWswTW55V3Z2TkdCcVMtNTRwZEZHNFZLVmVDQk5IMkJEUDJ4NmxBNnN4c3hwcDJqemk5WS1uQjNIdXBScnlOOFZ6bHhxbFFvUmdxRWRXRzVhdFlVM0xaTEo5REQtVFUyeUZldUlLaTEyeGtuMDNRVWtMUjRxS3ZSdlNNRk1n?oc=5",
+   "source": "Daily Faceoff",
+   "published": "2026-12-10T20:10:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "PROJECTED LINEUP: Oilers at Sabres",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkWGRqeHJpVVFQcnJmeTJKNTB5QW8tZC1oRFplVFN2aFlLNzF2V0ZSYmNwSHBEV29kaWNLanhGTXpCbFp2VXMtTlAzdEk0Qms2SUFGNGVLU3hGNWR0bnFzVk1yT3RDamhKV080SC1GZHNLRXZUNU52LUZLaWRWMU0?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-10T19:50:22Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Sabres get another shot at Oilers after shootout loss",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUDNqNW5LaHpWSnFCZl8xek5ZOUVSRWEwbjI4YUpDLXhXb3cwbTIzRGctQmtDWDF2eC1XVEdsVHdzaERoMEpFMkdkZ0ZMUVR5akhKbmlfTzNxNnNRRXoxbzdNTFJhMXl2dmM1aTFwZGVMMG81OURneWowakNHdTkyd2owcG5zVnBvbWtRbmFCaGwteWdqLWVVOU1iTWoxZm80cTZwNHVFdlYxLXBYWDE0RG9IbW9oc2lRa0R6U3JOY0c1eHpKOGxLMmMxRkhQU0JXT2k2OU8xblVfTnFVeXJ2dWFKS1E0QnNITTFv?oc=5",
+   "source": "WGRZ",
+   "published": "2026-12-10T19:42:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Sabres Goalie Decision Pivotal Before Oilers Game",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTXJla1BfZWRYYjhFVEhYLXRKd2l5U3JVYkd1YWRDOFk0YnlpUk5tMmRMRDZGaWlQNkoxYTZreXpYNDB1bk9ESUVfZkIwR2xZRVk3ekREQkJlcl84Y0o5a0k5MHQtTVVoMzhlaVhqczZ1bHBqU3FQSTZiU2xkclFJbGZoN2pmWkZQOWZlTWdCOXpMRDdu?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-10T19:35:03Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers notebook: Players feeling good about finding a groove",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMXJfSDA3Zm13T1BkdU5uR2FXWmFDMmwxWkgzS0tXT3gwaEl4M2xRWFJGVUxKcEhhRlJwT0xyRmtaSW1JWmU2MVo3ZHlJVXdxV253OHBiRlBqblE3OFFDRjQ4T2hGZDNtOTFUdWY5d3dyV0F4RkVtT3ZhSXQ5VkZzV2l2Mm5qeWxRZThhcTlzd2h1OWExR3VUWkNUSkdKdw?oc=5",
+   "source": "Sportsnet.ca",
+   "published": "2026-12-10T19:33:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Game #31 Preview & Open Thread: Sabres vs Oilers",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeW5MdmxRY2I1amQzcFgyLXZvcURCQmRscWZJMmRfUUxUOGlpRFlGakNaaG5OMkhfay03SXg0dC1ueU1Cb0RSUnJkTUVsWlk1eTdqVnFqdlRabjkxUmsyZ3pvVGVFajhlSjZkZldTMGhKY3FPbWlYYUlfVkJCLVZWbQ?oc=5",
+   "source": "Die by the Blade",
+   "published": "2026-12-10T19:31:07Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Devon Levi’s Goaltending Style Is the Perfect Fit for the Oilers",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORE42RWRkcmRBSDM0Q2pFUngwQy1iRzBCUW9KaTlEeGlsOFhzTTk0VVQydkRJMmxvbXY4SFBZUXJYV3JpU052WUx5X21wQmltQ0w5Y2gtd0xEUERMcWU0RWxTbU5mYVZyODAzUEc4WWtVS0k3NjV5YXZkbzVobkFSeUk5MVo0NTQzQmVoLUVXeGRMM3ViV0NIYg?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-10T19:30:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers' Devon Levi admits uncertainty about why Sabres tenure ended",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdE1lQzZJYlBhcVBzZUF4Z3NjVFRRVWZ4QW83M0R2V3JaVXlrdkU1TWpXek5yZkdPRktJWWtmRFZXWFRKX1JTQXJ2dmc4bnduZ0FiV0pfYl9Gb2tvRnlmY3lNZ0ZPRnd5VHVQUlF2WjlhVFRfVWhFQ2RjbjVyVGMxVTVUTS00VGxEbFpDYjIyTFFoZ282MUhzckFkZlpia3BiSmluSw?oc=5",
+   "source": "Sabre Noise",
+   "published": "2026-12-10T19:30:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "How Levi has made huge impact and earned trust from Oilers top players",
+   "url": "https://www.sportsnet.ca/nhl/video/how-levi-has-made-huge-impact-and-earned-trust-from-oilers-top-players/",
+   "source": "Sportsnet",
+   "published": "2026-12-10T19:11:04Z",
+   "snippet": "Edmonton Oilers play-by-play announcer Jack Michaels joins the FAN Hockey Show and discusses the Oilers, how impressed he has been with the goaltending specifically Devon Levi, and the…"
+  },
+  {
+   "title": "Why exposing Tristan Jarry to waivers would be a mistake for the Oilers",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY29Qb2JabW96UVlMbVBLOTFVYXRESlR6NUdPekw3R0dTcjl1SjJjb2lUMklmRmRHd3l4VURkMk1jQUNsa2MwcmJPQ1I1TVZHcUx3RF9lYmViUmJQNjNFQUtlaWpRa3lvVk53NFdNODNfTXhNRFhrODUzT2ZCQjNkRFlxR3FwenVQZUpJNWxIbWxyQQ?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-10T18:17:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers at Sabres projected lineups",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYzdoVm5ZOEU0QTN6d0dKZ3lSQ0dkbTJOUVA4Ny1rUVpIN3JTcTc4OWhHUE80bTVJblgydnFzRmVDUE4wMkNPWGxRYlVkSHJ0ZXgxTDI1bld2ZTJ6VE9SaGNxTWd2VTlxMVhkMmZGSW9kcVZPdGNrR0hCMUhLLTZZWklFOEFMXzRXWDVsYkp3?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-10T18:06:02Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Buffalo Sabres vs. Edmonton Oilers - Lineups, Injury Updates, And Game Notes",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjF2WnlIOENmX0JzVHZFSkNvclBMbERPMktEZ3hFeDN3a2RqS0oxMTBHSUExMGNMMDk1c1B0WVk2T2JuRWhpSVZzbkNydXhpS29uZkxibURhRzlncGdqXzRyemRYSU50ZV9IQVRhQkJySlJjRXN0Vk1jTDhNOVZlYmRTNnpCbVR0X0RLRGhCNDlGNm5udG9fRjBQcU5RWDRxUXMw?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-10T17:18:21Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "WWYDW(TE): Has Viljami Marjala done enough to get a longer look with the Oilers?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2h2OFppUmFOZ2E5aS0tUzhWQkJFMXFScjFYcXBEdGJ1ajgweFJTNGw3LVBkWUU3dUF0cl8tZnljVERXVzNBY3dXQnpXNE8xMFdqV2xnYnNjT0dLbmJ3NThYMW5yX0lrMEJGdGljSDFxdHFzYk5CeGN5NU9kYWZjclVBczI2eGpkb2c3X3Rvc19VdW1C?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-10T17:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Ex-Oilers fan favourite Connor Brown is on pace for career year",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbHR0S3lsY3F2Nml4bkJxbExlVE5vU2ZLdGlUNXE4TTBfdGszLVlYYkZfY1VCV2pLZW9peWg2ak8wdFRvS0cxRVJnNWV4NlBxcFplRk9Nd0JYLS1pTURCRkZRaU43OVJob1RZZDF3Z1RaMkMyZ0pYMjR1d1A5TDRUT3o4aC1KRHQ4UTV3?oc=5",
+   "source": "Daily Hive",
+   "published": "2026-12-10T16:55:00Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "PREVIEW: Oilers at Sabres",
    "url": "https://www.nhl.com/oilers/news/preview-oilers-at-sabres-12-10-26",
    "source": "EdmontonOilers.com",
    "published": "2026-12-10T06:00:00Z",
    "snippet": "The Edmonton Oilers look to make it six straight wins on Thursday at KeyBank Center against the Buffalo Sabres. You can watch the game live on Sportsnet at 6:00 PM MT or listen on the…"
-  },
-  {
-   "title": "Should Cozens have answered the bell against Greer in rematch with Ducks?",
-   "url": "https://www.sportsnet.ca/nhl/video/should-cozens-have-answered-the-bell-against-greer-in-rematch-with-ducks/",
-   "source": "Sportsnet",
-   "published": "2026-12-10T03:34:11Z",
-   "snippet": "NHL Network insider Devan Dubnyk joins Evanka Osmak to discuss the NHL’s biggest headlines, including whether Dylan Cozens should have fought AJ Greer, the Canadiens’ losing skid, and why…"
-  },
-  {
-   "title": "Flames prospect Reschny ‘can’t wait’ to get to Edmonton for world juniors",
-   "url": "https://www.sportsnet.ca/nhl/article/flames-prospect-reschny-cant-wait-to-get-to-edmonton-for-world-juniors/",
-   "source": "Sportsnet",
-   "published": "2026-12-09T18:44:50Z",
-   "snippet": "There are certain things a Flames prospect should never say. But Cole Reschny gets a one-time exemption for his excitement to return to Edmonton for the world juniors, writes Eric Francis."
   },
   {
    "title": "RELEASE: Oilers Skills Competition set for Feb. 1",
@@ -46,8 +190,8 @@
   },
   {
    "title": "McDavid’s point streak hits nine, Oilers ease past Wild for fifth straight win",
-   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026-x3996",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-09T05:32:00Z",
    "snippet": "ST. PAUL, Minn. -- Connor McDavid scored to extend his point streak to nine games, and the Edmonton Oilers won their fifth straight game with a 5-1 victory against the Minnesota Wild at…"
   },
@@ -78,13 +222,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-08T21:11:49.572Z",
    "snippet": "SAINT PAUL, MN – Looking sharp, Leon. We know the impact of Leon Draisaitl as an Edmonton Oiler, but there's everything involved with being an ambassador of German hockey in the NHL and…"
-  },
-  {
-   "title": "Oilers at Wild projected lineups",
-   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-preview-december-8-2026",
-   "source": "NHL.com",
-   "published": "2026-12-08T18:44:44.617Z",
-   "snippet": "OILERS (21-7-4) at WILD (21-5-6) 8 p.m. ET; HBO MAX, TNT, SN1 Oilers projected lineup Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins -- Kasperi…"
   },
   {
    "title": "PROJECTED LINEUP: Oilers vs. Wild",
@@ -137,80 +274,10 @@
   },
   {
    "title": "Oilers score four unanswered goals, stay hot against Blackhawks",
-   "url": "https://www.nhl.com/news/edmonton-oilers-chicago-blackhawks-game-recap-december-6-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-chicago-blackhawks-game-recap-december-6-2026-x7709",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-07T04:25:00Z",
    "snippet": "CHICAGO -- The Edmonton Oilers scored four unanswered goals for a 4-2 victory against the Chicago Blackhawks at United Center on Sunday."
-  },
-  {
-   "title": "Andersen back on ice practicing with Oilers, no timetable for return",
-   "url": "https://www.nhl.com/news/edmonton-oilers-frederik-andersen-injury-status-report-december-4-2026",
-   "source": "NHL.com",
-   "published": "2026-12-07T02:45:00Z",
-   "snippet": "EDMONTON -- Frederik Andersen took part in practice with the Edmonton Oilers on Friday for the first time since having offseason knee and hip surgeries. The 37-year-old goalie, who signed a…"
-  },
-  {
-   "title": "QUICK RECAP: Oilers 4, Blackhawks 2",
-   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-at-blackhawks-12-06-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-06T23:59:47.906Z",
-   "snippet": "CHICAGO, IL – Is there a breeze in here? Leon Draisaitl had a goal and two assists, Mattias Ekholm recorded a goal and assist, and Devon Levi made 26 saves as the Edmonton Oilers opened…"
-  },
-  {
-   "title": "RELEASE: Janmark loaned to Condors on conditioning assignment",
-   "url": "https://www.nhl.com/oilers/news/release-janmark-loaned-to-condors-on-conditioning-assignment",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-06T22:06:29.611Z",
-   "snippet": "CHICAGO, IL – The Edmonton Oilers have loaned forward Mattias Janmark to the Bakersfield Condors on a conditioning assignment, the team announced on Sunday."
-  },
-  {
-   "title": "BLOG: Marjala’s NHL debut sparks special family travel plans & passport mishap",
-   "url": "https://www.nhl.com/oilers/news/blog-marjala-s-debut-sparks-special-family-travel-plans-passport-mishap",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-06T20:29:40.63Z",
-   "snippet": "CHICAGO, IL – When call-ups come together this fast, there can always be hiccups. Luckily for Finnish forward Viljami Marjala, who was called up from the AHL’s Bakersfield Condors on…"
-  },
-  {
-   "title": "PROJECTED LINEUP: Marjala set to make NHL debut against Blackhawks on Sunday",
-   "url": "https://www.nhl.com/oilers/news/projected-lineup-marjala-set-to-make-nhl-debut-against-blackhawks-on-sunday",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-06T17:29:15.777Z",
-   "snippet": "CHICAGO, IL – Viljami Marjala will make his NHL debut on the fourth line for the Edmonton Oilers on Sunday night when they open up their five-game road trip at the United Center against the…"
-  },
-  {
-   "title": "PREVIEW: Oilers at Blackhawks ",
-   "url": "https://www.nhl.com/oilers/news/preview-oilers-at-blackhawks-12-06-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-06T06:00:00Z",
-   "snippet": "The Edmonton Oilers visit the United Center on Sunday night to begin a five-game road trip against the Chicago Blackhawks. You can watch the game live on Sportsnet at 6:00 PM MT or listen…"
-  },
-  {
-   "title": "Murphy, Dickinson, Dach have warm memories of playing for Blackhawks",
-   "url": "https://www.nhl.com/news/oilers-connor-murphy-jason-dickinson-colton-dach-have-warm-blackahwks-memories",
-   "source": "NHL.com",
-   "published": "2026-12-06T05:00:00Z",
-   "snippet": "Connor Murphy said he’s uncertain of the reception he’ll receive in his return to United Center with the Edmonton Oilers against the Chicago Blackhawks on Sunday (7 p.m. ET; CHSN, SN). The…"
-  },
-  {
-   "title": "RELEASE: Oilers place Hyman on IR; recall Marjala from Condors",
-   "url": "https://www.nhl.com/oilers/news/release-oilers-place-hyman-on-ir-recall-marjala-from-condors",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-05T16:17:24.678Z",
-   "snippet": "EDMONTON, AB – The Edmonton Oilers have placed forward Zach Hyman on Injured Reserve (IR) and recalled forward Viljami Marjala from the Bakersfield Condors, the team announced on Saturday.…"
-  },
-  {
-   "title": "BLOG: Andersen takes part in practice, making strides towards returning with Oilers",
-   "url": "https://www.nhl.com/oilers/news/blog-andersen-takes-part-in-practice-making-strides-towards-returning-with-oilers",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-04T22:20:49.676Z",
-   "snippet": "EDMONTON, AB – The recovery process for Frederik Andersen this season hasn’t been straight forward, but the ‘Great Dane’ finally feels like he’s in a spot to make some real progress toward…"
-  },
-  {
-   "title": "McDavid extends goal streak to five, Oilers hang on to defeat Capitals",
-   "url": "https://www.nhl.com/news/washington-capitals-edmonton-oilers-game-recap-december-3-2026",
-   "source": "NHL.com",
-   "published": "2026-12-04T05:22:00Z",
-   "snippet": "EDMONTON -- Connor McDavid extended his goal streak to five games and also had two assists for the Edmonton Oilers in a 4-2 win against the Washington Capitals at Rogers Place on Thursday."
   }
  ]
 }

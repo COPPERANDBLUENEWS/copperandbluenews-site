@@ -3,7 +3,7 @@
   "id": 2026020499,
   "startTimeUTC": "2026-12-11T00:00:00Z",
   "gameDate": "2026-12-10",
-  "state": "FUT",
+  "state": "PRE",
   "home": false,
   "venue": "KeyBank Center",
   "opponent": {
@@ -236,16 +236,14 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Projection is based on the Last Game (2026-12-08) lineup until morning skate or practice updates."
- ],
+ "notes": [],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Last Game (2026-12-08)",
-   "updatedAt": "2026-12-09T15:24:13.584Z"
+   "basis": "Bob Stauffer",
+   "updatedAt": "2026-12-10T16:53:32.087Z"
   },
   {
    "name": "DailyFaceoff",
@@ -255,19 +253,19 @@
  ],
  "goalie": {
   "starter": {
-   "id": 8482221,
-   "name": "Devon Levi",
-   "num": 27,
-   "pos": "G"
-  },
-  "status": "Unconfirmed",
-  "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
    "num": 35,
    "pos": "G"
   },
-  "note": null
+  "status": "Confirmed",
+  "backup": {
+   "id": 8482221,
+   "name": "Devon Levi",
+   "num": 27,
+   "pos": "G"
+  },
+  "note": "Jarry will start in Buffalo on Thursday. "
  },
  "scratches": [
   {
@@ -357,9 +355,9 @@
      "pos": "LW"
     },
     {
-     "id": 8479941,
-     "name": "Justin Danforth",
-     "num": 15,
+     "id": 8482896,
+     "name": "Tyson Kozak",
+     "num": 48,
      "pos": "C"
     },
     {
@@ -401,9 +399,9 @@
    ],
    [
     {
-     "id": 8478452,
+     "id": null,
      "name": "Caleb Jones",
-     "num": null,
+     "num": 82,
      "pos": "LD"
     },
     {
@@ -427,13 +425,6 @@
     "name": "Mattias Samuelsson",
     "num": 23,
     "pos": "D",
-    "status": "Out"
-   },
-   {
-    "id": 8482896,
-    "name": "Tyson Kozak",
-    "num": 48,
-    "pos": "C",
     "status": "Out"
    },
    {
@@ -473,15 +464,15 @@
     "num": 92,
     "pos": "G"
    },
-   "status": "Unconfirmed",
+   "status": "Confirmed",
    "backup": {
     "id": 8480045,
     "name": "Ukko-Pekka Luukkonen",
     "num": 1,
     "pos": "G"
    },
-   "note": null
+   "note": "Ellis will start vs. Edmonton on Thursday. "
   }
  },
- "updated": "2026-12-10T05:37:18Z"
+ "updated": "2026-12-10T23:31:24Z"
 }
