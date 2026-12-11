@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:49:52Z",
+ "updated": "2026-12-11T23:23:15Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -13,10 +13,34 @@
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
   "rss (7)",
-  "uploads playlist (52)"
+  "uploads playlist (51)"
  ],
  "errors": [],
  "videos": [
+  {
+   "id": "f7oT3KMmEE4",
+   "type": "Raw",
+   "title": "RAW | Leon Draisaitl 12.11.26",
+   "published": "2026-12-11T18:32:33Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/f7oT3KMmEE4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=f7oT3KMmEE4",
+   "embed": "https://www.youtube-nocookie.com/embed/f7oT3KMmEE4",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "06HpzQ0Ppys",
+   "type": "Raw",
+   "title": "RAW | Mike Babcock 12.11.26",
+   "published": "2026-12-11T18:27:02Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/06HpzQ0Ppys/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=06HpzQ0Ppys",
+   "embed": "https://www.youtube-nocookie.com/embed/06HpzQ0Ppys",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "9g2IOynil0c",
    "type": "Post-Raw",
@@ -758,30 +782,6 @@
    "thumbnail": "https://i.ytimg.com/vi/dAaNtGByq5U/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=dAaNtGByq5U",
    "embed": "https://www.youtube-nocookie.com/embed/dAaNtGByq5U",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "TTEFgMUY6iw",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Mike Babcock 11.19.26",
-   "published": "2026-11-19T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/TTEFgMUY6iw/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=TTEFgMUY6iw",
-   "embed": "https://www.youtube-nocookie.com/embed/TTEFgMUY6iw",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "4rKOZL59S4o",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Mattias Ekholm 11.19.26",
-   "published": "2026-11-19T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/4rKOZL59S4o/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=4rKOZL59S4o",
-   "embed": "https://www.youtube-nocookie.com/embed/4rKOZL59S4o",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }

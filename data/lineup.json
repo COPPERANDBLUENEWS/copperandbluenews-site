@@ -236,14 +236,16 @@
    "status": "Out"
   }
  ],
- "notes": [],
+ "notes": [
+  "Projection is based on the Last Game (2026-12-10) lineup until morning skate or practice updates."
+ ],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Bob Stauffer",
-   "updatedAt": "2026-12-10T16:53:32.087Z"
+   "basis": "Last Game (2026-12-10)",
+   "updatedAt": "2026-12-11T14:52:09.977Z"
   },
   {
    "name": "DailyFaceoff",
@@ -253,16 +255,16 @@
  ],
  "goalie": {
   "starter": {
-   "id": 8477465,
-   "name": "Tristan Jarry",
-   "num": 35,
+   "id": 8482221,
+   "name": "Devon Levi",
+   "num": 27,
    "pos": "G"
   },
   "status": "Unconfirmed",
   "backup": {
-   "id": 8482221,
-   "name": "Devon Levi",
-   "num": 27,
+   "id": 8477465,
+   "name": "Tristan Jarry",
+   "num": 35,
    "pos": "G"
   },
   "note": null
@@ -434,8 +436,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/ottawa-senators/line-combinations",
     "what": "line combinations",
-    "basis": "TSN1200",
-    "updatedAt": "2026-12-10T16:08:46.643Z"
+    "basis": "Last Game (2026-12-10)",
+    "updatedAt": "2026-12-11T15:15:55.458Z"
    },
    {
     "name": "DailyFaceoff",
@@ -460,5 +462,5 @@
    "note": null
   }
  },
- "updated": "2026-12-11T07:33:33Z"
+ "updated": "2026-12-11T23:23:15Z"
 }

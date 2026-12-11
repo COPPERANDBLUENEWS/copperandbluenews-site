@@ -1,156 +1,178 @@
 {
- "updated": "2026-12-11T12:19:05Z",
+ "updated": "2026-12-11T23:23:13Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (6)",
-  "Google News (92)"
+  "Sportsnet (4)",
+  "Google News (88)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Rogers Place ranked as the second-best rink in the NHL by players",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa3hQU3lpR0lMUU5kS0ZreGRvN1BrS3E2NnpLdFV0NGxYYjZ3SzRhS0YtMkNSbUVvNEVWZV9pRWgzODZkTHlsUFNRMkh5a2Y4RE5fWmNmbzVRM0ZlQmFOZERwZnE4NmN0TTh0Q0YtMTVrMExMYVpweHUyd0NacG95Mk5ycjQzRWtsZWdBZ3NOMW1xZHI0Q0xlVDVMdDA4UDdfMF9F?oc=5",
+   "title": "Four Thoughts: On Connor McDavid's brain, solving slumping scorers and more",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdHRBUjBBRk1qLTkxRjI2ZWh6ekthb2lCa0VHNFJsYWNyRUJyUkNXMDhoTGcybURyWEF4VVB6M2l5UG9obkd6bkhZTlNXZ0c5TUlLbUlmUjkxcFU3MHhJQ0tXV1VacmRXSTZhOGVNX3Z1c2k5WGx4Mks4Mmp3b0FEV3Fycm9iY2VFdTdfdng5WG1kMkNGM0VlQmxMSTNXV1JvS1RIUjVkRlN3R2ExUllF?oc=5",
+   "source": "Sportsnet.ca",
+   "published": "2026-12-11T22:37:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "'They are so committed': Oilers' McDavid, Draisaitl set tone off the ice",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWFxTzhqVVZxMEJjcmdWWEdaYzV4YlNUN0NQalEtTktKeDFEdURBSFpGUHNjU2NvamotTnNBc0g5V25aYmlhRWN5Q3U4ZXZWNWRTem5OanVlNnJ2NTJ1cENpTTZiYjlSaWN3MDVZRVZ4cm1uVU1ZTTE3VW9ucWV0VDRwdlVicWM1TlBQR01QZk43bnFGRVZJLU1PNFF6bHhlUEhrbi1Idjc?oc=5",
+   "source": "Sportsnet.ca",
+   "published": "2026-12-11T21:46:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers fans really do understand Canucks fans woes",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYk81QjJzSkpBQ2llVmg0eGxab2YyT1RXUGgyMDJUVnE3RjBHOE1mTC1PdTYwVUVJU0g1VXNqbFFpUjkyaW5zQkFLOEw3cTRkZFZ5TEVObFZfa2VlX2drUldqRER5eWltd2o1QUFLZ2tIODRlVHRmUWZibmYwQ045ZGQxRDF6U0YxSE5fUVMwQQ?oc=5",
    "source": "Oil On Whyte",
-   "published": "2026-12-11T12:00:05Z",
+   "published": "2026-12-11T21:44:06Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "McDavid had hilarious answer after Edmonton Oilers bust slump in Buffalo",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYWV3UEFRQ1VpSkZ5MGNoY2o5N0FuSUZfU1lVTjA5d19TLWZRTnRmLXdsLW1USmlKM1ppQ1AycTBWeGx6X0tpemhob3ZFb0V5b1k0eEtfaHl2WmZ3RWJrZldMUmlLck0zLVYtUUpqOG9XZS1OTmxEUE5wQ19ISEhOTVFTNzVXT2xG?oc=5",
+   "title": "The Edmonton Oilers could still acquire an impact player",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmkxZDUzcUVoWmNUV0dGZDZ3ZGpJMks5aTNJVGMtc2pPNUlCdWp5bmpnbVpwdXhKdEVnQkEyMWhNMjBTS0JjX3M1T3U0QzNrUUpRM0Q2S28yZXhXWFhNX05TUGtXM0R6cS1acHd1eGx3WU4yVGVFamlkWVVFNzhVX0FYUDFOUEpaWnFheEMzT0tac2RGMVVj?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-11T21:36:54Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers demote one young player, scratch another",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaS1yTlIzUGlWd2g3R3lzZDhWVlpLRFJodDJTM2pWUlFTdk1zRjRZZTVtdWNwWlVDZG9iYk5OVEpEVEVaVEt5SDI2d016UndGS2pxNC1zcDhYZDM0Wlg0M1gyQVhtVXdNR2Q2UUhhWlBINWlnSHhGY1dUYnB2bjZCcEpjWVJGd3prVGNyZ1I4Y3p0bXlvRXExOHlhWFR0allmMGc?oc=5",
+   "source": "Telegraph-Journal",
+   "published": "2026-12-11T21:17:46Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Former Bruins Defenseman Suddenly Placed On Waivers By Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3NPeDNBaWRpYUc0cWQ4eXh4b2VUd21tbjRhRnVSYVRoZzBLX3Z6bTc2YTlSMDZVelFSTXMwZjMyanNhQUY5VVk5Zzd4bzZRVFEyaFNESEN2QjJMa3RiTnN6NmR2MkxYdDRpMGhoWUlOOGxuVGdFOW4yV2xvbDlTOFlNWFlwMFVjMnVQeDdwNmlBcUNvQVVjQ3FybUtRWHBkT0w3MXZPSHB3LWVSbnpqS1lfamI0QWh2?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-11T21:03:36Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Could the Edmonton Oilers Really Acquire Sidney Crosby?",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObVFoZWlQVkdKQWZFbVVDajVMNEV2NElYN0V4aXFJMGVtYmUycjU4WV9OWGlMbHdGY0dhUE5XV1diVk9BMHBYYWZwd3FlRGVWSE9PTjVHdktoUlhOYjNSRzIwZ1pwWWR2VV9xSXFsRmU0R2MzR0JtbEhKTjJqQnhfUHdBVTRNTWVK?oc=5",
+   "source": "Inside The Rink",
+   "published": "2026-12-11T20:58:33Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor McDavid’s best solo rush goals of the season",
+   "url": "https://www.sportsnet.ca/nhl/video/connor-mcdavids-best-solo-rush-goals-of-the-season/",
+   "source": "Sportsnet",
+   "published": "2026-12-11T20:20:42Z",
+   "snippet": "Check out some impressive solo efforts from Edmonton Oilers captain Connor McDavid as he turns a one-man breakout into some sweet goals."
+  },
+  {
+   "title": "Canadian billionaire Daryl Katz's Edmonton Oilers now worth $4 billion, Forbes says",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY1hNTXVLSWc4YllvVUdqeUkzNDVmVzcwYlNxdlZoeTB5bGo4R3lTWWM4dXFvMFk3dlZaY1N2OWJBWnJ0TVhvLUdCaUhhU0FxSTd2VjVWOTFxSEdMU0VrRGNna0h2VGFMeHZFY2xHcENuTC1RYTlzcWtic1J4RGJUNGppRmRzQl9JdVQ3UUVqLWswWHU3VjBBa1FLek9OMk5DWHB5YTN4QWh3aW1GZXByZ1FacUZndmxaUTh2MnZrRmNPQQ?oc=5",
+   "source": "Billionaires.Africa",
+   "published": "2026-12-11T20:09:55Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers place defenceman Alec Regula on NHL waivers",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY19BaTQyTjlZcldIZXY0ZFhjR2xmT2hsRjJ2NzdVOGNRRURSZHBvVU1jQ3RhUktmSlE2M0NPZzNXRE50dVhYSkNMbWRvemVBdEFtSnBHbk9zSUw3ZkpHWlJrV2c5U3RMTzB6MHlNdUZGTkpfSEIyanV4dnRHRGd5dw?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-11T20:02:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "RELEASE: Oilers place Alec Regula on waivers for purpose of assignment",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0I2c0RGTi1PcXRZNWNZMkQ2VlUxbjYwa204aFk5N0xZY3hibVFzV1pkQm5DaFVpbzZLQ0VzYVM2WGJ6T01PZnlqR3VleDZmOTUwZjNkRGZNZEdZM3J5endrTm1WU2hHN1RVOVk4X2lYNWotbFNFVk5feFJfN2dHUHZEV2xIQkM0dGRHNA?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-11T19:52:23Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "The Ottawa Senators better watch out: Connor McDavid and the Oilers are coming to town",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUjBpS3pUT1hSVnk3OWdIZmxUT2pHZ0RzWHh5UEo0R2lLZ2dCWTFiWFJzTTFiVS1BTGxrVGFCckFhUGw0N0hBSWJ2dlQzZEZObEpPLXpyejVndHl5NEp5dkFnRnlxTzhDZGhEMWZuZS1LcmdRamxEVjFUSmkweHNSNzBKSEQxeUpsZTlVLV9SeG05bEpDVEswdjZrMA?oc=5",
+   "source": "Ottawa Citizen",
+   "published": "2026-12-11T19:17:47Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "RAW | Leon Draisaitl 12.11.26",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTV6d2xJcTk0YVY2Xy1HdlJsLTdLVkZZLVVqbVJQSU9KR1BrT29rU1RzX2pCV0xoUHl2UEE3NUpkSXc5Rks3T0Nzay1RaEN5SHY2VDhuX1ZRRTh6dzJySFRGSnNQck5ucWszenVWZFBVT3BESk5Icy1pVG1Jbm54emhwNlU3ZVUxZDdGVFhacEkxbHVDM3c?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-11T19:15:32Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers Goalie Devon Levi Reveals How He Nearly Never Left The Sabres",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMnNLa18xVXRXUllkeFpPRktDUWJTUkRNWTRJRE1qSURTaHUzTVRTaWc2YU90cXZISGxGODFFeVFZZ2JOQ1JQUTk5R0EtenBKRnI5dXRnMlE3UFFuQ1ZQZDExQ2xHRmhOZnFMSlJfVlUzdWk4VHhsUFY1WnJkNzJCQkVTSE5DVm9zQlJWY2F3?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-11T19:14:27Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers place D Regula on waivers",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EOHNfSW1TOWxFQksya2ZCamNfdU4yUURqQjZGUmE0M1lJUU9NaHltX2liZl9CSHNvN3hYUERNOFJaQ2RpU1NRRjFCV0lQdGRwUEpwanloNVJUYXIwTVdSdTlpR21wemlHRTlWZUtoMVRuQQ?oc=5",
+   "source": "TSN",
+   "published": "2026-12-11T19:10:09Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers could lose young defenceman for nothing after latest move",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR19FTnhPLTB6ZElCXy1uVF9VaFJ6MW1RSkpnb3VXcEJDNl90UUdpa1FWNlh1Mmd2MEpVNTNfaW5Hekc1WW5xNkFMRi15MWotWnRmbFRPSEh0R09GbjRGTWhpaFBhdmpnMkJSQ3lKcEtQMUszODZsRGVWUHNEazFHdDFEWDg0cTQ?oc=5",
    "source": "Daily Hive",
-   "published": "2026-12-11T12:00:00Z",
+   "published": "2026-12-11T19:09:00Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Sabres waste scoring chances in disappointing loss to Oilers",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOElCa3ZVYTVNc1BleEJoZ0NxUUEySzBFSXkzM1RKX1JwakY0V3Q5X0J1Zmw2Z2ZaX1lDUjBYeVFuMm1veGp5YmRmZUNKVExrVlR0ZHEwTmxfVFZFRDRGSmhLYWFKT3BoMU5mcWc5N203dW5MUk5ZNkN4eWZfLVRNWmFiUzMwbWpfOFRzRWUwXzFPTXFlYjdqRHNrUTRYbHVTWDdpM2VvU1NmbE1hdVI0cHlWb2k1bGpJdjE2MjFfVktfN0VCTFFVZ0pPV09XYVFHNDRHN2JhckRiRlZONzd4WndCRU1yM2M2c0UwdHRYa1c?oc=5",
-   "source": "Democrat and Chronicle",
-   "published": "2026-12-11T11:57:00Z",
+   "title": "Five things to think about as the Edmonton Oilers keep on rolling",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUpsRVJfeFlEMm85djAxV3Q4aENkeExNc0V3LWxzNFhQY1B3SEFlbEhwZU0tdUl0SXh4WDZqNmpReGxYNHMyTi1lbTU5TFNBQkNCR2xkdzhPdE04ZWtGazI0MmhTWWdDRGtRMTlPb2ZvZDNXdU5NX1lUMW5NdGpUUTNpZ1VnUQ?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-11T18:49:31Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "NHL roundup: Connor McDavid extends point streak as Oilers top Sabres",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmNKeGpjdWZEUjNpNjJIeXd1QUJSNTJfdTFNb0ZMZnc4UGEtUGJjaDhLZTRKU1FJTE51UVNMZFotb1duTFIxamNTaUxYeUtzZGFzdkNKWTBwQUV2bzVkSUIzYVNWMjlzTDJHdVlwN2ZmNzRpdjZFZ3hHWmRWVVBQVldDVWxUVDlFdnJCOEdSZEo0ZWd6LUlMV2N0LTJnWDAzZ3VlSUZDR19vREdGeVpYWE5xWQ?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-11T09:34:54Z",
+   "title": "Mike Babcock reveals hilarious reason Edmonton Oilers changed hotels in Buffalo",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3pGeXNMUjZXc3FHdHBscDJOVXRZcTZLYmw3MnpLRXJ0RDlaMkhhYno4cG11OUxtdDVWSUJJSHdEX2hPSjZ5LTQ0X01pQjJ2dHJ3dTY3bnlfd1BjUXpWLUFYcmpONWp2Q0NsN1FvMGFsZUk3ZWg3LTBPNnNadDdmOVUtdDBDb3J5T2V2MTdn?oc=5",
+   "source": "Daily Hive",
+   "published": "2026-12-11T18:45:00Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Oilers look to keep win streak going, visit the Senators",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTd2dE9uT3NnNS1NN1JCSEdLczdXM1JfSEVqYUtNZG1Yekh2TFdwcUljSndEckhnVXVjemJBdDBHOUJlZks0c0lXa00xZEloUkJSX0puLWp0bmhkQVJRNzBOTnExVTI4NjBCX09XSjNLTV8wS3QwQmNhZnFQdEhPUVd3MldhQXBzc2cxZnFCRVI4ampYSGd0eEl3?oc=5",
-   "source": "FOX Sports",
-   "published": "2026-12-11T09:11:01Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "McDavid scores twice, including his 20th of the season, in relishing a rare win in Buffalo",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSGJXWWh5TnNfenpfZzRDNjdldVV4WVBqaEF6NExacktDX2dlem0zMjE2SkpWRXJkZTZGcWY1aElNNTQ5LVRUUFQtREVnejJBeDR5SGE1Zkl6Nk4ta01idG9GV2RJdnM2VnJvZ3EwSW1YZlZJS0xCVTh6NXl6WE1iV2RYTk9pbExQVmJoUWlGTm5JQWhJcmhpQjR2aEhXd1VwRzNIR3loTmhLbnpYYXkyNkowaTJMcG5ieGdva0FWanBtRGYy?oc=5",
-   "source": "meadowlakeNOW",
-   "published": "2026-12-11T08:05:30Z",
+   "title": "Connor McDavid leads Edmonton Oilers to sixth consecutive win against Buffalo",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHdmV2pQQjdWSGhjWi1aWGM0bGJzekN0YnBuOGNRRUNkV3ViRXVWaFo2VGRnQzVIR3BPczdZdjFjc3JrS0ItUTBWT3J4dUp0R0JtOVBBY2dwaW14ai1QSXdOUDZNSTB3MFFkSkp1LUhfM19tTDhoOEZRSzRHRWJYaUFOTjllbjNnZjRtYVgzdW80NzhwR1U3Wk16cW8zekJXT0paZ3MtUnRhb1V5UTMtODRwSzU?oc=5",
+   "source": "arabcanadanews.ca",
+   "published": "2026-12-11T18:36:14Z",
    "snippet": "",
    "via": "google"
   },
   {
    "title": "McDavid dominates as Oilers put together rare road win in Buffalo",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc1pUQm4wWTJDX201V0ZFRHItSFB1TnpvMlBwNUlvRmdlU3pMM09aNWZLdDQ3N1hXNWdNTEgwbU5VNUQzeEpHRmpyd3FMc2xRVUJqNkE0aENhM2xCd0hLZjVrMF8wM2xaV3ZCZWN2enB2ay1ucm9BaHh2c0FvOGh3eUxJLXJvaU5KNzI1R2ZVQVdtc0J3X3NJa3ZiRG5pM2hhS2Q2WmtB?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-12-11T06:53:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "QUICK RECAP: Oilers 3, Sabres 1 | Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zTTBBaW1iQWhLSWV5NFNlUnFFWXNzSWtEelAyM2YtN2Y0LVA0TFZyb2w1V3F5Ukt6Ql9KMC12RF83NmJFaEExWlZJTHpvb1NIT2ZvSHVRQkdDRHlYSDZISzl5c3VUcm1ZVlJuUUxfdDRWMHplai02a1VB?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-11T06:34:59Z",
-   "snippet": "",
-   "via": "google"
+   "url": "https://www.sportsnet.ca/nhl/article/mcdavid-dominates-as-oilers-put-together-rare-road-win-in-buffalo/",
+   "source": "Sportsnet",
+   "published": "2026-12-11T04:51:01Z",
+   "snippet": "Prior to Thursday, the Oilers’ record in Buffalo has been bleak. So, rather than dip a toe in the waters, Connor McDavid ripped into this game like he was shot out of a cannon."
   },
   {
    "title": "McDavid has two goals, assist for Oilers, who defeat Sabres for sixth straight win",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOThRUFk1cVo0U1ZBTGZscmRTRFF5dExkY05wZ25XbWlrbVJjU2JBMEQyQjlpczJ5aXpzcTJKOEdXLUdPNVlCVm5yU1BuUDE2M3pTTUFsX1QtaU1BSmlmUXNKaElsVVJOMFE3ZkZZcTkwQ0hGbWxrVlNnd1ZKYkJEV0s5OVJoZkxWZ19N?oc=5",
+   "url": "https://www.nhl.com/news/edmonton-oilers-buffalo-sabres-game-recap-december-10-2026",
    "source": "NHL.com",
-   "published": "2026-12-11T06:01:26Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "NHL Game Recap: Edmonton Oilers at Buffalo Sabres with Line Combinations 12/10/2026",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVFRoR1dORUZ1eENubERkOUxpTFE2RlFPUnBURUZfOE5lWjVDbEgtUlR0MUlrQnZhNjN4dTZrR2VkeDJ6WHY5Q0tmYnhqT2U5WnFZcFFUX0VOU00zLXRqMEw3aG45UnEwVFhRSEU4OFp5Vk1LUEZ0VTgtMjRSQzNpQmRRNmFpcnlEWUJYR2ZzMmNCNlNhRWlyMDFZWmNKNEpfMENsRXVxVjN5LTFyNUE?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-11T04:48:31Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Connor McDavid scores 2, and Edmonton Oilers win 6th straight in beating the Buffalo Sabres",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYlN3M3Jtd29zdG0xMk5zRDJ5WFo1NTdLNVREQXJzZEJlT01wXzdrcEFibGphYTRfUm16RVotLWNwMWVoQk50VjlGbUZ6UjBlMzdkSFV0dVJjM1gxUEZmVmw2Z2pPbXJLUVBoajd0MUF2WGF2RFdBT1dweDhHUDRiMFZYN0xYdW9NRGpyZ3VWUk5OU0hpdjJWS1Y1am5NaGxCSG14WVp2cmhOaU9wcmhQanIxNGJJNHFGZV8yLWhFNy1jZ3g5Y0F1NjRnMEdnZFVK?oc=5",
-   "source": "La Nación",
-   "published": "2026-12-11T04:35:46Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Jarry Dusts Off Mothballs and Shows Up Big for Oilers in 3-1 Win",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMUtXQjFDdUZFY2hCWXdQbFllNXk5ak1pM3Y4SklXUWo2YlBPRkJuN0dSNEVhdmhVVy1iVmFrdFNVVzBzVy1IZ2dsTHhRM0dzVHhkN0VaUWZVTlhzVHo3R0VqUi1IczZWTVRURVBFbGJhRDBKaHVhNDFpZ2RGZ2JMS1lzVXpPYjFiQzV0enMydTYxM1hhVTZWaEI3VXV2OFNjRy1Ydm12VnJXTlJGc0tlRDQzTy1oRTlRN3BsRHRDUQ?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-11T04:33:34Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Player grades: Tristan Jarry and Connor McDavid brilliant as Edmonton Oilers beat Buffalo Sabres",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcVp2RzZvWXEtSi14V3NOSkVGY0dhS3VRWXI0d25iU25VM3lMbjR4eGZCb1R6UWRZNko2M0VScHA3d1dwdXVnT2tIREpYMy11ZWp0N2tkc0QxdFNoZDV3d3ZnRl9DVnJ1RVBxZUR4Yk5sMlpwd2psSV9NOFRwWm5CWkQzbWpIYUJOaGN1YWF2MHBLdFpVSXAxV1JNNkxRZTNXS3FEaTllcU5OUVZlTU1ESUotNE1wcXRYRzl3R2pON012WFpmc08wWXNEaw?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-11T04:05:01Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "McDavid magic sets the tone in Edmonton Oilers win over Sabres",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlpITDhMYVM3TEtVS2FVclh4RDNpQUI4U29TOTJsUGVNNG1tVEJWT01CX2JHSS14bHpyRnoxWXdxZ1Fydm0wTjNXa2pWajdiN0FxbzBHUXlCNlR1dU9ZZk5uVzNsMHhHNjlUeFJySHIwVjJ1ejhPcVdMQjFHWmRFVndUNGlHc3RZUGdySlhiSjM4WHFHTjlOREQ5RUY1Q28?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-11T03:55:28Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Former Oilers centre Ryan McLeod on the move once again",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMnVTMzZVV2VjYlpoWXlCM1hUSnFUU3RQZFIzMkFNVTdWZkdhU2RPRlBIM2ZlN1l1MUFFbFNWWEc0dEdUakp3TVlhOW9aUXFwSnNET251UFhlVnhpUWk5ODBua0Fld2NGSmRySzN6czdHRTNwMzNST0lXZjhDam92bS1kMXpzbExPSDJqWWxmdDlkTW1QTmc?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-11T03:49:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "The Edmonton Oilers earned a season sweep of the Buffalo Sabres",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaktoVTktZjVPVGJhU05jaVM4blpsZ3ZSTXkxX29ZS3NWaE9XQ3ZZamVrWkcyM2UtWS1DMThhRTdLQWFtUnNaa1ZRb3A2Q2F1eDNrYlFKWk5EZlFzTUZLZDJEYmdHNEFNM24tRHhBbzNtak5GNDAtWXJGS3g3bHVTcWJMdldUbFZtenc3QW15eEstM05Oak1fWHVWUzBZRm9W?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-11T03:48:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "‘Stay sharp, stay ready’: Oilers’ Jarry on mindset, performance vs. Sabres",
-   "url": "https://www.sportsnet.ca/nhl/video/stay-sharp-stay-ready-oilers-jarry-on-mindset-performance-vs-sabres/",
-   "source": "Sportsnet",
-   "published": "2026-12-11T03:39:24Z",
-   "snippet": "Edmonton Oilers goaltender Tristan Jarry talks with Sportsnet’s Gene Principe after the Oilers’ 3-1 win over the Buffalo Sabres about his performance in the game and what he works on in…"
-  },
-  {
-   "title": "At the Horn | Oilers 3 - Sabres 1",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWDYtZ2FWaVE5RVQxOGlZWFk3WjFmY1dGQlVLeWZyLW5pazFYdHJPWTN6MUxYZUVZam9YOTM1SG9yMkg5X2tQYnd3SjNGaU1zUVI1bkVKMUdFYzBYRzBqX3kwWmlOMXlNZVZhb3FFT3VMLUhKQm5mazUyQ1EtWkxoNUtSYnhmZTVOaXQzVkhB?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-11T03:23:04Z",
-   "snippet": "",
-   "via": "google"
+   "published": "2026-12-11T04:46:00Z",
+   "snippet": "BUFFALO -- Connor McDavid had two goals and an assist in extending his point streak to 10 games for the Edmonton Oilers, who won their sixth straight with a 3-1 victory against the Buffalo…"
   },
   {
    "title": "QUICK RECAP: Oilers 3, Sabres 1",
@@ -158,42 +180,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-11T03:04:00Z",
    "snippet": "BUFFALO, NY – One stood out above the herd in this one. Guess who? Connor McDavid scored two goals and added an assist, burying a dazzling opening goal 23 seconds into the game, and the…"
-  },
-  {
-   "title": "Connor McDavid scores twice as Oilers notch sixth straight win",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGVxMjNzeW9oRWRBbVVjYjFJbDNLaWZqYnVjOVBtNmdCV2UwR3JobmRDOTdDUTVZbjBBMGpSeVlpNFMwQ0JXVVJGc0xVZWViVC1HSTB2QXNfcEhhNms4OWRYODlWazBxV3pSdXhwTHR3N1Rob2lETjAyN2dJRXdGQUlwSUd6R0ZWalllVnpGcE80STdFM0hfamdiS0RJamVpUDZHZ2lHTkxIejVjTW5RTg?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-11T03:03:09Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "NHL Highlights: Oilers 3, Sabres 1",
-   "url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-oilers-3-sabres-1/",
-   "source": "Sportsnet",
-   "published": "2026-12-11T02:56:11Z",
-   "snippet": "Connor McDavid scored two goals and Leon Draisaitl netted a goal as well as the Edmonton oilers defeated the Buffalo Sabres 3-1 on the road."
-  },
-  {
-   "title": "Oilers’ Draisaitl tucks home 29th goal of season",
-   "url": "https://www.sportsnet.ca/nhl/video/oilers-draisaitl-tucks-home-29th-goal-of-season/",
-   "source": "Sportsnet",
-   "published": "2026-12-11T02:30:12Z",
-   "snippet": "Watch as Edmonton Oilers forward Leon Draisaitl tucks home his league-leading 29th goal of the season during the third period while facing the Buffalo Sabres."
-  },
-  {
-   "title": "Oilers’ Bouchard joins NHL elite with 50th point of season",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-bouchard-joins-nhl-elite-with-50th-point-of-season/",
-   "source": "Sportsnet",
-   "published": "2026-12-11T02:14:56Z",
-   "snippet": "Through the first two months, the Edmonton Oilers are making their mark in the league and so is their top defenceman."
-  },
-  {
-   "title": "Gotta See It: McDavid scores incredible goal 23 seconds into game",
-   "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-mcdavid-scores-incredible-goal-23-seconds-into-game/",
-   "source": "Sportsnet",
-   "published": "2026-12-11T00:22:25Z",
-   "snippet": "Watch as Edmonton Oilers forward Connor McDavid scores a highlight-reel goal 23 seconds into the first period of the game against the Buffalo Sabres."
   },
   {
    "title": "RELEASE: Women in Hockey Collective to bring women together to connect, grow, and lead",
@@ -238,15 +224,15 @@
    "snippet": "SAINT PAUL, MN – The Edmonton Oilers have assigned forward Isaac Howard to the Bakersfield Condors, the team announced on Wednesday."
   },
   {
-   "title": "McDavid’s point streak hits nine, Oilers ease past Wild for fifth straight win",
-   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026",
+   "title": "FINAL: Oilers 5, Wild 1",
+   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026-x8268",
    "source": "NHL.com",
    "published": "2026-12-09T05:32:00Z",
    "snippet": "ST. PAUL, Minn. -- Connor McDavid scored to extend his point streak to nine games, and the Edmonton Oilers won their fifth straight game with a 5-1 victory against the Minnesota Wild at…"
   },
   {
-   "title": "FINAL: Oilers 5, Wild 1",
-   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026-x8268",
+   "title": "McDavid’s point streak hits nine, Oilers ease past Wild for fifth straight win",
+   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026",
    "source": "NHL.com",
    "published": "2026-12-09T05:32:00Z",
    "snippet": "ST. PAUL, Minn. -- Connor McDavid scored to extend his point streak to nine games, and the Edmonton Oilers won their fifth straight game with a 5-1 victory against the Minnesota Wild at…"
@@ -278,6 +264,20 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-08T18:21:42.386Z",
    "snippet": "SAINT PAUL, MN – Head Coach Mike Babcock is expected to name an unchanged lineup when the Edmonton Oilers continue their five-game road trip on Tuesday night against the Western…"
+  },
+  {
+   "title": "Devils, Hurricanes, Oilers adept at working every inch of ice",
+   "url": "https://www.nhl.com/news/coaches-room-devils-hurricanes-oilers-adept-at-working-every-inch-of-ice",
+   "source": "NHL.com",
+   "published": "2026-12-08T17:00:50.436Z",
+   "snippet": "The Coaches Room is a regular feature throughout the 2026-27 season by former NHL coaches and assistants who turn their critical gaze to the game and explain it through the lens of a…"
+  },
+  {
+   "title": "PREVIEW: Oilers at Wild",
+   "url": "https://www.nhl.com/oilers/news/preview-oilers-at-wild-12-08-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-08T06:00:15.744Z",
+   "snippet": "The Edmonton Oilers continue their five-game road trip on Tuesday with a top of the Western Conference clash with the Minnesota Wild at Grand Casino Arena. You can watch the game live on…"
   }
  ]
 }
