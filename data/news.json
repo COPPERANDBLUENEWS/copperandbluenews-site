@@ -1,109 +1,27 @@
 {
- "updated": "2026-12-13T05:56:37Z",
+ "updated": "2026-12-13T10:16:03Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (3)",
-  "Google News (86)"
+  "Sportsnet (3)"
  ],
  "errors": [
-  "Edmonton Journal: syntax error: line 1, column 0"
+  "Edmonton Journal: syntax error: line 1, column 0",
+  "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
   {
-   "title": "Oilers Learn Valuable Lesson in Tight Overtime Win Over Senators",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT2oyQ25ab1JMMXNPTEpBZlJSakJiWHVQN24yNjBqazlPVXJrN19wb05YRjdBYlo4QWVQd2JWMVFkQ2RhWEQ1dUJkMVVJTHBFX1cyazNJRkVEbHZ1R0RPMVhEeG9BWFJUeVJCZXpwdW04WldfVzd3RnU4QWYtVm5MbmlKUVo0d0hFQ3RtenpJSjlDNTRHUzNaSTdIalhHZGYtQ3Zfb3FlZjYyTkt6WHVFWlZ6OEtLc3BKQ3JmcWRjWQ?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-13T05:31:41Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "‘Great hockey’: Senators’ Green on tough, competitive loss to Oilers",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUUyZDBUbHpNLXVUblo0aWhnWjhoYkNvMGJfX3laT2ZaOVR0VVB4ZjZhU3lDN3V0U2pNMEVzWlVxeHBxdU1nS1NlZUJtOGlmR3BLejdDWmg4djVIRzRGcUJFSU55UmdLNUItMjRVNjNxdVhDUWM4WHdnUm5tS0ZQOUpzMjdWSWZpMnAzQTYwakVaWDVGaXJlVDZjZnFwWmFR?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-12-13T05:04:43Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Levi shines as Oilers edge Senators in playoff-like game",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmQ2TnFZclBGX0N4c01tVnM2N1VseGpEaklobEtQa0VKcXlKUW1fRklHUkQteGdRNktIcVhHQUkxQ0N2SHNQNjJhZ3B4dGo5cmlxeXFNUk1pRnltc2RuejBSUWY4ZTVvWk16T1B6M1BCdm16aDRiT0RYSWlJLUJTOWJFaUZYNlI3cEdQRUlyTE9yejZxTXpfa1ZB?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-12-13T04:58:00Z",
-   "snippet": "",
-   "via": "google"
+   "url": "https://www.sportsnet.ca/nhl/article/levi-shines-as-oilers-edge-senators-in-playoff-like-game/",
+   "source": "Sportsnet",
+   "published": "2026-12-13T04:57:49Z",
+   "snippet": "Devon Levi was brilliant as the Oilers and Senators played the type of game they will see in April and May. Mark Spector has the story from Edmonton’s overtime win."
   },
   {
    "title": "Nugent-Hopkins scores lone goal in OT, Oilers blank Senators",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb1RRakdpQ0JoTjkwQndvWUdNQmprU1ZxWllVLVdJRDZKLW1PeEdOelVWSEFBTG5udjdaZGFHWXJVNXAyM1NmeDZ3eFFkMEI2QXUwYjkybmpZdzM2bFYzMHhENHZhUGV5RkIxem1kaW9pcG5WQ2Z1b09CVWV2aEtoWlR4NHBwUmdidFN5MDdxRlg2dmJoNWtXTFBJdDdZZw?oc=5",
+   "url": "https://www.nhl.com/news/edmonton-oilers-ottawa-senators-game-recap-december-12-2026",
    "source": "NHL.com",
-   "published": "2026-12-13T04:52:30Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "OILERS TODAY | Post-Game at OTT",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQW1KdnU3YlJkalc5ajFwN19UNE1qSm8tUFFpSlVvY0xZVmhUckx6Z1JjZmpGNjdLOTUzMDFXSW03amh6UGo0ODZvemxmbWpkQ3phTzFraXpGTFh6MW5nQmlsNUpQUk5WYkxnX3l6UGZEWDFOalVxYkp3czlERDU5RUln?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-13T04:39:59Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "QUICK RECAP: Oilers 1, Senators 0 (OT)",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43aXpDSmdHbjBXblRTbno2MDFfQTB2cGJ1SVI4QnFzRDVRZ1Z4ZnJ1ZVpSMDR1ZVZ0cmNfU05ldlNvVHhaX1o0X0dCWDZDLWJPSml2VXNKZFl0MmxWT1BQWHRtSlJueGNKMmktVnFEZkYxUGZXRkJTaGpoWXE?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-13T04:18:45Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Sens Hold Off Oilers For 60 Minutes, Lose 1-0 in OT",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXpVU21DSjJLTmVWX251a0JVdDJHNjM2c3B5YTFWMENqTHNReGEwVUhXRGFZUDliZm9lTURCQ09WcXJteUU5UGZIdVdPSzJHVkVCVXh0OFM3WnJLMWN2ZTM3Q0VNYjhQejBnbzhuaWl4U2Z1QU91WDhVRjVtRjJHd1lGQmxLUXNFS1BN?oc=5",
-   "source": "Silver Seven",
-   "published": "2026-12-13T03:59:14Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "STILL STANDING: Ottawa Senators go blow-for-blow with powerhouse Edmonton Oilers, but fall short in OT",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbEtNWFFBbjZaVk1GRjRFRFYxZ1F6Q0FSbHNVamFELTNiRGdxUlhUcTVxZllvM19zUDZweExuVDJvUlAzQ2otbW1nZUt2TkFuendOYXJhNEpLNHM3Nkttcl95elZJT1dtTno4TUNfelFoR3g4YW5HT0d3QWxrRHBERjFGMm96eGs?oc=5",
-   "source": "Ottawa Citizen",
-   "published": "2026-12-13T03:25:46Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers' Levi shuts out Sens, duelling Ullmark to overtime in battle of top Canadian contenders",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLU9HNVF4ZzhDZS1MdGFqTVlpOU9kLW9mQ2VmajhTaFF5TkUtalR4UjU3bFdFSGVkd2l2YkMxcFpuX0EzUklqNFdpN29LUkJLOXlQeGY5SXBEc0txQjZXX2dSRmF4a19ldGNuYjkxSHh0MENuR3d2d094LUg0bWY3UVhtcmtBZlRVSjNZNEdlNWtsb3BBNWxRU1h3bEFsdw?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-13T03:24:35Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Photos: Edmonton Oilers beat Ottawa Senators in overtime",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLTdTeldMb1dSY1U4Ynk5WlpyVVBlT01leFR4V29BZmQ1Z3B4U3hSWU9qenM5WEJIZUlVak91Y3VTOWl5SUJnSUd4anhnNWNWR29qVGxuLThXMkloaGNDTEVmNDhzQlNQZnBiSkNFWHEwTW5Qem9wcDd6ZTY5enZzbHhseEZacGI2WjMzMVpGSGFMdWZ2VGY4?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-13T03:17:11Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Instant Reaction: Nugent-Hopkins scores in OT, Levi earns shutout as Oilers beat Senators 1-0",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSVNCMEtPWUFvaXo1Mmh1SWZ4UWk4Y3JzdHVmVzBqb3p2eVVSMmNFdGZxeXpOOXpIaXpqclV4YVBnbml2WFJzRWR5cktlRm15eXBuWDNfOXlpNXJrVDJsOEVfQzBrams0Y3VHbWtGR3dRSFk0T0xDMUJhX29VcE1FbU15b3FwZw?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-13T03:11:19Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Ryan Nugent-Hopkins has overtime winner as Oilers top Senators 1-0",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU09UYnNGSzlSaEhkeHFvSGNwRFJjTnVNT0dYQnVNTGo0ak9laG9WV2VZREJLaEc5dVlKVEdWLVZPUVJ6NGdoS1NCUjhQejMxUXdTcGRKWEo3bGZJZ0lZM1RTN21fY2tqZTlqUVZEdEpWRkgtelBoQWs0X2VQcTVwYnE1NlMtSmxMdlVr?oc=5",
-   "source": "Yahoo",
-   "published": "2026-12-13T03:11:15Z",
-   "snippet": "",
-   "via": "google"
+   "published": "2026-12-13T04:04:00Z",
+   "snippet": "OTTAWA -- Ryan Nugent-Hopkins scored at 1:07 of overtime to give the Edmonton Oilers their seventh straight win, 1-0 against the Ottawa Senators at Canadian Tire Centre on Saturday."
   },
   {
    "title": "NHL Highlights: Oilers 1, Senators 0 (OT)",
@@ -120,52 +38,11 @@
    "snippet": "Watch as Edmonton Oilers forward Ryan Nugent-Hopkins gets a fortuitous bounce and nets an overtime goal against the Ottawa Senators."
   },
   {
-   "title": "Player grades: Fierce trench warfare breaks out as Edmonton Oilers beat Ottawa Senators",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMW1ndzZ2aEJxMy1CQlFHUDd2dlZhU2J1YmQwZGpvbnhLYVo4a3k0RVRlSTlUdW5VVktKMUlKUFc5dzlHaEt6ZHZuX3JLWGNIcVJvNEpteFNwQTBLck4tQ2dLWkRZaDFSYklzOS1xaGpNbVRDdkFpVHhRWnFSX2c2TnprS3NuSnFxdnlfUFZYOFBQTXJoNi1zbWxfQXFfRVh4MTFMalBodVNVajVvSUU5MW9ibi1ZY0x2VXgxcTZUMjFBSlVnMmJR?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-13T02:58:19Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Ottawa Senators vs. Edmonton Oilers - Game Highlights",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWNIVDk4aDJTWVhyemJKc3RkUlZwNG1lNjNLSHM2cnFnUUtBZmNOUmtJX2s5MHlTUzFnMDdrdV92NngzX3o0VGtYMGJyZHhZVTdlazBvWnlHREQwbGFrVXIzRWhFX3B3UzFoVDJZZ1piZ0FzUC1lSGxseXBxeGF1NXk1eERrTTA1U3owV2ZWc1RubEk?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-13T02:52:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "NHL Insider Links Detroit Red Wings to Potential Trade With Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTVlVeUxBNUc2N09ROWk5bDhxQ1I2bk1IRVRzNUpseXRYcThua2lxZVJiNTllWjNGWDJya19GOW5RM25pSGxWbXNLU1pSNlF5T0RBTERFNkZ6OHJtbmhydFl4RjB4VGFGWTQ1QVRxR0ZYSDQ3RllPZDB4a3VPQmdiNXFvM1NmVk9IOVE?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-13T02:07:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers at Senators (Dec. 12)",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DbmtqbVVWQ0FSa1lPZ1RTRGtsZ2lUaTh3emtxMVlKTUlDS194TjIxLXNkRjdWbWM1cGhYc2RobldiOENXQ2dlNGk5UWJGX1NvZGo1NVUtYmdaYlNoVlYwVTU2RXZnaUpwQjd1TzhoUEdDcVBCMWFXM05hcWFmQQ?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-13T01:22:16Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "[WATCH-Live] Ottawa Senators vs Edmonton Oilers Live: NHL Game Preview In 12th December 2026",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLW85TDVFeFAtNkdiYlRfMFd5dnBKSlY3Q1V2Y192UUlFX3lla1hXOTNjMUs0VjhYYzZSaGZHdHJOWkxzaVo1cnk1OHdkRkV6T3I5bUdaVFdMNnlUdlg1WTBhRU9YR3d3NkhSd0dpQXlGd1hPSTJWX2ZZeUNnUEJQSV93?oc=5",
-   "source": "EloraFergusToday.com",
-   "published": "2026-12-13T01:18:01Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "[WATCH-Live] Edmonton Oilers vs Ottawa Senators Live: NHL Game Preview In 12th December 2026",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdGhmQTRYR3hUT21XOElyX3RsVEFzMGpYYTZGRWF4REt6XzRlM1J4Z28zZkJlUGhVS0FLSTZ6QkJyc0ZiRU1UVTlfa1NfamhoaUFoNEpWSG9nWHRqSFZEbjU4endNX1g1bEp4YVIzWHphMkd1SjRIajMxSkhNdUc5d0tmajhMUQ?oc=5",
-   "source": "Prince George Citizen",
-   "published": "2026-12-13T01:13:16Z",
-   "snippet": "",
-   "via": "google"
+   "title": "QUICK RECAP: Oilers 1, Senators 0 (OT)",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-at-senators-12-12-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-13T00:12:50.038Z",
+   "snippet": "KANATA, ON – One and done in the nation's capital. Ryan Nugent-Hopkins scored the lone goal at 3:53 of overtime, while Devon Levi shut the door in a battle against Ottawa Senators netminder…"
   },
   {
    "title": "Oilers at Senators projected lineups",
@@ -238,16 +115,16 @@
    "snippet": "SAINT PAUL, MN – The Edmonton Oilers have assigned forward Isaac Howard to the Bakersfield Condors, the team announced on Wednesday."
   },
   {
-   "title": "McDavid’s point streak hits nine, Oilers ease past Wild for fifth straight win",
-   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026",
+   "title": "FINAL: Oilers 5, Wild 1",
+   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026-x8268",
    "source": "NHL.com",
    "published": "2026-12-09T05:32:00Z",
    "snippet": "ST. PAUL, Minn. -- Connor McDavid scored to extend his point streak to nine games, and the Edmonton Oilers won their fifth straight game with a 5-1 victory against the Minnesota Wild at…"
   },
   {
-   "title": "FINAL: Oilers 5, Wild 1",
-   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026-x8268",
-   "source": "NHL.com",
+   "title": "McDavid’s point streak hits nine, Oilers ease past Wild for fifth straight win",
+   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026-x3996",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-09T05:32:00Z",
    "snippet": "ST. PAUL, Minn. -- Connor McDavid scored to extend his point streak to nine games, and the Edmonton Oilers won their fifth straight game with a 5-1 victory against the Minnesota Wild at…"
   },
@@ -278,6 +155,41 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-08T18:21:42.386Z",
    "snippet": "SAINT PAUL, MN – Head Coach Mike Babcock is expected to name an unchanged lineup when the Edmonton Oilers continue their five-game road trip on Tuesday night against the Western…"
+  },
+  {
+   "title": "Devils, Hurricanes, Oilers adept at working every inch of ice",
+   "url": "https://www.nhl.com/news/coaches-room-devils-hurricanes-oilers-adept-at-working-every-inch-of-ice",
+   "source": "NHL.com",
+   "published": "2026-12-08T17:00:50.436Z",
+   "snippet": "The Coaches Room is a regular feature throughout the 2026-27 season by former NHL coaches and assistants who turn their critical gaze to the game and explain it through the lens of a…"
+  },
+  {
+   "title": "PREVIEW: Oilers at Wild",
+   "url": "https://www.nhl.com/oilers/news/preview-oilers-at-wild-12-08-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-08T06:00:15.744Z",
+   "snippet": "The Edmonton Oilers continue their five-game road trip on Tuesday with a top of the Western Conference clash with the Minnesota Wild at Grand Casino Arena. You can watch the game live on…"
+  },
+  {
+   "title": "State Your Case: Oilers or Wild as better equipped to reach Cup Final",
+   "url": "https://www.nhl.com/news/state-your-case-edmonton-oilers-minnesota-wild-better-chances-to-reach-stanley-cup-final",
+   "source": "NHL.com",
+   "published": "2026-12-08T05:00:00Z",
+   "snippet": "The Edmonton Oilers and Minnesota Wild have been two of the best teams in the NHL this season. The Oilers are led by Connor McDavid, who is having an otherworldly season with 69 points (18…"
+  },
+  {
+   "title": "RELEASE: Holidays in Oil Country 50/50 returns",
+   "url": "https://www.nhl.com/oilers/news/release-holidays-in-oil-country-50-50-returns",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-07T22:48:06.485Z",
+   "snippet": "EDMONTON, AB – The Edmonton Oilers Community Foundation (EOCF) announced the return of its Oilers “Holidays in Oil Country” 50/50 raffle, running from now until December 20. The raffle is…"
+  },
+  {
+   "title": "BLOG: Oilers compete in outdoor 3-on-3 tournament on Monday in Minnesota",
+   "url": "https://www.nhl.com/oilers/news/blog-oilers-compete-in-outdoor-3-on-3-tournament-on-monday-in-minnesota",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-07T21:40:57.055Z",
+   "snippet": "ST. LOUIS PARK, MN – The great outdoors and great times. It was the perfect setting, the ideal temperatures, and the vibes were immaculate for the Edmonton Oilers to take part in a little…"
   }
  ]
 }
