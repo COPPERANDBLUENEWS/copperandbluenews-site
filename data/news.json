@@ -1,14 +1,158 @@
 {
- "updated": "2026-12-13T10:16:03Z",
+ "updated": "2026-12-13T21:27:16Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (3)"
+  "Sportsnet (3)",
+  "Google News (88)"
  ],
  "errors": [
-  "Edmonton Journal: syntax error: line 1, column 0",
-  "Google News: HTTP Error 429: Too Many Requests"
+  "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "PLAYER GRADES: Senators' Greig lauded for shutting down McDavid, Draisaitl in OT loss to Oilers",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUVVlNmtLOXFVWnU1Vm43dnJTVjRESEN1MW1TU25OdGNvUFVMV1JvNFk2VlRiZEg0SVRrU0pDb2lnbGtXbnM5ei1WRF9IejJRTzdISW51SmZ1Mm1QR3B5R3oyOTF3WnptUlZtM216ZDNLZHpOYW9DYi1Ca3duc05SbTZha0x2RUtJd3pvZHZpUllkTnhpM2EwYzR3?oc=5",
+   "source": "Ottawa Citizen",
+   "published": "2026-12-13T19:26:59Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers continue mismanaging young players under Babcock",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeURLR3JHWEFIMUthb09MRXhTSloxcE9GclVkdXhuRy1xdUVzR1hqZGFiRVNJV0ZTVmt4RWlVUGZqTVhpN0FwLW1yeE1BZUlfay1RZ2t4N09GUWRKOFRCVzJBTEtkcFZmX0JGTFd1R2E1T3RZUW1GY1hqWUVKdG9iYkZIOHl4OXpIallCVUE5Wjc4NG1KdGc?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-13T19:15:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor McDavid ihe Thor of the Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYWdIbDlWLVRrY25LbDVhRUl3ZHBuQm5IeGNaNUdLM243UjJkTnlhRWxRRzIzYmpPbEpDVFR1Wm9yRnY2NDgzSm81eEttMXNQVm1tNTBILTVhZ0lYZlFUdDlpelN6OE45Tm5OcTVFZFJMTjNzSEoyMlg0ODRkbGxUbHRjeXhGLXFKSlE?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-13T18:54:59Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "The Day After 35.0: Oilers trudge through a ‘muddy track’ to outlast Senators 1-0 in overtime",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTmhVMV95WGpudlBudkZoaElaUEtYc3cxUkUtNEJFZGlxYV95dWdpMXJYbFdwSkRJa1hTekNRSXBKY3hyRzd0T2JhLXRqd1JkejZnalVSYmFPN19lc3hvTUQycU5fakNLU1R5T0NpOXhEWGU1OXhsOGJiTGRNMHRwdExjV3hPNDJ2LXptcA?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-13T18:01:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers have one of the best goalie duos in the entire NHL",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SQnRTcFJoNk1HZ3liQ0NIX0xpMUM4ZGRHcUhJZ2dNZUtDMDNBaXI4Q2VFc2pib2R6X0NYRks1S3dWcU5USlF6NGQyRHBCcmJjQXp1RkdlRFpsYm96MFNfVkNHREtINm1LTW9kaUVGWGJwUDJlVktkYQ?oc=5",
+   "source": "Daily Hive",
+   "published": "2026-12-13T17:49:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers defeat Ottawa Senators with a clean goal in overtime",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT3Vsd0Y1MjVMc25IR2piaWNzUTFtcC0zOF9TTDdMLW9LSy02MlVsNGR1Ymt3OE5fam1hOGZGYWRjVF92Tk45SFlFUXVfWG1WNmItS2kyNkFZTmUwQlBuYy12ZE9PdHk1WFZaQl9NaWVoOTFCTUszbVFfd2RSOXZkbHl5dXpRX1hWZjB5WEw3dDktRW9ES0o4RGxOdko3SW1FbHVSbGNzeTE?oc=5",
+   "source": "arabcanadanews.ca",
+   "published": "2026-12-13T17:37:29Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Around The League: Oilers Keep Rolling After Nugent-Hopkins Delivers Late Heroics",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVW80UjB4dmxTcnJVQkNmZjVvdHltOF9jQUxEOWUtLWlyekZ6RXhrelNVMVVIdlgwT3Jlb2VoX1RqOHNDUU1zcTM3bTEwX2V4YUl4cHBzQzRTQVJjZ0p4Ym1Gdkh0LUlLaVFHd3lVSzg0azRZSjF4UzItQnh3THVnbHN0cUdwMUR1N3RtWFU3SUdxMzhCNlRzdTRnZ29MckdnX1pIMGFELXVjNDhPUS13Q2NQY0VzM2dHcjZPelFETUtuaklQUkJpNkFZTzlpQ25YeUpPcTV6TEg?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-13T16:44:10Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Greig's quiet night on scoresheet speaks volumes against Oilers | Ottawa Senators",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0NNN215RVhHc1E3eUxZZm1fay1CcWM2M1E4WTgtZFlwcTR6eHlpTDVoRDZfRktoaHhNdzBPTVlqcl92LWZjTlQ3TzdMWmxOcTB2dHZkLXFQdG9IV0FuUHFOU21ySm1lWHg0QkNMS3FKUjNHSnpqUl9uUzFvcFdDTHBwNlMzVkQwT2RtdFhMTmZMRHNjS21pRTZyVUd6Zw?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-13T16:17:56Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Early look at 3 college free agents who may be signing options for the Oilers",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRjNYSjNCbVQ2U1NFbzhiRmItY1Qxb0VodVBscnJzdC1Cdl9KWktMaWhJWUpYekVZVWZUWEREbUtfNFBvcGJqZUZpdy1Nc1FoeTNzQnZJRjFCUmpPY3JFWTZwSWtXZFZqTFZHenF6WDcwSDBBcU5Xc1J5aXpYN002Z2FPaXppcVBjOTBjY2RYSl9KbHNrUVJfWExSdEN6QVJwWVVuNkQ3OA?oc=5",
+   "source": "The New York Times",
+   "published": "2026-12-13T16:00:31Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Should the Oilers give Tristan Jarry more starts to ease Devon Levi’s workload?",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ0ZuN2xzaUtRb1plNms3MmhiQWJPRkNqTFRHNld5RUMtS09BNU1CM2E2dHNSaWxEUEZnTGdVNnNyT1NJcG0wVnBCaVI5dHI2cENaTzYtbFVBN3laREhGRmV4eXZRdjFhczFnanJPRlBGMEhmd1RnNjZ5VTc3MEFDdXJrS0RpeTZNblRF?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-13T16:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers - Ottawa Senators - Dec 12, 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tM0tfS3dydkhvczR2M05VX2taM3BpMjZZLTJiYl9tTkJNcWxRamNjb2l5NVd5aEtVSzZBZjBvNExKZWpOakNLSmMwTnpYcjlhOHVIeVFsVm5GNjdRZTJva2RXbWhVYWFoR0t1S2QtV3JROFZzdGo3eTNSanc?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-13T15:35:39Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "NHL Rumours: Rempe to Oilers, Canucks’ Big Misses & Quinn Hughes Update",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeGdZd2JqQjZsaUxWbGs2RjJ4ZnBveUJqMzMtTEhKZnhSZGpKWWtNX3NvLXdkTWdfOGhacGc5Y0dfbVI2bTlrZDhvZlozOGhocGRsaHkzX25JMHkyZk1wSFU3VEkxN1k1VzlzdFlCVFdXNkVVazBJSDlidnJpUGdPVGlJT0VsZERUdVNwV0RtUVZLenBmRmNkVlZteVpjR0tnTUFRTjA5TzZtTVE?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-13T15:05:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers are winning in surprising fashion: 9 Things",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbjNWNTd2eWM3WmRYeFQ4ZnZfZDJLUWppVGZyZDlDQkNnRG82NTBoa3Z3aEpjaEIzTGRaSzFJYXEyM3dSdEo0RFZhQzN3TzRWSnB5dlFLLThZZ2djX2ZIR2dxWUpBdFQ3WVNZNkxHMktkVk4xNHFtSHFaem04aDc0aUFRYkpnVldzUGZEamFDRi0zdGdhZXk1Q0VBOVdPclYtZ2NmOGtJQ01BRW1aNTI2bS1nMmlpQQ?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-13T14:56:46Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Have the Edmonton Oilers Finally Solved Their Goaltending Problem?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNloyUVVsVDNPMUxOdGNlejRpM21VT3FnQ1RDUTV1ZS1vYmpSLUtPajRDcC1KWC1XLU0xRzQ1QjhVZ0E2NDV1Qi1ndVhMQzM0V3JsdmdTQ1FlUzJ3TmtXSXdxTVlIamk2X1BnMEpJTUVVRV9jcHJRcTlROG1kYnBXX01CNmplUUJmN1VrUkt6TFpnM3Jnd29j?oc=5",
+   "source": "Inside The Rink",
+   "published": "2026-12-13T14:06:02Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers-Sens respect each other after competitive 1-0 Edmonton overtime win",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbHVXQWN5UVkzdS1Ma1JxRFBNYVQ0R1N3YkFaZkNwVFJ1R25WN2dqWE9kQzdxaWdPa0k0VVYtSmdNanh0cmpUNldWZnFTTXM3d2FOTVlQQ25tVWRXZG9tdTM0NTAzamhBTW5DbUNxMkFqMFB2NWozVF9HNTUwUUh2eUI5NVpFRVV6eFJzNkh6SkE1c2NXSXA0Mlp2emxEV3pjQ21TNzB4cW14TTJVcUNQZHAyZHhqaFExQjg4aTBSWEg?oc=5",
+   "source": "CTV News",
+   "published": "2026-12-13T13:47:27Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "4 Takeaways From Oilers’ 1-0 OT Win Over Senators",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUm1KOF9Ka2UzMzh1LW1VYVIyOHI2NjhhLUQzX1huNWY1Z04zWEpOakJZZzVkaGk1OWp2ZUs2dngzUzNSZlZRVkNhbUZrUzdDYWVxZ2RrLVRtUEM0V0dWZ1gxYTdTbWV6c3ZDNzBkbWgzV2NIWk10N0cxMmYya2VHVjhqT1hnQ0R5RVNqdE96QU11ekU?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-13T13:45:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers Prospect Andrew Robinson Goal (5) | 2026 Windsor Spitfires vs Barrie Colts | Dec 12",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSGlQQVpwUjU4ckZtN0d0LWdkd3JNNHYyc0VybkhEX2o4b3lCa016QWJnZnRoV0pWWl9LclQ2MEFlOElEY1k0c3M5U3p3U1JGTjdVSGxYcTlBYmpzbXRzc2d2RS1tVVlZTmNRcUYwSktLbTNGRVJfd19oVW5pcmNlYWh2MnFmendIZzN5U2Y4MDctRjVwS1lqM18xNkp0Zm1pLUZQR0F6SGpzTlVfVF9ibkdWNU1vM2s1SndtazRrLTU4RGg3ZG81M0xaWThUZw?oc=5",
+   "source": "FloHockey",
+   "published": "2026-12-13T12:58:41Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers win snoozer in Ottawa, Ryan Nugent-Hopkins’ OT winner, and the Nation Citizens Festive Faceoff",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSEoxZGpFdncxakR6WlpyRDJrWl9rai1iSk5tbzA5MG5zcHZOay1YdU1WRWdvNENxaEFJY3JYTS1tZXgyZjBwM3NKTTNHb3RMOEhNTGExbllMSUticmpRX2ViRmpGOXMyVGl4b0E5SWVrTjFoVk1tQVJ6azBQM0F3Vkh3dmlzdU5ja3ZHSWJHSVJ4cGtwbDMxQWdQYmtZZE5YLXNBbWJxT3lTNTlSSlFHdDVwc01XMGFsSjU3NFNiREJ1Z1F0VEl4Y1lFVnpUdw?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-13T12:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Levi shines as Oilers edge Senators in playoff-like game",
    "url": "https://www.sportsnet.ca/nhl/article/levi-shines-as-oilers-edge-senators-in-playoff-like-game/",
@@ -123,8 +267,8 @@
   },
   {
    "title": "McDavid’s point streak hits nine, Oilers ease past Wild for fifth straight win",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026-x3996",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026",
+   "source": "NHL.com",
    "published": "2026-12-09T05:32:00Z",
    "snippet": "ST. PAUL, Minn. -- Connor McDavid scored to extend his point streak to nine games, and the Edmonton Oilers won their fifth straight game with a 5-1 victory against the Minnesota Wild at…"
   },
@@ -134,62 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-09T01:18:15.108Z",
    "snippet": "SAINT PAUL, MN – Shutdown in the State of Hockey. Forward Viljami scored his first NHL goal, and the Edmonton Oilers were too much to handle for the Western Conference leaders on Tuesday…"
-  },
-  {
-   "title": "BLOG: McDavid wins Northern Star Award as Canada’s athlete of the year",
-   "url": "https://www.nhl.com/oilers/news/blog-mcdavid-wins-northern-star-award-as-canada-s-athlete-of-the-year",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-08T22:30:33.422Z",
-   "snippet": "SAINT PAUL, MN – He's the best in the NATION. For the first time in his career, Edmonton Oilers captain Connor McDavid has been named Canada's athlete of the year after winning the 2026…"
-  },
-  {
-   "title": "BLOG: Draisaitl talks Oilers, German hockey & fashion in latest GQ Hype interview",
-   "url": "https://www.nhl.com/oilers/news/blog-draisaitl-talks-oilers-german-hockey-fashion-in-gq-hype-interview",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-08T21:11:49.572Z",
-   "snippet": "SAINT PAUL, MN – Looking sharp, Leon. We know the impact of Leon Draisaitl as an Edmonton Oiler, but there's everything involved with being an ambassador of German hockey in the NHL and…"
-  },
-  {
-   "title": "PROJECTED LINEUP: Oilers vs. Wild",
-   "url": "https://www.nhl.com/oilers/news/projected-lineup-oilers-vs-wild-12-08-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-08T18:21:42.386Z",
-   "snippet": "SAINT PAUL, MN – Head Coach Mike Babcock is expected to name an unchanged lineup when the Edmonton Oilers continue their five-game road trip on Tuesday night against the Western…"
-  },
-  {
-   "title": "Devils, Hurricanes, Oilers adept at working every inch of ice",
-   "url": "https://www.nhl.com/news/coaches-room-devils-hurricanes-oilers-adept-at-working-every-inch-of-ice",
-   "source": "NHL.com",
-   "published": "2026-12-08T17:00:50.436Z",
-   "snippet": "The Coaches Room is a regular feature throughout the 2026-27 season by former NHL coaches and assistants who turn their critical gaze to the game and explain it through the lens of a…"
-  },
-  {
-   "title": "PREVIEW: Oilers at Wild",
-   "url": "https://www.nhl.com/oilers/news/preview-oilers-at-wild-12-08-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-08T06:00:15.744Z",
-   "snippet": "The Edmonton Oilers continue their five-game road trip on Tuesday with a top of the Western Conference clash with the Minnesota Wild at Grand Casino Arena. You can watch the game live on…"
-  },
-  {
-   "title": "State Your Case: Oilers or Wild as better equipped to reach Cup Final",
-   "url": "https://www.nhl.com/news/state-your-case-edmonton-oilers-minnesota-wild-better-chances-to-reach-stanley-cup-final",
-   "source": "NHL.com",
-   "published": "2026-12-08T05:00:00Z",
-   "snippet": "The Edmonton Oilers and Minnesota Wild have been two of the best teams in the NHL this season. The Oilers are led by Connor McDavid, who is having an otherworldly season with 69 points (18…"
-  },
-  {
-   "title": "RELEASE: Holidays in Oil Country 50/50 returns",
-   "url": "https://www.nhl.com/oilers/news/release-holidays-in-oil-country-50-50-returns",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-07T22:48:06.485Z",
-   "snippet": "EDMONTON, AB – The Edmonton Oilers Community Foundation (EOCF) announced the return of its Oilers “Holidays in Oil Country” 50/50 raffle, running from now until December 20. The raffle is…"
-  },
-  {
-   "title": "BLOG: Oilers compete in outdoor 3-on-3 tournament on Monday in Minnesota",
-   "url": "https://www.nhl.com/oilers/news/blog-oilers-compete-in-outdoor-3-on-3-tournament-on-monday-in-minnesota",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-07T21:40:57.055Z",
-   "snippet": "ST. LOUIS PARK, MN – The great outdoors and great times. It was the perfect setting, the ideal temperatures, and the vibes were immaculate for the Edmonton Oilers to take part in a little…"
   }
  ]
 }
