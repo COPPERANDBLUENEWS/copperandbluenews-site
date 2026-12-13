@@ -1,164 +1,185 @@
 {
- "updated": "2026-12-12T22:43:21Z",
+ "updated": "2026-12-13T05:54:54Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (3)",
-  "Google News (88)"
+  "Google News (87)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Oilers’ Head Coach Mike Babcock Proving Doubters Wrong",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdkdfUlBveG5UQ01jOW8tcUZiRFZndm9yaG8zZnBhb19Xcl9NVzA5aHBWUFFhc1FhRzJhTVc2aUQ1aE5VX0hOYXNzNWNKMjhqT1JhV1Bzd0QxcU1yeEUzZ3VHUFEtNGNxdjlsbWhNcjdnM2tKWHZ4bEZycHNqNWxDUmJWUkFMNDh0RlM0?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-12T22:15:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Senators Face Their Biggest Test Yet, Hosting West-Leading Oilers",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU2ZLLVdBT1lYZnlGSGRMNXBaaGVKdmxpTUhiYXdKTzZkSkpnM3NWZ3g4RmJmUFJEazNEcHFtWmtjeFBZSXZrdExkX3hmTmY4U3pKeDlqdlpUblBoV29vS1RSMEprOTd0dk9JZmJzam1ORVFhdGZzbmdoUzV6YVduSkhJRUtqMTJZd2IyN3pRS1F5ZC1VS1ZzNGdMdU5yckhINHJKamhmaTEwNXVmbGh3LUJoUjRFejJsQ0VFSUpMbw?oc=5",
+   "title": "Oilers Learn Valuable Lesson in Tight Overtime Win Over Senators",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT2oyQ25ab1JMMXNPTEpBZlJSakJiWHVQN24yNjBqazlPVXJrN19wb05YRjdBYlo4QWVQd2JWMVFkQ2RhWEQ1dUJkMVVJTHBFX1cyazNJRkVEbHZ1R0RPMVhEeG9BWFJUeVJCZXpwdW04WldfVzd3RnU4QWYtVm5MbmlKUVo0d0hFQ3RtenpJSjlDNTRHUzNaSTdIalhHZGYtQ3Zfb3FlZjYyTkt6WHVFWlZ6OEtLc3BKQ3JmcWRjWQ?oc=5",
    "source": "The Hockey News",
-   "published": "2026-12-12T22:07:58Z",
+   "published": "2026-12-13T05:31:41Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Sens prepare for heavyweight tilt with Oilers | Ottawa Senators",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHY0TDJHRldDOVZRQ3h0blJxQnk4aVhyM01YNjd6QnFPN1pId0s1clRkUkxCdm5QY043LXozTzFYSUpiREk4ZE91Z2pxbTU1TF9VanpqaUU1QXZkTlo1Wk5JaVJZSVhZNHh0Vmx1ZzJpNG4xUVBFQXBfR1NFQ210WFRMWlM1dw?oc=5",
+   "title": "‘Great hockey’: Senators’ Green on tough, competitive loss to Oilers",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUUyZDBUbHpNLXVUblo0aWhnWjhoYkNvMGJfX3laT2ZaOVR0VVB4ZjZhU3lDN3V0U2pNMEVzWlVxeHBxdU1nS1NlZUJtOGlmR3BLejdDWmg4djVIRzRGcUJFSU55UmdLNUItMjRVNjNxdVhDUWM4WHdnUm5tS0ZQOUpzMjdWSWZpMnAzQTYwakVaWDVGaXJlVDZjZnFwWmFR?oc=5",
+   "source": "Sportsnet.ca",
+   "published": "2026-12-13T05:04:43Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Levi shines as Oilers edge Senators in playoff-like game",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmQ2TnFZclBGX0N4c01tVnM2N1VseGpEaklobEtQa0VKcXlKUW1fRklHUkQteGdRNktIcVhHQUkxQ0N2SHNQNjJhZ3B4dGo5cmlxeXFNUk1pRnltc2RuejBSUWY4ZTVvWk16T1B6M1BCdm16aDRiT0RYSWlJLUJTOWJFaUZYNlI3cEdQRUlyTE9yejZxTXpfa1ZB?oc=5",
+   "source": "Sportsnet.ca",
+   "published": "2026-12-13T04:58:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Nugent-Hopkins scores lone goal in OT, Oilers blank Senators",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb1RRakdpQ0JoTjkwQndvWUdNQmprU1ZxWllVLVdJRDZKLW1PeEdOelVWSEFBTG5udjdaZGFHWXJVNXAyM1NmeDZ3eFFkMEI2QXUwYjkybmpZdzM2bFYzMHhENHZhUGV5RkIxem1kaW9pcG5WQ2Z1b09CVWV2aEtoWlR4NHBwUmdidFN5MDdxRlg2dmJoNWtXTFBJdDdZZw?oc=5",
    "source": "NHL.com",
-   "published": "2026-12-12T21:45:00Z",
+   "published": "2026-12-13T04:52:30Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Oilers notebook: Alec Regula clears waivers; Condors acquire former Edmonton draft pick Ty Tullio",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdEE5WXo2VzU0UnA0MUNkblBmRjI4NnJyZmJEdEY1TGxRTkRpTTVVUDkwSXFmRG5GMFhaWENEdldkQW96NmtBcUFSSUFKaUNBLWp6dHF5bkdRVWpoanJ5RlhXV2VJajNDaDh0ZzItTm94Ti11bW5iZEhFX2VBS01CdVExUkhZcmNNanBPUUNvQnZ5ay14bEVaMQ?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-12T20:14:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Sens Emphasize ‘Team Effort’ Ahead of Clash With Oilers",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVVYWEpJSkNOQzZSalFZeExxUTg1Yjc3aEc0dl93dDhKYWZyeklLYU5aOXk3QnQ3Wjl3UU8tY0R3SllGZjBBNjNLY1pkUlE4dm5qVTNxVGFTVndJRXFqT0dyU0k2NDNyY0xsb0dLaUZxVzBqd3R0V2hLLTQwZ1V0bzU3N0IwMjlsc3Y1N2VZMVdvek93aUw1R3FGSmUtY2lwYW1KSg?oc=5",
+   "title": "OILERS TODAY | Post-Game at OTT",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQW1KdnU3YlJkalc5ajFwN19UNE1qSm8tUFFpSlVvY0xZVmhUckx6Z1JjZmpGNjdLOTUzMDFXSW03amh6UGo0ODZvemxmbWpkQ3phTzFraXpGTFh6MW5nQmlsNUpQUk5WYkxnX3l6UGZEWDFOalVxYkp3czlERDU5RUln?oc=5",
    "source": "NHL.com",
-   "published": "2026-12-12T20:03:45Z",
+   "published": "2026-12-13T04:39:59Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "‘Insane’: Batherson on McDavid’s game ahead of Senators’ test vs. Oilers",
-   "url": "https://www.sportsnet.ca/nhl/video/insane-batherson-on-mcdavids-game-ahead-of-senators-test-vs-oilers/",
-   "source": "Sportsnet",
-   "published": "2026-12-12T19:50:11Z",
-   "snippet": "Drake Batherson discusses Connor McDavid’s standout play and why the Ottawa Senators’ matchup with the Edmonton Oilers is a measuring-stick game."
-  },
-  {
-   "title": "NHL On Tap: Oilers, Senators put winning streaks on line",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zVzhVUmlGQ2ZubENJMlRENGtGUXJrLXZldDZjVUtkTGlCVFMtZDhhYVhKa3BxN1gxLUFLRDRscHlLM2M3WWFMWlJ2dUsySzJKN21aNnJtN0VUek11eVA2eER6LVNmZjg0MTJlOUZRbURrQUlPNlE?oc=5",
+   "title": "QUICK RECAP: Oilers 1, Senators 0 (OT)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43aXpDSmdHbjBXblRTbno2MDFfQTB2cGJ1SVI4QnFzRDVRZ1Z4ZnJ1ZVpSMDR1ZVZ0cmNfU05ldlNvVHhaX1o0X0dCWDZDLWJPSml2VXNKZFl0MmxWT1BQWHRtSlJueGNKMmktVnFEZkYxUGZXRkJTaGpoWXE?oc=5",
    "source": "NHL.com",
-   "published": "2026-12-12T19:07:08Z",
+   "published": "2026-12-13T04:18:45Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Meet Edmonton Oilers star Connor McDavid's stunning interior designer wife – who personally designed their jaw-dropping multi-million dollar mansion",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaVpONnRqakhQcE1LYlhGTHhKTmRiTGdmX3FJSE53NlRpSWlOSE1HM2FCOEhhZC1ibzYyWGllOEx2dFdOWU5BSjRKbkh2Tnpsc2N2d08tVnBjdklBYlNLTkZUWTdKQlEyRlpkeThfTmFvYkg2cEtxVDRQYWItaHViTS04UVl4ZW9UMi1KZmFWdE9pMURkcHl0THBZeExCMENtU0tLcw?oc=5",
-   "source": "Yahoo",
-   "published": "2026-12-12T19:00:00Z",
+   "title": "Sens Hold Off Oilers For 60 Minutes, Lose 1-0 in OT",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbXpVU21DSjJLTmVWX251a0JVdDJHNjM2c3B5YTFWMENqTHNReGEwVUhXRGFZUDliZm9lTURCQ09WcXJteUU5UGZIdVdPSzJHVkVCVXh0OFM3WnJLMWN2ZTM3Q0VNYjhQejBnbzhuaWl4U2Z1QU91WDhVRjVtRjJHd1lGQmxLUXNFS1BN?oc=5",
+   "source": "Silver Seven",
+   "published": "2026-12-13T03:59:14Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "How the Oilers Could Pull Off a Deadline Trade They Can't Afford",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXdCZ3RPWXZvZVNNZG9wWE1FYk1kTkJJMkxGbS1RRGh1dzZaSFVTZG9sNWVDT3FrSW1DT1EtRV9lY0ZDX0NRaENYSXU4N0RxMmtpQXR4MXk4bGJRa3ducXoycklFcE40N3NCenJkd19ZU1ZEZ2ZTcGZpSE54MGdMZU9tMk5wVy1hTzhXaFp2NFR3dzA2M1FsdFVhNmxTOGxiUmdHc0RYWU1yN0Y5VFdpSF9BVEk0ZUdvOXo2ZlVB?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-12T18:43:00Z",
+   "title": "STILL STANDING: Ottawa Senators go blow-for-blow with powerhouse Edmonton Oilers, but fall short in OT",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbEtNWFFBbjZaVk1GRjRFRFYxZ1F6Q0FSbHNVamFELTNiRGdxUlhUcTVxZllvM19zUDZweExuVDJvUlAzQ2otbW1nZUt2TkFuendOYXJhNEpLNHM3Nkttcl95elZJT1dtTno4TUNfelFoR3g4YW5HT0d3QWxrRHBERjFGMm96eGs?oc=5",
+   "source": "Ottawa Citizen",
+   "published": "2026-12-13T03:25:46Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Pre-Scout: Canada’s two best teams clash as red-hot Oilers visit streaking Senators",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0JBbUpHV19uQXd1ZEM4R1BuR051azZxaWlyN0kxMHpiVDM4YnF6WUU1ZmgzLTItOWZaQ3JSRTB4V25rVVBEV3BtTlVxOTZ0bFhGM1piMzlleXJldFJsenl3WVFWeUF5MGxES2NrUHpUQm80clZFV29IVWo5Qm5LcjBCU1RVY3lTemlXdw?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-12T18:38:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Babcock chases down the glory of ex-Oilers coach, but he’s got one advantage",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV09IQVVmV0p6MjBhQlVRSlVpZnpnSzBkWGlQdjlMbnY1Q2FrZlVwald6MEEwbG9hcmR1ZlFSdXNMcDRFdkJDcWw1elhRSUVycFpZZnZVZ0hpbVFQRW1BTHVzbmhramltOEJ5T3FvajRzN0ZIYU1iLXk4Q2s0czcwdDdmUnV3VHp5cTgyWXNzb0dKTEo2ZG9MN1pFWG93eGRSM2c?oc=5",
+   "title": "Edmonton Oilers' Levi shuts out Sens, duelling Ullmark to overtime in battle of top Canadian contenders",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLU9HNVF4ZzhDZS1MdGFqTVlpOU9kLW9mQ2VmajhTaFF5TkUtalR4UjU3bFdFSGVkd2l2YkMxcFpuX0EzUklqNFdpN29LUkJLOXlQeGY5SXBEc0txQjZXX2dSRmF4a19ldGNuYjkxSHh0MENuR3d2d094LUg0bWY3UVhtcmtBZlRVSjNZNEdlNWtsb3BBNWxRU1h3bEFsdw?oc=5",
    "source": "Edmonton Journal",
-   "published": "2026-12-12T18:31:27Z",
+   "published": "2026-12-13T03:24:35Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Oilers vs. Senators Predictions & Best Bets",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMDY5QVNuYThuTE84WFhYS1ZhWjNRdE5nT1BMSDZXdUZaeklSUXZrVFhHdjNUYkNCSnFISEdwTTdvSTdONkNyYndodDVZSG9ya2JxMU9WLTNwYnN4MHY4NS00d3pfdTJuUnBGSUo1cGFSWjNnemZsMjRhbGVGaWc4YXlEYlR5ZE5tWDByT2p3dTRBWGc3RGxlQ0NvNjVnZVduTmQzag?oc=5",
-   "source": "news.bet365.com",
-   "published": "2026-12-12T18:24:18Z",
+   "title": "Photos: Edmonton Oilers beat Ottawa Senators in overtime",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLTdTeldMb1dSY1U4Ynk5WlpyVVBlT01leFR4V29BZmQ1Z3B4U3hSWU9qenM5WEJIZUlVak91Y3VTOWl5SUJnSUd4anhnNWNWR29qVGxuLThXMkloaGNDTEVmNDhzQlNQZnBiSkNFWHEwTW5Qem9wcDd6ZTY5enZzbHhseEZacGI2WjMzMVpGSGFMdWZ2VGY4?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-13T03:17:11Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "GDB 35.0: Oilers land in Ottawa to face the red hot Senators (6PM, SNW)",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNDBtUDhHdV9MaVVQNWZrQXdKUFJVMlZMdVNkcGF3blh6dnJ2bmZZV2JDekhFN3Y2N0VzZ0FZdWpveXFzYmN4RmNsYmxVcExqeEdHd0xodjZ5VlJtTktGTlVVd3JhSDlpR25XNWhVQWw3bmg5ejgxT0VfVkpzQ3VmOHltN0w5WWJnMTBZdTlsS0IteGtLSjhXSEVMZ1pZSXZOMG5CU05WanZYQ2hESTlNZ3pyQVpRRTA?oc=5",
+   "title": "Instant Reaction: Nugent-Hopkins scores in OT, Levi earns shutout as Oilers beat Senators 1-0",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSVNCMEtPWUFvaXo1Mmh1SWZ4UWk4Y3JzdHVmVzBqb3p2eVVSMmNFdGZxeXpOOXpIaXpqclV4YVBnbml2WFJzRWR5cktlRm15eXBuWDNfOXlpNXJrVDJsOEVfQzBrams0Y3VHbWtGR3dRSFk0T0xDMUJhX29VcE1FbU15b3FwZw?oc=5",
    "source": "Oilers Nation",
-   "published": "2026-12-12T18:14:00Z",
+   "published": "2026-12-13T03:11:19Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "PROJECTED LINEUP: Levi starts & Jones returns to Oilers lineup against Senators",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZzZtQ3dsTG0tY2xJR2ZnNG11VHlrZmJjR2FjWFo0b3BNaVI4b0JtOHAyQWZhZ0tnVXpIT3duS3hEay0xaVQ3YVZSdUxTNE13ajVSWmowRElrVE5VZHZUMW5WNUF1UU4tdlJQMW45VUsxVklLVDJkZUxYcW01bk9jcTNYaW1vc3hWZ2NMM2tlS09WMEZFZkZ2SVhOV0ZHQWo3LVBSeXhkWElKYWRDRGhWTWhoN3JCYWNu?oc=5",
+   "title": "Ryan Nugent-Hopkins has overtime winner as Oilers top Senators 1-0",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU09UYnNGSzlSaEhkeHFvSGNwRFJjTnVNT0dYQnVNTGo0ak9laG9WV2VZREJLaEc5dVlKVEdWLVZPUVJ6NGdoS1NCUjhQejMxUXdTcGRKWEo3bGZJZ0lZM1RTN21fY2tqZTlqUVZEdEpWRkgtelBoQWs0X2VQcTVwYnE1NlMtSmxMdlVr?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-13T03:11:15Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "NHL Highlights: Oilers 1, Senators 0 (OT)",
+   "url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-oilers-1-senators-0-ot/",
+   "source": "Sportsnet",
+   "published": "2026-12-13T03:08:20Z",
+   "snippet": "Devin Levi stopped all 24 shots he faced for the shutout, while Ryan Nugent-Hopkins scored the overtime winner to lift the Edmonton Oilers past the Ottawa Senators 1-0."
+  },
+  {
+   "title": "Oilers’ Nugent-Hopkins scores overtime winner vs. Senators",
+   "url": "https://www.sportsnet.ca/nhl/video/oilers-nugent-hopkins-scores-overtime-winner-vs-senators/",
+   "source": "Sportsnet",
+   "published": "2026-12-13T03:01:04Z",
+   "snippet": "Watch as Edmonton Oilers forward Ryan Nugent-Hopkins gets a fortuitous bounce and nets an overtime goal against the Ottawa Senators."
+  },
+  {
+   "title": "Player grades: Fierce trench warfare breaks out as Edmonton Oilers beat Ottawa Senators",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMW1ndzZ2aEJxMy1CQlFHUDd2dlZhU2J1YmQwZGpvbnhLYVo4a3k0RVRlSTlUdW5VVktKMUlKUFc5dzlHaEt6ZHZuX3JLWGNIcVJvNEpteFNwQTBLck4tQ2dLWkRZaDFSYklzOS1xaGpNbVRDdkFpVHhRWnFSX2c2TnprS3NuSnFxdnlfUFZYOFBQTXJoNi1zbWxfQXFfRVh4MTFMalBodVNVajVvSUU5MW9ibi1ZY0x2VXgxcTZUMjFBSlVnMmJR?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-13T02:58:19Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Ottawa Senators vs. Edmonton Oilers - Game Highlights",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWNIVDk4aDJTWVhyemJKc3RkUlZwNG1lNjNLSHM2cnFnUUtBZmNOUmtJX2s5MHlTUzFnMDdrdV92NngzX3o0VGtYMGJyZHhZVTdlazBvWnlHREQwbGFrVXIzRWhFX3B3UzFoVDJZZ1piZ0FzUC1lSGxseXBxeGF1NXk1eERrTTA1U3owV2ZWc1RubEk?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-13T02:52:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "NHL Insider Links Detroit Red Wings to Potential Trade With Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTVlVeUxBNUc2N09ROWk5bDhxQ1I2bk1IRVRzNUpseXRYcThua2lxZVJiNTllWjNGWDJya19GOW5RM25pSGxWbXNLU1pSNlF5T0RBTERFNkZ6OHJtbmhydFl4RjB4VGFGWTQ1QVRxR0ZYSDQ3RllPZDB4a3VPQmdiNXFvM1NmVk9IOVE?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-13T02:07:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers at Senators (Dec. 12)",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DbmtqbVVWQ0FSa1lPZ1RTRGtsZ2lUaTh3emtxMVlKTUlDS194TjIxLXNkRjdWbWM1cGhYc2RobldiOENXQ2dlNGk5UWJGX1NvZGo1NVUtYmdaYlNoVlYwVTU2RXZnaUpwQjd1TzhoUEdDcVBCMWFXM05hcWFmQQ?oc=5",
    "source": "NHL.com",
-   "published": "2026-12-12T17:55:38Z",
+   "published": "2026-12-13T01:22:16Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "[WATCH-Live] Ottawa Senators vs Edmonton Oilers Live: NHL Game Preview In 12th December 2026",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLW85TDVFeFAtNkdiYlRfMFd5dnBKSlY3Q1V2Y192UUlFX3lla1hXOTNjMUs0VjhYYzZSaGZHdHJOWkxzaVo1cnk1OHdkRkV6T3I5bUdaVFdMNnlUdlg1WTBhRU9YR3d3NkhSd0dpQXlGd1hPSTJWX2ZZeUNnUEJQSV93?oc=5",
+   "source": "EloraFergusToday.com",
+   "published": "2026-12-13T01:18:01Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "[WATCH-Live] Edmonton Oilers vs Ottawa Senators Live: NHL Game Preview In 12th December 2026",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdGhmQTRYR3hUT21XOElyX3RsVEFzMGpYYTZGRWF4REt6XzRlM1J4Z28zZkJlUGhVS0FLSTZ6QkJyc0ZiRU1UVTlfa1NfamhoaUFoNEpWSG9nWHRqSFZEbjU4endNX1g1bEp4YVIzWHphMkd1SjRIajMxSkhNdUc5d0tmajhMUQ?oc=5",
+   "source": "Prince George Citizen",
+   "published": "2026-12-13T01:13:16Z",
    "snippet": "",
    "via": "google"
   },
   {
    "title": "Oilers at Senators projected lineups",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWllcXFsb082UHdGbVBRSVFWbjNFT1hlNlFUTDRKc09FWUVQWldJTi1XTU81dEFfT1VQNlMyd0t0S1plRHZVajctUmg1VHl4MHZYVkFFOGYxUnJGWlUwV21IV29HRG1UOGw1NlAzS3RBRlFKWEdOZkoyRXY0ZmtlZFRfZGM5MXJUbl8xbG5tUQ?oc=5",
+   "url": "https://www.nhl.com/news/edmonton-oilers-ottawa-senators-game-preview-december-12-2026",
    "source": "NHL.com",
-   "published": "2026-12-12T17:41:40Z",
-   "snippet": "",
-   "via": "google"
+   "published": "2026-12-12T17:33:44.562Z",
+   "snippet": "OILERS (23-7-4) at SENATORS (22-9-3) 7 p.m. ET; TVAS, SN1, SNW, NHLN Oilers projected lineup Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins --…"
   },
   {
-   "title": "Game 35 Hub: Edmonton Oilers @ Ottawa Senators",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMVBzWjVkXzFKcUM3MGdsNkZyMGdlaHNLcG5hLTRFbzRsNkhXOW5seU1DLTM1TDNibXFST1hiSkdndlNkclZraEllaUtwMzIxalZ3ZkhBeHB2a2RLLXpVckRmeTN0QUZOS2JUUGdfT3J3OUNPa0tFR1dFdjVvck1acXhn?oc=5",
-   "source": "Silver Seven",
-   "published": "2026-12-12T17:02:18Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "How to watch Oilers vs. Senators: TV channel and streaming options for December 12",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWYwMGJvUndrel9SM1pZYVNZQzVkbDJKbndXNVpiVWc4aHVJenlla1pVMTNYVjg1dmJ5WDl0aGNySlQyTFFiN0JXdUlHNVFtTW9DTUZsX0p4OTFvNXNPWEI2RzhuSm5fN3F1V2ZPTHpCczhlWG1XMFlIcVZ4WXB1bjVMeGhZNXVPUC1PZjdnWHJBWTdTUG1OODVpeS1NRDQ?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-12T16:46:34Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers vs. Ottawa Senators - NHL Expert Picks - December 12, 2026",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWnYxOFRIaUVwOVpmUVp4OE9yU0Q4VEFvT21BN3VWMTN0SlBjU3QwaGZBU3p3WjRrQkJWR0ctNDhvVEI3eXc2SXRvXzlKUms2OGYyLVd5TUk5OVVRQmFKaTBqYVlUa3dyaFFPMHZoOUM5Wm9kQXVKaURBc3VWRzlDc3VR?oc=5",
-   "source": "CBS Sports",
-   "published": "2026-12-12T16:01:41Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers at Senators Preview: Lines, Game Time & Keys, Dec. 12 | Bleed Oil Blue",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1rZkJ6Yk1iTWotWVNKWHJmYThST1ZvWnZxYVkzbHRkOVJlaENtY3lsU1N4eFJzMVp6RzBr?oc=5",
-   "source": "Howl.Link",
-   "published": "2026-12-12T16:00:00Z",
-   "snippet": "",
-   "via": "google"
+   "title": "PROJECTED LINEUP: Levi starts & Jones returns to Oilers lineup against Senators",
+   "url": "https://www.nhl.com/oilers/news/projected-lineup-levi-starts-jones-returns-to-oilers-lineup-against-senators-12-12-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-12T16:57:08.791Z",
+   "snippet": "EDMONTON, AB – Devon Levi will be back between the pipes, while Max Jones will come into the lineup in place of Viljami Marjala as the Edmonton Oilers prepare to win their seventh straight…"
   },
   {
    "title": "PREVIEW: Oilers at Senators",
@@ -166,20 +187,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-12T06:00:00Z",
    "snippet": "The Edmonton Oilers head to the Canadian Tire Center on Saturday night to face the Ottawa Senators as they search of their seventh straight victory. You can watch the game live on Sportsnet…"
-  },
-  {
-   "title": "‘They are so committed’: Oilers’ McDavid, Draisaitl set tone off the ice",
-   "url": "https://www.sportsnet.ca/nhl/article/they-are-so-committed-oilers-mcdavid-draisaitl-set-tone-off-the-ice/",
-   "source": "Sportsnet",
-   "published": "2026-12-11T21:45:57Z",
-   "snippet": "As McDavid prepares to join Draisaitl in his 30s in about a month’s time, how far have they come as leaders?"
-  },
-  {
-   "title": "Four Thoughts: On Connor McDavid’s brain, solving slumping scorers and more",
-   "url": "https://www.sportsnet.ca/nhl/article/four-thoughts-on-connor-mcdavids-brain-solving-slumping-scorers-and-more/",
-   "source": "Sportsnet",
-   "published": "2026-12-11T20:26:57Z",
-   "snippet": "Why is Connor McDavid’s rush goals so good? And what can Cole Caufield and William Nylander do to break out of painful slumps? Justin Bourne has some thoughts."
   },
   {
    "title": "RELEASE: Oilers place Alec Regula on waivers for purpose of assignment",
@@ -231,16 +238,16 @@
    "snippet": "SAINT PAUL, MN – The Edmonton Oilers have assigned forward Isaac Howard to the Bakersfield Condors, the team announced on Wednesday."
   },
   {
-   "title": "McDavid’s point streak hits nine, Oilers ease past Wild for fifth straight win",
-   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026",
+   "title": "FINAL: Oilers 5, Wild 1",
+   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026-x8268",
    "source": "NHL.com",
    "published": "2026-12-09T05:32:00Z",
    "snippet": "ST. PAUL, Minn. -- Connor McDavid scored to extend his point streak to nine games, and the Edmonton Oilers won their fifth straight game with a 5-1 victory against the Minnesota Wild at…"
   },
   {
-   "title": "FINAL: Oilers 5, Wild 1",
-   "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026-x8268",
-   "source": "NHL.com",
+   "title": "McDavid’s point streak hits nine, Oilers ease past Wild for fifth straight win",
+   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026-x3996",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-09T05:32:00Z",
    "snippet": "ST. PAUL, Minn. -- Connor McDavid scored to extend his point streak to nine games, and the Edmonton Oilers won their fifth straight game with a 5-1 victory against the Minnesota Wild at…"
   },
@@ -271,13 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-08T18:21:42.386Z",
    "snippet": "SAINT PAUL, MN – Head Coach Mike Babcock is expected to name an unchanged lineup when the Edmonton Oilers continue their five-game road trip on Tuesday night against the Western…"
-  },
-  {
-   "title": "Devils, Hurricanes, Oilers adept at working every inch of ice",
-   "url": "https://www.nhl.com/news/coaches-room-devils-hurricanes-oilers-adept-at-working-every-inch-of-ice",
-   "source": "NHL.com",
-   "published": "2026-12-08T17:00:50.436Z",
-   "snippet": "The Coaches Room is a regular feature throughout the 2026-27 season by former NHL coaches and assistants who turn their critical gaze to the game and explain it through the lens of a…"
   }
  ]
 }
