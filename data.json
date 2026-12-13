@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-12T14:44:36+00:00",
+  "updated": "2026-12-13T05:56:26+00:00",
   "next": {
-    "id": 2026020520,
+    "id": 2026020533,
     "gameType": 2,
-    "startTimeUTC": "2026-12-13T00:00:00Z",
-    "dateMT": "Sat Dec 12",
-    "timeMT": "6 PM MT",
-    "timePT": "5 PM PT",
-    "venue": "Canadian Tire Centre",
+    "startTimeUTC": "2026-12-15T00:30:00Z",
+    "dateMT": "Mon Dec 14",
+    "timeMT": "6:30 PM MT",
+    "timePT": "5:30 PM PT",
+    "venue": "Centre Bell",
     "state": "FUT",
     "scheduleState": "OK",
     "lastPeriod": null,
@@ -18,45 +18,45 @@
       "score": null
     },
     "home": {
-      "abbrev": "OTT",
-      "name": "Senators",
-      "place": "Ottawa",
+      "abbrev": "MTL",
+      "name": "Canadiens",
+      "place": "Montr\u00e9al",
       "score": null
     }
   },
   "last": {
-    "id": 2026020499,
+    "id": 2026020520,
     "gameType": 2,
-    "startTimeUTC": "2026-12-11T00:00:00Z",
-    "dateMT": "Thu Dec 10",
+    "startTimeUTC": "2026-12-13T00:00:00Z",
+    "dateMT": "Sat Dec 12",
     "timeMT": "6 PM MT",
     "timePT": "5 PM PT",
-    "venue": "KeyBank Center",
+    "venue": "Canadian Tire Centre",
     "state": "OFF",
     "scheduleState": "OK",
-    "lastPeriod": "REG",
+    "lastPeriod": "OT",
     "away": {
       "abbrev": "EDM",
       "name": "Oilers",
       "place": "Edmonton",
-      "score": 3
+      "score": 1
     },
     "home": {
-      "abbrev": "BUF",
-      "name": "Sabres",
-      "place": "Buffalo",
-      "score": 1
+      "abbrev": "OTT",
+      "name": "Senators",
+      "place": "Ottawa",
+      "score": 0
     }
   },
   "standings": {
-    "wins": 23,
+    "wins": 24,
     "losses": 7,
     "otLosses": 4,
-    "points": 50,
-    "gamesPlayed": 34,
+    "points": 52,
+    "gamesPlayed": 35,
     "divisionSequence": 1,
     "divisionName": "Pacific",
     "streakCode": "W",
-    "streakCount": 6
+    "streakCount": 7
   }
 }
