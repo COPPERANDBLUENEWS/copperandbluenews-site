@@ -77,9 +77,9 @@
   ],
   [
    {
-    "id": 8479365,
-    "name": "Trent Frederic",
-    "num": 10,
+    "id": 8479368,
+    "name": "Max Jones",
+    "num": 46,
     "pos": "LW"
    },
    {
@@ -89,9 +89,9 @@
     "pos": "C"
    },
    {
-    "id": 8479368,
-    "name": "Max Jones",
-    "num": 46,
+    "id": 8479365,
+    "name": "Trent Frederic",
+    "num": 10,
     "pos": "RW"
    }
   ]
@@ -242,8 +242,8 @@
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Edmonton Oilers",
-   "updatedAt": "2026-12-12T23:36:49.848Z"
+   "basis": "Bob Stauffer",
+   "updatedAt": "2026-12-14T17:14:00.712Z"
   },
   {
    "name": "DailyFaceoff",
@@ -258,14 +258,14 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Unconfirmed",
+  "status": "Confirmed",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
    "num": 35,
    "pos": "G"
   },
-  "note": null
+  "note": "Levi will start in Montreal on Monday. "
  },
  "scratches": [
   {
@@ -377,9 +377,9 @@
      "pos": "LD"
     },
     {
-     "id": 8484220,
-     "name": "David Reinbacher",
-     "num": 64,
+     "id": 8480865,
+     "name": "Noah Dobson",
+     "num": 53,
      "pos": "RD"
     }
    ],
@@ -391,9 +391,9 @@
      "pos": "LD"
     },
     {
-     "id": 8480865,
-     "name": "Noah Dobson",
-     "num": 53,
+     "id": 8478851,
+     "name": "Alexandre Carrier",
+     "num": 45,
      "pos": "RD"
     }
    ],
@@ -405,9 +405,9 @@
      "pos": "LD"
     },
     {
-     "id": 8478851,
-     "name": "Alexandre Carrier",
-     "num": 45,
+     "id": 8483686,
+     "name": "Adam Engstrom",
+     "num": 42,
      "pos": "RD"
     }
    ]
@@ -434,8 +434,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
     "what": "line combinations",
-    "basis": "Last Game (2026-12-12)",
-    "updatedAt": "2026-12-13T20:17:06.352Z"
+    "basis": "Marc Antoine Godin",
+    "updatedAt": "2026-12-14T17:38:37.183Z"
    },
    {
     "name": "DailyFaceoff",
@@ -445,20 +445,20 @@
   ],
   "goalie": {
    "starter": {
-    "id": 8484170,
-    "name": "Jacob Fowler",
-    "num": 32,
-    "pos": "G"
-   },
-   "status": "Unconfirmed",
-   "backup": {
     "id": 8482487,
     "name": "Jakub Dobes",
     "num": 75,
     "pos": "G"
    },
-   "note": null
+   "status": "Confirmed",
+   "backup": {
+    "id": 8484170,
+    "name": "Jacob Fowler",
+    "num": 32,
+    "pos": "G"
+   },
+   "note": "Dobes will start vs. Edmonton on Monday. "
   }
  },
- "updated": "2026-12-13T21:27:19Z"
+ "updated": "2026-12-14T17:58:38Z"
 }

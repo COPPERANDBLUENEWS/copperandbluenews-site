@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:54:57Z",
+ "updated": "2026-12-14T17:58:38Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,11 +12,47 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
-  "rss (7)",
-  "uploads playlist (50)"
+  "rss (9)",
+  "uploads playlist (51)"
  ],
  "errors": [],
  "videos": [
+  {
+   "id": "RnL07FXnp_A",
+   "type": "Pre-Raw",
+   "title": "PRE-RAW | Mattias Ekholm 12.14.26",
+   "published": "2026-12-14T17:13:12Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/RnL07FXnp_A/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=RnL07FXnp_A",
+   "embed": "https://www.youtube-nocookie.com/embed/RnL07FXnp_A",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "3WeIUfXROv4",
+   "type": "Pre-Raw",
+   "title": "PRE-RAW | Connor McDavid 12.14.26",
+   "published": "2026-12-14T17:08:06Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/3WeIUfXROv4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=3WeIUfXROv4",
+   "embed": "https://www.youtube-nocookie.com/embed/3WeIUfXROv4",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "BnkRMwL7nvg",
+   "type": "Pre-Raw",
+   "title": "PRE-RAW | Mike Babcock 12.14.26",
+   "published": "2026-12-14T17:00:28Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/BnkRMwL7nvg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=BnkRMwL7nvg",
+   "embed": "https://www.youtube-nocookie.com/embed/BnkRMwL7nvg",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "FgGOQtO2Hm4",
    "type": "Post-Raw",
@@ -746,42 +782,6 @@
    "thumbnail": "https://i.ytimg.com/vi/zBChd9_YRGQ/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=zBChd9_YRGQ",
    "embed": "https://www.youtube-nocookie.com/embed/zBChd9_YRGQ",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "b8zeZg1V2Dg",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Mike Babcock 11.22.26",
-   "published": "2026-11-22T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/b8zeZg1V2Dg/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=b8zeZg1V2Dg",
-   "embed": "https://www.youtube-nocookie.com/embed/b8zeZg1V2Dg",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "oVwGgB8xFdI",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Kasperi Kapanen 11.22.26",
-   "published": "2026-11-22T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/oVwGgB8xFdI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=oVwGgB8xFdI",
-   "embed": "https://www.youtube-nocookie.com/embed/oVwGgB8xFdI",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "3FalPz66PDw",
-   "type": "Pre-Raw",
-   "title": "PRE-RAW | Mike Babcock 11.22.26",
-   "published": "2026-11-22T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/3FalPz66PDw/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=3FalPz66PDw",
-   "embed": "https://www.youtube-nocookie.com/embed/3FalPz66PDw",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }
