@@ -1,17 +1,17 @@
 {
  "game": {
-  "id": 2026020533,
-  "startTimeUTC": "2026-12-15T00:30:00Z",
-  "gameDate": "2026-12-14",
+  "id": 2026020557,
+  "startTimeUTC": "2026-12-18T01:00:00Z",
+  "gameDate": "2026-12-17",
   "state": "FUT",
-  "home": false,
-  "venue": "Centre Bell",
+  "home": true,
+  "venue": "Rogers Place",
   "opponent": {
-   "abbrev": "MTL",
-   "name": "Canadiens",
-   "place": "Montréal"
+   "abbrev": "DAL",
+   "name": "Stars",
+   "place": "Dallas"
   },
-  "puckDropPT": "Mon Dec 14, 5:30 PM PT"
+  "puckDropPT": "Thu Dec 17, 6 PM PT"
  },
  "status": "Projected",
  "forwards": [
@@ -247,7 +247,7 @@
   },
   {
    "name": "DailyFaceoff",
-   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-14",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-17",
    "what": "starting goalie"
   }
  ],
@@ -258,14 +258,14 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Confirmed",
+  "status": "Unconfirmed",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
    "num": 35,
    "pos": "G"
   },
-  "note": "Levi will start in Montreal on Monday. "
+  "note": null
  },
  "scratches": [
   {
@@ -282,88 +282,88 @@
   }
  ],
  "opponent": {
-  "abbrev": "MTL",
-  "name": "Canadiens",
-  "place": "Montréal",
+  "abbrev": "DAL",
+  "name": "Stars",
+  "place": "Dallas",
   "status": "Projected",
   "forwards": [
    [
     {
-     "id": 8481540,
-     "name": "Cole Caufield",
-     "num": 13,
+     "id": 8484829,
+     "name": "Justin Hryckowian",
+     "num": 49,
      "pos": "LW"
     },
     {
-     "id": 8480018,
-     "name": "Nick Suzuki",
-     "num": 14,
+     "id": 8482740,
+     "name": "Wyatt Johnston",
+     "num": 53,
      "pos": "C"
     },
     {
-     "id": null,
-     "name": "Juraj Slafkovsky",
-     "num": 20,
+     "id": 8478420,
+     "name": "Mikko Rantanen",
+     "num": 96,
      "pos": "RW"
     }
    ],
    [
     {
-     "id": 8481618,
-     "name": "Alex Newhook",
-     "num": 15,
+     "id": 8480027,
+     "name": "Jason Robertson",
+     "num": 21,
      "pos": "LW"
     },
     {
-     "id": 8477946,
-     "name": "Dylan Larkin",
-     "num": 89,
-     "pos": "C"
-    },
-    {
-     "id": 8482775,
-     "name": "Oliver Kapanen",
-     "num": 91,
-     "pos": "RW"
-    }
-   ],
-   [
-    {
-     "id": 8483424,
-     "name": "Owen Beck",
-     "num": 62,
-     "pos": "LW"
-    },
-    {
-     "id": 8478133,
-     "name": "Jake Evans",
-     "num": 71,
-     "pos": "C"
-    },
-    {
-     "id": 8476981,
-     "name": "Josh Anderson",
-     "num": 17,
-     "pos": "RW"
-    }
-   ],
-   [
-    {
-     "id": 8482737,
-     "name": "Zachary Bolduc",
-     "num": 76,
-     "pos": "LW"
-    },
-    {
-     "id": 8476479,
-     "name": "Phillip Danault",
+     "id": 8478449,
+     "name": "Roope Hintz",
      "num": 24,
      "pos": "C"
     },
     {
-     "id": 8480074,
-     "name": "Alexandre Texier",
-     "num": 85,
+     "id": 8484938,
+     "name": "Arttu Hyry",
+     "num": 25,
+     "pos": "RW"
+    }
+   ],
+   [
+    {
+     "id": 8475794,
+     "name": "Tyler Seguin",
+     "num": 91,
+     "pos": "LW"
+    },
+    {
+     "id": 8479351,
+     "name": "Sam Steel",
+     "num": 18,
+     "pos": "C"
+    },
+    {
+     "id": 8473994,
+     "name": "Jamie Benn",
+     "num": 14,
+     "pos": "RW"
+    }
+   ],
+   [
+    {
+     "id": 8481641,
+     "name": "Joel Kiviranta",
+     "num": 22,
+     "pos": "LW"
+    },
+    {
+     "id": null,
+     "name": "Oskar Back",
+     "num": 10,
+     "pos": "C"
+    },
+    {
+     "id": 8474102,
+     "name": "David Perron",
+     "num": 16,
      "pos": "RW"
     }
    ]
@@ -371,60 +371,74 @@
   "defence": [
    [
     {
-     "id": 8483457,
-     "name": "Lane Hutson",
-     "num": 48,
+     "id": 8476902,
+     "name": "Esa Lindell",
+     "num": 23,
      "pos": "LD"
     },
     {
-     "id": 8480865,
-     "name": "Noah Dobson",
-     "num": 53,
+     "id": 8480036,
+     "name": "Miro Heiskanen",
+     "num": 4,
      "pos": "RD"
     }
    ],
    [
     {
-     "id": 8476875,
-     "name": "Mike Matheson",
-     "num": 8,
+     "id": 8481581,
+     "name": "Thomas Harley",
+     "num": 55,
      "pos": "LD"
     },
     {
-     "id": 8478851,
-     "name": "Alexandre Carrier",
-     "num": 45,
+     "id": 8480878,
+     "name": "Nils Lundkvist",
+     "num": 5,
      "pos": "RD"
     }
    ],
    [
     {
-     "id": 8482964,
-     "name": "Arber Xhekaj",
-     "num": 72,
+     "id": 8477335,
+     "name": "Kyle Burroughs",
+     "num": 28,
      "pos": "LD"
     },
     {
-     "id": 8483686,
-     "name": "Adam Engstrom",
-     "num": 42,
+     "id": 8478476,
+     "name": "Kyle Capobianco",
+     "num": 20,
      "pos": "RD"
     }
    ]
   ],
   "injured": [
    {
-    "id": 8475184,
-    "name": "Chris Kreider",
-    "num": 22,
-    "pos": "LW",
+    "id": 8475168,
+    "name": "Matt Duchene",
+    "num": 95,
+    "pos": "C",
     "status": "IR"
    },
    {
-    "id": 8484984,
-    "name": "Ivan Demidov",
-    "num": 93,
-    "pos": "RW",
+    "id": 8483425,
+    "name": "Lian Bichsel",
+    "num": 6,
+    "pos": "D",
+    "status": "IR"
+   },
+   {
+    "id": 8476889,
+    "name": "Radek Faksa",
+    "num": 12,
+    "pos": "C",
+    "status": "IR"
+   },
+   {
+    "id": 8474574,
+    "name": "Tyler Myers",
+    "num": 57,
+    "pos": "D",
     "status": "Day-to-day"
    }
   ],
@@ -432,33 +446,33 @@
   "sources": [
    {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
+    "url": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
     "what": "line combinations",
-    "basis": "Marc Antoine Godin",
-    "updatedAt": "2026-12-14T17:38:37.183Z"
+    "basis": "Projected",
+    "updatedAt": "2026-12-13T21:01:46.853Z"
    },
    {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-14",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-17",
     "what": "starting goalie"
    }
   ],
   "goalie": {
    "starter": {
-    "id": 8482487,
-    "name": "Jakub Dobes",
-    "num": 75,
+    "id": 8479979,
+    "name": "Jake Oettinger",
+    "num": 29,
     "pos": "G"
    },
-   "status": "Confirmed",
+   "status": "Unconfirmed",
    "backup": {
-    "id": 8484170,
-    "name": "Jacob Fowler",
-    "num": 32,
+    "id": 8479193,
+    "name": "Casey DeSmith",
+    "num": 1,
     "pos": "G"
    },
-   "note": "Dobes will start vs. Edmonton on Monday. "
+   "note": null
   }
  },
- "updated": "2026-12-14T17:58:38Z"
+ "updated": "2026-12-15T11:57:17Z"
 }
