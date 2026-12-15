@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T11:59:20Z",
+ "updated": "2026-12-15T14:25:25Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (7)",
+  "Sportsnet (8)",
   "Google News (91)"
  ],
  "errors": [
@@ -10,18 +10,65 @@
  ],
  "items": [
   {
-   "title": "Montreal Canadiens build confidence with ‘huge team win’ over Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSC14RFhpS05kVzc1ZnBMYWlfSldCQ0M5WFBYWEpKQW5RX3NaUk14Wi1JVm5ZV3pJT1BxZEFKSGdYVHVoTC1OMDhWXzFicGFvUkt4LVM2M1h1enRjQmFDR0k3RW1nRl9jekJzc0FHcG9HbnMwSTF5cEpObThiTWdsNDZrQmJPNU96dWxtNTFrdzdtUHRPaG9WdlpHSGlrbW1GV1JMc0R1ME02YnlWbk5OQ3hPeHNtWmdWSHB4SUU3MVVKbm4yZUtSNDNDeWxYM04xV3VIQ3dKRXhnWjRLazRoZlMtZU5QaldqTnNjY3BZbFQ2ZFJjNWc?oc=5",
-   "source": "Toronto Star",
-   "published": "2026-12-15T10:00:08Z",
+   "title": "Montreal Canadiens defeat Edmonton Oilers thanks to outstanding power play and defense",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzNudUlWektLZVI2LUZ5SG5PX0dlYTBGUDRzamt1SERvVFR1ZmNwUGpiS245SXBqblh6ZjVJV3NzM2hzdWthUHBLTjh5N3Q1eERDakYxVExVNEdXRmdNVEJEMTlmcjN5QWNkU3htS1R6Rk16UU9wZ3pySHRycTNNbFMzcGRIajRxMk9GVndqVDAyTG9fUE9ld2RjTlhBaHhHdzliVEZsbFhoOS12S3YtY20wQll4RzVRTzRvMjFaRno?oc=5",
+   "source": "arabcanadanews.ca",
+   "published": "2026-12-15T14:20:26Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "NHL roundup: Dylan Larkin, Canadiens end Oilers’ winning streak",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTURrM0JqZXFNeUlXaXZDcVg5bmdFYkVzeG9qR0JBVm9kYmlraXZnM0VjZ2lBRzVFbHdMOVQ0cXliZkJYQmF4Q0tRb0k4a3pZbnh6a2hlVTJTWklrVmJ1TWVub2t4UXJ5VDU2aG1UUm95VjlNWU1MOXh5RGQ1aFhENEs1aklabnZCUE5lMFFZbUJTQ0lGSE1OenJ3?oc=5",
-   "source": "Field Level Media",
-   "published": "2026-12-15T08:54:25Z",
+   "title": "Oilers' $49 Million Defenseman Scratched 18 Times",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUUVnS1c4Z3lCNW1uSWo4MzJTRHU3YkViRUlNRGpDSE5BeDY5TVAtQm5rV1lLaENaZW95bGpCemt1ckVxRk9nTF84eFN3TjlYa1VsSnlNUnptX1duTjZpQ0psY2h5ZFdUTWpoT2tjN01QZkRTejl4YlViWFlyZFRGTjlqSW9ZUG1GTVljZG9UZw?oc=5",
+   "source": "NHL Trade Rumors",
+   "published": "2026-12-15T13:11:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Student knocks down half-court buzzer beater to earn free semester",
+   "url": "https://www.sportsnet.ca/basketball/video/student-knocks-down-half-court-buzzer-beater-to-earn-free-semester/",
+   "source": "Sportsnet",
+   "published": "2026-12-15T12:55:17Z",
+   "snippet": "Tony Brar brings you the latest edition of Central Sixty, featuring Connor McDavid in the sin bin with Luke Gazdic, and a student drills four shots in 30 seconds to earn a free semester at…"
+  },
+  {
+   "title": "Oilers will get another offensive option with Savoie's return",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTHJ2TFRJRTFib1Z3SzJfN0JXSERMMmN2VVlwaDRFaU04U3BnNml1YzhfUVpwcDJyNmFqcVFqS1NfWkNNUmJIQUhqN0pVeXMwcEgtYjhnRW04YjhKV1BlMDN1VkdTcDFNdmdjQUxnLUJNRjRxalBka0lwWUd5dDc2enY0czRGNER0WnZ0Q1cxV3I3azlfUjhQNEdnWVZJZw?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-15T12:30:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Canadiens Put An End To Oilers Winning Streak",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVzltNEJUY1lXZC1yaVNCTXIzZ3djQm5TX2ZDblhqVjFJRjBMcnpwSDRkMVBXNmtiTkdyYnpYczlxOUtuUnZ6ajhiMnVYR3o3bXBGbHdUT05HVWQxWDlfVGZSRUFrcTdoczZEMFBiekRic1B1NWZPUGVrUEIxS1F0Z3Rnejc0aFlIWHBwZDVWQzZpTVFPTkdSRjl0WjhHdmhjd2pEY0g1d1Ftdw?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-15T12:03:52Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Five thoughts on the Oilers’ road trip after win streak snapped by the Canadiens",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUQ4YW1RazdFcVQzN2sweTM0WkFTY2NBSDFpTnd1MlY4V19IZDVkcV9UX2NZMUt1ZGEzLXUyckZjVmpIMDllM2ctUjM4VHhZNUg5R0FKN1VNeFlNVlZYQU9NQ0F2VHZWaWZJaFRDNGhaanNqMEw4RlJNUG5Uc1Fmc2hZQXRSUlRFT0JCYk5wSEtyUQ?oc=5",
+   "source": "The New York Times",
+   "published": "2026-12-15T12:00:19Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Montreal Canadiens build confidence with 'huge team win' over Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQenFnUkNsYmVLdS1zZ1dVU0p4bEpEZXkzaFhVQ3l1MzdURFhnVkF6R1RxNDFmU056LVFBVXc5WEE0czZKN3ZJcGpkRkFLOWgzSHRLWjlUQ25GY0VTX0hKbWxtYWxuOHZrRWNCWDJFODZsdDREOTZoT2p0UlI3MU4xcUpFbGdvMHFGOWdWamF4WURIb1RaQW9kUFByTXk3MnJlaW9aNzFNbTlTbjRwVENvS08ybkNXdktz?oc=5",
+   "source": "CTV News",
+   "published": "2026-12-15T10:50:40Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers 2026-27 NHL Line Combo",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10SUxmYkNwZjBzM0UxWVZmeXo3SVctUXFxdUpLcURla0pKVUhJRTBKaWtwQTJOdFctNGpDTnN2SEN6Q2U1ZU1ycXZIbWZCZWctRTFNd1F1cXRmU3gtTlJtMVZrdU9LblhiMG5qSmR5Q1VEdw?oc=5",
+   "source": "ESPN",
+   "published": "2026-12-15T09:59:22Z",
    "snippet": "",
    "via": "google"
   },
@@ -58,6 +105,14 @@
    "via": "google"
   },
   {
+   "title": "Montrealer Devon Levi excited to lead rampant Oilers against 'hometown' Habs at the Bell Centre",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fNEhCZWE2dE9ucUFMbkN5UUlkWVlFOTFaYWx6TUo5OXpGdnFWLWZhaFVhLWtzellJcS1MN191Y1plNkVvbC0zYXZZSXAyYTNpRnVjTHBncXI5dw?oc=5",
+   "source": "CBC",
+   "published": "2026-12-15T05:52:07Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "QUICK RECAP: Canadiens 4, Oilers 1",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzSEtVWmRlSllmQXdNMW9uZmNWRmxJNkZ5bExxTDhtSkZSUGZmbkZYU0lHTXM5MS0xTG5Rd09kaF95MVMxcmlWdldHY25uX0xYVFhKRVRlaFMtRkV3OU5iSkQ4RHI3eW5iYVczMy14czMtU0ZzZWd6NTlUTTVMUQ?oc=5",
    "source": "NHL.com",
@@ -83,9 +138,9 @@
   },
   {
    "title": "Hidden Game: Impressive performance by Canadiens ends Oilers’ winning streak",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWG9XN3BoVFF4MTVMMHhvWFEzTHdZdEFqNEtOaWRzUElVc2Vvc3JzS0FyQlR5LTdHazBhRFhLWklYZlpmNi1Ga0hkdGtvWFJ4WTg2Tm1IbFE3M1RsdTBGbWxDUV9uNnJUTXBGY2Qzd0E5LUlnUHE2NzhhQjhWczloRXVPTU9OV3ZtVnRXN1NCYW9hVVVzQzNmNUhUOEo5dkxZaWtKZTk5bkhzTHEteVJzLU1VZTdmNmFocEVaajVpWlI?oc=5",
-   "source": "Telegraph-Journal",
-   "published": "2026-12-15T05:20:17Z",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMXRjbTNUT3FjUjJZWURKR3Q5dklmNm5DeGUwaFFpR2xhWWpxV0JHV25JZy1lSVJpMHE2M2JJeXo4UDcxeW40T2tIaTNtYU5waVpXQ0FXX3Z2TmJ4OWZidW1UWjJSTUdZNjh6VTN6T184akJDU25iNmJWRVRkTXF3N0lIYnpWY1Y5bkcybnEyd0VRZTJEeXBkVFpDd1Q0ZDlJTV9RR3JZSE5sSEZjN3c?oc=5",
+   "source": "Montreal Gazette",
+   "published": "2026-12-15T05:05:32Z",
    "snippet": "",
    "via": "google"
   },
@@ -106,59 +161,11 @@
    "via": "google"
   },
   {
-   "title": "Larkin has three points, Canadiens top Oilers 4-1 to snap Edmonton's win streak",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS09fQmxkWUstTm0xN0N4MXM1alJrdlBSRWZTaURTZFFjUmhWMGk3NS1Wb2F0eEFoa08zampwcjJBNGVtVEJ3Q05oWWg5RG5hUVhLWl9NX1R2dnZFWEVGNzNFTDlEb3FzNTN6bzhSMGcxZzRSUkw2Z1k0QzFsUnI4RjFZQ1Q0WmlsNHJkM3V0MW9lTWU2bklndDJobGdwUkltQlJTRTZ6T2I?oc=5",
-   "source": "Manistee News Advocate",
-   "published": "2026-12-15T03:52:25Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Montreal Canadiens defeat Edmonton Oilers 4-1",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFNWV0RDMk1tNDVaazd0TXlCRFFqeU9tZ21pYjR2TTd2QUpDdUhmT3lIZGFRRnNlNGxKdWY4T01zcl9YN2ZpTlN3MHpuemp3MDRMdWY5d053ZTl1TEVWREdPdjg2OGJhZmtKcmVybkFvVjlhbGFGQml6aDBZZkoyS0lZX2lnWWdLRlJvLUQtcw?oc=5",
-   "source": "CTV News",
-   "published": "2026-12-15T03:26:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "NHL Highlights: Canadiens 4, Oilers 1",
    "url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-canadiens-4-oilers-1-2/",
    "source": "Sportsnet",
    "published": "2026-12-15T03:24:18Z",
    "snippet": "Dylan Larkin had a pair of assists and scored for the fourth straight game, while Juraj Slafkovsky also scored, leading the Montreal Canadiens past the Edmonton Oilers 4-1."
-  },
-  {
-   "title": "Canadiens vs. Oilers Top Six Minutes: Montreal has remembered how to score",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPOG5BRjFDeXNfUzc0c3VxeUllWktuekllUVRXeGt4Y2pUV3JDQmJ1T1lPZ19FY0JPTFNITTAxX0prMHZwbTkzRFZkYmZqaGFYb05ZT1BGeHBCSWdrdVVmc3lRamZoMTVxWTJOTkE5djlHSjF2UHhENDVKYVVxR25XaGJOWm03dzdGY2oxYUhROVJKaGREMHNMZktZVFdSZzlKdkkxQnUxeTNFNk1zWG9veFp4TnBad0gwNk1Fb0ZQOVdTS0ppTjZ0TTdDazBPZDY2T0FyUVl3Umt2aHRvd3dxcDZrdHpRTklYYXVjUGtTeDE3Y2dXajQwakFraVR3VTFwc21MV0R4YVlrdS1hZ2htLUxOa1NwWkFXTjFOT2ZGMXNaaXZ5VkNseWdR?oc=5",
-   "source": "Habs Eyes on the Prize",
-   "published": "2026-12-15T03:24:14Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Larkin has three points, Canadiens down Oilers 4-1",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNVR0QVVfX2tBUGYtT3VMOXBEMHk3OC1fc0lPdWtLRDBXUVkydm43SU9jZmkwVmtFSllraHREUmw4NE83dFY4UGllNnpiNGQzZUx1RW9vSjJVQkg4RkwtLVotcXozUGtWQ3diWFUtbk5oSHREQjZPdFJRbWZkVUlzNUtxX0dqTWNXaGZiam43UQ?oc=5",
-   "source": "Global News",
-   "published": "2026-12-15T03:19:07Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Montréal Canadiens vs. Edmonton Oilers - Game Highlights",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM3lMNGxldWVVdE5TNzNvUVc2MnVRMVdSRVdtOHFpSGZMVnFLQUI0cGdVNG14Um45aEI5ZHVKZ2h6bXlaY0FHcllXMF9VRlhtMFpQbmZxSjl6YlVqRV9pS3V2UF9jYTVkUl9HeWMxM0pPenFnM3lUQjBlXzY4MmxfblY4ZnZkT2VJak1oVFdB?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-15T03:16:10Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Noah Dobson with a Goal vs. Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRVJLU1VMdEdLdE9EUDFhRFZ0RHlidmhDT3ZvYU5xX3ZqYlRPOVk4YnZwWE5JMkNFX0lTRVQ3TFc1bjh1a1ZHSDBfQWhZb1kwN2xoNWtUNWhIeUdxd3BqYU1Sa3pac3dNU2cyd1MzZ1FRcnJTRTNZM2d0S0dfaGEyT1JlTFRGSm1UZHFN?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-15T03:15:00Z",
-   "snippet": "",
-   "via": "google"
   },
   {
    "title": "Montreal gives Oilers’ Ekholm a standing ovation to honour 1,000th game",
@@ -271,13 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-11T19:12:39.004Z",
    "snippet": "OTTAWA, ON – The Edmonton Oilers have placed defenceman Alec Regula on waivers for the purpose of assignment to the AHL's Bakersfield Condors, the team announced on Friday. The 26-year-old…"
-  },
-  {
-   "title": "McDavid has two goals, assist for Oilers, who defeat Sabres for sixth straight win",
-   "url": "https://www.nhl.com/news/edmonton-oilers-buffalo-sabres-game-recap-december-10-2026",
-   "source": "NHL.com",
-   "published": "2026-12-11T04:46:00Z",
-   "snippet": "BUFFALO -- Connor McDavid had two goals and an assist in extending his point streak to 10 games for the Edmonton Oilers, who won their sixth straight with a 3-1 victory against the Buffalo…"
   }
  ]
 }
