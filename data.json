@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-14T13:57:50+00:00",
+  "updated": "2026-12-15T11:59:11+00:00",
   "next": {
+    "id": 2026020557,
+    "gameType": 2,
+    "startTimeUTC": "2026-12-18T01:00:00Z",
+    "dateMT": "Thu Dec 17",
+    "timeMT": "7 PM MT",
+    "timePT": "6 PM PT",
+    "venue": "Rogers Place",
+    "state": "FUT",
+    "scheduleState": "OK",
+    "lastPeriod": null,
+    "away": {
+      "abbrev": "DAL",
+      "name": "Stars",
+      "place": "Dallas",
+      "score": null
+    },
+    "home": {
+      "abbrev": "EDM",
+      "name": "Oilers",
+      "place": "Edmonton",
+      "score": null
+    }
+  },
+  "last": {
     "id": 2026020533,
     "gameType": 2,
     "startTimeUTC": "2026-12-15T00:30:00Z",
@@ -8,33 +32,9 @@
     "timeMT": "6:30 PM MT",
     "timePT": "5:30 PM PT",
     "venue": "Centre Bell",
-    "state": "FUT",
-    "scheduleState": "OK",
-    "lastPeriod": null,
-    "away": {
-      "abbrev": "EDM",
-      "name": "Oilers",
-      "place": "Edmonton",
-      "score": null
-    },
-    "home": {
-      "abbrev": "MTL",
-      "name": "Canadiens",
-      "place": "Montr\u00e9al",
-      "score": null
-    }
-  },
-  "last": {
-    "id": 2026020520,
-    "gameType": 2,
-    "startTimeUTC": "2026-12-13T00:00:00Z",
-    "dateMT": "Sat Dec 12",
-    "timeMT": "6 PM MT",
-    "timePT": "5 PM PT",
-    "venue": "Canadian Tire Centre",
     "state": "OFF",
     "scheduleState": "OK",
-    "lastPeriod": "OT",
+    "lastPeriod": "REG",
     "away": {
       "abbrev": "EDM",
       "name": "Oilers",
@@ -42,21 +42,21 @@
       "score": 1
     },
     "home": {
-      "abbrev": "OTT",
-      "name": "Senators",
-      "place": "Ottawa",
-      "score": 0
+      "abbrev": "MTL",
+      "name": "Canadiens",
+      "place": "Montr\u00e9al",
+      "score": 4
     }
   },
   "standings": {
     "wins": 24,
-    "losses": 7,
+    "losses": 8,
     "otLosses": 4,
     "points": 52,
-    "gamesPlayed": 35,
+    "gamesPlayed": 36,
     "divisionSequence": 1,
     "divisionName": "Pacific",
-    "streakCode": "W",
-    "streakCount": 7
+    "streakCode": "L",
+    "streakCount": 1
   }
 }
