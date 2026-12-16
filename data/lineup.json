@@ -208,10 +208,10 @@
  ],
  "injured": [
   {
-   "id": 8480831,
+   "id": null,
    "name": "Alec Regula",
-   "num": 75,
-   "pos": "D",
+   "num": null,
+   "pos": null,
    "status": "IR"
   },
   {
@@ -270,6 +270,12 @@
   "note": null
  },
  "scratches": [
+  {
+   "id": 8483512,
+   "name": "Matt Savoie",
+   "num": 22,
+   "pos": "C"
+  },
   {
    "id": 8478013,
    "name": "Jake Walman",
@@ -367,9 +373,9 @@
   "defence": [
    [
     {
-     "id": 8476902,
-     "name": "Esa Lindell",
-     "num": 23,
+     "id": 8481581,
+     "name": "Thomas Harley",
+     "num": 55,
      "pos": "LD"
     },
     {
@@ -381,9 +387,9 @@
    ],
    [
     {
-     "id": 8481581,
-     "name": "Thomas Harley",
-     "num": 55,
+     "id": 8476902,
+     "name": "Esa Lindell",
+     "num": 23,
      "pos": "LD"
     },
     {
@@ -444,8 +450,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
     "what": "line combinations",
-    "basis": "Robert Tiffin",
-    "updatedAt": "2026-12-15T17:17:44.959Z"
+    "basis": "Last Game (2026-12-15)",
+    "updatedAt": "2026-12-16T16:41:13.562Z"
    },
    {
     "name": "DailyFaceoff",
@@ -470,5 +476,5 @@
    "note": null
   }
  },
- "updated": "2026-12-16T05:55:02Z"
+ "updated": "2026-12-16T17:10:13Z"
 }

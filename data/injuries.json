@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:21:01Z",
+ "updated": "2026-12-16T17:10:10Z",
  "basis": {
   "name": "NHL.com projected lineups",
   "url": "https://www.nhl.com/news/edmonton-oilers-montreal-canadiens-game-preview-december-14-2026",
@@ -88,7 +88,7 @@
   },
   {
    "name": "Alec Regula",
-   "id": 8480831,
+   "id": null,
    "injury": "undisclosed",
    "status": "LTIR",
    "expectedReturn": null,
