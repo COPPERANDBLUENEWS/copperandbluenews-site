@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:22:25Z",
+ "updated": "2026-12-16T22:34:36Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,7 +12,7 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
-  "rss (7)",
+  "rss (8)",
   "uploads playlist (48)"
  ],
  "errors": [],
@@ -21,8 +21,8 @@
    "id": "3U_Tz05tNxE",
    "type": "Raw",
    "title": "RAW | Mike Babcock 12.16.26",
-   "published": "2026-12-16T18:00:00Z",
-   "publishedSource": "title",
+   "published": "2026-12-16T18:18:14Z",
+   "publishedSource": "rss",
    "thumbnail": "https://i.ytimg.com/vi/3U_Tz05tNxE/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=3U_Tz05tNxE",
    "embed": "https://www.youtube-nocookie.com/embed/3U_Tz05tNxE",
