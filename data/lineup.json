@@ -236,14 +236,16 @@
    "status": "Out"
   }
  ],
- "notes": [],
+ "notes": [
+  "Projection is based on the Last Game (2026-12-14) lineup until morning skate or practice updates."
+ ],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Bob Stauffer",
-   "updatedAt": "2026-12-14T17:14:00.712Z"
+   "basis": "Last Game (2026-12-14)",
+   "updatedAt": "2026-12-15T15:08:52.665Z"
   },
   {
    "name": "DailyFaceoff",
@@ -268,12 +270,6 @@
   "note": null
  },
  "scratches": [
-  {
-   "id": 8482759,
-   "name": "Viljami Marjala",
-   "num": 57,
-   "pos": "L"
-  },
   {
    "id": 8478013,
    "name": "Jake Walman",
@@ -399,15 +395,15 @@
    ],
    [
     {
-     "id": 8477335,
-     "name": "Kyle Burroughs",
-     "num": 28,
-     "pos": "LD"
-    },
-    {
      "id": 8478476,
      "name": "Kyle Capobianco",
      "num": 20,
+     "pos": "LD"
+    },
+    {
+     "id": 8477335,
+     "name": "Kyle Burroughs",
+     "num": 28,
      "pos": "RD"
     }
    ]
@@ -448,8 +444,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
     "what": "line combinations",
-    "basis": "Projected",
-    "updatedAt": "2026-12-13T21:01:46.853Z"
+    "basis": "Robert Tiffin",
+    "updatedAt": "2026-12-15T17:17:44.959Z"
    },
    {
     "name": "DailyFaceoff",
@@ -474,5 +470,5 @@
    "note": null
   }
  },
- "updated": "2026-12-15T11:57:17Z"
+ "updated": "2026-12-16T05:55:02Z"
 }
