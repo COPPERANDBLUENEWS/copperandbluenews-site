@@ -89,9 +89,9 @@
     "pos": "C"
    },
    {
-    "id": 8479365,
-    "name": "Trent Frederic",
-    "num": 10,
+    "id": 8483512,
+    "name": "Matt Savoie",
+    "num": 22,
     "pos": "RW"
    }
   ]
@@ -133,9 +133,9 @@
     "pos": "LD"
    },
    {
-    "id": 8480834,
-    "name": "Ty Emberson",
-    "num": 49,
+    "id": 8478013,
+    "name": "Jake Walman",
+    "num": 96,
     "pos": "RD"
    }
   ]
@@ -187,9 +187,9 @@
     "pos": "C"
    },
    {
-    "id": 8479365,
-    "name": "Trent Frederic",
-    "num": 10,
+    "id": 8483512,
+    "name": "Matt Savoie",
+    "num": 22,
     "pos": "C"
    },
    {
@@ -236,16 +236,14 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Projection is based on the Last Game (2026-12-14) lineup until morning skate or practice updates."
- ],
+ "notes": [],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Last Game (2026-12-14)",
-   "updatedAt": "2026-12-15T15:08:52.665Z"
+   "basis": "Bob Stauffer",
+   "updatedAt": "2026-12-16T17:17:10.444Z"
   },
   {
    "name": "DailyFaceoff",
@@ -271,15 +269,15 @@
  },
  "scratches": [
   {
-   "id": 8483512,
-   "name": "Matt Savoie",
-   "num": 22,
+   "id": 8479365,
+   "name": "Trent Frederic",
+   "num": 10,
    "pos": "C"
   },
   {
-   "id": 8478013,
-   "name": "Jake Walman",
-   "num": 96,
+   "id": 8480834,
+   "name": "Ty Emberson",
+   "num": 49,
    "pos": "D"
   }
  ],
@@ -476,5 +474,5 @@
    "note": null
   }
  },
- "updated": "2026-12-16T17:10:13Z"
+ "updated": "2026-12-16T18:22:26Z"
 }
