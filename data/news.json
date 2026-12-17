@@ -1,14 +1,78 @@
 {
- "updated": "2026-12-17T00:00:34Z",
+ "updated": "2026-12-17T00:36:15Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (2)",
+  "Sportsnet (3)",
   "Google News (92)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Oilers acquire Brazeau from Penguins in exchange for Stonehouse",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmRrSHRmc0xmbDQ4ZThTaUdvWnpaYmlOTEtSZEIza3YtYjAtaXpURXBwclUwUWlIcHNzWElZQWsya3E0YWRxc1M3Ui1Nc2lhbG1WMUdXVk1NaTY0RkEtbFVZUUVra3NST3pxLXhjVWdiblRoUFRsc0FiZjdKcG94MkRmQWRWS3FTX2hyU0VsVWhRRGtKMDdrUzdRdUhLdWxOaXJ3?oc=5",
+   "source": "Sportsnet.ca",
+   "published": "2026-12-17T00:33:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers add Brazeau in trade with Penguins",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HR2xvbGN1aXJGUjJKeVFBWngtVTMxT1RGTy1mUG1YYmFVajNhYTFoY2pCQ3Z4RTRYczR5bEltaUREb3dVOUhPXzJRcUs5Zw?oc=5",
+   "source": "theScore",
+   "published": "2026-12-17T00:31:59Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "RELEASE: Oilers acquire Justin Brazeau from Pittsburgh",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZHpZMUJMSURqTnZQSV9MQ3pCOFFTWC1hRmZfTG12TUhJZXBfd2xyYXpoYjlDWFBxcXZFYWFmNUlQN2NhZ3E5cy1FQTgzNXlVNmtMQVQ0bkQ4U05oT3RjeGNxOUZRMjVNeUxQSkxDN29LV1pjLTlxTEJLeXEza2RmWWZLNDB2aDFvd0Zj?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-17T00:31:42Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Penguins Acquire Forward Brady Stonehouse from Edmonton in Exchange for Justin Brazeau",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWHpVUjkydy1GUFF6UGkxMlR4NGROZHpPX3RSaldiWUNKTmVVdW00TU1PNG9ZbTNtUnd1cjNRb0pBM3lGNmR3RXB4MFFoS1U0Z3JoaHFCTnUzMmZOYkJRUW1RT19VYWNtVmhnakxWSHN0V2ZJdkg4bkFDQ2tjYVJORzAteWxDM2JJbFg0bm9RYnZrd2RfVlAtWnZjN1VibGI4YmFyeU5LWXIzMTdoQzVLZVk4cUpGWm40cDlVRw?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-17T00:31:42Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Penguins and Oilers finally pull off long-rumoured one-for-one trade!",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmloNDBIM2N4Vjh5VWlIZEo2a0lNdk5CdjZZRGFwS2J4Zmh2cVBvUTlIMGNIZG1GRnlNazBSaEJiTDZGZmxUY3pfckRaR0hjUF9PanY3UUR2Z2FlbEdTX0tRaTdQOTQ3UWhoUFJnZUxSTDluQ3ZOZWxrQ0Y1TkpvRVhVRm9ONWJ2Nm14Rm9LVTdWM2JLLTZjWDFzU3hLSlA2MXpnQjFtVQ?oc=5",
+   "source": "HockeyFeed",
+   "published": "2026-12-17T00:28:56Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers add depth forward in trade with Penguins",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVRkaDdESk02QTBjeTlOQTJhWFNrMU1ObVV5eVFjcElGcklMRE5EN25vWXJtYXh0LXVIOG5rbkpfRUNMUGtWX3hrYUVEX2tMMTkyMlhFMGx1emJSUmRUVk1wZnZ3LXNDcm9TTm5Ka1F2a0dPdkRSQncwZ01jR29iag?oc=5",
+   "source": "Daily Hive",
+   "published": "2026-12-17T00:25:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers news: Edmonton adds forward depth in intriguing Penguins trade",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEJTR2luTlZUSHM3NEEyalhERU1PNXZIbnFfREZ1X014ZXVKcF9hSHNLX3dzVzVaVjAzX1dITGhCNVpkV3NuelpYZU9BS0VkRXEwaW1Vel9KYmxXMHI4dVN3X2VxUkNQWk1Sald6b29Td1lwZXNVRkp6c1hwY0cxUHlyR05FdjYz?oc=5",
+   "source": "ClutchPoints",
+   "published": "2026-12-17T00:25:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers and Penguins complete a one-for-one trade involving two forwards",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CR0xXRXdFZDBTUDhKU3BNa2lrOWJIOGZkbnR6U21jU1BjNkYxUEVNbzFlMC1XZDgxaEd1aXhSSFk1d21HSi03V2Y4OGlOc255YUtEV1pHWmRqajNYTWxwTg?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-17T00:19:10Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "BLOG: Savoie focused on quickly building his game back up following recovery | Edmonton Oilers",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2VSc3ZxQ2ZtOWl6VE5kWVNoU0dVRFR1UUxBMVZvRjA1UW5DdzRkR1dqZHdBUXpBcG04c1EyM0ExWXZrTldyUTVVMlNOcDlZNnVUNWFWcWVrdGFHMXdFUTd2dGl6S1hIZG1uM2FiVUVfRGtLTkxCRnNrblJBY1lfZzdCd1ptMml1Q1J3bjFYZFRCVkRVTkNydzF6RDNlYm03RVpWZ0ExQWd1ZUk?oc=5",
@@ -97,60 +161,11 @@
    "via": "google"
   },
   {
-   "title": "Jake Walman breaks silence on trade speculation ahead of return to Oilers lineup",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlTzRFMExyUjlqamxYSnNvN2dwYmZFSXZfeWVXOGpzX0M4aFhwbjNiVGFFTldJRUFQNnFOUGtnTzB5X1h6RkttNjNxa2YwZXdYQ1lfRVNmM0VlQk8ydndmMw?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-16T20:54:43Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers’ Savoie ready to prove himself to Babcock after injury layoff",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdGtENWE0RUJ0NGVIaXFtZWpCLWtUck93RnAzc2huLUdMTnZIMmZ3R2hkNzNNRUNUVU1XZHlFRGV6cmt5UnhVTXgyN1hwUmxVUXNiM1ZyMEVvYWNRRnptSlgzd1kzb3AwNU9pNVl4Tng4ZEdTVjg3cldETkR3eW82UWp1Q0huNGY5U0J3bmF3aVNoMnRFVm85VzlGVndmVC03MW85Vk13R1B1SHhqQ2VxcEpDMlBsT3JUZDV4TG9KUWVua1Z0d2c?oc=5",
-   "source": "CTV News",
-   "published": "2026-12-16T20:39:05Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "NHL Trade Rumors: Oilers, Maple Leafs Trade Talk, Karlsson and the Wild",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRXhkUWNMNFZpZHdRQUlHZDlmNXdxTVhqWEdGcUd3RnZJTFJ5c1RUTnFSbWpKVkQwWE1iSnBiQTZpMVptS2JvbTJXVVN4MGdoWDNsNG9vcGdGVGtrS2VwZUd0bVVFazJFT0t1WEpyUjA2SzdrMEVneXdJaUkwMEtHNUNXREhkd0xYUkJn?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-16T20:35:35Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Mike Babcock plans to let Matt Savoie \"crawl his way back\" up the Oilers lineup",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT201d3pBM01ZeTNmbXFNSHhremtaQWRiTzYxcTduWHI1cTNNOUpBeFktdEU1TFNqZXBvNUhzN09ySlhvcFkyOHNsemVZUGk2bEJrSGRTVUhTbWh4UkpvRVRyenc5SFBvR3plZWlORkFxRmMxVHBHN1lUQWRjaDNRMXM4UWJ5MDNMT0h0U0lpbmo2aGtzQ245eHJCRENjWnNZOW5KUko4bVJjaWRtNHVUMG9xTQ?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-16T20:21:31Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Dallas visits Edmonton in Western Conference play",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd19IQnZiOWZ1amxMaWE2b2xUM0paR01sMGZLZkVPTGVtMU92Q3Z4RFRhSjNmS2dBU1FCRGlmMmR1M2xfd1BlUHBBbFg0SFR4cnVaREU5V1dQMmZQa3FrX3ZBY3R0dTNfOHZYc0gwNGIzaGpqeXZmWmFtaGlESW5QeHZPTGtqSlFxYlFqQ21adjZzeTVKMk5HbdIBngFBVV95cUxNMmlGTExLaVpZa3k0OGRUWHg2c0VIM3NPcy1QZjhSUFVjNlZCMGFmaXZUZVV4aVFmMWtBOHFQNGIxMDJzdVdBNXMwNlRNU2RZWFFaaloxcERFbWxDVnh4S29SODF0bXIyejE1OHJQRHViMXZVT1hGVGdodHV4RTYtYzY2OFBWZ3Raa1VaZFJtclA4ZUtDMkplZ3VTQ3VxZw?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "published": "2026-12-16T20:08:59Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers' Walman could be running out of chances as he draws back into lineup",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRzJnN0VzMDlKTUQ1Ti0za1BKTi1XYmY2cDBoUVFTM2x5bzZsSWRmOWpmdTloSGMzLXpDeDhtODBEUWhZWFVkWGcwR1lTRWJnSXFrTkxzMzVrUURqSERSTEw0dUJrY19HbVVrVUtsVGdOaDZRdjFCMjhXRHVHTmdUelMtb0ZaUjF0S2dMZS1OQ2JEdnh1UjVnSmU1clRta3ZGdC1ESDBRa1BSWmZnLXpUdkxR?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-12-16T20:07:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Matt Savoie belongs in the Oilers’ top six, not on the fourth line",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcTB3dEF6bUhOeTBLVHZmbzd4cFBTRTgyREQzLWg5bXRBZ2hRZ0d3WERfOGJXMlZjWlVvd3ZYUndtQU8tYm1kQUZnUDRsWTNtY3BiYTRFYnQ1dk1lRHBVeVFRcE5IXzJSSGhOUUVhbDFBQjhDcExXbUZNUFVSZGxqRHQxMA?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-16T20:07:00Z",
-   "snippet": "",
-   "via": "google"
+   "title": "Oilers’ Walman could be running out of chances as he draws back into lineup",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-walman-could-be-running-out-of-chances-as-he-draws-back-into-lineup/",
+   "source": "Sportsnet",
+   "published": "2026-12-16T20:06:43Z",
+   "snippet": "When it comes to Jake Walman, as Mark Spector writes, it matters not whether you like the contract, the player, the coach or the general manager who signed them both. What does matter is…"
   },
   {
    "title": "Oilers’ Babcock on Walman returning to lineup: ‘I expect him to be good’",
@@ -158,14 +173,6 @@
    "source": "Sportsnet",
    "published": "2026-12-16T20:02:18Z",
    "snippet": "Edmonton Oilers head coach Mike Babcock and defenceman Jake Walman spoke to the media following practice on Walman’s return and expectations."
-  },
-  {
-   "title": "Jake Walman Squashes Any Speculation About His Future With Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdURFbUhjQmFGSEQ1VkoxOC1WVW1HWTlEbGYxSm8yOWtFWjQxd2M5ekM2OUE5U2xfUkp3cXBITi1pcjhSVnhfaFgzQ0VPZXNITUJsV1pzMFB4alc0bVZlYzY2QUJCeDlaeHlxYnRhV3MtbUVfZEowNVlDd2hLdWtodmp4bDRzaktpeFVobVE3UGRaQmgtQ0Noc0p1dzFteDBscmp5WWdqbktCSzdEck1WMGZsM2dLUS1GaWctdV9zQkE?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-16T19:25:30Z",
-   "snippet": "",
-   "via": "google"
   },
   {
    "title": "RELEASE: Lloydminster selected as this year's 'Celebrating Oil Country' feature city",
@@ -271,13 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-12T16:57:08.791Z",
    "snippet": "EDMONTON, AB – Devon Levi will be back between the pipes, while Max Jones will come into the lineup in place of Viljami Marjala as the Edmonton Oilers prepare to win their seventh straight…"
-  },
-  {
-   "title": "PREVIEW: Oilers at Senators",
-   "url": "https://www.nhl.com/oilers/news/preview-oilers-at-senators-12-01-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-12T06:00:00Z",
-   "snippet": "The Edmonton Oilers head to the Canadian Tire Center on Saturday night to face the Ottawa Senators as they search of their seventh straight victory. You can watch the game live on Sportsnet…"
   }
  ]
 }
