@@ -1,14 +1,22 @@
 {
- "updated": "2026-12-16T22:34:33Z",
+ "updated": "2026-12-17T00:00:34Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (4)",
+  "Sportsnet (2)",
   "Google News (92)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "BLOG: Savoie focused on quickly building his game back up following recovery | Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2VSc3ZxQ2ZtOWl6VE5kWVNoU0dVRFR1UUxBMVZvRjA1UW5DdzRkR1dqZHdBUXpBcG04c1EyM0ExWXZrTldyUTVVMlNOcDlZNnVUNWFWcWVrdGFHMXdFUTd2dGl6S1hIZG1uM2FiVUVfRGtLTkxCRnNrblJBY1lfZzdCd1ptMml1Q1J3bjFYZFRCVkRVTkNydzF6RDNlYm03RVpWZ0ExQWd1ZUk?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-16T22:32:12Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "BLOG: Savoie focused on getting back up to speed following recovery",
    "url": "https://www.nhl.com/oilers/news/blog-savoie-focused-on-quickly-building-his-game-back-up-following-recovery",
@@ -17,18 +25,34 @@
    "snippet": "EDMONTON, AB – Stick taps for Matty. At the end of a hard-working practice for the Oilers on Wednesday, the stick taps from Matt Savoie’s teammates took over the bowl inside Rogers Place as…"
   },
   {
-   "title": "Oilers notebook: Baby steps for returning Savoie; Babcock praises Podkolzin’s ‘unreal’ work ethic",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOVlBNENBMHVSV0NITnBSV1NNaVlIYTlxS0puX1JYY2dqX1NRb09GdUV3M3VZZkFPNnFYdDVIUy1IM0hhdVh1akMyalFPb0o5MTVBSzY2a3NESFdwWGROVmhLVVZHeE8yTFNGdmVZZkstdmdPZExjNjVHQVV6eElDYTljZExBX3E1b1pPeTJqU0d3a3JCVWtUYXp4VGxuNE5reGc4VVhLSVUweDNrSXN3U3JNV01lTjZ4U25pQU1HX3FBVDY4SW4yWjFPUEh6UFJ2TWZWMA?oc=5",
-   "source": "Telegraph-Journal",
-   "published": "2026-12-16T22:15:35Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Mike Babcock forced into controversial decision despite Oilers' winning streak",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVVPcUI4UlJ0aEdhM1VFU0xvWWFSa1loUW85bkdtVEVEX2pXUFlFZ2Rhd3BqVEd4OHVfaGNpVF9Wa3NZb0lidmc2Vm50NWx2UVFsS05uMU1LVWdBRW5aalZMWDhRUDV6QTZUYi1pbTJHb2pwbmJCbkEyYWw5U00zQU5scDZvWHhUYi14Y1NFUFhsM0ZFb0ZuaGFyZw?oc=5",
    "source": "Yahoo Sports",
    "published": "2026-12-16T22:08:09Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers notebook: Baby steps for returning Savoie; Babcock praises Podkolzin's 'unreal' work ethic",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON0RmeERIUVNNMFIzUVRHdjA4anN3QXZ5dExEa0NONGNsbVpSRTRxcV9GanJyekNaUFdZN2ctdGtDbGNyR3lRcVJZVUZDNU4yZzZ1REpxRDBoNVk2LXl3cWhkaF9yd3kxRm5IXzBmYm1aWFZHWWNrVzQxbC1rOVA4a1NaYmhIMlpXSHZUYTkzeXdKTkFjSGhsM1cyZzg3NmM5cVE0UEp3?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-16T22:02:20Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "How Mike Babcock evaluates the Edmonton Oilers’ penalty killers",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ256bWs0cEJHemFmWlpBTWFGa2pQdFd2bzN3QWtuTVNaWmFFUnlaamNoQnhObzVqOHlqOVl1eG4xbE9hWUFTVFRwVFR4MTBMOHk1WTJITFV4UG11eFdBNEJibTZyQVBGb3Q1YWNkY0t0VFVDZzBJbG5jWGlmQTJYYlEwMFVuVWRFTjRGbDB1QW1udE9TVHZuWQ?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-16T21:53:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "After 18 scratches, Oilers’ Walman ‘never once thought about anything else but being here’",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUJrMXdNWkdWM25ENDQzWTJibjd6aFFXaHhvSC1zeFBaVjZTZWhtYWdkdWlUNy1iazZXVWEtYWxaOHl3VnA4MDNfcnJ2N3YyN2xpcTZKaDdjX0RZTFkzODlDVUhhMGlOYnowM25IU0Y2ZEhYWG9Jdzl5MmxPS0lISm1WcnRmR19qYTU3SmhXTEs?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-16T21:52:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -45,14 +69,6 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU3N4OVRvUjBscUI2RVMwaGRvT0NjZXpVM29MT2FGVUtzeC04MGNFLWtONzd0RUtDVkI1SVU5NU1wZmVaMHpSYjZVQkltcVJwa0Z6enE1dFBqS1piaGhNZkw2REY0S2tobDZjZEtnQ1RpWmg3dGdXbnRYeXZlYXFXSFhfZkZJd3dhMVRpNW5VVjFZZHpxTUJXTC10S2ZrVm8?oc=5",
    "source": "Oil On Whyte",
    "published": "2026-12-16T21:30:28Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "How Mike Babcock evaluates the Edmonton Oilers’ penalty killers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ256bWs0cEJHemFmWlpBTWFGa2pQdFd2bzN3QWtuTVNaWmFFUnlaamNoQnhObzVqOHlqOVl1eG4xbE9hWUFTVFRwVFR4MTBMOHk1WTJITFV4UG11eFdBNEJibTZyQVBGb3Q1YWNkY0t0VFVDZzBJbG5jWGlmQTJYYlEwMFVuVWRFTjRGbDB1QW1udE9TVHZuWQ?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-16T21:23:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -81,6 +97,14 @@
    "via": "google"
   },
   {
+   "title": "Jake Walman breaks silence on trade speculation ahead of return to Oilers lineup",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlTzRFMExyUjlqamxYSnNvN2dwYmZFSXZfeWVXOGpzX0M4aFhwbjNiVGFFTldJRUFQNnFOUGtnTzB5X1h6RkttNjNxa2YwZXdYQ1lfRVNmM0VlQk8ydndmMw?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-16T20:54:43Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Oilers’ Savoie ready to prove himself to Babcock after injury layoff",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdGtENWE0RUJ0NGVIaXFtZWpCLWtUck93RnAzc2huLUdMTnZIMmZ3R2hkNzNNRUNUVU1XZHlFRGV6cmt5UnhVTXgyN1hwUmxVUXNiM1ZyMEVvYWNRRnptSlgzd1kzb3AwNU9pNVl4Tng4ZEdTVjg3cldETkR3eW82UWp1Q0huNGY5U0J3bmF3aVNoMnRFVm85VzlGVndmVC03MW85Vk13R1B1SHhqQ2VxcEpDMlBsT3JUZDV4TG9KUWVua1Z0d2c?oc=5",
    "source": "CTV News",
@@ -97,18 +121,18 @@
    "via": "google"
   },
   {
-   "title": "After 18 scratches, Oilers’ Walman ‘never once thought about anything else but being here’",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUJrMXdNWkdWM25ENDQzWTJibjd6aFFXaHhvSC1zeFBaVjZTZWhtYWdkdWlUNy1iazZXVWEtYWxaOHl3VnA4MDNfcnJ2N3YyN2xpcTZKaDdjX0RZTFkzODlDVUhhMGlOYnowM25IU0Y2ZEhYWG9Jdzl5MmxPS0lISm1WcnRmR19qYTU3SmhXTEs?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-16T20:26:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Mike Babcock plans to let Matt Savoie \"crawl his way back\" up the Oilers lineup",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT201d3pBM01ZeTNmbXFNSHhremtaQWRiTzYxcTduWHI1cTNNOUpBeFktdEU1TFNqZXBvNUhzN09ySlhvcFkyOHNsemVZUGk2bEJrSGRTVUhTbWh4UkpvRVRyenc5SFBvR3plZWlORkFxRmMxVHBHN1lUQWRjaDNRMXM4UWJ5MDNMT0h0U0lpbmo2aGtzQ245eHJCRENjWnNZOW5KUko4bVJjaWRtNHVUMG9xTQ?oc=5",
    "source": "Oil On Whyte",
    "published": "2026-12-16T20:21:31Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Dallas visits Edmonton in Western Conference play",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd19IQnZiOWZ1amxMaWE2b2xUM0paR01sMGZLZkVPTGVtMU92Q3Z4RFRhSjNmS2dBU1FCRGlmMmR1M2xfd1BlUHBBbFg0SFR4cnVaREU5V1dQMmZQa3FrX3ZBY3R0dTNfOHZYc0gwNGIzaGpqeXZmWmFtaGlESW5QeHZPTGtqSlFxYlFqQ21adjZzeTVKMk5HbdIBngFBVV95cUxNMmlGTExLaVpZa3k0OGRUWHg2c0VIM3NPcy1QZjhSUFVjNlZCMGFmaXZUZVV4aVFmMWtBOHFQNGIxMDJzdVdBNXMwNlRNU2RZWFFaaloxcERFbWxDVnh4S29SODF0bXIyejE1OHJQRHViMXZVT1hGVGdodHV4RTYtYzY2OFBWZ3Raa1VaZFJtclA4ZUtDMkplZ3VTQ3VxZw?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "published": "2026-12-16T20:08:59Z",
    "snippet": "",
    "via": "google"
   },
@@ -136,34 +160,10 @@
    "snippet": "Edmonton Oilers head coach Mike Babcock and defenceman Jake Walman spoke to the media following practice on Walman’s return and expectations."
   },
   {
-   "title": "Dallas visits Edmonton in Western Conference play",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNUVKak44MmctTGUxY1FGeGpva0djdWZITkhCZV92WkJQdmppTEJTaVF5QjB2c1cwcGkyWWVITzZBY242ZzBZUmEtS1NCMVNsTFZrZDFlb0pCQUp0cXFtcVFWeHo5bFdjaEtwRHRBZHlOZHZUOGl5VUtqVDZnMWVtZ1YxRjZMbjVZV1pxTHpZUFdMdw?oc=5",
-   "source": "FOX Sports",
-   "published": "2026-12-16T19:26:19Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Jake Walman Squashes Any Speculation About His Future With Oilers",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdURFbUhjQmFGSEQ1VkoxOC1WVW1HWTlEbGYxSm8yOWtFWjQxd2M5ekM2OUE5U2xfUkp3cXBITi1pcjhSVnhfaFgzQ0VPZXNITUJsV1pzMFB4alc0bVZlYzY2QUJCeDlaeHlxYnRhV3MtbUVfZEowNVlDd2hLdWtodmp4bDRzaktpeFVobVE3UGRaQmgtQ0Noc0p1dzFteDBscmp5WWdqbktCSzdEck1WMGZsM2dLUS1GaWctdV9zQkE?oc=5",
    "source": "The Hockey News",
    "published": "2026-12-16T19:25:30Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers d-man Jake Walman set to return after weeks outside lineup",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91QTkzMG5MakF1UkgzOHJlaGFONUpFdi01VE5BOGg4NDdjNEtPMzc4OHIxVkNBR0N5WEs2Ulc2N2k2OHE5V0hubUFJSnJ4N1lyVHNZajkzX09pUmFxbl92a0NqMHJDd3ZRVmpNTzdtV1dYeVkzaHZPRUlMYkZWTU0?oc=5",
-   "source": "The Big Lead",
-   "published": "2026-12-16T19:15:49Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "The 3rd line is showing up in a big way for the Oilers",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQakdXVXJnMkdBQTl6enY0Ry1CbGpYeEJ2SGh3b2VkSWZoZzFVQWhTaGZZU1BKMkNjRnVpMWRmN3FnRFp1ZjU5cVdLVVJhTXc2U0JMNmtNR0hCeDE4QlJwdC1KaHhjMVY4ZUdsTEM2eG16NmtpanN2ZENVaWlqb0huRE9YVVQ3MTlUZlBLX3h2LVdHTVZL?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-16T18:51:28Z",
    "snippet": "",
    "via": "google"
   },
@@ -173,13 +173,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-16T17:16:08.472Z",
    "snippet": "EDMONTON, AB – OEG Sports & Entertainment (OEGSE) announced today that Lloydminster has been selected as this year’s Celebrating Oil Country community, presented by Oil Sands Alliance. Now…"
-  },
-  {
-   "title": "Oilers recall forward Matt Savoie from AHL",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-recall-forward-matt-savoie-from-ahl/",
-   "source": "Sportsnet",
-   "published": "2026-12-15T23:41:48Z",
-   "snippet": "It appears Matt Savoie will be making his season debut soon."
   },
   {
    "title": "RELEASE: Oilers recall Matt Savoie from Bakersfield",
@@ -208,13 +201,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-15T00:43:30.106Z",
    "snippet": "MONTREAL, QC – Finalement, ce n’était pas écrit. Translation: Ultimately, it wasn’t meant to be. Connor McDavid extend his point streak to 12 games with a goal, but the Edmonton Oilers had…"
-  },
-  {
-   "title": "Gazdic grills McDavid on some Connor McDavid career-penalty trivia",
-   "url": "https://www.sportsnet.ca/nhl/video/gazdic-grills-mcdavid-on-some-connor-mcdavid-career-penalty-trivia/",
-   "source": "Sportsnet",
-   "published": "2026-12-15T00:26:11Z",
-   "snippet": "Luke Gazdic is joined in the sin bin by Oilers captain Connor McDavid, where Luke surprises Connor with his favourite snack, then makes him guess who has taken the most penalties against…"
   },
   {
    "title": "FEATURE: Building an 'Ek-home'",
@@ -278,6 +264,20 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-13T00:12:50.038Z",
    "snippet": "KANATA, ON – One and done in the nation's capital. Ryan Nugent-Hopkins scored the lone goal at 3:53 of overtime, while Devon Levi shut the door in a battle against Ottawa Senators netminder…"
+  },
+  {
+   "title": "PROJECTED LINEUP: Levi starts & Jones returns to Oilers lineup against Senators",
+   "url": "https://www.nhl.com/oilers/news/projected-lineup-levi-starts-jones-returns-to-oilers-lineup-against-senators-12-12-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-12T16:57:08.791Z",
+   "snippet": "EDMONTON, AB – Devon Levi will be back between the pipes, while Max Jones will come into the lineup in place of Viljami Marjala as the Edmonton Oilers prepare to win their seventh straight…"
+  },
+  {
+   "title": "PREVIEW: Oilers at Senators",
+   "url": "https://www.nhl.com/oilers/news/preview-oilers-at-senators-12-01-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-12T06:00:00Z",
+   "snippet": "The Edmonton Oilers head to the Canadian Tire Center on Saturday night to face the Ottawa Senators as they search of their seventh straight victory. You can watch the game live on Sportsnet…"
   }
  ]
 }
