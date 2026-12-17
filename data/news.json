@@ -1,14 +1,30 @@
 {
- "updated": "2026-12-17T12:57:14Z",
+ "updated": "2026-12-17T13:44:40Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (1)",
-  "Google News (93)"
+  "Google News (90)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Oilers' Jake Walman Breaks Silence On Trade Rumors",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNkY4UHNpZGk3SDlMeW41NjNZYzRPTVZFVjF1dDhZYk1xVzRuT2pqV2lqcGZ1X05LeWM4VF9pbFRSNmhZal8tMGtSWXh4c3NkVGU0UXFEcnlrN2l0Qjd2MTlOSkwwUWdtWFNwSFNtS0dSX3FEYlpFUWlqbjNDb3dJNVNSalRzV19iWXg2OGpodzU4TnhO?oc=5",
+   "source": "www.nhltraderumors.me",
+   "published": "2026-12-17T13:32:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Stars vs Oilers: Prediction, Odds, Team News and the Goalie Call",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53MnpOQ2QzS01QMGE1ci1GSkJxd1llX01mcDJtZ2szRmMxM2Jrcmw2Qy12cHBKYTdMSEVrQ3RaamQ1T00yWjJ6U1BQNFprU1ZkZ2R1VXR5Mk0zNU9fZGw4dVVDeU5IaVZQRl9OVTg4TnRBY0s1Vi1iYVRrS2QxUQ?oc=5",
+   "source": "Squawka",
+   "published": "2026-12-17T12:39:22Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Oilers’ low-cost trade for 6’7″ Justin Brazeau draws praise from NHL analysts",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZkl4c2Q3MjM1eDhteEktang3VmFnTXVPVUt2N3l1aWo0bURDWkVyZnNMZk5PanMzZzMyRUJQd3lFZUc3VDlPY2hicU54RTBaQjJoLXRzZ1hiaWk3akxZNXpNQzNrdHFmTnRwMGJFSXhFbURCV1VOLU0zdjFrMnFMX0Zn?oc=5",
@@ -42,9 +58,17 @@
    "via": "google"
   },
   {
+   "title": "Pre-Scout: Oilers look to renew Star power against Dallas",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWRmOFdPU2pqc3dqS0hIY2VXbGpiaWhtVWtzZEh0bG9GZDdfUVFOcHpDQklWUTUxdk5Ra3Y4Qzh3XzVJUTRuQXFVc01Cd1c1VjU3b3RRSUxNaVZLTXVkb2FIRlFBX3l6MVlWd2JwcUxiOFV5emNOa3dqWWw2UE1iUUdVVE0wazgwZG5MQw?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-17T12:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Dallas Stars at Edmonton Oilers odds, picks and predictions",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONlROOEExTVgtZExjVl9SM29VY0xaX0lITlI5QWNhRFBBOFBaQXdZZWNwb2dHbHdNeU14SUh1bmc3RUF4VVAwem5nYVNXSHhmVDNJNWtIOXZZaF8zeFhZcDY3Q08yM0pzMExsOFZVcE5oWHBOcW10LUYwQ0ZQSkhBQU1RbmlRSFJxRExTc3VTUGVsemE3WXdfbjRHZjhCYWV1QmM1dFkwVEVrYUdUSXE4?oc=5",
-   "source": "The Gleaner",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTjllS2o5RnpDcWJ1UlgyT1R3enViNFFua1pIMm1fbWNVWnFtTEpiQzlqLXVsZlBLSWxoS2hOT1V1emNYalVCZlVkUFdBaTM1SEJxQnhyd0VvbkZTMm4yeHMzYXF3ZGpfRXM4bTZtZWN5WmNuODBBY0gyR2tXNlpZYm0yTHVRLTY4ZTgzeG1KN1lPZFNMSGNCRzFtVldSSjF1N1ZXQWl0aGZiZw?oc=5",
+   "source": "Erie Times-News",
    "published": "2026-12-17T11:47:00Z",
    "snippet": "",
    "via": "google"
@@ -98,6 +122,14 @@
    "via": "google"
   },
   {
+   "title": "Oilers add Brazeau in trade with Penguins",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHlVa3c1WUprU1BfQ0FVdEdjSTF4YVlldm5XZ1NiQ05Ib3o0ekVmVDhiQVZoMmpmdW5Fa1BQcjZSNTFhMWtIMmYxTW1BNE9INVo2VlRVMUQ4T3N2akdXQlphSUZIbzZyWnBkdGVCa1kycUloUjg4aU1keVZmV29vYUQ1eVFVTmdocUpZ?oc=5",
+   "source": "theScore",
+   "published": "2026-12-17T06:41:05Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "3 things to know about Stars-Oilers: Dallas Stars opens 3-game road trip in Edmonton",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOTJsZE5SYnZUTHNaOS16aWFWRTJhM2FHcWdId0tYcjJONkY2eG5iQV8zWDFUQUlIeF9nRl9RbTZUUnUtelloamhMNUE4ZGRDTTdPaHpsZ0FyeTNhdWliOW83ekdTeGN6ZDBJN19XcXFtYW5yRlNqdTBFRVY4MkhMNG9SY2x2Zw?oc=5",
    "source": "Yahoo Sports",
@@ -118,38 +150,6 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcm51anp0UnZ5RnVlbl9Bd2RrZUtKeWN4TVI0MGRXajVBWnBOR3hwVktKLTVZa0puMmZ4eTRWdDNLckR4Ni1JcHZKbW5ycDNuN2E4NkozRm4xUVU3TEc0UlhRX3RURXltYk0yNWt5aWgxQXItcFViVzZaV3ZOeUNtVGZn?oc=5",
    "source": "NHL.com",
    "published": "2026-12-17T05:10:27Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Draisaitl's Undeniable Effect On The Players Around Him",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSExyT3Q0QVpCQTBLUE5YXzlEWDdoTFlHZzRPY3VSX3YwdU8zVWJ0TEhBMkhjZTdPOUpGREx3SjZkcV83VEZJSDRSdnR4OFprU2tVa2xzR3lST21HN3dFYjZiYnBSRG90cVMxUzRhWjI0ZlNXX0dsdGVjaHFkbmNrY05WandYOGpBRHJUVFAzTnlUS255c05PUFNCeENTLVRtbGFjd3g4dG1XWk9YXy13MXFn?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-17T05:07:44Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers add forward depth in intriguing Penguins trade",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEJTR2luTlZUSHM3NEEyalhERU1PNXZIbnFfREZ1X014ZXVKcF9hSHNLX3dzVzVaVjAzX1dITGhCNVpkV3NuelpYZU9BS0VkRXEwaW1Vel9KYmxXMHI4dVN3X2VxUkNQWk1Sald6b29Td1lwZXNVRkp6c1hwY0cxUHlyR05FdjYz?oc=5",
-   "source": "ClutchPoints",
-   "published": "2026-12-17T04:43:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers add Brazeau in trade with Penguins",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHlVa3c1WUprU1BfQ0FVdEdjSTF4YVlldm5XZ1NiQ05Ib3o0ekVmVDhiQVZoMmpmdW5Fa1BQcjZSNTFhMWtIMmYxTW1BNE9INVo2VlRVMUQ4T3N2akdXQlphSUZIbzZyWnBkdGVCa1kycUloUjg4aU1keVZmV29vYUQ1eVFVTmdocUpZ?oc=5",
-   "source": "theScore",
-   "published": "2026-12-17T04:12:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Justin Brazeau Trade Gives the Oilers a Heavier Look, But Can He Stick?",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSElQanc3MmlhM1c2cVlZenp1Ny1CeXNRWGFrUll4MVJkSmhXcmdrckpPelJOSThYRHdwM2RrYmxyaVQ3amJHMVExN2hydkZ3cHBXRm5JYVhGdFItbFlzRWxOM1pMalQxczZQMmtmZ1YwVVRUaVJqX09Va3hoTXdPQnFJTlRyZlJnZWdXY0FpSXQwUUVOcFVUSzNRSjAzQ3c3SWZ2VTFIMVV0OU9EM29tSWdMbTRvZmFLRm5FeDBZcEQteU5Ua1E?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-17T03:06:44Z",
    "snippet": "",
    "via": "google"
   },
