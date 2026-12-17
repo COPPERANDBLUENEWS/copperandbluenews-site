@@ -258,20 +258,20 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Unconfirmed",
+  "status": "Confirmed",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
    "num": 35,
    "pos": "G"
   },
-  "note": null
+  "note": "Levi will start vs. Dallas on Thursday. "
  },
  "scratches": [
   {
-   "id": 8479365,
-   "name": "Trent Frederic",
-   "num": 10,
+   "id": 8477406,
+   "name": "Mattias Janmark",
+   "num": 13,
    "pos": "C"
   },
   {
@@ -459,20 +459,20 @@
   ],
   "goalie": {
    "starter": {
-    "id": 8479979,
-    "name": "Jake Oettinger",
-    "num": 29,
-    "pos": "G"
-   },
-   "status": "Unconfirmed",
-   "backup": {
     "id": 8479193,
     "name": "Casey DeSmith",
     "num": 1,
     "pos": "G"
    },
-   "note": null
+   "status": "Confirmed",
+   "backup": {
+    "id": 8479979,
+    "name": "Jake Oettinger",
+    "num": 29,
+    "pos": "G"
+   },
+   "note": "DeSmith will start in Edmonton on Thursday. "
   }
  },
- "updated": "2026-12-16T18:22:26Z"
+ "updated": "2026-12-17T19:18:10Z"
 }
