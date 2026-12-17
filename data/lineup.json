@@ -361,9 +361,9 @@
      "pos": "C"
     },
     {
-     "id": 8474102,
-     "name": "David Perron",
-     "num": 16,
+     "id": 8476278,
+     "name": "Colin Blackwell",
+     "num": 15,
      "pos": "RW"
     }
    ]
@@ -448,8 +448,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
     "what": "line combinations",
-    "basis": "Last Game (2026-12-15)",
-    "updatedAt": "2026-12-16T16:41:13.562Z"
+    "basis": "Mike Heika",
+    "updatedAt": "2026-12-17T19:20:28.125Z"
    },
    {
     "name": "DailyFaceoff",
@@ -474,5 +474,5 @@
    "note": "DeSmith will start in Edmonton on Thursday. "
   }
  },
- "updated": "2026-12-17T19:18:10Z"
+ "updated": "2026-12-17T19:39:32Z"
 }
