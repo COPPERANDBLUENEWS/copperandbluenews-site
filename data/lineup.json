@@ -77,9 +77,9 @@
   ],
   [
    {
-    "id": 8479368,
-    "name": "Max Jones",
-    "num": 46,
+    "id": 8479638,
+    "name": "Justin Brazeau",
+    "num": 15,
     "pos": "LW"
    },
    {
@@ -143,9 +143,9 @@
  "pp": [
   [
    {
-    "id": 8477953,
-    "name": "Kasperi Kapanen",
-    "num": 42,
+    "id": 8479638,
+    "name": "Justin Brazeau",
+    "num": 15,
     "pos": "R"
    },
    {
@@ -242,8 +242,8 @@
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Bob Stauffer",
-   "updatedAt": "2026-12-16T17:17:10.444Z"
+   "basis": "DFO Projections",
+   "updatedAt": "2026-12-18T18:30:31.134Z"
   },
   {
    "name": "DailyFaceoff",
@@ -253,19 +253,19 @@
  ],
  "goalie": {
   "starter": {
-   "id": 8482221,
-   "name": "Devon Levi",
-   "num": 27,
-   "pos": "G"
-  },
-  "status": "Unconfirmed",
-  "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
    "num": 35,
    "pos": "G"
   },
-  "note": null
+  "status": "Confirmed",
+  "backup": {
+   "id": 8482221,
+   "name": "Devon Levi",
+   "num": 27,
+   "pos": "G"
+  },
+  "note": "Jarry will start vs. Utah on Saturday. "
  },
  "scratches": [
   {
@@ -275,10 +275,10 @@
    "pos": "C"
   },
   {
-   "id": 8479638,
-   "name": "Justin Brazeau",
-   "num": 15,
-   "pos": "R"
+   "id": 8479368,
+   "name": "Max Jones",
+   "num": 46,
+   "pos": "L"
   },
   {
    "id": 8480834,
@@ -459,5 +459,5 @@
    "note": null
   }
  },
- "updated": "2026-12-18T09:30:15Z"
+ "updated": "2026-12-18T19:38:41Z"
 }
