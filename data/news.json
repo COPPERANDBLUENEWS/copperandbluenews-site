@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T00:31:09Z",
+ "updated": "2026-12-18T02:43:02Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (5)",
-  "Google News (89)"
+  "Google News (90)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -13,7 +13,22 @@
    "title": "Oilers place Eduards Tralmaks on waivers for contract termination",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0NTbGpMZ0VrcnZhSVczSk96MC1aSkN4OWhVdEdTaEp6QmFzX2hoWER0VlZpV1QyazdVbzhlNGpmTlZuNDlMMUQwVkFKbDNSMTE5ZWwwQ3lkRnpyNnM1YUtVOWJiNmhZN3NEQ1dZWkpLNmlOMllnYnNnRFFvenJEcExONmtWemhMNkczamhPaw?oc=5",
    "source": "Oilers Nation",
-   "published": "2026-12-17T23:52:13Z",
+   "published": "2026-12-18T02:21:23Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Gotta See It: Draisaitl fires 30th goal from incredibly tough angle",
+   "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-draisaitl-fires-30th-goal-from-incredibly-tough-angle/",
+   "source": "Sportsnet",
+   "published": "2026-12-18T01:54:05Z",
+   "snippet": "Watch as Leon Draisaitl gets the puck from Evan Bouchard and fires home his 30th goal of the season against the Stars."
+  },
+  {
+   "title": "DAL@EDM: Draisaitl scores goal against Casey DeSmith",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMWVNTVRjSklESmQwQ2FTck1XVHBUSm9jY0Jua1BYVWRrNTliNUI1TTQ4VGU0WEx5VmpjdVFlVEkxWXdjOXRhR2NrWEJ2cmNjY2tUNjFKalN6d0pDNXV4NE00WnJHT3FIYlYybHZaWXlEVWlvaHhxXzdBWG5kVml6MWppNzd5Z0tOWURoWUtEWExBZ0lsdmlIT3F1d2J0aEE?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-18T01:52:30Z",
    "snippet": "",
    "via": "google"
   },
@@ -21,7 +36,78 @@
    "title": "Oilers place Trent Frederic on injured reserve, recall Mattias Janmark from LTIR conditioning loan",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSEhZWXdrellveGdLZG1VUFdCZllJS0R1eFBlRTNfQ2NoRmRReFZhc09tVUk4bTNqM2FqNWw2MjNsam56eF8xVGdiWjlyckhaekdVanNYLWpTeDI5c3VDSW9aRnZ5bWZYaW5jUElSSXo5ME5JSEY5aW9tRUNVc3RobE1wOA?oc=5",
    "source": "Oilers Nation",
-   "published": "2026-12-17T23:52:12Z",
+   "published": "2026-12-18T01:15:07Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "LIVE UPDATES: Oilers vs. Stars",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QQTBMU3JpT1lSanNzRVUtZy14LWF0blZGSjBfTEdrc08zTGRGMEVBaEN3T2FRbXB1eVl6SzhIYkxhdEdDNVFINGFZSkdOSU1fT1UyNDRnN0tHNHlPWnp6elF4TnZYYllkVEJRTG43NUVUSVJIQVc2Mw?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-18T01:14:28Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Dallas Stars vs. Edmonton Oilers Box Score & Stats - December 17, 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtNFczVm1valJ6QW5PemItbFlGc1QzTnUxZUc3TVNuWmVxSjFZWThwSTN5eGdmQ21GVkxJSFp6ckUwcHo2cFBnUVdxSk8wcGdPaUJERUdmT3VsYjZxcDQwNTlNVGg4MDJIWHg3MFZiaVNwUGZxRlN6VkRTZlM?oc=5",
+   "source": "CBS Sports",
+   "published": "2026-12-18T01:12:03Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers vs Stars Live Updates NHL Hockey Game 17 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzZVZrNkd6UjRaZkJXengwUmFQanVYNTBFa1JJbl9ZckNPLTF1Q2pIcG1PRU04UHF4eE1ubHpxUUFyZzNyNk5UbnlhQXRGUnVVRFVudmpQZGtFRjFCSkhENDF3ak9DbFBqUlQ1cGdJWE9WMUdMUHpIUW9sQjRTUQ?oc=5",
+   "source": "Times Colonist",
+   "published": "2026-12-18T01:03:21Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Stars vs Oilers Live NHL Hockey Game 17 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSEZvcGQzNDZhbnA4NVpyMG5PM3lyajdkTWV2bVVzdzQ3WTdBMnNtblNnOXFqYUFiQ3g3NDdXd1N2V3FxcjlUSENVOXBwQlUzcVQ3TDdCTmRjM3dObVBvaGJIamVxM25fVGF3SUIzVVRtbjBkdjFuMkNhSnBidmlONkdMM3lrVm1qY3FR?oc=5",
+   "source": "Northern Ontario Business",
+   "published": "2026-12-18T01:03:20Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Dallas Stars vs Edmonton Oilers Live Updates NHL Hockey Game 17 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMjBJUVlzSE5LeVduRXdOUWNhb3ZPX19QMk15ZGljSC15ckdWR1Y0NkxyU3NoZGRyV29ObnVrT0s1Q2tJTHJta3c3X0JJRG1ZUGo4d0Jjdk1JNkJTcHpwTV92MElsUm0xU3A4TkwzLVlTdExNb1lhWWtkajJtUTQ3XzcxVGxZTGE0a0dZ?oc=5",
+   "source": "Northern Ontario Business",
+   "published": "2026-12-18T00:57:18Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers on Sportsnet: Edmonton vs. Dallas",
+   "url": "https://www.sportsnet.ca/hockey/nhl/games/37b90a35-8ea5-4ac1-bfe8-45cbe7d29d36",
+   "source": "Sportsnet",
+   "published": "2026-12-18T00:54:30Z",
+   "snippet": "Two of the Western’s Conference’s best teams square off on Thursday as the Edmonton Oilers face the Dallas Stars. Catch all the action on Sportsnet and Sportsnet+, starting at 8 p.m ET / 7…"
+  },
+  {
+   "title": "Stars’ Sam Steel Opens Up on Edmonton-Area Homecoming",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeU56MGFoLU92NkNfZVhXb3ZydnR6Z0wwc1R2ZndUaDkxLXgxdWd6Tzh6U2s2aTBieTk4emVhSFlOb2VrYjZmT2lQd1UwajhzbVhtUGdvUFFYX0JCTzhzbUlvZVJFeEJtSHlhWU4tdHFzV2dyYk84cGNORzJGYThVbk1FNFNmb29VRXc?oc=5",
+   "source": "Dallas Hoops Journal",
+   "published": "2026-12-17T23:50:54Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "GDT: Stars @ Oilers (7 PM CT)",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFFtVlJXcE4zMld1dFd1SkV1ZERRNFktS0FSUHhmU29RRUJZVW5YbUxVWnhEWE9CdDZMbnV0TzU0TW56QU9MX1NVVnNZOWtSVUlmdTlTNzc1VE9PSklPMk04VXJEOVBSSkxXNlJJRFJqajVTSkgydUhmbW4tOGwyRVhWT0dhd1hSUFFrcHg3aVFraWpHTU82d3g3aEFQLXlzemJUYzVR?oc=5",
+   "source": "Defending Big D",
+   "published": "2026-12-17T23:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers News",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdVMxT1dORnMwQTJxM2w3MVpHVzVlS3I0aGpmOGxVcVBsZHNkUmhmY3F6Q0pqem4zSWI1U1p3dkZnQmd0aWRxejdwbnIwNFFTT3hPVXFqMEkyZGJ5c2VPT2E1NVFBU1lUcXVudDh3N0o2N3J0Qy1VMGtaRkR4ZG5URzMzYnItMXgwU3pHdThYZWhYOW95cHVuTmV6NU5FeFdBamc?oc=5",
+   "source": "Inside The Rink",
+   "published": "2026-12-17T22:57:39Z",
    "snippet": "",
    "via": "google"
   },
@@ -50,14 +136,6 @@
    "via": "google"
   },
   {
-   "title": "Oilers Autograph Day Presented by Rogers",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYk16VzZENENFOERoQmtTNG1ndDVYRHhhUjNxSWJGWEVMVzlFUFBESTNhV1UxUWRnNjc5NS1aRHVpS1VZTGZDekpQem02NEFJSGZqcXl3cnFqMXA1R2FzRU9Bdk9Zdk1yZFBLcUMybVBjWGwtOWV0LXZyV2oya0RMQ0I5R1pJS2NFU0U5X2swY1Y?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-17T22:34:07Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Jake Walman linked to multiple suitors as Oilers explore trade market",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80ZmYxUWF4a3cxTl9YVjZacnEzdDVVaVBCX2l4Qm5ERHZsUkEwR1FBYzFMOFVKZExBUVROLVVFcll4Rk1DcVRxT0M1YWZTcFpjWDRReVBqNUNScjVPMkdleQ?oc=5",
    "source": "Markerzone.com",
@@ -82,42 +160,10 @@
    "via": "google"
   },
   {
-   "title": "GDB 37.0: Oilers want to improve on home ice (7 pm, SNO)",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1b3NKUHdYeEozVUJ6eVNHb3lWU3ZYUEpWbmVrTVctRmRJRDF4Q0dMem1uY2JTWG9naW9qT0thbEFGeGFSRkpjclludEctajFWcWFPcm5vRkxiSVpfQU1HU1BNSmR2VkdCcGRPVnhfNnM0WEJQ?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-17T21:35:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "RELEASE: Oilers acquire Justin Brazeau from Pittsburgh | Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZHpZMUJMSURqTnZQSV9MQ3pCOFFTWC1hRmZfTG12TUhJZXBfd2xyYXpoYjlDWFBxcXZFYWFmNUlQN2NhZ3E5cy1FQTgzNXlVNmtMQVQ0bkQ4U05oT3RjeGNxOUZRMjVNeUxQSkxDN29LV1pjLTlxTEJLeXEza2RmWWZLNDB2aDFvd0Zj?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-17T21:34:42Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers back home where record isn’t quite as sweet",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONW5YQ3BvU3h6ejctUHZaRVpZNW5FcXgxVlBzd1NuOC1USEJqbmF6YVY1US13ckhiS0xIdDkybjV2dVNZOE03Qy1pM1VHQTh4SGtMUzNlNEMxSGZwc2xQSVQ3ak5ELW92REVkT3RqNzV3RmVGODFJdHNRRDM2a2lKWVJlQU5hWEk1OXpMeS1WYzNyVERBcnJ2aWRVZkVDbUJzRkNCQWRPbXdsRGEtN3o4RGdfN0RuYWxV?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-17T21:33:48Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers place F Frederic on IR; recall F Janmark from LTIR conditioning loan",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON2Y0ZmVYQ1E2NERyckxxZVBEc1dmWUtST2tvNFJfUE5uWE9qMURRdkRzNVJ0S1BBXzltN2NWcDFXZzFMcEZ4cFgzMXM1T0VWbDdhVEFyYmFuQTctNmw2OGQxTEJTUHZydWI4N0JUaVZnT05qZGlYN0JmLWtaZzdEUlhGQ0JFNlRwSlMtWk9fM2FDSU1IWFZxeHBCd3RHYlA2TnlaY2RJOGl1dw?oc=5",
-   "source": "TSN",
-   "published": "2026-12-17T21:23:04Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers add size up front with Brazeau as injury woes continue",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUk9LcGZzdGNQN1RxZTJtdDNicDlmT3BzSHJGSTVvdTVrSG9ZUVRLbnZ1TXJLTDhfUTlvRjUzTmIxajFpTnl1N3VMY1NiOG8yMkN5S3hSWkJKMmFvT0hNTXhWQm01a20tT1lkaEFnR01VYXRpVWV0ZnV0M2hJa2lpb2FEVWdLNk9TdS0yUkVJQmJleWQ3MEtsUkNIVUtZekVWeE9NeEdydkVadWVSV0E?oc=5",
-   "source": "CTV News",
-   "published": "2026-12-17T21:18:06Z",
+   "title": "Stars Game Plan 12.17: How Dallas can defeat McDavid and the Oilers",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVFiVGZxeTB2aHZhMFhjenBJeHd2U0FyNVpLeEM1TzFzY1VpcERBU1ZOckpkUFVOSDJiTFFxQ0ZKazlLYkhveGxtX2hPMmgzbG9ZTy1HcGRGZDRqTVF3UEItendLOUxSSHAwXzF2NlU2ZDRJdURsVU1DYkxnWXNoV1hXSGFFLUdHMzVjdk44ck5IcUhVN1Brcw?oc=5",
+   "source": "Blackout Dallas",
+   "published": "2026-12-17T21:36:36Z",
    "snippet": "",
    "via": "google"
   },
@@ -129,43 +175,11 @@
    "snippet": ""
   },
   {
-   "title": "Oilers placed veteran forward on waivers for contract termination",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX2xnWWNINnlpNm5nN2Q4Tjd0M3pfS05nZ0N6UWZaZ0lkaEJETEphU0hneG9GTkRRbFFoUmNuZXpTS2d4M1dFNEt0b3dUckJWRXM2ZG1CWGpmajF3cldVQmthYmkyeldzc0I5NElLOFl1aXpaQklzaW56ZWxtYkh4TXZEVk55MDA4dTRFcWFVXzNpbWprSUstR2tiMWdBVXhFdmtR?oc=5",
-   "source": "HockeyFeed",
-   "published": "2026-12-17T21:08:58Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "'Big man, elite hands': Oilers talk about new forward Brazeau",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXUwM1U4R0o2ODRwOERjZlF4VVhNZDJjUUxOMGpIMDZMLTlxWEVrNTVsX2NBN2NHY0NUWUoyTkFVb1FGWnQzSVBSeXZHTEVVRFBETFlKdUZsdWdrWXczV3l2eEJ5SVhuemNxQktyZTg1S1g2ZXpUeU90aDduQk1Vam8wNk1zSmYydDNway1qcWZ2MGJfSUV3RTJQNnBVVkNod3RNbnNZN2RlZ2c?oc=5",
-   "source": "CTV News",
-   "published": "2026-12-17T21:07:10Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers trade acquisition Brazeau brings skill, size, questions to lineup",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RS1IxdnFOZnlsQ0ZKdko5ZFJGX21iakZxV1VRNEZVVXF5YnlaUjRQSVp6NFJjWHNfY2ZPbVVrRHA1amJka0lKWDJNQ0E5Z09zaDRxZmtldzJpd0dybmMyVnNEdGxZaFdtNWJEWmJNOGVJeDJGUkc0?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-17T20:55:08Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Oilers place forward Trent Frederic on injured reserve",
    "url": "https://www.sportsnet.ca/nhl/article/oilers-place-forward-trent-frederic-on-injured-reserve/",
    "source": "Sportsnet",
    "published": "2026-12-17T20:53:21Z",
    "snippet": ""
-  },
-  {
-   "title": "Edmonton Oilers announce multiple roster moves ahead of matchup with Dallas",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wbmpmVFRaaFZmMl9ZbWxseXVzM08zMlVfODljUmRvYTNja2d1Q2R1d2QzamJaLVdpODVxbVBERXNvaDM0WENrMkNha0ozOHFXWjNBOTFPeVUtanZ3aHp2TQ?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-17T20:53:13Z",
-   "snippet": "",
-   "via": "google"
   },
   {
    "title": "RELEASE: Frederic placed on IR; Janmark recalled from conditioning loan",
@@ -196,20 +210,6 @@
    "snippet": "STARS (20-10-2) at OILERS (24-8-4) 8 p.m. ET; SN1, Prime Video Stars projected lineup Justin Hryckowian -- Wyatt Johnston -- Mikko Rantanen Jason Robertson -- Roope Hintz -- Arttu Hyry…"
   },
   {
-   "title": "Oilers’ Babcock lays out role expectations for newly acquired Brazeau",
-   "url": "https://www.sportsnet.ca/nhl/video/oilers-babcock-lays-out-role-expectations-for-newly-acquired-brazeau/",
-   "source": "Sportsnet",
-   "published": "2026-12-17T17:49:38Z",
-   "snippet": "Oilers head coach Mike Babcock discusses the Justin Brazeau acquisition from Pittsburgh, says he expects him to be a good teammate, and play on the PP and the club’s fourth line to start."
-  },
-  {
-   "title": "McDavid on importance of making traded players and families feel welcome",
-   "url": "https://www.sportsnet.ca/nhl/video/mcdavid-on-importance-of-making-brazeau-and-family-feel-welcome-right-away/",
-   "source": "Sportsnet",
-   "published": "2026-12-17T17:48:30Z",
-   "snippet": "Oilers captain Connor McDavid opens up about how hard it is for a player to uproot their entire family after being traded to another organization, and the importance of a team and their…"
-  },
-  {
    "title": "PROJECTED LINEUP: Oilers vs. Stars",
    "url": "https://www.nhl.com/oilers/news/projected-lineup-oilers-vs-stars-12-17-26",
    "source": "EdmontonOilers.com",
@@ -222,6 +222,13 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-17T14:42:03.322Z",
    "snippet": "The Edmonton Oilers begin a three-game homestand before the Christmas break on Thursday against the Dallas Stars. You can watch the game live on Sportsnet at 7:00 PM MT or listen on the…"
+  },
+  {
+   "title": "RELEASE: Oilers acquire Justin Brazeau from Pittsburgh",
+   "url": "https://www.nhl.com/oilers/news/release-oilers-acquire-justin-brazeau-from-penguins",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-17T00:12:04.388Z",
+   "snippet": "EDMONTON, AB – The Edmonton Oilers have acquired forward Justin Brazeau from the Pittsburgh Penguins in exchange for forward Brady Stonehouse, the team announed on Wednesday. Brazeau had…"
   },
   {
    "title": "BLOG: Savoie focused on getting back up to speed following recovery",
@@ -271,13 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-14T20:53:45.498Z",
    "snippet": "MONTREAL, QC – Just a boy from Borlänge who made it big. It takes a heck of a player to accomplish the incredible journey to 1,000 NHL games, and speaking frankly on Monday before reaching…"
-  },
-  {
-   "title": "Oilers rock hilarious look to honor Ekholm’s milestone",
-   "url": "https://www.nhl.com/news/edmonton-oilers-rock-hilarious-look-to-honor-ekholms-milestone",
-   "source": "NHL.com",
-   "published": "2026-12-14T19:12:00Z",
-   "snippet": "The Edmonton Oilers’ new look is growing on us. Ahead of Mattias Ekholm's 1,000th NHL game, his Oilers teammates dressed up with fake beards akin to the one Ekholm has rocked for over a…"
   }
  ]
 }

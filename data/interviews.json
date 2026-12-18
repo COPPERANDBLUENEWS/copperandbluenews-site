@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:18:09Z",
+ "updated": "2026-12-18T02:43:03Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -13,10 +13,22 @@
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
   "rss (9)",
-  "uploads playlist (49)"
+  "uploads playlist (48)"
  ],
  "errors": [],
  "videos": [
+  {
+   "id": "D9ygafjGhM0",
+   "type": "Raw",
+   "title": "RAW | Stan Bowman 12.17.26",
+   "published": "2026-12-18T02:17:15Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/D9ygafjGhM0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=D9ygafjGhM0",
+   "embed": "https://www.youtube-nocookie.com/embed/D9ygafjGhM0",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "2Hj1BpgBsSI",
    "type": "Pre-Raw",
@@ -770,18 +782,6 @@
    "thumbnail": "https://i.ytimg.com/vi/luA-uWawMc8/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=luA-uWawMc8",
    "embed": "https://www.youtube-nocookie.com/embed/luA-uWawMc8",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "FpfKQWZ9BXM",
-   "type": "Raw",
-   "title": "RAW | Matt Savoie 11.25.26",
-   "published": "2026-11-25T18:58:39Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/FpfKQWZ9BXM/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=FpfKQWZ9BXM",
-   "embed": "https://www.youtube-nocookie.com/embed/FpfKQWZ9BXM",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }
