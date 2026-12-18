@@ -187,16 +187,16 @@
     "pos": "C"
    },
    {
+    "id": 8477953,
+    "name": "Kasperi Kapanen",
+    "num": 42,
+    "pos": "R"
+   },
+   {
     "id": 8483512,
     "name": "Matt Savoie",
     "num": 22,
     "pos": "C"
-   },
-   {
-    "id": 8486161,
-    "name": "Owen Michaels",
-    "num": 43,
-    "pos": "R"
    },
    {
     "id": 8478854,
@@ -459,5 +459,5 @@
    "note": null
   }
  },
- "updated": "2026-12-18T19:38:41Z"
+ "updated": "2026-12-18T20:47:57Z"
 }

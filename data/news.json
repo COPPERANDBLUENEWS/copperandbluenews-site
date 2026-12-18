@@ -1,14 +1,38 @@
 {
- "updated": "2026-12-18T19:38:40Z",
+ "updated": "2026-12-18T20:47:54Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (2)",
-  "Google News (93)"
+  "Google News (90)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Mammoth at Oilers projected lineups",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYUZTVzJGLVlYdkNxUno0NHlmOGN5MlBZYU9LbE01cnIyMHZ5WWhrdHVOb1JaQVlfQ3hrUGlWXzh4THZVWkxSRHAzUGlkdFprMzNlUjdUZ1haZEtQVU5uQ0JscXJFcC1MeERCYktnTXdxTm5oN1ZDbXNUbU9RWnhwdXlrQkh2STBnMkRV?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-18T20:44:56Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "New Oilers Forward Justin Brazeau Understands His Assignment: “I Know Where I Got to Go To”",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNXhxS05xUGV1NUJyNFlYX0h3UjZkSXFQU24tXzVaRVc2Sy1KQ093cEJuaURKbmIzVUxpTDBMUzFsZjB2dHlIVXF2aTJoZThvdjdGdkpwZWN5RzNoel9wTTdZV1RScGhBdkhpa0lIaTBzY2d1dy1oc0pWbUl3eUJrWUJXTk5qTlQ3d0RyUEI5cWs5eWV0V0U5QXJXcHNQeEpJMlJ0MFpLejBHclBLUG9pcHpRalg5SDh2b3M0Mmp3M0cwZkJfWGVLQlZoQXp5SzFLWXpfQnJVeEhTWFFCeFp3?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-18T20:24:15Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Mike Babcock delivers his candid verdict on Justin Brazeau after Oilers practice",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kZVhxYzRUSFpRTmQxZ1pCMFhuTExvMzBxQ1U3NzZTOFZPaThzbXV1X3FXYl93Q3VxSTJWMmtuSDRua0UtSVZMT3JaeTVNNENOMkp3Z2pESU9UMEx0TC16Sg?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-18T19:53:15Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Mike Babcock faces growing scrutiny over Jake Walman role with the Oilers",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BNGlkcnlHZkRtWkhValMzZ2cwSjNLX2N6VTMxVFVBekc2STVuTzduUkE3bHU0b1RDQUEzV1lRaXBOdU54OWdJNjI3OEJ3ZDJTLXRmMVBjM0kxWlE5bGZ3Qw?oc=5",
@@ -85,7 +109,7 @@
    "title": "Young Edmonton Oilers fan had adorable reaction after getting a puck",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfbXMwMjlHdEozU2tER0c0WVp5RHh0VUhqMHlzdEgzcDB1c0M5YXlud3BWVmxUUzQ5ZVhXUzBoOWRzajZqSVU4NUVTSUh4ZlBKWE1uQzlMa05iTDgyZW9xdXVfQ19uV182SU9naGpRWjF5MTdzYldkM0I0bjd0Zw?oc=5",
    "source": "Daily Hive",
-   "published": "2026-12-18T16:58:13Z",
+   "published": "2026-12-18T16:50:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -126,30 +150,6 @@
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWnhTWnp2a3F6ODRCbzg4eXN0TllWUzdsMkxac2FqRzhXcWxlLW5OUzBKZEN0MUthM05lNVo0YUM2MUxfd1pWSlh2elh4amRQMzdaLWRKYU1DcGNpWWpFOWhjejBTR3BaRlo5SVoxTGlUNE81b3ZIU3V0Zk5xRGlpaEcwVkQwZDhCYmo2UlRDLVhfbVU1NEFxMnRsaGJlVDhpLXExYTQ4Y2lUeE82eGE0VFdMeFlpbVJiQ3ZRM2V4TFpWc0FZUUhXaGphNVM3MWd6YXVIMzI5Rl8?oc=5",
    "source": "The Hockey News",
    "published": "2026-12-18T15:29:09Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Heika’s Take: Stars get beat in “all facets” in lopsided loss to Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSW1yeVlOVzM5LU5xazRpZF9FRXVydTZua0JjeVlCNHlnMXgxRV9iTFNwbjZVMXBnbVEwM2lwVlQxVlJKY1dFWlpzVlltbDR5MFdkQ29iRGllMFpQeXFDa2JEOF8tTmh2bWJ5NDRObE1VT1N1bEMtVlV5cTZpOGcyai1MSDgzYU5uNGo0Z2JWamtjSFAtTUVZRkF2SnNpUXBTZmdGYkJRSDMzUQ?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-18T14:56:14Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "‘Left Our Work Boots At Home’: Glen Gulutzan Concedes Edmonton Oilers Outplayed Dallas Stars In Every Facet",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXRXX1F6Mk5OTldNN044X1VfQXhMaV9KOEdOSlFtbmlsVk9jV1cxNnhqTVFHcl9hVzRaSWg2c1NQSnJjTHB6Q2pmV1QwVi1vTC1IRV9GcUdmQVV4bDR1di1DcWdjTWlxY1hGNk5uaHRGOVpnclJJWnptUHNIaEFoVGduWkY0N3U5TXJDcjREVQ?oc=5",
-   "source": "Dallas Hoops Journal",
-   "published": "2026-12-18T14:51:43Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "‘It Is What It Is’: Wyatt Johnston Has Goal Overturned For Second Straight Game As Dallas Stars Fall To Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVi1tX0tNNXJCdUp0V0lvcHh2b0xWWXN3cDcxN0E3ZVBsNnREM0k0SHFjTnlXVzFFckZ4ZHFvNUpIb2NCUkVpVGFyQTBCNWVReWhfSGRlVF90Z2xNaDhwdTNTaThGdmY1akJXY1BuWEctcTBWRWdnclgzZks1QkZaeExFbE1TTk1QdHRiNG1SelpKZ1o5YngyMkN3bHhKQXJDV0E?oc=5",
-   "source": "Dallas Hoops Journal",
-   "published": "2026-12-18T14:51:31Z",
    "snippet": "",
    "via": "google"
   },
@@ -201,13 +201,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-17T20:34:36.835Z",
    "snippet": "EDMONTON, AB – Extending an outstretched hand can go a long way after being traded, which is exactly what Connor McDavid, his wife Lauren & the rest of his Oilers teammates and their…"
-  },
-  {
-   "title": "Stars at Oilers projected lineups",
-   "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-preview-december-17-2026",
-   "source": "NHL.com",
-   "published": "2026-12-17T18:46:00Z",
-   "snippet": "STARS (20-10-2) at OILERS (24-8-4) 8 p.m. ET; SN1, Prime Video Stars projected lineup Justin Hryckowian -- Wyatt Johnston -- Mikko Rantanen Jason Robertson -- Roope Hintz -- Arttu Hyry…"
   },
   {
    "title": "PROJECTED LINEUP: Oilers vs. Stars",
@@ -278,6 +271,13 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-14T20:53:45.498Z",
    "snippet": "MONTREAL, QC – Just a boy from Borlänge who made it big. It takes a heck of a player to accomplish the incredible journey to 1,000 NHL games, and speaking frankly on Monday before reaching…"
+  },
+  {
+   "title": "Oilers rock hilarious look to honor Ekholm’s milestone",
+   "url": "https://www.nhl.com/news/edmonton-oilers-rock-hilarious-look-to-honor-ekholms-milestone",
+   "source": "NHL.com",
+   "published": "2026-12-14T19:12:00Z",
+   "snippet": "The Edmonton Oilers’ new look is growing on us. Ahead of Mattias Ekholm's 1,000th NHL game, his Oilers teammates dressed up with fake beards akin to the one Ekholm has rocked for over a…"
   }
  ]
 }
