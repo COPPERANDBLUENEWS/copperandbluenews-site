@@ -1,21 +1,178 @@
 {
- "updated": "2026-12-18T02:43:02Z",
+ "updated": "2026-12-18T09:30:12Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (5)",
-  "Google News (90)"
+  "Google News (92)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Oilers place Eduards Tralmaks on waivers for contract termination",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0NTbGpMZ0VrcnZhSVczSk96MC1aSkN4OWhVdEdTaEp6QmFzX2hoWER0VlZpV1QyazdVbzhlNGpmTlZuNDlMMUQwVkFKbDNSMTE5ZWwwQ3lkRnpyNnM1YUtVOWJiNmhZN3NEQ1dZWkpLNmlOMllnYnNnRFFvenJEcExONmtWemhMNkczamhPaw?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-18T02:21:23Z",
+   "title": "QUICK RECAP: Oilers 5, Stars 1 | Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QQTBMU3JpT1lSanNzRVUtZy14LWF0blZGSjBfTEdrc08zTGRGMEVBaEN3T2FRbXB1eVl6SzhIYkxhdEdDNVFINGFZSkdOSU1fT1UyNDRnN0tHNHlPWnp6elF4TnZYYllkVEJRTG43NUVUSVJIQVc2Mw?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-18T07:33:48Z",
    "snippet": "",
    "via": "google"
+  },
+  {
+   "title": "McDavid pushes point streak to 13, Oilers defeat Stars",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0pnOGFIalZ5cGtIak5VaUZIY3BsVEUxRXBvdkxIbE55X1pXV3dNV2dhNW02dHoxWEhjQ2dEeUdaZ0J3eWpqQkdBX1gzZGV3ZWZwa2djT1pyT01DdzB0Qkltbjc1b1hKVjF3VlFxYlZvMTNVN0RPMWloSkVHZTBwUE03QTRBSGcy?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-18T07:28:11Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor McDavid Extends Incredible Point Streak As Edmonton Oilers Deliver Statement Win Over Dallas Stars",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTjhNNS1JTnEwR1RtVnROcmZOM0N4dGZrUlE1Y1UzbE13TkFLWEtEelRPQmEybUVCZlI5SEE4bW1OMmU5QnlPTm5xOGFmNHVGa1AtNEZHVmpDNWVpUzhnNk9ZR29pRHg0YVN1MW4zSDNhVU4ta2xnZ0FXZTliQnluMW9xSF8ybjZEV2ZOWlJ4S2dUNWNuUWlHOGVNdEg4RlNGTHNBWDFnYjM4ZDZXRHY4OWVFRlFkOElob25JLWE5QzhGWHNpaFM3b0dvdnpOeXNORG5TTnpoZ1ZqRjVMX2c?oc=5",
+   "source": "NDTV Sports",
+   "published": "2026-12-18T07:15:15Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers vs. Stars (Dec. 17)",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdzA3ZDNwZjI3S19WMVNKX2MtX09vUERQbGZBMGpGZ01aa2FKdlZHQjl3dDRPZHlMS2RWaXhvamtMSWZXTU1YMmVza2Y4RnBZaE42WUV2eUNTdUl1MkJIcW9kVGVVQk1UdEw5UlcwT0JDRExCb09ZVzdGendiRU9sMQ?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-18T07:00:01Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "BLOG: Kapanen grateful for the Oilers taking a chance on him",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU21LZG95VXBBTTl0QUxBQVFEOVVGbzJ0TDF1Z2dObWZoeWZGanY1UTRsVi14clpwMzJaVXA5R3g3OV9kcUFGQkZnODJ2a1hoQWFIam9ZWDZkeWVxQVNPMHpZaWR3MlZwcGdJR2MzZFRiWWhoTHFZWXJGbEttRjRQZWs3cE0zTGxEVVo2UmVNMmQ4MF9fbkE?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-18T06:33:45Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Stars’ Kill Held at Edmonton, but Their Offense Came Too Late",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUk52TjZKMXlIRlZDSFdSVnhSMm9KNHhYdDRCZEZkX3Z6eFNEd1dlWWkwQmRtUnJHM19RcWZXVFFHQTg2SERVMUM5eEQ0VEVIYVc5ak1HRk1wMGw5alNyeFZLU29ES3JHdnBTUS1tWmRUWVRpYXhwMzNhQkJrWndSQUJibldfZ1NYdkc4Z2lfZmI1RkhfOGp3QUl6bWdoM00?oc=5",
+   "source": "Dallas Hoops Journal",
+   "published": "2026-12-18T06:30:42Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "‘Keep It On The Outside’: Kasperi Kapanen Credits Edmonton Oilers’ Interior Denial Against Dallas Stars",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZVNlSEc2dTlGM0tPcExVMnFxeldKeTJ2cTZMOFB4c3VYWTI2bnlGRVA1b2dnWVh2cHRIM2Vyb1BGQW1GLUVXRlROcWZCOWt6RG5mQ0ZmRUNRelY4QmJ3N1FtaGtrRGh0bkIzR3R0ZG1UTU1Dby01QUZIa1Q0Yk9qcDM4T29fbTc4UFRabTNqN2FTNnRFTzVNSA?oc=5",
+   "source": "Dallas Hoops Journal",
+   "published": "2026-12-18T06:28:01Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Mike Babcock provides an injury update on Oilers defenseman Shakir Mukhamadullin",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UQVhJRmtYcnJXUjMyVXpVa19TSUFJbTBXaVkyelVUR1o0aDIzREhRa0hsNUZoVUlKZjZEeFNRNTY1bEt6YUVHM3VtNHBkbWpoVWp5SjJ1bkYxRVN0SlRfSQ?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-18T05:24:12Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "OILERS TODAY | Post-Game vs DAL",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZUNlQnZ2ZEwyQ3ZELUpaVXRTT1BGeVAwU1FibGdxS2pjUXhpcTFSWnhFb3I0dDdBRFlqTWI5SHJKc2E1ODZ5QmJVWmlBTjRVQ3JYb0tZV1F0NVBmQXBSWW5rbGl6THgyMnpWU2FoLS1WYW9pajZERmpXanNwSGxkdkd3?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-18T05:17:44Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Draisaitl, McDavid, Bouchard continue to drive streaking Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcXdnd1lHWGt0dkJRZVpGVXV2ZjdMTFR3RWR0czZwQ2NNVHVlNmlXaGJ4Ul9TVEZCUnMySGd2Z19Eb2NNZXY5aW1ZN1BhMW44V2RXMUxvZ3J5amo2MDRmZUZCWUtlU0JoX3VXcGVsWEZvRTdSb2U2eHl6bkp2TXNhRXVpTHpJNnBsYUtwMmg3Mzl1cDZrTVZCenhIQUVfa0F5UW1xOFBQLWRGVlV6NWpoYTJFaDlUaHZ2T2I2NkRha2kxeWxHZFk3TkFaNm9oRWhUeldMdHk4QzdLSjBlbkNaQ3M1TjA3WlNTckwwVDJfWQ?oc=5",
+   "source": "Toronto Star",
+   "published": "2026-12-18T05:12:41Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers heating up as Christmas break approaches",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-heating-up-as-christmas-break-approaches/",
+   "source": "Sportsnet",
+   "published": "2026-12-18T05:07:09Z",
+   "snippet": "The Oilers got a dominating win over the Stars on Thursday as they continue to heat up heading towards the Christmas break."
+  },
+  {
+   "title": "Draisaitl, McDavid lead Edmonton Oilers to 5-1 win over Dallas Stars",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWHlvejNVOURmck9Pdno4dV9YU0lTMUYyT2lBNHU0V2pjWGlxLWtSSUE2R3RSSEFoeGdQM045ME9sMmRXdFNCYm4yTjFFOUNvY2hFemMyWHNhSld3bzgyQmtIZGdIUnhOREVlQzFaME1MZFpjN0U4N1dZd1B5UHF6cVFkdndZV1ZBX3lQZ2g2QjV6RHRTd2xMTHo3aW5xTnZNNkJ2NXdDTFZQWXlCM0UwZQ?oc=5",
+   "source": "Castanet",
+   "published": "2026-12-18T04:57:59Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Special teams game helps and hurts Edmonton Oilers in big win over the Dallas Stars",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb01LWnhvV2pNanlaS2ZKWk8zbEpMWDFzbG9MV1lqZjZjTEp0eHpNT3A3bElNeGdRRnVfT1lxck5XVWczQWFDQzAxTEhjSXFCS2tRQzB5NTVDeThlZ2t0WU1CV1U0dFZhV2RFR1QyTnZkWV9GVzAwRGRhRS01a1laTTdFMmZ2bTAzRTVsMHhSVUxoWmFScXVXbzJjM0xWZVV1Y2JseWJOZ2MyZnNveTFpWG5XTWdnQUZtelJr?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-18T04:46:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Stars and swipes: Edmonton Oilers slap down another Central Division power team",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2x3bm1Vd2RxVHZOa1UxMWZnVTE0ZVJGaVBxT3Z5WE1rTGd3MHpkSmdudHV0azkzaHUzbnIyazh2M25kNFc5Y01EMHBLY0FtaXQzaHpDWlJpTHBYeklXWG1PREZZXzRVZGIwdlFPdlBzRjduRWVBMTlhdjFVV0pUV2FzUVlXMWZxLUZsMllZSU1JN01RZFhQc0hNejVyVkllS3dPVzROcWt5elBBcnRqVTFPaXM?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-18T04:44:04Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Dallas Stars at Edmonton Oilers - NHL Game Summary - Dec 17, 2026",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVEJINHBVWkFLS1ZLYkRHTnBlYnhSYjdvVEJjVHlrY2pTUGJQejgyQUV4VWFTWHg5M05BTTdEVkhxcjdmZThyOWRGWkJ0cmVIQ2FOd2hXTVJLQ3VWM3B1Q0tQbldFVUt3UkZCT2lXZkdnVUhPU3FhazFCUXA4TUE5ZW85MmRqM1JleHNCczBVZnZzY2I5VjZVeGpxRWctSmhmbGd2bmo3MHZmY0l1NEdTRkNWMTZQcWpXSzZJRGhObmpvdWVETTdkNk1RLTRNVjQ0a3hkclRzLTBWbzFfcGJtNDduMUhia1VVN0sySTln?oc=5",
+   "source": "USA Today",
+   "published": "2026-12-18T04:22:51Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "McDavid, Draisaitl each score twice in the Oilers' 5-1 romp over the Stars",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0tkbm9BWGxWdHZfR1NiQWt4Y20wb3M2bVU2SkVxY0padktpcXNhODB5RkpTZ1FJdlhhcHltb3VsS0xmMjFqUzFqSVZscVhjQ2xZNjktSU4taXJPNmlGOFBqcmpWUGdHZUFLOTlYY0xVZ2dNVWFtUy03aHd5cnJxaHhuRFlhd2dTZXMtWmxFeVpOWVF0YXNNTHBlU3ROQ1pmRWw5UnZIUGhVeTRPQWJHRW1GQkRLV0RYMXNEeGYwU0tsUQ?oc=5",
+   "source": "巴士的報",
+   "published": "2026-12-18T04:22:39Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "NHL Highlights: Oilers 5, Stars 1",
+   "url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-oilers-5-stars-1/",
+   "source": "Sportsnet",
+   "published": "2026-12-18T04:14:38Z",
+   "snippet": "Leon Draisaitl and Connor McDavid each scored twice, while Owen Michaels added one of his own as the Edmonton Oilers beat the Dallas Stars 5-1."
+  },
+  {
+   "title": "Leon Draisaitl, Connor McDavid total 7 points as Oilers slam Stars",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNm1xcjR3TjFaemI0XzBOY3p6WG45Wjc1VXNCNTU4YVRwUkxSSnB4cjhmT1p1OUl3SEVQUGZTdkpaaHU3THdBbTRValk4U2l6RjFZa0NSN3otWVZvNmh6emJWdHZNcEtUT1diN21GOXFlNnhUVC04UzVWSl9aeGJ6S2ltendZc3IxVUJzRHVoYkJIR1JNMmJjWTlFRXhicU54NUZYaDNKQWNkeEwwNVFhRF95U2M?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-18T04:07:36Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers vs. Dallas Stars - Game Highlights",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVTNlZl9LUnZYR2xmaE5IVkNfY01sbW05ekxmWnNzV0dKall2M3NxeGNHVDV6d2JrTndKRzRRRS10b1lRbkVBbmd6b1V6cTQtRkhCeWEzMWFzSGxDX29nd0poOUNfZGMxbTROaVBoTXJkZXFVbGhKd2lZZzhKbHpwTjZUU1otSXZPb1RmSm9NSQ?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-18T03:51:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Colin Blackwell with a Hit vs. Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSHE4NWpzaExjU05STjFhOU5Gd3JnY3NzbG5YZ2l4bS13OFVVRmk4cmUwRlJRbV9lMi1JSDNBMWNoQVM3Mk5vckVZVDJpeEV2S0VzSDlQQ183ODMzbENoZ1JPVU53VHVudU5kUG5pckZGYVlwMDNJR3YtdkgwaUV4MEN0ZWJjQkRJQXM5QWx1MA?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-18T03:50:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers’ Bowman discusses Brazeau addition, Hyman injury and Levi’s future",
+   "url": "https://www.sportsnet.ca/nhl/video/oilers-bowman-discusses-brazeau-addition-hyman-injury-and-levis-future/",
+   "source": "Sportsnet",
+   "published": "2026-12-18T03:43:58Z",
+   "snippet": "Edmonton Oilers GM Stan Bowman spoke to the media to break down the recent acquisition of Jonathan Brazeau, Zach Hyman’s injury status, and whether a contract extension could be on the…"
   },
   {
    "title": "Gotta See It: Draisaitl fires 30th goal from incredibly tough angle",
@@ -25,161 +182,11 @@
    "snippet": "Watch as Leon Draisaitl gets the puck from Evan Bouchard and fires home his 30th goal of the season against the Stars."
   },
   {
-   "title": "DAL@EDM: Draisaitl scores goal against Casey DeSmith",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMWVNTVRjSklESmQwQ2FTck1XVHBUSm9jY0Jua1BYVWRrNTliNUI1TTQ4VGU0WEx5VmpjdVFlVEkxWXdjOXRhR2NrWEJ2cmNjY2tUNjFKalN6d0pDNXV4NE00WnJHT3FIYlYybHZaWXlEVWlvaHhxXzdBWG5kVml6MWppNzd5Z0tOWURoWUtEWExBZ0lsdmlIT3F1d2J0aEE?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-18T01:52:30Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers place Trent Frederic on injured reserve, recall Mattias Janmark from LTIR conditioning loan",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSEhZWXdrellveGdLZG1VUFdCZllJS0R1eFBlRTNfQ2NoRmRReFZhc09tVUk4bTNqM2FqNWw2MjNsam56eF8xVGdiWjlyckhaekdVanNYLWpTeDI5c3VDSW9aRnZ5bWZYaW5jUElSSXo5ME5JSEY5aW9tRUNVc3RobE1wOA?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-18T01:15:07Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "LIVE UPDATES: Oilers vs. Stars",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QQTBMU3JpT1lSanNzRVUtZy14LWF0blZGSjBfTEdrc08zTGRGMEVBaEN3T2FRbXB1eVl6SzhIYkxhdEdDNVFINGFZSkdOSU1fT1UyNDRnN0tHNHlPWnp6elF4TnZYYllkVEJRTG43NUVUSVJIQVc2Mw?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-18T01:14:28Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Dallas Stars vs. Edmonton Oilers Box Score & Stats - December 17, 2026",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtNFczVm1valJ6QW5PemItbFlGc1QzTnUxZUc3TVNuWmVxSjFZWThwSTN5eGdmQ21GVkxJSFp6ckUwcHo2cFBnUVdxSk8wcGdPaUJERUdmT3VsYjZxcDQwNTlNVGg4MDJIWHg3MFZiaVNwUGZxRlN6VkRTZlM?oc=5",
-   "source": "CBS Sports",
-   "published": "2026-12-18T01:12:03Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers vs Stars Live Updates NHL Hockey Game 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzZVZrNkd6UjRaZkJXengwUmFQanVYNTBFa1JJbl9ZckNPLTF1Q2pIcG1PRU04UHF4eE1ubHpxUUFyZzNyNk5UbnlhQXRGUnVVRFVudmpQZGtFRjFCSkhENDF3ak9DbFBqUlQ1cGdJWE9WMUdMUHpIUW9sQjRTUQ?oc=5",
-   "source": "Times Colonist",
-   "published": "2026-12-18T01:03:21Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Stars vs Oilers Live NHL Hockey Game 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSEZvcGQzNDZhbnA4NVpyMG5PM3lyajdkTWV2bVVzdzQ3WTdBMnNtblNnOXFqYUFiQ3g3NDdXd1N2V3FxcjlUSENVOXBwQlUzcVQ3TDdCTmRjM3dObVBvaGJIamVxM25fVGF3SUIzVVRtbjBkdjFuMkNhSnBidmlONkdMM3lrVm1qY3FR?oc=5",
-   "source": "Northern Ontario Business",
-   "published": "2026-12-18T01:03:20Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Dallas Stars vs Edmonton Oilers Live Updates NHL Hockey Game 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMjBJUVlzSE5LeVduRXdOUWNhb3ZPX19QMk15ZGljSC15ckdWR1Y0NkxyU3NoZGRyV29ObnVrT0s1Q2tJTHJta3c3X0JJRG1ZUGo4d0Jjdk1JNkJTcHpwTV92MElsUm0xU3A4TkwzLVlTdExNb1lhWWtkajJtUTQ3XzcxVGxZTGE0a0dZ?oc=5",
-   "source": "Northern Ontario Business",
-   "published": "2026-12-18T00:57:18Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers on Sportsnet: Edmonton vs. Dallas",
-   "url": "https://www.sportsnet.ca/hockey/nhl/games/37b90a35-8ea5-4ac1-bfe8-45cbe7d29d36",
-   "source": "Sportsnet",
-   "published": "2026-12-18T00:54:30Z",
-   "snippet": "Two of the Western’s Conference’s best teams square off on Thursday as the Edmonton Oilers face the Dallas Stars. Catch all the action on Sportsnet and Sportsnet+, starting at 8 p.m ET / 7…"
-  },
-  {
-   "title": "Stars’ Sam Steel Opens Up on Edmonton-Area Homecoming",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeU56MGFoLU92NkNfZVhXb3ZydnR6Z0wwc1R2ZndUaDkxLXgxdWd6Tzh6U2s2aTBieTk4emVhSFlOb2VrYjZmT2lQd1UwajhzbVhtUGdvUFFYX0JCTzhzbUlvZVJFeEJtSHlhWU4tdHFzV2dyYk84cGNORzJGYThVbk1FNFNmb29VRXc?oc=5",
-   "source": "Dallas Hoops Journal",
-   "published": "2026-12-17T23:50:54Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "GDT: Stars @ Oilers (7 PM CT)",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFFtVlJXcE4zMld1dFd1SkV1ZERRNFktS0FSUHhmU29RRUJZVW5YbUxVWnhEWE9CdDZMbnV0TzU0TW56QU9MX1NVVnNZOWtSVUlmdTlTNzc1VE9PSklPMk04VXJEOVBSSkxXNlJJRFJqajVTSkgydUhmbW4tOGwyRVhWT0dhd1hSUFFrcHg3aVFraWpHTU82d3g3aEFQLXlzemJUYzVR?oc=5",
-   "source": "Defending Big D",
-   "published": "2026-12-17T23:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers News",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdVMxT1dORnMwQTJxM2w3MVpHVzVlS3I0aGpmOGxVcVBsZHNkUmhmY3F6Q0pqem4zSWI1U1p3dkZnQmd0aWRxejdwbnIwNFFTT3hPVXFqMEkyZGJ5c2VPT2E1NVFBU1lUcXVudDh3N0o2N3J0Qy1VMGtaRkR4ZG5URzMzYnItMXgwU3pHdThYZWhYOW95cHVuTmV6NU5FeFdBamc?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-17T22:57:39Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers - What can Justin Brazeau add to the Oilers’ line up-",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRFFmcEYxSi1JVS05V2hNVVJVenhpNDZyMVZUUnlNV0VFV0phclZhV1lKUlJnRkVEa3d5Y3hiZ3dLdXNfYWJ4ZnNWbWxQYlBKRHQ4cEVCNVNITEFtYUhpT2VSbGdhNnQ4d3pwVUkzZ3dSWlR3T0JnT2xKRWI4NkVuOHNiMUNQbWJ1dng0UFc4anNCNVU?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-17T22:54:03Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Jake Walman speaks out ahead of return, “I love being an Oiler\"",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUmtXY2RhVlBjQl92SkR6TWhzbjBuRFVNUXoxSG51WDRkMG9qc0hhZlJ4eEtaVWJkRjZnU1BvTzFXbFdJR1lQVi1hZExvdG5la1hhdjZWd3VnNDRYenlYR0tKd2pDRzFDN1oyZ09kWG15T0dLR1VYbng2b0hiTmFxRGJIWm5WMm5mWEtJUkFPeHFDdEhfQmtoNUJFZnI?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-17T22:45:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers at New Jersey Devils - NHL Game Summary - Nov 03, 2026",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa0x1UGNXMUNhUGl2T1dNdkg3MGpIdi12UTRoY3VUblhsa2ZqRDJOTm55S2ZheXh6S2RmOEZzeTRkNlhBWVBaYVBNR1hpNDQwSHFWMXU2c25jTUUxRVp4LXJsbmdXZmREOVN6YkQtU2lrcjc2MmRpbmpNSzB0bXBxMmVQLUpjbm5YX29XSGhZWUpiaENkUVRfRF9VMkxLdVlFWHVjTlBHdGdPa3pfeFRidGFVTDVMeVFHeldMcm1lYmxjYjUtUkZpN0xjWC1xbUxOVWRob3dhS2JLUzZ3WkJEbmtzNUg1cGhBUndRdERB?oc=5",
-   "source": "USA Today",
-   "published": "2026-12-17T22:40:20Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Jake Walman linked to multiple suitors as Oilers explore trade market",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80ZmYxUWF4a3cxTl9YVjZacnEzdDVVaVBCX2l4Qm5ERHZsUkEwR1FBYzFMOFVKZExBUVROLVVFcll4Rk1DcVRxT0M1YWZTcFpjWDRReVBqNUNScjVPMkdleQ?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-17T22:17:10Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers GM Stan Bowman should trade for Evgeni Malkin next",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV1htdWRMTThzZHZZR2RzQjkwX3pNaHNhMUtQVVA2ZFRHZ25ScHl0dTVDYnVMZFNIMEk2TnMwREM0bS1yQlBZaV9haWZrZWY5NmFPWXBrSW5KTjdUNVpQUjV0c2tkdF8wRHRiS1ByTE9FYmxtWGIwNjRMbGF0TWlNbDBZanZsVllrMkxaUTBmb3ZyQlc1MEV2eQ?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-17T22:15:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers will benefit from a heavyweight like Brazeau",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFA3ck5XWTdya0RBVHdITmo1djZod1FncnRibHpnWkVIVVh4VkNueXhnX0JDX3liUnJZSFNEWkl3VVdidU1MWVpqMjNVZm91T3hzZUhmZGdRRnk3eWxhVmRmVE1rRUIyRnJ4aXRCVmxiX0dlT3lXd1BHNUg0dnJWNS04WGNKSzZyZ1F2NXdtWUo?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-17T21:59:57Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Stars Game Plan 12.17: How Dallas can defeat McDavid and the Oilers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVFiVGZxeTB2aHZhMFhjenBJeHd2U0FyNVpLeEM1TzFzY1VpcERBU1ZOckpkUFVOSDJiTFFxQ0ZKazlLYkhveGxtX2hPMmgzbG9ZTy1HcGRGZDRqTVF3UEItendLOUxSSHAwXzF2NlU2ZDRJdURsVU1DYkxnWXNoV1hXSGFFLUdHMzVjdk44ck5IcUhVN1Brcw?oc=5",
-   "source": "Blackout Dallas",
-   "published": "2026-12-17T21:36:36Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "City of Champions slogan returns to Edmonton with new sign to greet motorists",
-   "url": "https://www.sportsnet.ca/cfl/article/city-of-champions-slogan-returns-to-edmonton-with-new-sign-to-greet-motorists/",
-   "source": "Sportsnet",
-   "published": "2026-12-17T21:12:03Z",
-   "snippet": ""
-  },
-  {
-   "title": "Oilers place forward Trent Frederic on injured reserve",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-place-forward-trent-frederic-on-injured-reserve/",
-   "source": "Sportsnet",
-   "published": "2026-12-17T20:53:21Z",
-   "snippet": ""
+   "title": "QUICK RECAP: Oilers 5, Stars 1",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-stars-12-17-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-18T00:57:01.459Z",
+   "snippet": "EDMONTON, AB – The stars were out for the Oilers, while the Stars ran out of ideas. Leon Draisaitl had two goals and two assists, Connor McDavid had two goals & an assist, and Devon Levi…"
   },
   {
    "title": "RELEASE: Frederic placed on IR; Janmark recalled from conditioning loan",
@@ -271,13 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-15T00:43:30.106Z",
    "snippet": "MONTREAL, QC – Finalement, ce n’était pas écrit. Translation: Ultimately, it wasn’t meant to be. Connor McDavid extend his point streak to 12 games with a goal, but the Edmonton Oilers had…"
-  },
-  {
-   "title": "FEATURE: Building an 'Ek-home'",
-   "url": "https://www.nhl.com/oilers/news/feature-building-an-ek-home",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-14T20:53:45.498Z",
-   "snippet": "MONTREAL, QC – Just a boy from Borlänge who made it big. It takes a heck of a player to accomplish the incredible journey to 1,000 NHL games, and speaking frankly on Monday before reaching…"
   }
  ]
 }

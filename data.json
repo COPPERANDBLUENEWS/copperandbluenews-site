@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-18T00:30:57+00:00",
+  "updated": "2026-12-18T09:30:02+00:00",
   "next": {
-    "id": 2026020557,
+    "id": 2026020569,
     "gameType": 2,
-    "startTimeUTC": "2026-12-18T01:00:00Z",
-    "dateMT": "Thu Dec 17",
-    "timeMT": "7 PM MT",
-    "timePT": "6 PM PT",
+    "startTimeUTC": "2026-12-19T20:30:00Z",
+    "dateMT": "Sat Dec 19",
+    "timeMT": "2:30 PM MT",
+    "timePT": "1:30 PM PT",
     "venue": "Rogers Place",
-    "state": "PRE",
+    "state": "FUT",
     "scheduleState": "OK",
     "lastPeriod": null,
     "away": {
-      "abbrev": "DAL",
-      "name": "Stars",
-      "place": "Dallas",
+      "abbrev": "UTA",
+      "name": "Mammoth",
+      "place": "Utah",
       "score": null
     },
     "home": {
@@ -25,38 +25,38 @@
     }
   },
   "last": {
-    "id": 2026020533,
+    "id": 2026020557,
     "gameType": 2,
-    "startTimeUTC": "2026-12-15T00:30:00Z",
-    "dateMT": "Mon Dec 14",
-    "timeMT": "6:30 PM MT",
-    "timePT": "5:30 PM PT",
-    "venue": "Centre Bell",
+    "startTimeUTC": "2026-12-18T01:00:00Z",
+    "dateMT": "Thu Dec 17",
+    "timeMT": "7 PM MT",
+    "timePT": "6 PM PT",
+    "venue": "Rogers Place",
     "state": "OFF",
     "scheduleState": "OK",
     "lastPeriod": "REG",
     "away": {
-      "abbrev": "EDM",
-      "name": "Oilers",
-      "place": "Edmonton",
+      "abbrev": "DAL",
+      "name": "Stars",
+      "place": "Dallas",
       "score": 1
     },
     "home": {
-      "abbrev": "MTL",
-      "name": "Canadiens",
-      "place": "Montr\u00e9al",
-      "score": 4
+      "abbrev": "EDM",
+      "name": "Oilers",
+      "place": "Edmonton",
+      "score": 5
     }
   },
   "standings": {
-    "wins": 24,
+    "wins": 25,
     "losses": 8,
     "otLosses": 4,
-    "points": 52,
-    "gamesPlayed": 36,
+    "points": 54,
+    "gamesPlayed": 37,
     "divisionSequence": 1,
     "divisionName": "Pacific",
-    "streakCode": "L",
+    "streakCode": "W",
     "streakCount": 1
   }
 }
