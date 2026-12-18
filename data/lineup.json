@@ -3,7 +3,7 @@
   "id": 2026020557,
   "startTimeUTC": "2026-12-18T01:00:00Z",
   "gameDate": "2026-12-17",
-  "state": "FUT",
+  "state": "PRE",
   "home": true,
   "venue": "Rogers Place",
   "opponent": {
@@ -480,5 +480,5 @@
    "note": "DeSmith will start in Edmonton on Thursday. "
   }
  },
- "updated": "2026-12-17T19:43:23Z"
+ "updated": "2026-12-18T00:31:10Z"
 }

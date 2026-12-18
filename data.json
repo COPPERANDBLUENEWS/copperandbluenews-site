@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:43:09+00:00",
+  "updated": "2026-12-18T00:30:57+00:00",
   "next": {
     "id": 2026020557,
     "gameType": 2,
@@ -8,7 +8,7 @@
     "timeMT": "7 PM MT",
     "timePT": "6 PM PT",
     "venue": "Rogers Place",
-    "state": "FUT",
+    "state": "PRE",
     "scheduleState": "OK",
     "lastPeriod": null,
     "away": {
