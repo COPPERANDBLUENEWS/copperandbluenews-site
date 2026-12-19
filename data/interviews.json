@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:38:41Z",
+ "updated": "2026-12-19T19:03:07Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,7 +12,7 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
-  "rss (7)",
+  "rss (6)",
   "uploads playlist (49)"
  ],
  "errors": [],
@@ -20,7 +20,7 @@
   {
    "id": "9bmEMNGPdhY",
    "type": "Raw",
-   "title": "RAW | Justin Brazeau 12.17.26",
+   "title": "RAW | Justin Brazeau 12.18.26",
    "published": "2026-12-18T18:57:01Z",
    "publishedSource": "rss",
    "thumbnail": "https://i.ytimg.com/vi/9bmEMNGPdhY/hqdefault.jpg",
@@ -32,7 +32,7 @@
   {
    "id": "zV4SHht5yyw",
    "type": "Raw",
-   "title": "RAW | Mike Babcock 12.17.26",
+   "title": "RAW | Mike Babcock 12.18.26",
    "published": "2026-12-18T18:55:17Z",
    "publishedSource": "rss",
    "thumbnail": "https://i.ytimg.com/vi/zV4SHht5yyw/hqdefault.jpg",
