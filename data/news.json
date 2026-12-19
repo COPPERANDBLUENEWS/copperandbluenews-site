@@ -1,35 +1,59 @@
 {
- "updated": "2026-12-19T16:59:32Z",
+ "updated": "2026-12-19T17:53:35Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (0)",
-  "Google News (89)"
+  "Google News (88)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Mammoth at Oilers Game Preview: McDavid Nears 1,300 Points | Bleed Oil Blue",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE85R05FcTczSS1YSEdpbUdtaXFNbUF4VFd0RmZIMG5kZjJxOHZJMlFSLUNGRURNNWdIRGxJ?oc=5",
-   "source": "Howl.link",
-   "published": "2026-12-19T16:01:59Z",
+   "title": "Oilers’ Connor McDavid chases two major milestones amid 13-game point streak",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc0QyM2NjOGxDRnBOUEZNRkFtazN6YzlScWVmWURSNjFFWERNTV9ra2s3MEo5MHRqU1Q4dUY5WUJfTWs1ZzNrWWhoV0FwY2JsNHZFQ1dFMlhYSDdHNjBOZ3RXOW0xOUVxRmhGSVoyb0t5djk3clRWam9fdEU1VkZISVBBZXZzVVZFWmxadXJn?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-19T17:40:21Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Is The Oilers' New-Look Goaltending Picture Paying Off And Worthy Of a Stanley Cup Run?",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeEd5OWk1cFA0cXRFcU1kWGhwVndsbnZwMlhTaUw1Sjgtem1admVXREdrTVZpY0dOdkV4a01HMW5Fb1Y0OVhldVBFVTRNVnpXbV84ZExzUVNERWpKczZlSXFqZVB2YjhNd3VOOTdRM0ozSm5xN1M3NkpWYjYtNGtjR3BaU2NzV3IwczlUaTJ0YkRLWXhtQkROcFJJRk5WeHVwODVQUHMxOEFLRGQ0VDJXLVh4QVdNVXljc3JjTzhVbXNBSUI0SllF?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-19T17:01:47Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers - How will Mike Babcock navigate the Oilers’ goaltending situation",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOay1aVjk4Y0k0ZHFNM1M4YWRSU2xNVGV6NmxXT183RUNwTVNlTEQ1dVRJYkNmcWxJU0dGb1VPblB6Zmt3OUpXcW1jSGxJZ3RIcVBLZnZ0aGpBQ1hFVmtZWTg0UXF4YVZjNVMtS0xkb0RYUmd1T0o1V28yUkRwNnJMdnRRTEt0YXMtXzVxNmFPSlJnQnRLZU9V?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-19T17:00:40Z",
    "snippet": "",
    "via": "google"
   },
   {
    "title": "Edmonton waives minor-league forward for contract termination",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzg2X3hBN2JsM0V1OGplZl9VYkVUQTRuNTRPeHZpWDNCS1NrYnZBS3QtSHNoUmdybkxMSnJyemhsNDN1WE1udFZqSEVHbEtVa2xrX2VlRmoyWFZIb1ZIZ0UwSkFCbzl3VkZoWVNDQWZQMWVuc050bkJGQkhELVczNW9OZmtWd1pFZUNrTVRfWllqQTZHUi01cWpMaWM3ZE9zZUdWRQ?oc=5",
-   "source": "ClutchPoints",
-   "published": "2026-12-19T15:57:35Z",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS1VXV0d4S2ZMMUFBUkpRbVNOWGw1YzFBQml6M1pjMlBPNkpBYnFWOG9IVWJRcHpJS3ZEczZaLWZQVHUxRmplNk1EaHdVc004Q0FkSlZMUUtFa3NpckxuTkFsTEY1SFBaZnZnbl9oR1VrVnEzaGI3QnlRMXNxZkRLaTFCWWNfM0M4eDdiZjAyOTlIV2c?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-19T16:56:26Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "The Edmonton Oilers and Jake Walman, and the Dallas Stars and Jason Robertson",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ2MtZEhvczA3bVlzbTVPdkN2Z3ZxLXRNV01FMU50UjhfR3BWVzM4RjRMcHF5VlIwNE5xNWQwSllUUXZjYTIzUkpYUWx5UGpJZFFBVDViR2U5bHY0QlY2MWxOclpWazBNdUh6VGxkWVdEa0hVUnh5QkdqczM1bWNrTzRsTFB1bGJfZGVNZ3JjLWRBcDVNMk1LbHJSdzUwYjN3NFZxdzBCMnh1U1JZcTBGSjNNWmxCMTNKRVJ3aE1hS3JZcmZpbk5kRTFTTVFNQzA?oc=5",
-   "source": "Yardbarker",
-   "published": "2026-12-19T15:37:43Z",
+   "title": "Oilers’ Connor McDavid 2 points away from pair of historic NHL milestones",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeXBoV0dUUGNaSFI4bnFpVWkydDRDNm1wZkVnZVllYm91cEh3ZVp4WTVjOENHaWNzd2hLazdwTUpBVlA0VFZsRUF0RU5yTWE4aDExSVhnamxJanlmeXkxcXRtc2Q3b0x0eFhRZDdiYVQ2YU9sTWFUM2txd0ZQOFJSM3dTMkVvNHB6VnZ1eWZsV2l4WkY0WTZ1eENITkhQdlFZOEJITkpmUnp1ZWptZC0ySnVKTU8?oc=5",
+   "source": "ClutchPoints",
+   "published": "2026-12-19T16:49:50Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Utah Mammoth vs. Edmonton Oilers - NHL Game Preview - December 19, 2026",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03b0ZCMlVvamptZ19tekRyNUlxSWJCanoyaHNhYlotTTFWNTFzRjI0RGNuT2FuZmhaYU5mR09HU0xyRW9qTkFUVHZYLVNtMWFVUjEweS1KSkZtMXQ2ZmUzX2JreHcxRngwcTd6STNKb1E?oc=5",
+   "source": "CBS Sports",
+   "published": "2026-12-19T16:01:59Z",
    "snippet": "",
    "via": "google"
   },
@@ -130,30 +154,6 @@
    "via": "google"
   },
   {
-   "title": "NHL On Tap: McDavid looks to extend point streak with Oilers",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tWkN5Sko0bGpLdnZSSjlHWVluSVVLM2dwZW9NUDkzNWN0QThPSWoyMHBDNXJyTGFSWGFzUWM5dzZlRWk5NHJUM1JSTkttOVdPWTl5SkluVWc2M3g0LXlGdkc4aDZRSmI5R29QMVJZODdKckpmckE?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-19T04:59:22Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Ducks vs. Oilers (21 Dec, 2026) Live Score",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4THNFNWwwNzlmSmxZREpoNmhZb2JiOXN3UWpQSml1TXE2Z2tZZEtHekdBWk1tcEFPREJ3ZWRsdVc1Vy16OVduM3Nka08yOUw3dUNVMlp4Zk1HRnlpNHU1MzlOV3dxaTE2SEdIWmJvUW1adw?oc=5",
-   "source": "ESPN",
-   "published": "2026-12-19T04:57:55Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Fun facts about the Edmonton Oilers' latest trade acquisition Justin Brazeau",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYjZTcUo1SVdrZFJvdmIxNDdmaklXVDl2TG1leWtGVGJ3SS04LUpSWkJDcTF2N0pyMXJrY0RIaE1ITXliTWFIczdOQURiVjN3Nlo1ZFBWT1hkV2tkYk9wR3E2cUZZSDFIQ1NaandHTEpnZGs0OXRxRTVRLUhyalEyUndxSFd2WW5HX0dDaTU5RHN5eVlwdXhIWm5ITF8zZVRTMXVkMlprcGVqcG9GdE82RQ?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-19T04:24:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "PRE-GAME REPORT: Oilers vs. Mammoth",
    "url": "https://www.nhl.com/oilers/news/pre-game-report-oilers-vs-mammoth-12-19-26",
    "source": "EdmontonOilers.com",
@@ -197,8 +197,8 @@
   },
   {
    "title": "McDavid pushes point streak to 13, Oilers defeat Stars",
-   "url": "https://www.nhl.com/oilers/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026-x9763",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026",
+   "source": "NHL.com",
    "published": "2026-12-18T05:19:00Z",
    "snippet": "EDMONTON -- Connor McDavid scored twice and had an assist to extend his point streak to 13 games, and the Edmonton Oilers defeated the Dallas Stars 5-1 at Rogers Place on Thursday."
   },
