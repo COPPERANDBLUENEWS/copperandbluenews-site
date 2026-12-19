@@ -3,7 +3,7 @@
   "id": 2026020569,
   "startTimeUTC": "2026-12-19T20:30:00Z",
   "gameDate": "2026-12-19",
-  "state": "LIVE",
+  "state": "OFF",
   "home": true,
   "venue": "Rogers Place",
   "opponent": {
@@ -272,7 +272,7 @@
    "num": 27,
    "pos": "G"
   },
-  "note": "Jarry will start vs. Utah on Saturday. "
+  "note": null
  },
  "scratches": [
   {
@@ -469,8 +469,8 @@
     "num": 33,
     "pos": "G"
    },
-   "note": "Vejmelka will start in Edmonton on Saturday. "
+   "note": null
   }
  },
- "updated": "2026-12-19T21:14:09Z"
+ "updated": "2026-12-19T23:52:32Z"
 }

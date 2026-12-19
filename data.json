@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-19T21:13:55+00:00",
+  "updated": "2026-12-19T23:52:16+00:00",
   "next": {
+    "id": 2026020583,
+    "gameType": 2,
+    "startTimeUTC": "2026-12-21T00:00:00Z",
+    "dateMT": "Sun Dec 20",
+    "timeMT": "6 PM MT",
+    "timePT": "5 PM PT",
+    "venue": "Rogers Place",
+    "state": "FUT",
+    "scheduleState": "OK",
+    "lastPeriod": null,
+    "away": {
+      "abbrev": "ANA",
+      "name": "Ducks",
+      "place": "Anaheim",
+      "score": null
+    },
+    "home": {
+      "abbrev": "EDM",
+      "name": "Oilers",
+      "place": "Edmonton",
+      "score": null
+    }
+  },
+  "last": {
     "id": 2026020569,
     "gameType": 2,
     "startTimeUTC": "2026-12-19T20:30:00Z",
@@ -8,55 +32,31 @@
     "timeMT": "2:30 PM MT",
     "timePT": "1:30 PM PT",
     "venue": "Rogers Place",
-    "state": "LIVE",
+    "state": "OFF",
     "scheduleState": "OK",
-    "lastPeriod": null,
+    "lastPeriod": "OT",
     "away": {
       "abbrev": "UTA",
       "name": "Mammoth",
       "place": "Utah",
-      "score": 0
+      "score": 2
     },
     "home": {
       "abbrev": "EDM",
       "name": "Oilers",
       "place": "Edmonton",
-      "score": 1
-    }
-  },
-  "last": {
-    "id": 2026020557,
-    "gameType": 2,
-    "startTimeUTC": "2026-12-18T01:00:00Z",
-    "dateMT": "Thu Dec 17",
-    "timeMT": "7 PM MT",
-    "timePT": "6 PM PT",
-    "venue": "Rogers Place",
-    "state": "OFF",
-    "scheduleState": "OK",
-    "lastPeriod": "REG",
-    "away": {
-      "abbrev": "DAL",
-      "name": "Stars",
-      "place": "Dallas",
-      "score": 1
-    },
-    "home": {
-      "abbrev": "EDM",
-      "name": "Oilers",
-      "place": "Edmonton",
-      "score": 5
+      "score": 3
     }
   },
   "standings": {
-    "wins": 25,
+    "wins": 26,
     "losses": 8,
     "otLosses": 4,
-    "points": 54,
-    "gamesPlayed": 37,
+    "points": 56,
+    "gamesPlayed": 38,
     "divisionSequence": 1,
     "divisionName": "Pacific",
     "streakCode": "W",
-    "streakCount": 1
+    "streakCount": 2
   }
 }

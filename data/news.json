@@ -1,14 +1,147 @@
 {
- "updated": "2026-12-19T21:40:37Z",
+ "updated": "2026-12-19T23:52:28Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (1)",
+  "Sportsnet (4)",
   "Google News (83)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "McDavid lifts Oilers past Mammoth in OT with 1,300th NHL point",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbEZVTmdtS2lmMVBkbGIxTzFlcEJnY3U3NGtRY08xaW4wWndzeHRWNWthU3JPXzFPSkVkS1FfMnFaazQ2eGxHWUxsM0dKajg4Vk45dzF3X3d1OEdnWEZIUkxIUXF4UC1xS0FTSnhvRG1DWHI5ZjA4eFRDY01SV2Z0X1ZBSk9YVTRE?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-19T23:44:24Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "McDavid scores overtime winner to give Oilers a 3-2 win over Mammoth",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPXzUwSUZmcUF3WmpDOFF1enRmVDlUVWFfdHV2UUc0czVQVm40SHBVSlB3TmszRlFhV0hIQWlxcDNWaVBmMnUtT2VLa0JGYmxtYkhuWVRFeUJVbEZNZTVWZHNET2tjX00zOFRQa051WVpKRm9ObFNNSDN1TnpTMjNBdTc5UTdQWjFINzdBd0dacFhFOWd3UlVhUXZlSEtJWWEwWFBxaWFfcWxFQVlLbDdudThB?oc=5",
+   "source": "Castanet",
+   "published": "2026-12-19T23:44:17Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "McDavid becomes 3rd fastest player to 1,300 points with OT winner",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUGQ3Q2pmOGJuX0xYckxKb3l0eDJBTVM2TlpzOEwxajdhcGlDYndpOGV1a1FBSWtQMzF6c1BveDVqNjZMSWM2VlVxdUNjZUNJb24yY1VJVVdsMUVHcHJWUzRReHA2dDZ2Y2FtMUlFaFF2V3lqNEpyRHVCSDdRbDZKNmxBTFhQMmJfSkRCX3V3c2JNcEVTWThrajVtUHhQTElBN2E3LXZPUzM2NTRsckE?oc=5",
+   "source": "theScore",
+   "published": "2026-12-19T23:42:06Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Player grades: Jarry drills pass on brilliant goal as Oilers beat Mammoth 3-2.",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVE9TaGZvbDVJUXBXMURpTmJSQ3RZOEpCU0NsVjU2eFhKOURleE5MaUVDWDdzY0ZwXzNhLUhId2FFMmhQUUVWWlBKU0lSV2hjN1RYSUJfcFpIMzQ1M256WDF2NkJZdzBPUEI0OFQ1MDlTbll2WGRnQzZJTWR6NE1qeWlQMWJQNk4wTHNSaUFLWF9nSy1jU0JOMlBaZ1RmeWN3eFJ0RFVUSHdhX2F6Z3hQMTB2UUFRZUo3VEJoMGtORktWWUd2UjFXag?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-19T23:41:06Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "McDavid scores in OT to push Oilers past Mammoth 3-2",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOHRiR0F0dy1PcmtoUU1RMHpLeDFkR0tBTnNhbjFSUXE4cGxWZXVtUV9WSTFSUU5LeDV0TnYxcGVMaVZXQWdxMDJHYlZibTFNbHo4VkQ0Mk5XRW5SRHp5NXdnbEdZclF0NTlkQnI3Q0JPU0syRU5oWWItZFhRYUV1MzBiOVZPV0ZPM0E?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-19T23:40:30Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Gotta See It: Oilers’ McDavid buries one-timer for OT winner vs. Mammoth",
+   "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-oilers-mcdavid-buries-one-timer-for-ot-winner-vs-mammoth/",
+   "source": "Sportsnet",
+   "published": "2026-12-19T23:38:11Z",
+   "snippet": "Watch as Connor McDavid scores the overtime winner off a slick dish from Leon Draisaitl, who received a quick pass from Tristan Jarry to defeat the Utah Mammoth."
+  },
+  {
+   "title": "McDavid scores overtime winner as Oilers edge Mammoth",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkpCY3ZVYjNwcDJxRFJkbENxSGMyT0Zad0hXMUZ0WUo3MVEyZjhGcGZlaDFqTzdYNXlmMDlnYUczN0xZTTlsS3BoSnJnVnZkdWIzRFR6R1hmVmtVRm5NTlpCbHNoUFFxNTFVNlhROUhrUC0zN0FuNmE3bExEZlVVQ3puQWxtUkh0Tk1FUV9JdVFXYS1HSV9YZFJqemtoUWs?oc=5",
+   "source": "The Globe and Mail",
+   "published": "2026-12-19T23:33:39Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers’ McDavid scores OT winner in 3-2 victory",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmtkVHRpTzNISEt2RGliLTRGZWU0bFU1TlZQTUllaFRaNlI3d2ZxcDBiSFhwWmhBMWRHRklkTTZxOHIxZ21LXy1LU2l5S0RmWENXY3k2STdweWZWak9lSnE0aWM5QjlJT3B1VUZYVWxIRXJtTmRwanJqVnRiNG00QjFmeGpjbV93QlFJ?oc=5",
+   "source": "Global News",
+   "published": "2026-12-19T23:29:02Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers vs. Utah Mammoth - Game Highlights",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2lJeWVIV0Fkb25fTXpmaGVKRjYxOTRsYzlGY2dmbFp4bHY5TWthTVUzWFFyMXJVaXE2YW9MRk1LdGdobXpUVmQwelV4dG93T0pxZFB3c3dFWllGRGJoVEF5NDZycEN6VElsN0VNMm1YZ2tZRk1GcW1Xc1ZraGR3cDJDSE1ObVljSTctLXlaOA?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-19T23:23:18Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "a Spectacular Goalie Save from Edmonton Oilers vs. Utah Mammoth",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObUNpQ3ZPTnVQai1qbnlOTWtmdnp1MFhweVJUbHFCdjB4TTM0RmRhNC1INnlURkItSTlMYmtwdlQzNmRmWjlPWGNUWDQ5UjlYWmNnTFlTTWdSZTdiZWVveU9uR292LTVwWFFHX2FYN2hXS0xZVE8yQ2VlYzMzaEtEV0pTSXVTRWI3LURVeGE1VklaYlFFM1pWcE13?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-19T23:22:45Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Instant Reaction: McDavid scores 1,300th point in Oilers overtime win over Mammoth",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZTZIbmQ0QklzVWk3VkUyTVFORnowcGhVbmhrck13UHh0Yy1rWkw3VXNZcFJDanVTTTdhSTk4Q2t5RFZaWnVFYlRWNHlQSEZPajU4QVhzWHAtSnBBRFE3aS00clB3ZXRYOHpJLTdFV2tuaDExNUxOTmYwTDZucjZBM1YtUzBVQWlWOVpEQmhEUUJaLUU?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-19T22:41:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers defenceman Bouchard picks corner for 14th of the season",
+   "url": "https://www.sportsnet.ca/nhl/video/oilers-defenceman-bouchard-picks-corner-for-14th-of-the-season/",
+   "source": "Sportsnet",
+   "published": "2026-12-19T22:38:36Z",
+   "snippet": "Watch as Edmonton Oilers defenceman Evan Bouchard collects the pass from Connor McDavid and rips home his 14th goal of the season on the power play against the Utah Mammoth."
+  },
+  {
+   "title": "Oilers Serve Hot Meals at Hope Mission Holiday Dinner",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmdtQ0V1U01KT1RmT3VJNG5MUVpIWERjQ09yQjBaZlRDdFhZMWU3N0lLbV9hQ3BNTTRjNDY4VGVOOGM3ZzNVVDBwckVCUG5Ec0JjSDBTYkgyQ3h6aElOcHZFRlF6NEhiZkFmeXZXZlc3NkVkYVhNbXFKNDBnWGJ0cmZXOFpTVEljQ1c3bjZ4RGpyaXRqemxNclVReDNQQU1xSVdwUDhydHA4R3I3THN1cQ?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-19T22:32:25Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "LIVE UPDATES: Oilers vs. Mammoth",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KUmNxUUZLcEtSVXNGRUt5SjRnMWFlRS1hSmh1M0ZfN1hfLWNsX3VSMnNlakU4MEw5Qm9vZDZzUzhZU3NabGQ5WW5rS0RXczRyZjFnbDM2WW12YUlKTG91aUZFNE55YXpkUU9xVGFhdXpVSmZCeGNaMENmYw?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-19T22:18:45Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers honour Ekholm for reaching 1,000 career games",
+   "url": "https://www.sportsnet.ca/nhl/video/oilers-honour-ekholm-for-reaching-1000-career-games/",
+   "source": "Sportsnet",
+   "published": "2026-12-19T22:16:57Z",
+   "snippet": "Watch as the Edmonton Oilers honour defenceman Mattias Ekholm on reaching 1,000 career games."
+  },
+  {
+   "title": "Oilers Celebrate Mattias Ekholm at Rogers Place",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGNOMTF1OWFJQzRjaUowY2ZtcDkzMXdhaXA5dmlDTGxjUHpKdnhQZUx5NDVHdkNtb2VlMktUQ3V6WF9uVWtoU1A3Mk03WXRVRlB4Nm93cElFYlRLQ2ZTR0tweERMNFdET0hvYTloLWJBNmxXRGdVaEFwU2ZOcE15bnBZczlaTzhxRmpJWHk3M2RHTVVUYWNoNzdB?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-19T22:11:53Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Justin Brazeau Brings Speed and Scoring to Oilers",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN2ZhbmJ2QTNLeDhWX0ZJNVZxU3BTNGFKcE5GTGpqTC1xQzN4bjB3Zm1GY2NFUml5Mm9HX0IyaVd1N1FUYWZwZ0JOZ21XbElGSWNIN3dJM0JGTDJQYlY3YkdzTF84X0pfRUpDX1lnUTRqNlN2bVVhZXFqSkdvRzFWNWRwNUt3Zw?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-19T21:45:00Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Ducks vs. Oilers (Dec 20, 2026) Odds and Spread",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43djFEZWpJQTRTaFI4Z1VDSUh1a3hPeTlkY1RuSzE1NTl1WnMzSmpzWFJURGVrMGJPV1hXOW9yUGNneWd5UTdmSF9kQUcwNW4zalFLeHA3STdtWWM3?oc=5",
@@ -41,129 +174,17 @@
    "via": "google"
   },
   {
-   "title": "LIVE UPDATES: Oilers vs. Mammoth",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KUmNxUUZLcEtSVXNGRUt5SjRnMWFlRS1hSmh1M0ZfN1hfLWNsX3VSMnNlakU4MEw5Qm9vZDZzUzhZU3NabGQ5WW5rS0RXczRyZjFnbDM2WW12YUlKTG91aUZFNE55YXpkUU9xVGFhdXpVSmZCeGNaMENmYw?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-19T20:41:14Z",
-   "snippet": "",
-   "via": "google"
+   "title": "QUICK RECAP: Oilers 3, Mammoth 2 (OT)",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-mammoth-12-19-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-19T20:29:42.62Z",
+   "snippet": "EDMONTON, AB – Utah did their best to turn it around, but McDavid's milestone marker in sudden death made possible by Jarry was the difference. Connor McDavid had a goal & assist to reach…"
   },
   {
-   "title": "Oilers on Sportsnet: Edmonton vs. Utah",
-   "url": "https://www.sportsnet.ca/hockey/nhl/games/e603afab-5fa7-4996-84f3-96152e566469",
-   "source": "Sportsnet",
-   "published": "2026-12-19T20:16:56Z",
-   "snippet": "The Edmonton Oilers, who are 8-2 in their last 10, play host to the Utah Mammoth fresh off an impressive shutout win over the reigning champion Carolina Hurricanes. Catch the action on…"
-  },
-  {
-   "title": "Edmonton Oilers should avoid trading for Matt Rempe at all costs",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSVd2YXdUYnM1ZTJRWXdYeF90STdUTWoxbFJUb29XcTNQMVlyUFlsVEpFMzVsLVZZZTlsUmhfTVV5YVVZV29OUlRsV1BPMUdaTmxvUlk5U3FycVJTWTM2ZU95Z0JMTGZXR1BwVVlWME51Sy1CaXRqUExZcWZGVzRSTWhaV1k2RnF2OVpsNnpsa1I0ZGtTeXRtdUdOMmRHalNUaWc?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-19T19:42:54Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Should Follow Lightning’s Stanley Cup Trade Deadline Blueprint",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZUg5X0otT0JKaG8xcFphWnUtbHFVV0Vnb0NTZmxhdVhLRUdCOGRfcUlvclc4ZnhrRE1TS2VwekdZRWpHWWw2dS1hVlhFRFlYOW9OU19laGdoM1ZHY0twUWlkN3dQcV9ndE9JZHhyUVBRSnQ3MUZ4MFpTSVFYMUFPT2w0X1ozUWhndUxRdUJYSXVWazN6UnI1RE42YnM1ak0?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-19T19:15:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Stan Bowman provides update on Zach Hyman: 'Always taken the approach of setting them aside'",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU19mUE5Edk44alREYl9vVUpOWDRFU0QyX0ZmR2JwVHNwUDFHWjZhdmV5YnVPYTlTUUFyX0xSOVdDb3dXNzdjWjdYRGZvdl9pbmdPdS1GUEdpeWI1Z2ZVdm12N0p0ZDllRHZTc2d5MjVuOERUYnNjOXlHbkxUWVRBeXpFU2ZIelJSbzdDR1JUZGJVSnduckFPSEJVeWFiYXp4VWZxS2pFUHdfNVJBZUxKQlIyVkhFeUxmMVhObndGQzdlU28?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-19T19:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Mike Babcock opens up on Justin Brazeau joining Oilers at a 'tough time to get traded'",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1lsR3QzWTZiU0hEQ29vcUJwMGdWalBnNHNsSklGa1FidVo0Smp1SEpIenNOakxSSVFYaDg4WFZZaEozamdtcXNITk15UlcyaW0zMi1mVjZiNzJ0ckdaU19mOWRCUkptd1EyeHJJdnBoQmk3QWdjekV6bndFeGZGc1RMWF9UVTRvblpRLUctZTJaY0x3ZEtQVUtBeVozYll2OGN4czR5eVZmRm5iYzZXVVBTcURPNzlDUHJ4OA?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-19T18:38:02Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers’ Connor McDavid 2 points away from pair of historic NHL milestones",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOVlxMm5rMWpvcGk1SC1va1l2bmpLY09XY2hQTlhEWnNRanBSTTR6ZHdPT1NBQTlXM1ctaXVaWXNIb3dBSFUzYXJZSjFXQlZBWlpXd05DTUxmS2JocTQtNVd5TUVNZFhTZVNrcWc4dlkwdGpkQzNJNk1QU1RIYzRiR3JjRm1uZlJFYk8w?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-19T17:48:26Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Is The Oilers' New-Look Goaltending Picture Paying Off And Worthy Of A Stanley Cup Run?",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeEd5OWk1cFA0cXRFcU1kWGhwVndsbnZwMlhTaUw1Sjgtem1admVXREdrTVZpY0dOdkV4a01HMW5Fb1Y0OVhldVBFVTRNVnpXbV84ZExzUVNERWpKczZlSXFqZVB2YjhNd3VOOTdRM0ozSm5xN1M3NkpWYjYtNGtjR3BaU2NzV3IwczlUaTJ0YkRLWXhtQkROcFJJRk5WeHVwODVQUHMxOEFLRGQ0VDJXLVh4QVdNVXljc3JjTzhVbXNBSUI0SllF?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-19T17:01:47Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers - How will Mike Babcock navigate the Oilers’ goaltending situation",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOay1aVjk4Y0k0ZHFNM1M4YWRSU2xNVGV6NmxXT183RUNwTVNlTEQ1dVRJYkNmcWxJU0dGb1VPblB6Zmt3OUpXcW1jSGxJZ3RIcVBLZnZ0aGpBQ1hFVmtZWTg0UXF4YVZjNVMtS0xkb0RYUmd1T0o1V28yUkRwNnJMdnRRTEt0YXMtXzVxNmFPSlJnQnRLZU9V?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-19T17:00:40Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton waives minor-league forward for contract termination",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS1VXV0d4S2ZMMUFBUkpRbVNOWGw1YzFBQml6M1pjMlBPNkpBYnFWOG9IVWJRcHpJS3ZEczZaLWZQVHUxRmplNk1EaHdVc004Q0FkSlZMUUtFa3NpckxuTkFsTEY1SFBaZnZnbl9oR1VrVnEzaGI3QnlRMXNxZkRLaTFCWWNfM0M4eDdiZjAyOTlIV2c?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-19T16:56:26Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Utah Mammoth vs. Edmonton Oilers - NHL Game Preview - December 19, 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03b0ZCMlVvamptZ19tekRyNUlxSWJCanoyaHNhYlotTTFWNTFzRjI0RGNuT2FuZmhaYU5mR09HU0xyRW9qTkFUVHZYLVNtMWFVUjEweS1KSkZtMXQ2ZmUzX2JreHcxRngwcTd6STNKb1E?oc=5",
-   "source": "CBS Sports",
-   "published": "2026-12-19T16:01:59Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "7 Things to Know About New Oilers Forward Justin Brazeau",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbnREbjNtX2pmM3JySW1xaVdVMEQ5eEVqcTctX1c2MjhrSEJqN2s1a1UzeXRWZ2tEaXMxQ0Vybmt0YkFDNlJnUEtPOUxfTjJ4WHNOdktsOWthRHdWNUtuM1BCbkpIV2V2Ykk2STdjY0l1VjNJNzhZd09nM3dYLVRqa2pyS1c4amZVWVktWVBjQQ?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-19T15:35:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Mammoth vs. Oilers Line Combinations, Odds & Preview (Dec. 19)",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObU5feGxjTXlTM01lS0xfb2toN3dlME93VkFGaXU1Qjk5Ti1iS3pZeVlIQjRvV1ZpZUZTS0p3cjBKLThCb09PZHg1T1I1cWhhM2FZajMwYkJ3R05lNFkwLXZKWlZWNnF2STZyZFEybHJTa2hsaER3emZJZjQySm5HVU05aEYxeHlNa0k0TU1Sb3diUWw5bHpJeGxucGRnY3dHQUM5eVE4RFBMZi1qaXc?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-19T14:46:31Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers’ Naughty and Nice List for 2026-27 Season",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeW8zbXJMVTBMTWNhUGNyeUtGXzhqT0VhNXRhU2twNGdnV0NWMTBUenlXd1VDOW1UTmJNU3UxQ3VITU5ZUVdGRnlqcVlpOWg0TmdINHNaVUxVeGZZa0NrX205Y0s5Sk5XYl85aWl0Qk84RjZVdmJ6dnAwZTBJWEhQRVJ6TQ?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-19T14:05:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "A look at what the Oilers are hoping to get out of Justin Brazeau",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kX3ZKWkFmaTFBVGpOekd6VE11YkRxUmFvcjRFME1ENTB4VUFXdHB0RmFZSTlxU3FRZmJDaUw3QkV3VkRjYV9ZTnZxWWwyaXZWX2hjaVhCMC1EaUdPanJpWXpzSDRicHlQT05SQUtnc3l4M3ZRM19Odg?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-19T14:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "How to watch Mammoth vs. Oilers: TV channel and streaming options for December 19",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRXJFdndDNmE2MDZ5UFFfSXo2T0hTNV85M2R4T0RhNEp2U01nbkg3UnBtbG5yWjktNUpIUUFyR0NRa0NKSEZfRG5OWTlJRHJ6UFNhUU9wOXRrMkRWdllHY3drV2gxdzJ4dlVOektZQjl3N3BRT0k0cjdUdFNaTEYxOVF5N0VuNk1JS09oM3pZLTFBbEcxZ3QxQkNtNUdEdw?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-19T12:45:38Z",
+   "title": "Was scratching Canadiens’ David Reinbacher from Oilers game a mistake?",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM1MyYkR3cjJ2UGNQa0tRemxXemx1NUl1NEt4ZWNPQTRtRWF2SmpVakp0X1lOZEFlUzJqUkhrdW05eFZLTjFmUDNBbWpOMTNHZS1aVEg2ZzhYeXFEZmRKaE1KcFhINV9pQWRxNm81Sy1XX0pCbVAzTFF6cS1lcTZRNXpMa1hFbXlXdFBBWlYwVnVDam1WVk1HVG9sOE9KdmhCYkJKdWZNZWQ0NFBFVTgxZ1VPZ0dUdjVBMVpWZlJXTnJ6XzBnMVloQVAta1lSVVV2M3c?oc=5",
+   "source": "Montreal Gazette",
+   "published": "2026-12-19T20:07:17Z",
    "snippet": "",
    "via": "google"
   },
@@ -257,27 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-17T00:12:04.388Z",
    "snippet": "EDMONTON, AB – The Edmonton Oilers have acquired forward Justin Brazeau from the Pittsburgh Penguins in exchange for forward Brady Stonehouse, the team announed on Wednesday. Brazeau had…"
-  },
-  {
-   "title": "BLOG: Savoie focused on getting back up to speed following recovery",
-   "url": "https://www.nhl.com/oilers/news/blog-savoie-focused-on-quickly-building-his-game-back-up-following-recovery",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-16T22:19:46.389Z",
-   "snippet": "EDMONTON, AB – Stick taps for Matty. At the end of a hard-working practice for the Oilers on Wednesday, the stick taps from Matt Savoie’s teammates took over the bowl inside Rogers Place as…"
-  },
-  {
-   "title": "RELEASE: Lloydminster selected as this year's 'Celebrating Oil Country' feature city",
-   "url": "https://www.nhl.com/oilers/news/release-lloydminster-selected-as-this-year-s-celebrating-oil-country-feature-city-12-16-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-16T17:16:08.472Z",
-   "snippet": "EDMONTON, AB – OEG Sports & Entertainment (OEGSE) announced today that Lloydminster has been selected as this year’s Celebrating Oil Country community, presented by Oil Sands Alliance. Now…"
-  },
-  {
-   "title": "RELEASE: Oilers recall Matt Savoie from Bakersfield",
-   "url": "https://www.nhl.com/oilers/news/release-oilers-recall-matt-savoie-from-bakersfield-12-15-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-15T23:21:25.063Z",
-   "snippet": "EDMONTON, AB – The Edmonton Oilers have recalled forward Matt Savoie from the Bakersfield Condors, the team announced on Tuesday. The 22-year-old has missed all of the 2026-27 season while…"
   }
  ]
 }
