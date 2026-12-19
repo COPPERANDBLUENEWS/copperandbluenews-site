@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:59:17+00:00",
+  "updated": "2026-12-19T21:13:55+00:00",
   "next": {
     "id": 2026020569,
     "gameType": 2,
@@ -8,20 +8,20 @@
     "timeMT": "2:30 PM MT",
     "timePT": "1:30 PM PT",
     "venue": "Rogers Place",
-    "state": "FUT",
+    "state": "LIVE",
     "scheduleState": "OK",
     "lastPeriod": null,
     "away": {
       "abbrev": "UTA",
       "name": "Mammoth",
       "place": "Utah",
-      "score": null
+      "score": 0
     },
     "home": {
       "abbrev": "EDM",
       "name": "Oilers",
       "place": "Edmonton",
-      "score": null
+      "score": 1
     }
   },
   "last": {
