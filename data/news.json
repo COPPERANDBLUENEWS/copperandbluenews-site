@@ -1,16 +1,110 @@
 {
- "updated": "2026-12-18T21:55:43Z",
+ "updated": "2026-12-19T00:53:14Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (2)",
-  "Google News (93)"
+  "Sportsnet (1)",
+  "Google News (89)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "BLOG: Brazeau's big presence & skill an immediate asset for Oilers",
+   "title": "What do Oilers do when Andersen returns?",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMkdCTnBzaTdid3pLTk1Sdy1NdGdGakJqRTVVNEhkU3NNQUNNWjh5NWV4R0lIQm9sWkhLbVNRaG1sLXhYaG1Ta1lJZ3hhQ0xuWVRQQmVIUHcyTkZPVUotUVAwaFdVMGI5TnIxOGQ1X1dPci1XWjNackVHWkVTMkwtSjhR?oc=5",
+   "source": "TSN",
+   "published": "2026-12-19T00:26:35Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Which team is best fit to trade for Penguins’ Karlsson?",
+   "url": "https://www.sportsnet.ca/nhl/video/which-team-is-best-fit-to-trade-for-penguins-karlsson/",
+   "source": "Sportsnet",
+   "published": "2026-12-19T00:24:37Z",
+   "snippet": "On this edition of The Hot Seat, the Hockey Central panel considers trade destinations for Penguins defenceman Erik Karlsson, and also predicts how many goals Oilers star Leon Draisaitl…"
+  },
+  {
+   "title": "Stan Bowman addresses how the Oilers plan to handle Matt Savoie's role",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ESEhGdlJJMzBRN29xTXdKMTJOVWhlWVJKVTBsRnpGWGhNWVJzcmY5T1R5eUFXZGhpSWtraFhzVHpkQU5qb2g0UWNvV0Z1R0l3VjNITkNDaEFvd0pOM2RhaQ?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-18T23:47:26Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "‘Captured the hearts of Oil Country’: Oilers fan wins hearts with jubilant jumbotron celebration",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa0hFQ1JVNnR5bGxRZVY0QmRtSWRVQnNJOXhyR2o0Q19UVWtyQUdtanZjcWNmdlJTUkFYLThEdExRZ3JXSWF4WGQ2V0xqTnI2X2dkU0VtbWItMzRLaFFYbTR1bmMxNEZyaU03UXlOeURUT2hnWTR1SVJoWXg0RlBibEF1QkdmNG5UeFFCNzNfdjdqbW9ERHFfMUVNbFRmZ3MwMWotRUlTUGt5NUhrUjVhWkFoQ0pldmN2LWNMUktlMWJKRXhiZWY4NkFsV3BLU00?oc=5",
+   "source": "CTV News",
+   "published": "2026-12-18T23:29:36Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers Prospect Update: Rudolfs Berzkalns, Caden Harvey lead surging 2026 draft class",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjR0TWNjUDI3NWhJTmlqVUtEeVBOREN2NVVvZG1BcENQN0Vzbm8yYW5WN19sM3dYMEhNLXBJakpuNUpuSXdGMm9aMlM4dm1vbEJQcG1ZdHZ0anEzeEF4azJUWU5DSXY3SzJ2VC1ZREZ0UVNSOEtNX3phWFF4WkdLWG5mQXJKMlFDOUNaNUFIVUNsNFNxY3lMWlZIdw?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-18T23:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Short Shifts Power Rankings: December 18",
+   "url": "https://www.nhl.com/news/short-shifts-power-rankings-december-18-2026",
+   "source": "NHL.com",
+   "published": "2026-12-18T22:48:00Z",
+   "snippet": "Throw out the Xs and Os and join Short Shifts for our own weekly power rankings. What is our criteria? Whatever makes us smile, laugh, cry or any other wholesome feeling. This list is…"
+  },
+  {
+   "title": "Oilers fan wins hearts with reaction to scoring game puck",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWFsWGxhdTN2RXVxczcxWUFYLXc1Zk1GX2NZV0xFeDBpbGVkN3BDR2JaX1gyX3UxdkYxOHhsV1dMcXdlenI4NnRLSjJ6RHdiaG9Uek02TjJKTmJid0lNY0I1NWtiVzR0Nk8tVkl2bC1LcTdZYU9VbUN2VlVtbWRNSUJJX1FDR0dEZDFoZGFyY2pXV0NKWU5oUFA3dUpMaWhfSldHMjhTNjdsc28?oc=5",
+   "source": "CTV News",
+   "published": "2026-12-18T22:33:17Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Kasperi Kapanen admits the Edmonton Oilers saved his NHL career after waivers",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GbWRnWDRLeUtEN2ZobTVmbnlNSEtybzJHRldvRFVoOTlEandtT1liWHVrVV9qdWN4ZEpjbVhRakl5bHBlaWtnZ2cwV0hKaXdNX1RBNnJKNTdxc2c2Q3RmRA?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-18T22:27:41Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "What Justin Brazeau said about being traded to the Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94cEpnM3dNVUVTREt0ZDg5U0VTUm9ubGt6Z1ZuYzhOaks0MER6RUJPakhvaTZXakNGSEIxWHl6Wm9MNU53bjBCc3QxWFdaVU1BaFA4cFlwazJnaUZGX0tkMEdzNkYteTJJODZNZnpYZk9JeldTb0liTzR0bw?oc=5",
+   "source": "Daily Hive",
+   "published": "2026-12-18T22:27:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Former Oiler Evander Kane Hit With Bad News in KHL",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS0JQdnpRR0EtNVVTRDVHYlBLUk80aXZvUU8zRlU5SEprVVVxRDdQM09ENng0NU9qNlI0ZTB3YUZZSjlmTXFubEFtcVBsZ2dFQXlEejVuc1VJbDNnajBjRmY1YmtleWlhallfN1JSX21pSjliX0lKQVVfOFlkUmpXbg?oc=5",
+   "source": "Heavy.com",
+   "published": "2026-12-18T22:24:25Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Mammoth, Karel Vejmelka on fire as they descend on Edmonton",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0emFqWHAtbkNmMFktaXAxb1IwdWFjOVBPV0o3aWw1OHMwcGtJcDdOY3FhLUZiM3RKWmRmYVRPYUNXVWUzQ2RTOWRiUEE0RVh5V1BHY3FrZlV3WkQ1LUNIbW9kaW1OYVlxcnZIZHlxVmc?oc=5",
+   "source": "Tri-City Herald",
+   "published": "2026-12-18T22:19:08Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Brazeau brings big things to Edmonton Oilers lineup ahead of holidays",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUTJieTd4anVzeS1yYnFaQ1E4dFA2MHhPeS1fZkpVOFQ0NGN2bDZkWXpQVGxqZDI1VGo0d2Y3SGw3MklEbV9aU2kzSTYySHY1b3lfMGt5TEJiOWJYdGZuWGxqdENJRUxxRnlMc3BQZjJ5QkVrSW5SVjU2TTFNM2xLVzhiby1PT3dLSXREcGZzWDBUbEk?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-18T21:51:25Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "BLOG: Brazeau's big presence & skill an immediate asset for Oilers | Edmonton Oilers",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUh5LS1NQW5FNVlnNl9Gc193ZWV2VF9teGlVdmViZmJVMlNBS0ZNakJZcjlqbHVmMVlJNjk0NlF5NFBvdTFGWTJEMlE0eEVmZFloczVJMzE2TnJxM3hMUDNab2haclVxd0htUU01Uk5PdW80RnBtLXFIaEFuRm1OX25lX2RYNkgzLWdMVkVXUjdNN0tURXBXeGR6aw?oc=5",
    "source": "NHL.com",
    "published": "2026-12-18T21:42:07Z",
@@ -18,11 +112,20 @@
    "via": "google"
   },
   {
-   "title": "‘Excited for the opportunity’: Oilers’ Brazeau on trade to Edmonton",
-   "url": "https://www.sportsnet.ca/nhl/video/excited-for-the-opportunity-oilers-brazeau-on-trade-to-edmonton/",
-   "source": "Sportsnet",
-   "published": "2026-12-18T21:11:26Z",
-   "snippet": "New Edmonton Oilers winger Justin Brazeau, acquired from the Pittsburgh Penguins, meets the media and gives his thoughts on being with the Oilers and his expectations."
+   "title": "Lloydminster’s Edmonton Oilers connection celebrated with 2027 Oil Country Honour",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXhxTUZVV05xWENaTzBvdlFtWS15NENRckVWVWRiaU10Nms5S0pYNml4RFVGTkJiVTFFY3B5RFFrUTFpWGhmWVZFN2dDMjllX2ZCVkZhMkJ0eEVQbGJiMzJLWGlIQmJQNlc2aVpsWDZrQzBMX3JKSXZGTVJ6NzYwX3VuVlNwaElVYlBpZGdFMGFtZU9QTDNVT0VDWm1MZFI2QUhtN0JaUEpQZDNpeU1YT0NFVWNoSWRYcDJYNTB6bHBDVGxLWlFjY01JMVlLU3AzbVE?oc=5",
+   "source": "My Lloydminster Now",
+   "published": "2026-12-18T21:19:48Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "‘I’m feeling comfortable right away’: Justin Brazeau looks for fresh start with Oilers",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DWUx3UkRIOTZEcFVHdnI2aVRacktseTlTNG9XNFctaFROY2ZYcTFTOUNoLS1hS2VEazF2aEgtSGFYaUo3MlFESzFhVmRGYlpLdVNxbGdXRl94REcyQ3RUV1BhVzVVS3JlbXpRcXZHNzM?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-18T21:00:00Z",
+   "snippet": "",
+   "via": "google"
   },
   {
    "title": "Mammoth at Oilers projected lineups",
@@ -49,14 +152,6 @@
    "via": "google"
   },
   {
-   "title": "Mike Babcock faces growing scrutiny over Jake Walman role with the Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BNGlkcnlHZkRtWkhValMzZ2cwSjNLX2N6VTMxVFVBekc2STVuTzduUkE3bHU0b1RDQUEzV1lRaXBOdU54OWdJNjI3OEJ3ZDJTLXRmMVBjM0kxWlE5bGZ3Qw?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-18T18:54:42Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Oilers’ most controversial player is suddenly team’s best checker",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdEZLLVVlWmZSSmlBdE44aWhWa3NrVngxMklaMFFjdzc3UXIyTHVmSGJWUkZMeU8yTWtkMng5cklhVmJKbm10WF83TE5DNW40ajZhTWRLSjZGWFM4b0ZURWNNVldVZmNDSmVSMjBxTEgzLXo5UzhUenFKSWl2dzM0R0d2ME8xZ2tpXzU4ZWlVemRIUVFqcVhnQ01ma2s1S040WjRjWHVyUUZRYW1qQ0FvNmZ5Nkw?oc=5",
    "source": "Edmonton Journal",
@@ -65,23 +160,7 @@
    "via": "google"
   },
   {
-   "title": "Oilers’ Jake Walman Makes Feelings Clear Amid Trade Speculation",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTGZsRHlPQndsblFWa0g1YVZxQm54YjZRTE9tdEpNcllOelVXdEIwa3RrSi1hbk1HMkU0MlF3Rk5HVkgtMmJPaVRjLWY3UUxOTlVTR3JzM1c0ODVfUzVQS2RBMnI5RUJHTDBOMGo1N3FfRGFGZkwzd0RRRnhFSDdvaHZoSXJHRWZtWGxFZkZsb3hpc1hzSlVF?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-18T18:41:59Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Update on Shakir Mukhamadullin injury and Oilers lineup changes",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BYlljWjdrOS1uaVEyWHJGTWx5bHpTaEREVHZBYnM5c1RDT2FEaTh5TzZFcS1yamdBMXA4TWRTS3lXNUY0STZtekc5RGJjbzJBSlRZakRCbzh6WDk2dlFSSA?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-18T18:29:07Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers top NHL revenue rankings as fan fatigue grows over increased costs",
+   "title": "Oilers top NHL revenue rankings as fan fatigue grows over costs",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb21PLWI3dEt5eENJQnBRSlFLVWdrSUgzeXdtZnNuZE1VYVJxWm80TkZsbEZNZVE0ekQ4OFg5SEhwOUtpb0xJckVscHF4eFZSZlV6eWtrWThEWkhETURXUXlFX09RZFhTOHAxeE41dXh5cGRrYi1jbFg4LUJMSll6eFlRblhfcjA3M0dKd3JfUDNmNjM0OTFIU01SMGRKVGY1OGFJQlF4N1dZSjVxQ2pmbTJKUXRrOHFSVXpsNVl6MA?oc=5",
    "source": "Sports Business Journal",
    "published": "2026-12-18T18:27:01Z",
@@ -89,76 +168,11 @@
    "via": "google"
   },
   {
-   "title": "Edmonton Oilers defeat Dallas Stars 5-1 led by Draisaitl and McDavid",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZUNQRkxCWm5yZTdMUW1CZjBFUDcyWVZrYUxIdENnTUJPc0tLMklTenJ3ajliRGcxVUdYTURUeVUyendsR3kwMFJjcU0tSE5CMGxpaHZIak00bkVyRTNpTHhQYVNCVzJKNF8yV2twZ19oQmsya1B0LVBPMlBrN21KSkpoR3Z4bC1nV215RFNaQVBDQThRSTExVmVfNDkwZW9SZ19iNENkVE0?oc=5",
-   "source": "arabcanadanews.ca",
-   "published": "2026-12-18T18:23:51Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Thoughts: Finding Matt Savoie ice time, Bowman on Brazeau, Howard, injuries, and more",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMkkydlJ5Qm9yWWRiQmxrWWwzRFlJdXNzaloxc2NvbkFWQ09iZWhjT24zRzdkTVpmajMtX0ZuNGhEZ3V3TnlieHFuRnlwNXlENVdycW9Eel9NbldwUjZYTXlFcGVnMEJiOHRpSEdEa3FSZkdaZDlibjZGREd5NGpVdE1LZUE1czRGWXRTYkhYRm9IQQ?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-18T18:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "The Day After 37.0: Pieces falling into place as Oilers wallop Stars",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWU4NGlDVUQ1cFNLdzhvUVJKWk5pTU1rYUR4UkJmYUZRMy1RaW55NV9TT3A0cXBtTWNSNVVHUVBfbVRuX0pIMXhTVF9jdWFJbWJrenliMVczSnRBYmNsOS04blNzWEh3X3NJRVZRUmJxTE9qdmtuWXNVMEhuekhNUHRoMWc?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-18T17:31:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "NHL Rumors: Matthews’ Warning, Oilers’ Plans, Sharks’ Backlash & Penguins Trades",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSUhNb3lISkNNRHpTTDFScjRBNm9kUTZ0Q1AwYUl3Z3Nlcm9CRjk3U2JRYXQyR1h0WTBGZkRhNTBtbFFReVBvOU1UTHNLMFpSNzNZck91akZUc2dxS0VUWlZ2RWZBVElRQmx1OWpPcFpLVGtYdGJ6NFFaMnBiWHJGcHdtNFEweVktU3RXS1pvNFNZSl9SeHZSWDY5STM2Wl9GS3VjcHdkc3A4bUE?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-18T17:20:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Mattias Ekholm vs. Evan Bouchard | 50/50 Faceoff",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnJhZEx0d1BkYnpkX3R5REhGNHdPYmRqUkdfTFR3cHM5TkQyZjl6ZGtaei1NakM0RjJPUmhVUjBEdnAtR1hucTZMbC1BbVRJeUpKeWZPQkNlQUZUX3hEc3BWVzdIbnpLak43QVpObll5OHBWaWdRZTRkMlRMLXpFN3dHSzNWeW5iRldFWEp2eDlBWV81Q09DeUFtMkVJX2pXdmdsNzNR?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-18T17:09:33Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Young Edmonton Oilers fan had adorable reaction after getting a puck",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfbXMwMjlHdEozU2tER0c0WVp5RHh0VUhqMHlzdEgzcDB1c0M5YXlud3BWVmxUUzQ5ZVhXUzBoOWRzajZqSVU4NUVTSUh4ZlBKWE1uQzlMa05iTDgyZW9xdXVfQ19uV182SU9naGpRWjF5MTdzYldkM0I0bjd0Zw?oc=5",
-   "source": "Daily Hive",
-   "published": "2026-12-18T16:50:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "RELEASE: Oilers bobbleheads presented by RONA featuring Hyman, McDavid & Podkolzin return",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1ltQ1p6MFJFcXJJUFFUdk0ySFFiVlVicGlsUkhtSGpNSjgwVHpwOTJUVm1sRHc2Z1I1cHVpQ3FneExYMXRIeXlpUHhkdm5UUU9KN0JxdG5YMlhtNHdnVzduamNCV3RCZ0ZMbk5sVEQyWmJnQ2JWXy1CZW5iQ3dRQ0hfN1Q3QWVXZnRhdDlLb2VMNXRyYlR4c2x1WlowQWpLNHJmRUJiOGlCR29icW03OGQ4VGZTZE45?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-18T16:30:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Player grades: Draisaitl blasts Edmonton Oilers to a win over Dallas",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUJybDlFQ1NLUGJoSEdISTluYThvcXpjTW1oOHJKUFROblVwM3RnVFpmNTY0bTFEQ2dfWEhoYVgzT0ItNlJUU1lSZFQ1V1BPekxKWFJ1cVVFa0U1QmpsQkItelZiRWF5eTdKSzRlcEMwelVWc2JIdkMtWVZqdlQ3cFhZT294Mk9FYjNoOWp4LUE3S21ESWhLQ3E5QzFyZkFjQnozdmV2bVVhLUtmWEQ4M3hIZjNmUQ?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-18T16:23:49Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Former Bruins Forward Injured During Rough Season With Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNenBEVUc2dnhRRW0tVHNMLXZ3cjlMLXYySktLaEVpMm5jV1BENXUyOFFPZnhqdEpIVFhVR1VvVkcyN1E4Q19BdGZ5UzRPQXk3LThzRGJqUTJZYVZLZVpoQy11NmdKUWNWcVRiZmlXY3o2b1UtLXVRS2l6Z05HdnJ5NXBmYzRSaUdwMVFtSzljbjVjVHhuQXUtT2tBY1Q2LW9CX054TzkxTHNSNnRoRmtYb3ZPdFlyYlRy?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-18T15:59:12Z",
-   "snippet": "",
-   "via": "google"
+   "url": "https://www.nhl.com/oilers/news/release-oilers-bobbleheads-presented-by-rona-featuring-hyman-mcdavid-podkolzin-return",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-18T15:58:16.041Z",
+   "snippet": "EDMONTON, AB – The Edmonton Oilers announced today the return of Bobblehead Nights presented by RONA to Rogers Place, featuring Vasily Podkolzin on January 15, Connor McDavid on February 17…"
   },
   {
    "title": "BLOG: Kapanen grateful for the Oilers taking a chance on him",
@@ -169,17 +183,10 @@
   },
   {
    "title": "McDavid pushes point streak to 13, Oilers defeat Stars",
-   "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026-x9763",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-18T05:19:00Z",
    "snippet": "EDMONTON -- Connor McDavid scored twice and had an assist to extend his point streak to 13 games, and the Edmonton Oilers defeated the Dallas Stars 5-1 at Rogers Place on Thursday."
-  },
-  {
-   "title": "Gotta See It: Draisaitl fires 30th goal from incredibly tough angle",
-   "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-draisaitl-fires-30th-goal-from-incredibly-tough-angle/",
-   "source": "Sportsnet",
-   "published": "2026-12-18T01:54:05Z",
-   "snippet": "Watch as Leon Draisaitl gets the puck from Evan Bouchard and fires home his 30th goal of the season against the Stars."
   },
   {
    "title": "QUICK RECAP: Oilers 5, Stars 1",
@@ -271,13 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-14T20:53:45.498Z",
    "snippet": "MONTREAL, QC – Just a boy from Borlänge who made it big. It takes a heck of a player to accomplish the incredible journey to 1,000 NHL games, and speaking frankly on Monday before reaching…"
-  },
-  {
-   "title": "Oilers rock hilarious look to honor Ekholm’s milestone",
-   "url": "https://www.nhl.com/news/edmonton-oilers-rock-hilarious-look-to-honor-ekholms-milestone",
-   "source": "NHL.com",
-   "published": "2026-12-14T19:12:00Z",
-   "snippet": "The Edmonton Oilers’ new look is growing on us. Ahead of Mattias Ekholm's 1,000th NHL game, his Oilers teammates dressed up with fake beards akin to the one Ekholm has rocked for over a…"
   }
  ]
 }
