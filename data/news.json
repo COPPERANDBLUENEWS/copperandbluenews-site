@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T21:14:08Z",
+ "updated": "2026-12-19T21:40:37Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (1)",
-  "Google News (86)"
+  "Google News (83)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -16,6 +16,13 @@
    "published": "2026-12-19T21:06:43Z",
    "snippet": "",
    "via": "google"
+  },
+  {
+   "title": "Ekholm honored for 1,000th NHL game",
+   "url": "https://www.nhl.com/news/edmonton-oilers-mattias-ekholm-honored-for-1000th-nhl-game",
+   "source": "NHL.com",
+   "published": "2026-12-19T21:02:00Z",
+   "snippet": "The Edmonton Oilers honored one of their veterans on Saturday. Before their game against the Utah Mammoth at Rogers Place, the team hosted a pregame ceremony to celebrate Mattias Ekholm…"
   },
   {
    "title": "Mammoth's Logan Cooley out vs. Oilers with lower-body injury",
@@ -89,14 +96,6 @@
    "via": "google"
   },
   {
-   "title": "Oilers’ Connor McDavid chases two major milestones amid 13-game point streak",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc0QyM2NjOGxDRnBOUEZNRkFtazN6YzlScWVmWURSNjFFWERNTV9ra2s3MEo5MHRqU1Q4dUY5WUJfTWs1ZzNrWWhoV0FwY2JsNHZFQ1dFMlhYSDdHNjBOZ3RXOW0xOUVxRmhGSVoyb0t5djk3clRWam9fdEU1VkZISVBBZXZzVVZFWmxadXJn?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-19T17:40:21Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Is The Oilers' New-Look Goaltending Picture Paying Off And Worthy Of A Stanley Cup Run?",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeEd5OWk1cFA0cXRFcU1kWGhwVndsbnZwMlhTaUw1Sjgtem1admVXREdrTVZpY0dOdkV4a01HMW5Fb1Y0OVhldVBFVTRNVnpXbV84ZExzUVNERWpKczZlSXFqZVB2YjhNd3VOOTdRM0ozSm5xN1M3NkpWYjYtNGtjR3BaU2NzV3IwczlUaTJ0YkRLWXhtQkROcFJJRk5WeHVwODVQUHMxOEFLRGQ0VDJXLVh4QVdNVXljc3JjTzhVbXNBSUI0SllF?oc=5",
    "source": "The Hockey News",
@@ -161,6 +160,14 @@
    "via": "google"
   },
   {
+   "title": "How to watch Mammoth vs. Oilers: TV channel and streaming options for December 19",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRXJFdndDNmE2MDZ5UFFfSXo2T0hTNV85M2R4T0RhNEp2U01nbkg3UnBtbG5yWjktNUpIUUFyR0NRa0NKSEZfRG5OWTlJRHJ6UFNhUU9wOXRrMkRWdllHY3drV2gxdzJ4dlVOektZQjl3N3BRT0k0cjdUdFNaTEYxOVF5N0VuNk1JS09oM3pZLTFBbEcxZ3QxQkNtNUdEdw?oc=5",
+   "source": "The New York Times",
+   "published": "2026-12-19T12:45:38Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "PRE-GAME REPORT: Oilers vs. Mammoth",
    "url": "https://www.nhl.com/oilers/news/pre-game-report-oilers-vs-mammoth-12-19-26",
    "source": "EdmontonOilers.com",
@@ -204,8 +211,8 @@
   },
   {
    "title": "McDavid pushes point streak to 13, Oilers defeat Stars",
-   "url": "https://www.nhl.com/oilers/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026-x9763",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026",
+   "source": "NHL.com",
    "published": "2026-12-18T05:19:00Z",
    "snippet": "EDMONTON -- Connor McDavid scored twice and had an assist to extend his point streak to 13 games, and the Edmonton Oilers defeated the Dallas Stars 5-1 at Rogers Place on Thursday."
   },
@@ -271,13 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-15T23:21:25.063Z",
    "snippet": "EDMONTON, AB – The Edmonton Oilers have recalled forward Matt Savoie from the Bakersfield Condors, the team announced on Tuesday. The 22-year-old has missed all of the 2026-27 season while…"
-  },
-  {
-   "title": "RELEASE: Oilers loan Viljami Marjala to Condors",
-   "url": "https://www.nhl.com/oilers/news/release-oilers-loan-viljami-marjala-to-condors",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-15T18:15:50.76Z",
-   "snippet": "EDMONTON, AB – The Edmonton Oilers have loaned forward Viljami Marjala to the AHL's Bakersfield Condors, the team announced on Tuesday. The 23-year-old made his NHL debut against the…"
   }
  ]
 }
