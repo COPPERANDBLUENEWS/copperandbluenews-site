@@ -1,19 +1,91 @@
 {
- "updated": "2026-12-19T13:34:12Z",
+ "updated": "2026-12-19T16:59:32Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (0)",
-  "Google News (88)"
+  "Google News (89)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
+   "title": "Mammoth at Oilers Game Preview: McDavid Nears 1,300 Points | Bleed Oil Blue",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE85R05FcTczSS1YSEdpbUdtaXFNbUF4VFd0RmZIMG5kZjJxOHZJMlFSLUNGRURNNWdIRGxJ?oc=5",
+   "source": "Howl.link",
+   "published": "2026-12-19T16:01:59Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton waives minor-league forward for contract termination",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzg2X3hBN2JsM0V1OGplZl9VYkVUQTRuNTRPeHZpWDNCS1NrYnZBS3QtSHNoUmdybkxMSnJyemhsNDN1WE1udFZqSEVHbEtVa2xrX2VlRmoyWFZIb1ZIZ0UwSkFCbzl3VkZoWVNDQWZQMWVuc050bkJGQkhELVczNW9OZmtWd1pFZUNrTVRfWllqQTZHUi01cWpMaWM3ZE9zZUdWRQ?oc=5",
+   "source": "ClutchPoints",
+   "published": "2026-12-19T15:57:35Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "The Edmonton Oilers and Jake Walman, and the Dallas Stars and Jason Robertson",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ2MtZEhvczA3bVlzbTVPdkN2Z3ZxLXRNV01FMU50UjhfR3BWVzM4RjRMcHF5VlIwNE5xNWQwSllUUXZjYTIzUkpYUWx5UGpJZFFBVDViR2U5bHY0QlY2MWxOclpWazBNdUh6VGxkWVdEa0hVUnh5QkdqczM1bWNrTzRsTFB1bGJfZGVNZ3JjLWRBcDVNMk1LbHJSdzUwYjN3NFZxdzBCMnh1U1JZcTBGSjNNWmxCMTNKRVJ3aE1hS3JZcmZpbk5kRTFTTVFNQzA?oc=5",
+   "source": "Yardbarker",
+   "published": "2026-12-19T15:37:43Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "7 Things to Know About New Oilers Forward Justin Brazeau",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbnREbjNtX2pmM3JySW1xaVdVMEQ5eEVqcTctX1c2MjhrSEJqN2s1a1UzeXRWZ2tEaXMxQ0Vybmt0YkFDNlJnUEtPOUxfTjJ4WHNOdktsOWthRHdWNUtuM1BCbkpIV2V2Ykk2STdjY0l1VjNJNzhZd09nM3dYLVRqa2pyS1c4amZVWVktWVBjQQ?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-19T15:35:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Mammoth vs. Oilers Line Combinations, Odds & Preview (Dec. 19)",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObU5feGxjTXlTM01lS0xfb2toN3dlME93VkFGaXU1Qjk5Ti1iS3pZeVlIQjRvV1ZpZUZTS0p3cjBKLThCb09PZHg1T1I1cWhhM2FZajMwYkJ3R05lNFkwLXZKWlZWNnF2STZyZFEybHJTa2hsaER3emZJZjQySm5HVU05aEYxeHlNa0k0TU1Sb3diUWw5bHpJeGxucGRnY3dHQUM5eVE4RFBMZi1qaXc?oc=5",
+   "source": "Inside The Rink",
+   "published": "2026-12-19T14:46:31Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers’ Naughty and Nice List for 2026-27 Season",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeW8zbXJMVTBMTWNhUGNyeUtGXzhqT0VhNXRhU2twNGdnV0NWMTBUenlXd1VDOW1UTmJNU3UxQ3VITU5ZUVdGRnlqcVlpOWg0TmdINHNaVUxVeGZZa0NrX205Y0s5Sk5XYl85aWl0Qk84RjZVdmJ6dnAwZTBJWEhQRVJ6TQ?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-19T14:05:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "A look at what the Oilers are hoping to get out of Justin Brazeau",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kX3ZKWkFmaTFBVGpOekd6VE11YkRxUmFvcjRFME1ENTB4VUFXdHB0RmFZSTlxU3FRZmJDaUw3QkV3VkRjYV9ZTnZxWWwyaXZWX2hjaVhCMC1EaUdPanJpWXpzSDRicHlQT05SQUtnc3l4M3ZRM19Odg?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-19T14:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Oilers, Kings or Kraken: Who Needs a Forward Trade Most?",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc0RQUTdqbG13bHR6RFRSZ1lkMVJBSEdVUzV3MW8wUEdnSDVPNV9jczE2ZFVYTWxiZzBwYzVIVUJzOUMtcHZuZ0dpX3d5UFFzaWdQMHBlWGxScUdlU3dDUzZfVEhweEdaTlJmTkxyaTR2b0l0QmZXdzJ3VHpESHNVSmtScW84Vm8?oc=5",
    "source": "Inside The Rink",
    "published": "2026-12-19T13:15:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers vs Utah Mammoth Prediction for 12/19/2026 - NHL Betting Tips & Pick",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcmdEYTBSYmN5NGd6Mk54eERDNXlyVnhaVGVrX3VscHViVzQwYXBzMERkNkJyWVdVblRsbXZLeU4wTUhPYzVTS1JBM1NvQWVNUzFFdEJ6dWt0cmEtYXoxQ1VFUHotX2M4YVpibFlBR2dRMHI2bWpFNW5iV2ZnWXFscXRTd1ZXOGpZTmdjTUk0RU5OckVIN2xOUjM3VmZzUm1VVlFKZWFack1jZjA?oc=5",
+   "source": "knup.com",
+   "published": "2026-12-19T13:06:17Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Mammoth vs Oilers Prediction, Pick, NHL Odds for Saturday, December 19",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQekx2TmxxWUNLbklDcFFkLUhHU0VVaGZVNXJncXV4bExTTExfSWZoc3d2UzN3WFl0LTFKeDBmLVVuMEJFRXdvc0F1by1ZekFxOEdyOTdIQ3hXaE9HTEpjN2xTdXk3U3NnYVU0X2lYV3NmWkhEMkRfdmtVazctZGQ0MV91b0x3Yk5GRUdyZWhzQQ?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-19T13:06:02Z",
    "snippet": "",
    "via": "google"
   },
@@ -26,7 +98,7 @@
    "via": "google"
   },
   {
-   "title": "What can the Edmonton Oilers do to fix the fourth line?",
+   "title": "What can the Edmonton Oilers do to fix the fourth line? - The Athletic",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcm5aYmtmS0ZPMjJIT25DZzdPZTRBR0NSc1ZZbEU0bWltQU4xVHN5cVl4WWRxVXVSSFdETWQ0ZTJRLVFKYWItaFVoYVhjOXg4aXlnbU1KeVo5SU5PTXRySHJfay00bFgtTXZSWnN3R09aVURBeTZOellpN2NJZ2U5Z2FvLVJRNFdSYmgyR2VDNlZUTmNqa1dWcWJQM01tWXdNRDlr?oc=5",
    "source": "The New York Times",
    "published": "2026-12-19T12:04:28Z",
@@ -58,7 +130,7 @@
    "via": "google"
   },
   {
-   "title": "NHL On Tap: Oilers McDavid hopes to extend point streak",
+   "title": "NHL On Tap: McDavid looks to extend point streak with Oilers",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tWkN5Sko0bGpLdnZSSjlHWVluSVVLM2dwZW9NUDkzNWN0QThPSWoyMHBDNXJyTGFSWGFzUWM5dzZlRWk5NHJUM1JSTkttOVdPWTl5SkluVWc2M3g0LXlGdkc4aDZRSmI5R29QMVJZODdKckpmckE?oc=5",
    "source": "NHL.com",
    "published": "2026-12-19T04:59:22Z",
@@ -74,14 +146,6 @@
    "via": "google"
   },
   {
-   "title": "Black & Green Notebook: Stars get a harsh reality check in Edmonton",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1QyYklaMXplWExIa1dpT2htcURlMGJiV0pURHp5N01WcHZ3MWZiclg1cko2RHJJLXlHc2hQb1BSNndzalBwazdrQkJ1SVNoOXZPQmVRaWd3MWVZNUt4aTJnOEU3UU9Pd0Q1QVB2UnJleHdseVZFTF9IRmFpZkQ3RWxlUjM2RVJ4TEdoZUtYVWthTm45U3c?oc=5",
-   "source": "Blackout Dallas",
-   "published": "2026-12-19T04:38:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Fun facts about the Edmonton Oilers' latest trade acquisition Justin Brazeau",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYjZTcUo1SVdrZFJvdmIxNDdmaklXVDl2TG1leWtGVGJ3SS04LUpSWkJDcTF2N0pyMXJrY0RIaE1ITXliTWFIczdOQURiVjN3Nlo1ZFBWT1hkV2tkYk9wR3E2cUZZSDFIQ1NaandHTEpnZGs0OXRxRTVRLUhyalEyUndxSFd2WW5HX0dDaTU5RHN5eVlwdXhIWm5ITF8zZVRTMXVkMlprcGVqcG9GdE82RQ?oc=5",
    "source": "Oil On Whyte",
@@ -90,68 +154,11 @@
    "via": "google"
   },
   {
-   "title": "Larkin has three points, Canadiens top Oilers 4-1 to snap Edmonton's win streak",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQQ3VscDJKYXQ5TEpHTXhvVTNJS250NWpFOWp0bWhLQUE3aWlRbnpzdk1ETUdkcU5lX2lmRlcyR2Z3ZGNDS094TzhhLWhnVzBJVGMxcU4wOXJwNWVaa1l1Rl9VQTI3UnZyVUx4Y0htdW9IYU5VYTRNM0k2N1p0U3pCZ1RBY0lqOElKeG1aQ2lFR2xXNWtTd3lVQnp0VklWUmpZZE15QWxISFZUTFN4VDNqV0xLOFlNQWZNeXFzZW0xaUdINUZzdU1ReDhaSjZHa0JIS2gtcjVOWWFSVHg2Tm8tSWFzR0ZyUEdndGlKZEYzeTlMRUN2ckQ1UWR0dU12NGFiY3o3MnA3OXJ1cTA?oc=5",
-   "source": "New Castle News",
-   "published": "2026-12-19T04:15:11Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Jason Strudwick unpacks what makes Connor McDavid the defenseman's nightmare",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVRCVmRkdmR0LXZ5M0kzcDFGZU5qT2wwS18yaDZ3dHFsM3VwdnRjREthQ3p0QmM3N0VqSUJuZTZwQTh3WTM4Sjh1UUdFbEY1a0tPNmNPMndVamo4SGxvRU83VUYzTTZ5ZXI4ZDBxLWJ5TVBBVFVLbXBZVldwMXpqTWY2NktpSm5SV2RlaFBuYndzYVRqb0JVX2NaYy1SWnpCeFFURkJuSjVuVm56dFBCREFB?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-19T03:54:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Where Does Evan Bouchard Already Rank Among The Greatest Oilers Defencemen?",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbHItU2xTTEdnUUlnaFBJNlBtV21KcGRCZ1dtRFp2TkNDbTNLZjJLRjZhS0JGOElZNHd0LUpwUVdjZHlKWnlXN2JFM21WYkp6S294bjlQMW5yMWMtTzk3cnhYTkhDOC1DOVlZZG55c2xhVGgyTHRGVm5nMFNablk4OXBpSHJaT1RuaXdncTN4STcwRXdjVGdzbmdXaHJvaUpRbEVVamFjXzIzczM3eUdQZ1JJZUZXLTJfMTJqRFFfbk1Kd2NBS181ZHVSSFQ?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-19T03:39:12Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "PRE-GAME REPORT: Oilers vs. Mammoth",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtNjN5djFWczN5a1FrRm5sVHhuempFVjhLX21RZ0ZjbmZsbGZDUjJmSWRQa1dyNTk0Vng2Tno5YV9uUFI0NFZwQkl2OF81LUxTTUJpTjR1RnpiNGtxQUJmMGlnMmNQTWxSUHJyU0VZOGxNNXZOeHl1MW5Hb0prQ1k?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-19T01:38:48Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Terminate Eduards Tralmaks’ Contract",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTDluUlMyY1lFZURMRFlOWDRYaUdrSjBqeUptQmJrM19PMWxnVU1wWHVLUjRXQ2oxT1BRTXJ5RTF0ZTY1RHZJZGdvWU9zRHZnSTY5Tk9LNVRMNGU2bDNJV21tWWtmTGUtRXJGTFgzdHdtSjdpdUt3dmdZU2xjQ09RNjVrNWZwOHlxM2ZHdFlMTHlOdXM5V3M2dzhuRkFXV001UlVzbGdjTmVYWFEwaGVOWVdkc1l6bXZUS1FuQ3MzZmEyUQ?oc=5",
-   "source": "Pro Hockey Rumors",
-   "published": "2026-12-19T01:37:46Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Leaving on a Jet Plane...with the Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUxadmlrNXNER3Zkc012SW5aSUswUllEUmJEUEJkZmxZcjFlVXFNenA4RTR1a183RHNSWXg4Y3FKakctMUU0cGZJUFFIdVhPMnpfWnhENWpkMVJLTnRtOVlYNTd2T1h6ZXdkMVJwVElZMm82dHJGbHlzVHhVaEM5RHVqcTA2M0ZGUk8xNTNGWmZadw?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-19T01:09:02Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "‘Captured the hearts of Oil Country’: Oilers fan wins hearts with jubilant jumbotron celebration",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa0hFQ1JVNnR5bGxRZVY0QmRtSWRVQnNJOXhyR2o0Q19UVWtyQUdtanZjcWNmdlJTUkFYLThEdExRZ3JXSWF4WGQ2V0xqTnI2X2dkU0VtbWItMzRLaFFYbTR1bmMxNEZyaU03UXlOeURUT2hnWTR1SVJoWXg0RlBibEF1QkdmNG5UeFFCNzNfdjdqbW9ERHFfMUVNbFRmZ3MwMWotRUlTUGt5NUhrUjVhWkFoQ0pldmN2LWNMUktlMWJKRXhiZWY4NkFsV3BLU00?oc=5",
-   "source": "CTV News",
-   "published": "2026-12-18T23:29:36Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Prospect Update: Rudolfs Berzkalns, Caden Harvey lead surging 2026 draft class",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjR0TWNjUDI3NWhJTmlqVUtEeVBOREN2NVVvZG1BcENQN0Vzbm8yYW5WN19sM3dYMEhNLXBJakpuNUpuSXdGMm9aMlM4dm1vbEJQcG1ZdHZ0anEzeEF4azJUWU5DSXY3SzJ2VC1ZREZ0UVNSOEtNX3phWFF4WkdLWG5mQXJKMlFDOUNaNUFIVUNsNFNxY3lMWlZIdw?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-18T23:00:00Z",
-   "snippet": "",
-   "via": "google"
+   "url": "https://www.nhl.com/oilers/news/pre-game-report-oilers-vs-mammoth-12-19-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-19T01:21:53.478Z",
+   "snippet": "The Edmonton Oilers face off against the Utah Mammoth in a matinée matchup at Rogers Place on Saturday. You can watch the game live on Sportsnet at 2:30 PM MT or listen on the Oilers Radio…"
   },
   {
    "title": "Short Shifts Power Rankings: December 18",
@@ -190,8 +197,8 @@
   },
   {
    "title": "McDavid pushes point streak to 13, Oilers defeat Stars",
-   "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026-x9763",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-18T05:19:00Z",
    "snippet": "EDMONTON -- Connor McDavid scored twice and had an assist to extend his point streak to 13 games, and the Edmonton Oilers defeated the Dallas Stars 5-1 at Rogers Place on Thursday."
   },
@@ -271,13 +278,6 @@
    "source": "NHL.com",
    "published": "2026-12-15T04:58:00Z",
    "snippet": "MONTREAL -- Dylan Larkin scored in his fourth straight game and had two assists, and the Montreal Canadiens ended the Edmonton Oilers’ seven-game winning streak with a 4-1 victory at Bell…"
-  },
-  {
-   "title": "QUICK RECAP: Canadiens 4, Oilers 1",
-   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-at-canadiens-12-14-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-15T00:43:30.106Z",
-   "snippet": "MONTREAL, QC – Finalement, ce n’était pas écrit. Translation: Ultimately, it wasn’t meant to be. Connor McDavid extend his point streak to 12 games with a goal, but the Edmonton Oilers had…"
   }
  ]
 }
