@@ -260,10 +260,10 @@
   },
   "status": "Confirmed",
   "backup": {
-   "id": 8477465,
+   "id": null,
    "name": "Tristan Jarry",
    "num": 35,
-   "pos": "G"
+   "pos": null
   },
   "note": "Levi will start vs. Anaheim on Sunday. "
  },
@@ -467,5 +467,5 @@
    "note": null
   }
  },
- "updated": "2026-12-20T17:17:51Z"
+ "updated": "2026-12-20T21:33:02Z"
 }
