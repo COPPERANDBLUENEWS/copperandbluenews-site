@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T19:14:37Z",
+ "updated": "2026-12-20T20:17:28Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (4)",
-  "Google News (85)"
+  "Google News (84)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -11,9 +11,25 @@
  "items": [
   {
    "title": "‘Real positive’: Promising news on injured top-line Edmonton Oilers forward",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVm1OeVd5ZlVJbHEzbk9QWGt0SGo4MlM5MTVXNG12X2ZrcklfWmpZRzljZ3ZRTXhKSkF5SFZXQzJFV2RacklqT2twZDNfSGpBYXdpNG5FYUttQUJHVWtCbVJDVV95VnoyV1FzVkloUHVQcmhiVGRmU2ZwZVVZT2JpREpoMEczWTNuQ2EtQXlwT2hWTnpRaDNNQWxZQVRNZkdicUdmNmt4MHUwWFliR1EwLVdNT2duMEVibUxaNEZRNmpBQ1dFZWV3?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-20T19:10:06Z",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU1FoeEd4TWl0WFFROFFIcTRmLUpVRnU0dVlaTjFxcnBUQVRiOGl1WEp4TWJHYVc5NWZfT29jOWhyd3hQejlkRXhDbW1lbjg1RmlMdnJ6Y3VYQ2w2Y0RBemVVZEJkMENHQWoyYlRXQThiRlVzNFFRc3dGcVN1M1FpNUVpNTNiekV2bVlCUEpxRl9qYVJGRTAzb0RBd3pYYmZ4QTItNE5NY083YlljWGN5TS1FWC01bllD?oc=5",
+   "source": "Telegraph-Journal",
+   "published": "2026-12-20T19:35:39Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Promising update on Zach Hyman injury recovery and his return to the Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85OHBVUUx3RnJvM2Y2M2NLRmVNdjBqcFBkeHhKLVVyRVpLbkhrWnhhV011NGFuR2lMazJxZUEzbnZBaW9KaWNnOWpyNnhaN2RCaVNsaWlZS3NBQXNUV2N0Uw?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-20T19:31:17Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "McDavid scores in OT to push Oilers past Mammoth 3-2",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0I5ZnhJN2FlY29TUFVOYXFrMS1yZUVDYjFXOHV1V3RPem5wUU9nOVlyMXkwUlktLTRsNWMxNUFnRWZBOFVDZ0RUMmFBQWpqOG10c1ZCcGxhalhkNUdGVFdKZWtzMFpsN1F4OUxOLXBmUjdsRzNROUkzcVNRUmZoZWNRTWxkTklfM2xFWlU1S2NSYkdaMUtMVFhNeHBvc3NHRlNjNGJzVQ?oc=5",
+   "source": "KMYU",
+   "published": "2026-12-20T19:17:44Z",
    "snippet": "",
    "via": "google"
   },
@@ -26,10 +42,26 @@
    "via": "google"
   },
   {
+   "title": "Pre-Scout: Oilers in festive mood welcoming their Grinch (Ducks) before Christmas break",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTnA2eTdtWmtKTEI0UWtSZ2pSanJKU3RGeUhKdTk1TmszWC1ienpST3NET2h3VXhwYVdUQmloc2dLb2tTR0o5TlNsMmZ1NTRxaFBpQW9sUlVxWGRnbHZWWGJPbU5nUTZhalBta2RDVGVXQUVTcFVXT2RhOElGQklPRw?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-20T18:54:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers superstar Connor McDavid’s ridiculous scoring feat not seen since Mario Lemieux",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSWM3Qk9HTzB1eWNnbGtLVE5XZExqb3FWVjNzRzhMMTZHZjZGUk1pejV1bHNNU3ZfSmRwNjNvTTM0T1ZwOUZ3TmJ2Z0FzUHd5WGpaVDB6MThRcjRoTTRUZ2ROcUNMdlk3cEFjQ3FZWG84MEFYdThCaERNOHFaZzAxOGg3MHJTaENfUFJHd3pjU1dnMkNPcXdvU040NnRubWd3VHhGYTlGZFBmY0Qwcm9hRXVUZGtHcnRwa29hUDhwaEhUZw?oc=5",
+   "source": "ClutchPoints",
+   "published": "2026-12-20T18:36:11Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "PROJECTED LINEUP: Oilers vs. Ducks",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1QmRnVXNraTNCUERGN0NXbFhod29nRzZBNGNIdU5rZVJtYkxGM3A2Tjg5WmZaUXpfaUFVZ1lJclFCbkZtaTRfWExCMktvbXdaSGY4RDdveThzbVRKMXoyMVZDNlRLS2RRZDE2UUoza2hKWU55WFhWN0xVQlZCQQ?oc=5",
    "source": "NHL.com",
-   "published": "2026-12-20T18:43:58Z",
+   "published": "2026-12-20T18:33:45Z",
    "snippet": "",
    "via": "google"
   },
@@ -73,18 +105,18 @@
    "via": "google"
   },
   {
-   "title": "In Just 832 Games, Connor McDavid Rewrites Edmonton Oilers History Books Again",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdWtjQVlmZTdaemRMZllrQ25LMEFmWFVaM0ZIM0ZqVG9obDVQQkt3RzJPNG54THVscHBmTmItRFViRURrYUplUS1KVkhqcEdMZVpqVHdELTZiNUQ0ek81b09VdjY4Vm5fM051MDdidEZZY3RpUWVfbXNsdjBaWUhDRnBHdjFQR1l4ZWVfMG1FMzY4RHhoSVY5R19meVNRVHJDX002V3FwSmIwUWlWQXNBTUtjVHp0V3JW?oc=5",
-   "source": "NDTV Sports",
-   "published": "2026-12-20T16:44:25Z",
+   "title": "How to watch Ducks vs. Oilers: TV channel and streaming options for December 20",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTgxUlFteU9UZEw1T3I3cTRtNDNVdG92Z296b2J4Y1RGX0JneG1ZOTh4UGlITnQzSHV2X2NJblp5T1AzU2VNMUZWaGktNWVfUVMtZk8yOWVyTzdCM3ZPbk5ubU1qdDJZMER0bWZ6X1FnclB2RkFtYlhVUWozVHVLWktnaHhsSnpDNHM5ZUZFQWlRUzd6ekJObG5RVQ?oc=5",
+   "source": "The New York Times",
+   "published": "2026-12-20T16:47:20Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Pre-Scout: Oilers in festive mood welcoming their Grinch (Ducks) before Christmas break",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTnA2eTdtWmtKTEI0UWtSZ2pSanJKU3RGeUhKdTk1TmszWC1ienpST3NET2h3VXhwYVdUQmloc2dLb2tTR0o5TlNsMmZ1NTRxaFBpQW9sUlVxWGRnbHZWWGJPbU5nUTZhalBta2RDVGVXQUVTcFVXT2RhOElGQklPRw?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-20T16:23:00Z",
+   "title": "In Just 832 Games, Connor McDavid Rewrites Edmonton Oilers History Books Again",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdWtjQVlmZTdaemRMZllrQ25LMEFmWFVaM0ZIM0ZqVG9obDVQQkt3RzJPNG54THVscHBmTmItRFViRURrYUplUS1KVkhqcEdMZVpqVHdELTZiNUQ0ek81b09VdjY4Vm5fM051MDdidEZZY3RpUWVfbXNsdjBaWUhDRnBHdjFQR1l4ZWVfMG1FMzY4RHhoSVY5R19meVNRVHJDX002V3FwSmIwUWlWQXNBTUtjVHp0V3JW?oc=5",
+   "source": "NDTV Sports",
+   "published": "2026-12-20T16:44:25Z",
    "snippet": "",
    "via": "google"
   },
@@ -129,43 +161,11 @@
    "via": "google"
   },
   {
-   "title": "PREVIEW: Oilers vs. Ducks | Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zOU9ZcEpQQVhjQ1ptZFJmQjZiMXZrWVdKU2VEZi1rcENWTHBNMlNuYTJUQ1pBM0FSRUtMV3pfX3hOQUdsazVnYTc4OEZsbEp3dDQ1RFhsNk00a3RPZV9PY1FyS21oWW5ZZTQ4eVlFbHVaZw?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-20T14:57:56Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "PREVIEW: Oilers vs. Ducks",
    "url": "https://www.nhl.com/oilers/news/preview-oilers-vs-ducks-12-20-26",
    "source": "EdmontonOilers.com",
    "published": "2026-12-20T14:39:01.106Z",
    "snippet": "The Edmonton Oilers close out their schedule before the holiday break with the second of a back-to-back against the Anaheim Ducks on Sunday at Rogers Place. You can watch the game live on…"
-  },
-  {
-   "title": "A preview of the Edmonton Oilers prospects at the 2027 World Junior Championships",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM1ROOFlvMnp3OVZSTzh4bWFlN0F4dWFjWGFldzJmTUpZcW1UOThFQjRqNUdoeF90TWZ2NzZSYlRIRGhwTkVFa1NMYllpSE9Gckk4cXNUMWhLa1VRU0V3NEVLQWo4NDFpd3JGRDQ5TjhCVU05RXdNWW5UY1V1YWpWcmxVUXNNWjM4VUU2WTdKQll3MGlLVTJVWmo5S09haTNXQi16WjRDbnFRd1lwOUhUTzJYTmM?oc=5",
-   "source": "The Oil Rig",
-   "published": "2026-12-20T14:33:29Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Evaluating Edmonton Oilers prospects who could fill team needs this season - The Athletic",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWmhQeUpERHhtZ0tpM0dGUnVHczlUMmM3NEhPTXVucXQwZ0VVTzJJdkItMlFjRjBGUVo0clVvdzdDMlBhaWNOYXdzaWREX0sxY3FwaDM0elV5bl9uaHQwR1NOYlFYSVM5MWhTTkVmRmFWZ2RWLWZhRzIzZUszb0Nhai12WGRKa2Y5bnlEcWF3SUw?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-20T14:00:55Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Week Ahead: Schedule & Storylines – Savoie Returned, Brazeau Trade, & More",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMUFyOU1rR3MyUW9YQUpJbnpjNkdyRENzT2xyVFhQYi1PeFRBeWV4SjBScU1JUmt1QWtGbTFSakFkQkcwejlyZnFNZ1JZeTROUHdZRk84LWNPNWhMajYxWVVINFJROXNKZ0h2QU9MZUtSaG5CRGU2S0RTc19ZWFQ2N0xIdDIybHVBSGVNMFJLRU1JNnBSM0JBTGZoMnJlV1lEa0tsbg?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-20T13:45:00Z",
-   "snippet": "",
-   "via": "google"
   },
   {
    "title": "Oilers’ McDavid showcases continued growth on another milestone night",
