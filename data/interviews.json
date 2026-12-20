@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:01:45Z",
+ "updated": "2026-12-20T04:54:32Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,10 +12,11 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
-  "rss (5)",
-  "uploads playlist (49)"
+  "uploads playlist (48)"
  ],
- "errors": [],
+ "errors": [
+  "rss: HTTP Error 503: Service Unavailable"
+ ],
  "videos": [
   {
    "id": "qufmnC6TfuU",
@@ -50,6 +51,18 @@
    "thumbnail": "https://i.ytimg.com/vi/DqKT4L0UJG8/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=DqKT4L0UJG8",
    "embed": "https://www.youtube-nocookie.com/embed/DqKT4L0UJG8",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "t_rhOMhMZEs",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Mike Babcock 12.19.26",
+   "published": "2026-12-19T18:00:00Z",
+   "publishedSource": "title",
+   "thumbnail": "https://i.ytimg.com/vi/t_rhOMhMZEs/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=t_rhOMhMZEs",
+   "embed": "https://www.youtube-nocookie.com/embed/t_rhOMhMZEs",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   },
@@ -770,18 +783,6 @@
    "thumbnail": "https://i.ytimg.com/vi/5SPUnXjv6Kk/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=5SPUnXjv6Kk",
    "embed": "https://www.youtube-nocookie.com/embed/5SPUnXjv6Kk",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "zynvB8Posfk",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Mike Babcock 11.28.26",
-   "published": "2026-11-29T06:10:53Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/zynvB8Posfk/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=zynvB8Posfk",
-   "embed": "https://www.youtube-nocookie.com/embed/zynvB8Posfk",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }
