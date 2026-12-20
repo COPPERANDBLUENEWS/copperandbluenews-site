@@ -1,19 +1,19 @@
 {
  "game": {
-  "id": 2026020569,
-  "startTimeUTC": "2026-12-19T20:30:00Z",
-  "gameDate": "2026-12-19",
-  "state": "OFF",
+  "id": 2026020583,
+  "startTimeUTC": "2026-12-21T00:00:00Z",
+  "gameDate": "2026-12-20",
+  "state": "FUT",
   "home": true,
   "venue": "Rogers Place",
   "opponent": {
-   "abbrev": "UTA",
-   "name": "Mammoth",
-   "place": "Utah"
+   "abbrev": "ANA",
+   "name": "Ducks",
+   "place": "Anaheim"
   },
-  "puckDropPT": "Sat Dec 19, 1:30 PM PT"
+  "puckDropPT": "Sun Dec 20, 5 PM PT"
  },
- "status": "Confirmed",
+ "status": "Projected",
  "forwards": [
   [
    {
@@ -236,15 +236,8 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Dressed players and starting goalie are official (NHL game sheet). Line combinations are DailyFaceoff's; the NHL doesn't publish lines."
- ],
+ "notes": [],
  "sources": [
-  {
-   "name": "NHL.com Gamecenter",
-   "url": "https://www.nhl.com/gamecenter/2026020569",
-   "what": "official dressed lineup"
-  },
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
@@ -254,22 +247,22 @@
   },
   {
    "name": "DailyFaceoff",
-   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-19",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-20",
    "what": "starting goalie"
   }
  ],
  "goalie": {
   "starter": {
-   "id": 8477465,
-   "name": "Tristan Jarry",
-   "num": 35,
-   "pos": "G"
-  },
-  "status": "Confirmed",
-  "backup": {
    "id": 8482221,
    "name": "Devon Levi",
    "num": 27,
+   "pos": "G"
+  },
+  "status": "Unconfirmed",
+  "backup": {
+   "id": 8477465,
+   "name": "Tristan Jarry",
+   "num": 35,
    "pos": "G"
   },
   "note": null
@@ -289,88 +282,88 @@
   }
  ],
  "opponent": {
-  "abbrev": "UTA",
-  "name": "Mammoth",
-  "place": "Utah",
-  "status": "Confirmed",
+  "abbrev": "ANA",
+  "name": "Ducks",
+  "place": "Anaheim",
+  "status": "Projected",
   "forwards": [
    [
     {
-     "id": 8485594,
-     "name": "Yegor Borikov",
-     "num": 65,
+     "id": 8484238,
+     "name": "Anton Wahlberg",
+     "num": 24,
      "pos": "LW"
     },
     {
-     "id": 8477951,
-     "name": "Nick Schmaltz",
-     "num": 8,
+     "id": 8484153,
+     "name": "Leo Carlsson",
+     "num": 91,
      "pos": "C"
     },
     {
-     "id": 8479343,
-     "name": "Clayton Keller",
-     "num": 9,
+     "id": 8483445,
+     "name": "Cutter Gauthier",
+     "num": 61,
      "pos": "RW"
     }
    ],
    [
     {
-     "id": 8475314,
-     "name": "Anders Lee",
-     "num": 72,
+     "id": 8473986,
+     "name": "Alex Killorn",
+     "num": 17,
      "pos": "LW"
     },
     {
-     "id": 8476389,
-     "name": "Vincent Trocheck",
-     "num": 16,
+     "id": 8475798,
+     "name": "Mikael Granlund",
+     "num": 64,
      "pos": "C"
     },
     {
-     "id": 8482699,
-     "name": "Dylan Guenther",
-     "num": 11,
+     "id": 8484762,
+     "name": "Beckett Sennecke",
+     "num": 45,
      "pos": "RW"
     }
    ],
    [
     {
-     "id": 8480855,
-     "name": "Jack McBain",
-     "num": 22,
+     "id": 8484201,
+     "name": "Nico Myatovic",
+     "num": 48,
      "pos": "LW"
     },
     {
-     "id": 8480849,
-     "name": "Barrett Hayton",
-     "num": 27,
+     "id": 8480068,
+     "name": "Ryan Poehling",
+     "num": 25,
      "pos": "C"
     },
     {
-     "id": 8478474,
-     "name": "Lawson Crouse",
-     "num": 67,
+     "id": 8481538,
+     "name": "Judd Caulfield",
+     "num": 28,
      "pos": "RW"
     }
    ],
    [
     {
-     "id": 8477070,
-     "name": "Liam O'Brien",
-     "num": 38,
+     "id": 8478421,
+     "name": "A.J. Greer",
+     "num": 18,
      "pos": "LW"
     },
     {
-     "id": 8478831,
-     "name": "Kevin Stenlund",
-     "num": 82,
+     "id": 8481754,
+     "name": "Nikita Nesterenko",
+     "num": 13,
      "pos": "C"
     },
     {
-     "id": 8479977,
-     "name": "Kailer Yamamoto",
-     "num": 56,
+     "id": 8482118,
+     "name": "Sam Colangelo",
+     "num": 12,
      "pos": "RW"
     }
    ]
@@ -378,99 +371,101 @@
   "defence": [
    [
     {
-     "id": 8479410,
-     "name": "Mikhail Sergachev",
+     "id": 8481605,
+     "name": "Jackson LaCombe",
+     "num": 2,
+     "pos": "LD"
+    },
+    {
+     "id": 8482178,
+     "name": "Ian Moore",
+     "num": 3,
+     "pos": "RD"
+    }
+   ],
+   [
+    {
+     "id": 8484859,
+     "name": "Stian Solberg",
+     "num": 50,
+     "pos": "LD"
+    },
+    {
+     "id": 8483482,
+     "name": "Tristan Luneau",
+     "num": 67,
+     "pos": "RD"
+    }
+   ],
+   [
+    {
+     "id": 8483490,
+     "name": "Pavel Mintyukov",
      "num": 98,
      "pos": "LD"
     },
     {
-     "id": 8479369,
-     "name": "Andrew Peeke",
-     "num": 20,
-     "pos": "RD"
-    }
-   ],
-   [
-    {
-     "id": 8484386,
-     "name": "Dmitri Simashev",
-     "num": 26,
-     "pos": "LD"
-    },
-    {
-     "id": 8477346,
-     "name": "MacKenzie Weegar",
-     "num": 52,
-     "pos": "RD"
-    }
-   ],
-   [
-    {
-     "id": 8477220,
-     "name": "Nate Schmidt",
-     "num": 88,
-     "pos": "LD"
-    },
-    {
-     "id": 8478507,
-     "name": "John Marino",
-     "num": 6,
+     "id": 8481563,
+     "name": "Drew Helleson",
+     "num": 14,
      "pos": "RD"
     }
    ]
   ],
   "injured": [
    {
-    "id": 8479619,
-    "name": "Michael Carcone",
-    "num": 53,
-    "pos": "LW",
+    "id": 8485512,
+    "name": "Tim Washe",
+    "num": 42,
+    "pos": "C",
+    "status": "IR"
+   },
+   {
+    "id": 8478873,
+    "name": "Troy Terry",
+    "num": 19,
+    "pos": "RW",
     "status": "Out"
    },
    {
-    "id": 8483431,
-    "name": "Logan Cooley",
-    "num": 92,
-    "pos": "C",
-    "status": "Day-to-day"
+    "id": 8482408,
+    "name": "Jeff Malott",
+    "num": 39,
+    "pos": "LW",
+    "status": "IR"
    }
   ],
   "notes": [],
   "sources": [
    {
-    "name": "NHL.com Gamecenter",
-    "url": "https://www.nhl.com/gamecenter/2026020569",
-    "what": "official dressed lineup"
-   },
-   {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
+    "url": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations",
     "what": "line combinations",
-    "basis": "Utah Mammoth",
-    "updatedAt": "2026-12-19T20:13:54.209Z"
+    "basis": "Last Game (2026-12-18)",
+    "updatedAt": "2026-12-19T16:25:18.853Z"
    },
    {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-19",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-20",
     "what": "starting goalie"
    }
   ],
   "goalie": {
    "starter": {
-    "id": 8478872,
-    "name": "Karel Vejmelka",
-    "num": 70,
+    "id": 8478024,
+    "name": "Ville Husso",
+    "num": 33,
     "pos": "G"
    },
-   "status": "Confirmed",
+   "status": "Unconfirmed",
    "backup": {
-    "id": 8482657,
-    "name": "Sebastian Cossa",
-    "num": 33,
+    "id": 8480843,
+    "name": "Lukas Dostal",
+    "num": 1,
     "pos": "G"
    },
    "note": null
   }
  },
- "updated": "2026-12-19T23:52:32Z"
+ "updated": "2026-12-20T05:38:04Z"
 }
