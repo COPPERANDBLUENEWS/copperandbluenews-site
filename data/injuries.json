@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T16:18:47Z",
+ "updated": "2026-12-20T17:17:47Z",
  "basis": {
   "name": "NHL.com projected lineups",
-  "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-preview-december-19-2026",
-  "date": "2026-12-18",
-  "title": "Mammoth at Oilers projected lineups"
+  "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026",
+  "date": "2026-12-20",
+  "title": "Ducks at Oilers projected lineups"
  },
  "players": [
   {
@@ -13,12 +13,12 @@
    "injury": "knee",
    "status": "Out",
    "expectedReturn": "\"Maybe December\" (Babcock, Sep 29)",
-   "updated": "2026-12-18",
+   "updated": "2026-12-20",
    "sources": [
     {
      "name": "NHL.com",
-     "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-preview-december-19-2026",
-     "date": "2026-12-18"
+     "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026",
+     "date": "2026-12-20"
     },
     {
      "name": "Edmonton Journal",
@@ -26,7 +26,7 @@
      "date": "2026-09-29"
     }
    ],
-   "note": "Emberson will replace Mukhamadullin, a defenseman who is day to day after leaving during a 5-1 win against the Dallas Stars on Thursday. **Oilers projected lineup** Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins --…"
+   "note": null
   },
   {
    "name": "Trent Frederic",
@@ -34,15 +34,15 @@
    "injury": "upper body",
    "status": "Out",
    "expectedReturn": null,
-   "updated": "2026-12-18",
+   "updated": "2026-12-20",
    "sources": [
     {
      "name": "NHL.com",
-     "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-preview-december-19-2026",
-     "date": "2026-12-18"
+     "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026",
+     "date": "2026-12-20"
     }
    ],
-   "note": "Emberson will replace Mukhamadullin, a defenseman who is day to day after leaving during a 5-1 win against the Dallas Stars on Thursday. **Oilers projected lineup** Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins --…"
+   "note": null
   },
   {
    "name": "Zach Hyman",
@@ -50,12 +50,12 @@
    "injury": "migraine",
    "status": "IR",
    "expectedReturn": null,
-   "updated": "2026-12-18",
+   "updated": "2026-12-20",
    "sources": [
     {
      "name": "NHL.com",
-     "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-preview-december-19-2026",
-     "date": "2026-12-18"
+     "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026",
+     "date": "2026-12-20"
     },
     {
      "name": "EdmontonOilers.com",
@@ -63,7 +63,7 @@
      "date": "2026-10-28"
     }
    ],
-   "note": "Emberson will replace Mukhamadullin, a defenseman who is day to day after leaving during a 5-1 win against the Dallas Stars on Thursday. **Oilers projected lineup** Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins --…"
+   "note": null
   },
   {
    "name": "Filip Hallander",
@@ -71,15 +71,15 @@
    "injury": "knee",
    "status": "Out",
    "expectedReturn": null,
-   "updated": "2026-12-18",
+   "updated": "2026-12-20",
    "sources": [
     {
      "name": "NHL.com",
-     "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-preview-december-19-2026",
-     "date": "2026-12-18"
+     "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026",
+     "date": "2026-12-20"
     }
    ],
-   "note": "Emberson will replace Mukhamadullin, a defenseman who is day to day after leaving during a 5-1 win against the Dallas Stars on Thursday. **Oilers projected lineup** Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins --…"
+   "note": null
   },
   {
    "name": "Shakir Mukhamadullin",
@@ -87,15 +87,15 @@
    "injury": "undisclosed",
    "status": "Out",
    "expectedReturn": null,
-   "updated": "2026-12-18",
+   "updated": "2026-12-20",
    "sources": [
     {
      "name": "NHL.com",
-     "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-preview-december-19-2026",
-     "date": "2026-12-18"
+     "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026",
+     "date": "2026-12-20"
     }
    ],
-   "note": "Emberson will replace Mukhamadullin, a defenseman who is day to day after leaving during a 5-1 win against the Dallas Stars on Thursday. **Oilers projected lineup** Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins --…"
+   "note": null
   }
  ]
 }
