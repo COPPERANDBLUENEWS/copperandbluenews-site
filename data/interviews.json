@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:54:32Z",
+ "updated": "2026-12-20T11:09:15Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,12 +12,35 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
+  "rss (6)",
   "uploads playlist (48)"
  ],
- "errors": [
-  "rss: HTTP Error 503: Service Unavailable"
- ],
+ "errors": [],
  "videos": [
+  {
+   "id": "t_rhOMhMZEs",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Mike Babcock 12.19.26",
+   "published": "2026-12-20T00:02:34Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/t_rhOMhMZEs/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=t_rhOMhMZEs",
+   "embed": "https://www.youtube-nocookie.com/embed/t_rhOMhMZEs",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "DqKT4L0UJG8",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Tristan Jarry 12.19.26",
+   "published": "2026-12-19T23:59:54Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/DqKT4L0UJG8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=DqKT4L0UJG8",
+   "embed": "https://www.youtube-nocookie.com/embed/DqKT4L0UJG8",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "qufmnC6TfuU",
    "type": "Post-Raw",
@@ -39,30 +62,6 @@
    "thumbnail": "https://i.ytimg.com/vi/q0J3s54a9jo/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=q0J3s54a9jo",
    "embed": "https://www.youtube-nocookie.com/embed/q0J3s54a9jo",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "DqKT4L0UJG8",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Tristan Jarry 12.19.26",
-   "published": "2026-12-19T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/DqKT4L0UJG8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=DqKT4L0UJG8",
-   "embed": "https://www.youtube-nocookie.com/embed/DqKT4L0UJG8",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "t_rhOMhMZEs",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Mike Babcock 12.19.26",
-   "published": "2026-12-19T18:00:00Z",
-   "publishedSource": "title",
-   "thumbnail": "https://i.ytimg.com/vi/t_rhOMhMZEs/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=t_rhOMhMZEs",
-   "embed": "https://www.youtube-nocookie.com/embed/t_rhOMhMZEs",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   },
