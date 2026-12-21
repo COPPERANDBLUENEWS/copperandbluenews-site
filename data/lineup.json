@@ -236,14 +236,16 @@
    "status": "Out"
   }
  ],
- "notes": [],
+ "notes": [
+  "Projection is based on the Last Game (2026-12-20) lineup until morning skate or practice updates."
+ ],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Edmonton Oilers",
-   "updatedAt": "2026-12-21T00:25:44.090Z"
+   "basis": "Last Game (2026-12-20)",
+   "updatedAt": "2026-12-21T15:43:08.827Z"
   },
   {
    "name": "DailyFaceoff",
@@ -467,5 +469,5 @@
    "note": null
   }
  },
- "updated": "2026-12-21T15:06:28Z"
+ "updated": "2026-12-21T16:11:43Z"
 }

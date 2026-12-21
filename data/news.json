@@ -1,27 +1,171 @@
 {
- "updated": "2026-12-21T15:06:24Z",
+ "updated": "2026-12-21T16:11:38Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (4)"
+  "Sportsnet (4)",
+  "Google News (89)"
  ],
  "errors": [
-  "Edmonton Journal: syntax error: line 1, column 0",
-  "Google News: HTTP Error 429: Too Many Requests"
+  "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Mike Babcock Experience transforming Edmonton Oilers into an NHL force",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYm54VUtscjYwTXA0akZ2TFZMLTJySnJ2dnZOa09OV3NkbDVLVGpFSjU1YkZhR1BUcnlxbXZ2NDJuZjJaY0syald1LWpQWGJxblhTbUZlOEVMcWhFemxuSUhNdTRLUXFCU0E5MzcyN1RyUlZxUUpLTEVmMVVEbzBpY3dJS2hvYWhLSHlCNlNrNmptaTM3TEEtakxxVGdoMjh1?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-21T16:08:04Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "RELEASE: Oilers activate Janmark from LTIR, loan Tomkins to Condors following birth of Tristan & Hannah Jarry's second child",
+   "url": "https://www.nhl.com/oilers/news/release-oilers-activate-mattias-janmark-from-ltir-loan-tomkins-to-condors",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-21T15:55:13.552Z",
+   "snippet": "EDMONTON, AB – The Edmonton Oilers have activated forward Mattias Janmark off of Long Term Injured Reserve (LTIR). The 6'1\" forward has 17 goals and 46 assists in 260 career games with the…"
+  },
+  {
+   "title": "Bruce Cassidy Wanted Oilers, But Did Edmonton Catch a Break with Mike Babcock?",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUkJfNkdlU3A2cjluMXBVU2cyOEtLR0pwdGZuSDdSSUtMVGNMZFdBM2IzSC12V0hYYU8wYVFVUHZLU2xxRnJ4RmphLWN4Rm9IMlZodWFNOVdSMzc1azE5Sko5Z2pUeHlTUkY1REFQUXZERWt6MzZLNlJEZ0JDLTdWS0lBek5wQUhuWG1nQktwVUk4aUNtT0p5T2tNZ1dOYnVyYm5fR3ZfeTBOZ0M3R0ZoazFLUVhDOXBqX251akNTd2JkTDJUdHBBcHk1R0FyZ3c?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-21T15:50:48Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "NHL Rumors: Bruins Zacha Trade, Quinn Hughes Warning, Cassidy Wanted Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLVBfNEZjSzA0NVJHMW0wVWFWOG5LWWpuX0tuVHRaaF9oTnZZWGxSbGtKLTJ5R25WSWFFSjBPdnViYkJJSDRiaGVWLW0temJqQXJETWctOW55cC1iUzhpNllvVUNCeVVERFc4RDJxZXhhdjRSeUZOM1FTeUVjUWpMby00MmFhUWhMZHhFZlAtYWlPVXNaY19MUk9mbFYwTWowY21VYzY1c1ZuZw?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-21T14:45:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Devon ‘The Grinch’ Levi steals two more points for the sloppy Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHNOQmxJVWhHdEVwRzI1bFlXVnVDWGNfMkxiV05leGxBeVpQZHV3c1lWVnVtdHNoeC1IWEJ4bnpXZlg3emhpRmxYMjJUbkRLeGtIbExYMkFKOFgzM1lpMFJSTERWa1Nlb2Npc05vZEdLZjJ6N2UtZ1dsT0t3ZVczTGpn?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-21T14:28:44Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Entering Christmas break, the league-leading Oilers are right where they want to be",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUNlbFQyWExzWUxfZHg3NnFrbXh4bGhZNnBxM0lHU0JCUWpkZWdGR0hNbEh6bFpfbjBqRWM5RXRSRGFJNnY0bXd3ckZmUHJ1RlZfaDZPbU1abWlabWlKOEtweWFNLUJLMUFaeTJ3YUY3dVRGVDAydkQ3T0ozcXVSSlhaN25HajMyX2ZhWjhEX1k?oc=5",
+   "source": "The New York Times",
+   "published": "2026-12-21T14:03:53Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor McDavid has 82 points by Christmas, Devon Levi shines, and the Oilers’ hot start to the season",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYjk4UHpqcE5rREF1MUplbXlNX29ySm1JdVRLVGVJZE8yclFqWWlpcG4tbk51RENDbzVzUzBPei1UUWdjdDBkZHNZOHRuZmJnZGFpOEg3c2liczQzNncxRFFCN204bmFJbkp0alg1Z2dnTG9EVWVtQ3A3UXVXNkhrWWwyc0x1cWl5X0pFNE9lSGZwNVlCVW14Zi12WUVtR1BfU0FMbzU3WXk5ZjJ6UWdFbjhQWjJhQnhPZDA3d2xR?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-21T14:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Kasperi Kapanen delivers an emotional message on his role with the Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kTXBsTnc3OVlGN2IyNXRTbzVGdy16NWtyeUJEUkkxbnpGTjR6UjBndXdodkZxc2NGRkFfZXM0REVHbUprV3VJVnpJVFNGa3dvckhiQ2UzZVRJVU1LSTRqcA?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-21T13:56:13Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "3 Takeaways From the Oilers’ 3-2 Win Against the Ducks",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaTBVaFRqWjZMMkEzdUJoeTRpbTRuMTl6UFJRWkdUbmtvQ0hlMWV5MlZjanAtNDdKZTczZnRfYmpzaFlpaTNQS1hFNk8xOThFaC1Fd1IzUWcxNnRxSXM3aXRHcDh5ZGF4TmlzRS10Mk1HZ0h5M3VPWmFOMjdIOVcyMQ?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-21T13:55:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Levi lifts festive spirits as hot Oilers take a break for holidays",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFhkcmV3X2NJNlZZRGF3Um1GMlpudkFmSFo1QWFlaTVXaWRESVdsY0VHeHAySGRRTWpVNEhtTWd1SWpDTlZRMHFlRFpDRWs4NlhWaWhKZ2hLRzVfZHhhVEpjT1o0YWNhNnZXOFlOYlVXOXRSc0xLMWVVcU9pMU5uMXVXTmZwdzRBRWZBSC1HbUpHdExBUThGNFRDc0dZUnR1SVFNNkVlaDk0TnhBa2tMbnNadmNxQQ?oc=5",
+   "source": "CTV News",
+   "published": "2026-12-21T13:21:26Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Babcock had hilarious response to Devon Levi's Edmonton Oilers goal attempt",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZW45Yi1vQ3VscnNnMEVJNEhJQUs3WHo1OUpudVkzX2dKS2l5SWNDYlNfb014ZkhVQzl6Wk5veDM4N1QzQlkydWJmcHpBa1k4MW1ucThlZENIVkhJUTdyMjhPV01TZWdxMkY1c2dhaGhKeGZzaUtZNkZNSVVrOXRnOTZnQ0pMZGE2bk5QTkh6Wm42QQ?oc=5",
+   "source": "Daily Hive",
+   "published": "2026-12-21T12:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Monday Mailbag: What should Santa bring the Oilers for Christmas?",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnM0dUtpbXYtelVFVHZVN1BQMG9LdjR5Y3RaSjhOZEFCQnRxdXplUUFBM0l6OWx4Q2NOM0phZlEyQlpxZGw5ejhmbG13VzFCT2l5S1F1ZnJTSVduVFRCWFZxbjBrZGFmTEZNRjc3TXYxWldGMnNMYVV1R3RCeU8tZkt3QTlqa0hpNjZtVjhRSm1LeUlGOGdZMU5R?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-21T12:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Penalty kill a constant as Edmonton Oilers end pre-holiday stretch with win over the Anaheim Ducks",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdGNqbkwxWFZaZ0hYcXl1bnRiSC1YbUJrOFNhekc5bHAzeWNBb1dxX3NHa1FjcnpSWmtqQTA0ZVd2RldaWHZISldoUGN5NVJIVHNaRDBnQkg5Wl9weTI0LTg0bEU4NG1raWdINDVzTGpkdlc4MUR2SnQ5a1p2LUVXZTkyMjk0Y2REbV83cDZLbXVWVkNwckZMdnp2V2ZrRloxS3hBRmJnRFduRk5DcXBrWEFOR0pHazkxc1VYb0pDWjd5cHdER201Y1R0NnE2SE0?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-21T11:00:01Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Pittsburgh Penguins - Edmonton Oilers Live - NHL: Ice Hockey Scores & Highlights - 03/01/2027",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOblIzRGQ3b3RLVDl4alpUVk1Od2pfLVpxallNYzNaY1BVbFdfMlpTSURIY0dyWUkwN2c5QktWck53a3g5UWIyYVdlMVNzWXZ5cTlOb0V0ZndmemN5NjU5STYtNTlpd1FDLWdURGFJZ1lEbDFKOFFCNXFZSkM5VDJoQ041OWJsVG1YOFBWOW5uSjhRNFRfVlR6RVVhNEhseWJFWkFHeVZXLWtQeWlVVFZoVA?oc=5",
+   "source": "TNT Sports",
+   "published": "2026-12-21T10:16:43Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Ducks power play shut down, scored on in loss in Edmonton",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYS1sbWhSVzg3Vk5fVWRBZ3BsQXA3RXJOTG5TdDktVi00czBDUThPT0MzQm51VU0xUzRzMlU2NFZ5SVJ3MW1IanBnZDF0dHhhZDllOXlTc3lDNmo3SDBGc2h1UjdydVVpNFZEdFJhSS01MnJkY2dEZ3JNdXBtN1lVOG1weDhKS1BWNy15T3dualUycjFibURrSzQ3OUc0dw?oc=5",
+   "source": "The Sporting Tribune",
+   "published": "2026-12-21T09:28:01Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Anaheim Ducks - Edmonton Oilers - Dec 20, 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zMkhGcDNCR1VuSndMT0czZm5DS240dFIzMGpVRl8xV0s5a1pyUXpWUUNENS1sd05pMFZSWE1qOXQzQ0ZDem5DbGYyR3VnYy01T05Wc0Zfbk95YWdiNFl3N1o4SFJFZGZUcXN5MDVhcGEweFBIZXF4SUFwdi0?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-21T08:47:16Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Dallas Stars vs. Edmonton Oilers | 1st Round, 2027 Stanley Cup Playoffs",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lSkxrUG0weDJNWEd1R2NzUi0yVmJhLTg5N2c2cWVxeUZmUHhWZHJmT3VZdjBYRHBGM0xWRFBqVnFWTkQ4Rk5scGdFSFRqeWZtLXFLaXVyUkp4dGYtQ2pPZmY4VGNKUnE1a2R1X1NoT2ttSVBwelRkRC1aaExodw?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-21T08:18:35Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers vs. Ducks (Dec. 20)",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc0EyU0VNTDNZLUh6dzNENGR4SlpEYnQ3WDlyS255Q3J0dWxqOTdGRVFOWWJfdmV3empfaTEtcUNlbjVEU2V5OTh2V012VWtJOVF1R2dDcE16QlhUb3EtS3JpYldZMy10eXpIVmwwOTVzbjlxNl91QTljZlRzcnRZRw?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-21T07:14:55Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "McDavid pushes point streak to 15, Oilers hold off Ducks",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSnVvZVpwam03dE5WLVFtSnBrU2VhVkd0NmpJWnFJNVVYLU9HTUpMZFlkOC03SXd3SnExMmFKZFhna1pWaU9nTy05Q0NYaE56YkdNc19udW5zb0Y5clpxcVZhN0FGUlJUYm9zYm5yc1lVUGZnSU0yTFJteDd2eEdJWlhoTnREdk5FaHc?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-21T06:29:15Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Oh, what fun: Oilers roll into Christmas break as league leaders",
    "url": "https://www.sportsnet.ca/nhl/article/oh-what-fun-oilers-roll-into-christmas-break-as-league-leaders/",
    "source": "Sportsnet",
    "published": "2026-12-21T04:28:59Z",
    "snippet": "Fun is the operative word around here, as Edmonton rolls into a six-day Christmas break with the most points in the National Hockey League and 11 points ahead of second place Vegas in the…"
-  },
-  {
-   "title": "McDavid pushes point streak to 15, Oilers hold off Ducks",
-   "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-december-20-2026",
-   "source": "NHL.com",
-   "published": "2026-12-21T04:26:00Z",
-   "snippet": "EDMONTON -- Connor McDavid had a goal and an assist to extend his point streak to 15 games, and the Edmonton Oilers held on for a 3-2 win against the Anaheim Ducks at Rogers Place on Sunday."
   },
   {
    "title": "QUICK RECAP: Oilers 3, Ducks 2",
@@ -134,62 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-18T21:32:47.348Z",
    "snippet": "EDMONTON, AB – First impressions: big, skilled and a lot to handle around the net. Forward Justin Brazeau was on the ice for his first practice with the Oilers on Friday at Rogers Place…"
-  },
-  {
-   "title": "RELEASE: Oilers bobbleheads presented by RONA featuring Hyman, McDavid & Podkolzin return",
-   "url": "https://www.nhl.com/oilers/news/release-oilers-bobbleheads-presented-by-rona-featuring-hyman-mcdavid-podkolzin-return",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-18T15:58:16.041Z",
-   "snippet": "EDMONTON, AB – The Edmonton Oilers announced today the return of Bobblehead Nights presented by RONA to Rogers Place, featuring Vasily Podkolzin on January 15, Connor McDavid on February 17…"
-  },
-  {
-   "title": "BLOG: Kapanen grateful for the Oilers taking a chance on him",
-   "url": "https://www.nhl.com/oilers/news/blog-kapanen-grateful-for-the-oilers-taking-a-chance-on-him",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-18T05:54:25.061Z",
-   "snippet": "EDMONTON, AB – There came a moment in Kasperi Kapanen’s career, just over two years ago, when he thought it might’ve been over for him in the NHL. Put on waivers by the St. Louis Blues on…"
-  },
-  {
-   "title": "QUICK RECAP: Oilers 5, Stars 1",
-   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-stars-12-17-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-18T00:57:01.459Z",
-   "snippet": "EDMONTON, AB – The stars were out for the Oilers, while the Stars ran out of ideas. Leon Draisaitl had two goals and two assists, Connor McDavid had two goals & an assist, and Devon Levi…"
-  },
-  {
-   "title": "RELEASE: Frederic placed on IR; Janmark recalled from conditioning loan",
-   "url": "https://www.nhl.com/oilers/news/release-frederic-placed-on-ir-janmark-recalled-from-conditioning-loan",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-17T20:45:50.342Z",
-   "snippet": "EDMONTON, AB – The Edmonton Oilers have placed forward Trent Frederic on Injured Reserve (IR) and recalled forward Mattias Janmark from his conditioning loan with the AHL's Bakersfield…"
-  },
-  {
-   "title": "BLOG: Oilers quick to make Brazeau, new teammates feel comfortable in Edmonton",
-   "url": "https://www.nhl.com/oilers/news/blog-oilers-quick-to-make-brazeau-new-teammates-feel-comfortable-in-edmonton",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-17T20:34:36.835Z",
-   "snippet": "EDMONTON, AB – Extending an outstretched hand can go a long way after being traded, which is exactly what Connor McDavid, his wife Lauren & the rest of his Oilers teammates and their…"
-  },
-  {
-   "title": "RELEASE: Oilers acquire Justin Brazeau from Pittsburgh",
-   "url": "https://www.nhl.com/oilers/news/release-oilers-acquire-justin-brazeau-from-penguins",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-17T00:12:04.388Z",
-   "snippet": "EDMONTON, AB – The Edmonton Oilers have acquired forward Justin Brazeau from the Pittsburgh Penguins in exchange for forward Brady Stonehouse, the team announed on Wednesday. Brazeau had…"
-  },
-  {
-   "title": "BLOG: Savoie focused on getting back up to speed following recovery",
-   "url": "https://www.nhl.com/oilers/news/blog-savoie-focused-on-quickly-building-his-game-back-up-following-recovery",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-16T22:19:46.389Z",
-   "snippet": "EDMONTON, AB – Stick taps for Matty. At the end of a hard-working practice for the Oilers on Wednesday, the stick taps from Matt Savoie’s teammates took over the bowl inside Rogers Place as…"
-  },
-  {
-   "title": "RELEASE: Lloydminster selected as this year's 'Celebrating Oil Country' feature city",
-   "url": "https://www.nhl.com/oilers/news/release-lloydminster-selected-as-this-year-s-celebrating-oil-country-feature-city-12-16-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-16T17:16:08.472Z",
-   "snippet": "EDMONTON, AB – OEG Sports & Entertainment (OEGSE) announced today that Lloydminster has been selected as this year’s Celebrating Oil Country community, presented by Oil Sands Alliance. Now…"
   }
  ]
 }
