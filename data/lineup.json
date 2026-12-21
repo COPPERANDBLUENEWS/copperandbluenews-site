@@ -1,19 +1,19 @@
 {
  "game": {
-  "id": 2026020583,
-  "startTimeUTC": "2026-12-21T00:00:00Z",
-  "gameDate": "2026-12-20",
-  "state": "OFF",
-  "home": true,
-  "venue": "Rogers Place",
+  "id": 2026020613,
+  "startTimeUTC": "2026-12-27T23:00:00Z",
+  "gameDate": "2026-12-27",
+  "state": "FUT",
+  "home": false,
+  "venue": "Nationwide Arena",
   "opponent": {
-   "abbrev": "ANA",
-   "name": "Ducks",
-   "place": "Anaheim"
+   "abbrev": "CBJ",
+   "name": "Blue Jackets",
+   "place": "Columbus"
   },
-  "puckDropPT": "Sun Dec 20, 5 PM PT"
+  "puckDropPT": "Sun Dec 27, 4 PM PT"
  },
- "status": "Confirmed",
+ "status": "Projected",
  "forwards": [
   [
    {
@@ -236,15 +236,8 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Dressed players and starting goalie are official (NHL game sheet). Line combinations are DailyFaceoff's; the NHL doesn't publish lines."
- ],
+ "notes": [],
  "sources": [
-  {
-   "name": "NHL.com Gamecenter",
-   "url": "https://www.nhl.com/gamecenter/2026020583",
-   "what": "official dressed lineup"
-  },
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
@@ -254,7 +247,7 @@
   },
   {
    "name": "DailyFaceoff",
-   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-20",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-27",
    "what": "starting goalie"
   }
  ],
@@ -265,12 +258,12 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Confirmed",
+  "status": "Unconfirmed",
   "backup": {
-   "id": 8477035,
-   "name": "M. Tomkins",
-   "num": 90,
-   "pos": null
+   "id": 8477465,
+   "name": "Tristan Jarry",
+   "num": 35,
+   "pos": "G"
   },
   "note": null
  },
@@ -286,97 +279,91 @@
    "name": "Max Jones",
    "num": 46,
    "pos": "L"
-  },
-  {
-   "id": 8477465,
-   "name": "Tristan Jarry",
-   "num": 35,
-   "pos": "G"
   }
  ],
  "opponent": {
-  "abbrev": "ANA",
-  "name": "Ducks",
-  "place": "Anaheim",
-  "status": "Confirmed",
+  "abbrev": "CBJ",
+  "name": "Blue Jackets",
+  "place": "Columbus",
+  "status": "Projected",
   "forwards": [
    [
     {
-     "id": 8484238,
-     "name": "Anton Wahlberg",
-     "num": 24,
+     "id": 8482720,
+     "name": "Matthew Knies",
+     "num": 89,
      "pos": "LW"
     },
     {
-     "id": 8484153,
-     "name": "Leo Carlsson",
+     "id": 8484166,
+     "name": "Adam Fantilli",
+     "num": 19,
+     "pos": "C"
+    },
+    {
+     "id": 8475745,
+     "name": "Charlie Coyle",
+     "num": 3,
+     "pos": "RW"
+    }
+   ],
+   [
+    {
+     "id": 8482705,
+     "name": "Cole Sillinger",
+     "num": 4,
+     "pos": "LW"
+    },
+    {
+     "id": 8483432,
+     "name": "Luca Del Bel Belluz",
+     "num": 93,
+     "pos": "C"
+    },
+    {
+     "id": 8482660,
+     "name": "Kent Johnson",
      "num": 91,
-     "pos": "C"
-    },
-    {
-     "id": 8483445,
-     "name": "Cutter Gauthier",
-     "num": 61,
      "pos": "RW"
     }
    ],
    [
     {
-     "id": 8473986,
-     "name": "Alex Killorn",
-     "num": 17,
+     "id": 8481716,
+     "name": "Dmitri Voronkov",
+     "num": 10,
      "pos": "LW"
     },
     {
-     "id": 8475798,
-     "name": "Mikael Granlund",
-     "num": 64,
+     "id": 8477497,
+     "name": "Sean Monahan",
+     "num": 23,
      "pos": "C"
     },
     {
-     "id": 8484762,
-     "name": "Beckett Sennecke",
-     "num": 45,
+     "id": 8477501,
+     "name": "Valeri Nichushkin",
+     "num": 43,
      "pos": "RW"
     }
    ],
    [
     {
-     "id": 8484201,
-     "name": "Nico Myatovic",
-     "num": 48,
+     "id": 8482451,
+     "name": "Mikael Pyyhtia",
+     "num": 82,
      "pos": "LW"
     },
     {
-     "id": 8480068,
-     "name": "Ryan Poehling",
-     "num": 25,
+     "id": null,
+     "name": "Isac Lundestrom",
+     "num": 21,
      "pos": "C"
     },
     {
-     "id": 8481538,
-     "name": "Judd Caulfield",
-     "num": 28,
-     "pos": "RW"
-    }
-   ],
-   [
-    {
-     "id": 8478421,
-     "name": "A.J. Greer",
-     "num": 18,
-     "pos": "LW"
-    },
-    {
-     "id": 8481754,
-     "name": "Nikita Nesterenko",
-     "num": 13,
-     "pos": "C"
-    },
-    {
-     "id": 8478366,
-     "name": "Frank Vatrano",
-     "num": 77,
+     "id": 8485469,
+     "name": "Jack Williams",
+     "num": 92,
      "pos": "RW"
     }
    ]
@@ -384,106 +371,101 @@
   "defence": [
    [
     {
-     "id": 8481605,
-     "name": "Jackson LaCombe",
+     "id": 8478460,
+     "name": "Zach Werenski",
+     "num": 8,
+     "pos": "LD"
+    },
+    {
+     "id": 8476923,
+     "name": "Damon Severson",
+     "num": 78,
+     "pos": "RD"
+    }
+   ],
+   [
+    {
+     "id": 8478500,
+     "name": "Ivan Provorov",
+     "num": 9,
+     "pos": "LD"
+    },
+    {
+     "id": 8483485,
+     "name": "Denton Mateychuk",
+     "num": 5,
+     "pos": "RD"
+    }
+   ],
+   [
+    {
+     "id": 8481161,
+     "name": "Jake Christiansen",
      "num": 2,
      "pos": "LD"
     },
     {
-     "id": 8482178,
-     "name": "Ian Moore",
-     "num": 3,
-     "pos": "RD"
-    }
-   ],
-   [
-    {
-     "id": 8484859,
-     "name": "Stian Solberg",
-     "num": 50,
-     "pos": "LD"
-    },
-    {
-     "id": 8483482,
-     "name": "Tristan Luneau",
-     "num": 67,
-     "pos": "RD"
-    }
-   ],
-   [
-    {
-     "id": 8483490,
-     "name": "Pavel Mintyukov",
-     "num": 98,
-     "pos": "LD"
-    },
-    {
-     "id": 8481563,
-     "name": "Drew Helleson",
-     "num": 14,
+     "id": 8479371,
+     "name": "Dante Fabbro",
+     "num": 15,
      "pos": "RD"
     }
    ]
   ],
   "injured": [
    {
-    "id": 8485512,
-    "name": "Tim Washe",
-    "num": 42,
-    "pos": "C",
-    "status": "IR"
-   },
-   {
-    "id": 8478873,
-    "name": "Troy Terry",
-    "num": 19,
+    "id": 8479671,
+    "name": "Mathieu Olivier",
+    "num": 24,
     "pos": "RW",
-    "status": "Out"
+    "status": "IR"
    },
    {
-    "id": 8482408,
-    "name": "Jeff Malott",
-    "num": 39,
-    "pos": "LW",
-    "status": "IR"
+    "id": 8484166,
+    "name": "Adam Fantilli",
+    "num": 19,
+    "pos": "C",
+    "status": "Day-to-day"
+   },
+   {
+    "id": 8477497,
+    "name": "Sean Monahan",
+    "num": 23,
+    "pos": "C",
+    "status": "Day-to-day"
    }
   ],
   "notes": [],
   "sources": [
    {
-    "name": "NHL.com Gamecenter",
-    "url": "https://www.nhl.com/gamecenter/2026020583",
-    "what": "official dressed lineup"
-   },
-   {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations",
+    "url": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
     "what": "line combinations",
-    "basis": "NHL.com",
-    "updatedAt": "2026-12-20T23:56:52.469Z"
+    "basis": "Mark Scheig",
+    "updatedAt": "2026-12-21T14:48:21.759Z"
    },
    {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-20",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-27",
     "what": "starting goalie"
    }
   ],
   "goalie": {
    "starter": {
-    "id": 8480843,
-    "name": "Lukas Dostal",
-    "num": 1,
+    "id": 8475660,
+    "name": "Cam Talbot",
+    "num": 33,
     "pos": "G"
    },
-   "status": "Confirmed",
+   "status": "Unconfirmed",
    "backup": {
-    "id": 8478024,
-    "name": "Ville Husso",
-    "num": 33,
+    "id": 8482982,
+    "name": "Jet Greaves",
+    "num": 73,
     "pos": "G"
    },
    "note": null
   }
  },
- "updated": "2026-12-21T05:31:52Z"
+ "updated": "2026-12-21T15:06:28Z"
 }
