@@ -1,19 +1,35 @@
 {
- "updated": "2026-12-21T05:31:52Z",
+ "updated": "2026-12-21T06:17:41Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (4)",
-  "Google News (88)"
+  "Google News (89)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
+   "title": "Kasperi Kapanen makes an honest admission after Oilers' win over the Ducks",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oRk9WbWFvaFVLamN0b1NjMHpVOWd2UjJCRnkza3lfQmp5ZU9jbXoxQnppTjJtNFg0aDBoREdfeTFIdk5HSG1YbUZPdUN6bzF3TjNnYmt4dVZVRzctOU5feg?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-21T05:48:17Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Oilers Head Into Holiday Break Red Hot, But Well Aware Grueling Road Trip Awaits",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX1hOcUw0bHh4UWxOcWhTTVZKYXlabVJlVTFPVTZqa0hLQkl4Q2NKaGVpNEJwRi00LUpyNnJUTE5Mc18tZG9scncyVzJuRTRVLUNnM1pQR3JZaDk0Y05xbWJ6UkJXY0JZT3lYZXF0MkgxS3dDVVk2bGRfeXlBa0h0QUVJUGI2TWp1cWNjaFhKR0FJVTl5a05PendUMHlTa3ptY1lIa051b2swdFZqckNrMHBaRnI1VXZnd0ZGd3FhVXZ2Y3owcUs2NDdSLV9jNkVPSlA4?oc=5",
    "source": "The Hockey News",
    "published": "2026-12-21T05:11:52Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Devon Levi impresses with bold late-game sequence in Oilers win over Ducks",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00Xzh2Rkh3QUV3T2NoaWxIdDVkNW0wcmxjaVdUTDI2SmJmQTVFSEFKc21UbDFVTGh6cjZqQWtwNlhMdTdHM2xiTDlHOEJubG5pbGlkbms3bjl6SnY1WWlZLQ?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-21T05:03:44Z",
    "snippet": "",
    "via": "google"
   },
@@ -114,14 +130,6 @@
    "via": "google"
   },
   {
-   "title": "Ducks struggle against Connor McDavid, Leon Draisaitl in loss to Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMEJieWRBMy01cUJPTXVPajdScWotQmNBd1M1V0ZPd2RKbUQ3QlBpMEhscThNaHhZUFFhUTBEYTlCU1Z5Mkp1cF9MYWQ3cVFGZGZWRFEwTWRzVF9qbEpjaXg1cjdSRDdKRjhLMDVwdGVmQWRaeWFZTnZFMjBQU19IRlR1cjJRRVVhRnVGY0p0MWNjRE1WNHVGNWpQajdwZUVJak5qR2lQNjVuTFoyY0VYSWZIZHZnOWlTeUlhdWZkaVBicTNJSXB5UA?oc=5",
-   "source": "Los Angeles Times",
-   "published": "2026-12-21T03:30:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Connor McDavid, Leon Draisaitl steer Oilers to victory over Ducks",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd25NTWJMWWM5MmVUNFd5V3lHa2pYTFAzUGxSaUpQdVE5elYyUWRfbzk1eVByQ3o2MmF5ZnlSMEM3WjlFTXB5TDloLUw4eWI5d1pJdTczdFNJTFRDWVhJYlJ3X0NhVjlVelE1bnFKTnQxLU9CNXZCZDVsYkFySHpKT3BjeFNLU0paX0RYRTY4M1g3aUxoSWc3N2d5cEhaLUk?oc=5",
    "source": "Field Level Media",
@@ -152,14 +160,6 @@
    "via": "google"
   },
   {
-   "title": "Levi solid in net as Oilers edge plucky Ducks to win third in a row",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOakI5Ukc2MXF1d0dpTjJzU3NrNXNDRWo0emNBZ0xKUmk5R25VRE5GdHRBZnhZN2ZxejE2ZlotRVBMMTc5d3hzUUVfM1VrNVdTaUUzbThjNTN5UV9Ja3d4aTNSMlVwazIwcE1sbmlpV2xUaExSbFBNSGFvdUI4QUt2QWpBZ0h5MHVINkVBR003UVFZYWNxTTlyUnpnaDBoLXRlODBETXVNTlU?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-12-21T03:07:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Caulfield's Late Goal Not Enough as Ducks Fall to Oilers",
    "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-december-20-2026-x7063",
    "source": "NHL.com",
@@ -167,10 +167,10 @@
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist to extend his point streak to 15 games, and the Edmonton Oilers held on for a 3-2 win against the Anaheim Ducks at Rogers Place on Sunday."
   },
   {
-   "title": "Anaheim Ducks - Edmonton Oilers - Dec 20, 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EMngzMmd2VWpKbV91dDViLU1md0VBamVCVnYzakJWcVg1UVZJMVpkRW1pWldmQVVkbmNLM3c5cVluZG9XUy1YYmxiMHVrWWx3a1d1QU5idWZmZjVlLUhOX0pXWlBDeU1uQTRKa2w5Mk4?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-21T02:58:06Z",
+   "title": "Levi solid in net as Oilers edge plucky Ducks 3-2 to win third in a row",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaFE3R2NzaF82VDZqeDF4Q0NyajlxN3dTeG9MNXlZS040WUtZRE5aMW1Zb3V5Mi0xZzZPTlh2bG0zRklwZ0xLQXlaTXBiVUl1X1h1MDlMSlBrd3Jya1RqQ185RlhPd0l1VGxQNDVNUUQ1aVpVQ0dKc1hNTm56SWJSdlJFVWhKbWxfRDg5akQxWnZSTzZCNmJEakdXRzJrUXAxcVlaWGFKTGVsaDFjMXhVN2JoZG9ZQQ?oc=5",
+   "source": "Castanet",
+   "published": "2026-12-21T03:03:01Z",
    "snippet": "",
    "via": "google"
   },
