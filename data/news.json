@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T22:28:57Z",
+ "updated": "2026-12-21T22:36:37Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (3)",
-  "Google News (86)"
+  "Google News (88)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -38,6 +38,14 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVQ4SlBuUWhwSXkzc3JkNnRMek1VZElvUENfSGtjQzBBXy04QzA4Nzhna2laTUlFMVNDWDQ4TUZLQzZ0ZnNqT3R5dkNmS1dKN3pBbU1UYnZoX1ljZGJ6c0U2aXJTTGJqNjUyRlF6SnlwV1RjczM2aTFHQ1NLZlBXcDNSMlVaQ1p3VVVnb0RFaVQ?oc=5",
    "source": "Oil On Whyte",
    "published": "2026-12-21T21:42:31Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Molson Unsung Heroes | Oilers Equipment Staff",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdU83VWRLQ0xxYnNDay1Fc3N5d0h0aUVoY0VDVlFIMkk1M2NKbzVvUVpFRk0xTFhNYi1RM2lJUVdIb1BSUExQZjJSak93aXpfSUJad3VFR0JSTnRXbnBrc3FoWDF3ZDVXNFkxSDlFcjN5V1piMmtzU0tqWFBobFRYd3lkemlsV25tTWFsQTBkNjRySU5L?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-21T21:26:57Z",
    "snippet": "",
    "via": "google"
   },
@@ -149,14 +157,6 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVllkZElFTnExZzF3QVhmSjhSSElpVzJsNFhOUS1Hdmx5ZmtQeFRUSUh4cDlMQkxxSFJ3U2V2djlld1Y1VzJDZzh1WXF3dVZsUXRyWTJxVEdNMURyTXgtRzYtMTkyb3o0ZC1SU1ZUdmRpN0l0Q0F2Y0Z2QldQakVUd21QVk1UcE1oVHYxZHhRWXVnbHAxVUFQZFRSSnJTeVM3WGtaczFaS0RzRXNGaGdWOXZWaUg0bEtkWWJ6UUp3d2ZIWHJkTWs0bV80MFZZTzA?oc=5",
    "source": "Edmonton Journal",
    "published": "2026-12-21T17:25:59Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers activate Mattias Janmark from long-term injured reserve",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0MyaGNRMVZVeTNaTWZVcjRkR0pnUGFqWDFMUWpvdHR5TUh6MlZUMUxfdjBqZEI1UV95dDRVSHkxb05mVV83YWFYS2p6VUNsZWRtNG1yT0RFUzlrWmVZUlIxOGQxNVkyYzh6aTREN3kwRXhDTjdvemFXSVRJSjl3V1A2SVZmcTVLdjN4ZHlPSjcxbjVFT2oxRHF0SXBZY1lablFnYm1lV0NpNFRENVRCd2FmOUFTYjBVYWF3bzRn?oc=5",
-   "source": "Daily Faceoff",
-   "published": "2026-12-21T17:17:00Z",
    "snippet": "",
    "via": "google"
   },
