@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-15T04:48:50-07:00",
+  "updated": "2026-12-21T15:21:14-07:00",
   "items": [
+    {
+      "id": "weekly-2026-12-20",
+      "kind": "weekly",
+      "label": "Dec 14 to Dec 20",
+      "title": "Oilers week in review",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "published": "2026-12-21",
+      "record": "3-1-0",
+      "points": "6/8",
+      "gp": 4,
+      "season": "27-8-4",
+      "rank": 1,
+      "summary": "Oilers week: 3-1-0, now 27-8-4, 1st in Pacific. McDavid 82 pts. Next: Sun @ CBJ 4 PM PT.",
+      "url": "stats-updates/weekly-2026-12-20.html"
+    },
     {
       "id": "weekly-2026-12-13",
       "kind": "weekly",

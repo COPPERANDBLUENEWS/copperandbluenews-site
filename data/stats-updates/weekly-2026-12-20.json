@@ -1,0 +1,336 @@
+{
+  "id": "weekly-2026-12-20",
+  "kind": "weekly",
+  "label": "Dec 14 to Dec 20",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "title": "Oilers week in review",
+  "published": "2026-12-21",
+  "intro": "Edmonton went 3-1-0 this week, earning 6 of 8 points and outscoring opponents 12-9. They finished the week 1st in the Pacific at 27-8-4 (58 pts).",
+  "period": {
+    "gp": 4,
+    "w": 3,
+    "l": 1,
+    "otl": 0,
+    "pts": 6,
+    "pts_avail": 8,
+    "gf": 12,
+    "ga": 9
+  },
+  "season": {
+    "w": 27,
+    "l": 8,
+    "otl": 4,
+    "pts": 58,
+    "gp": 39,
+    "rank": 1,
+    "league_rank": 1,
+    "streak": "W3",
+    "pace": 122
+  },
+  "movement": null,
+  "results": [
+    {
+      "date": "Mon Dec 14",
+      "opponent": "Canadiens",
+      "home": false,
+      "outcome": "L",
+      "score": "1-4",
+      "gf": 1,
+      "ga": 4
+    },
+    {
+      "date": "Thu Dec 17",
+      "opponent": "Stars",
+      "home": true,
+      "outcome": "W",
+      "score": "5-1",
+      "gf": 5,
+      "ga": 1
+    },
+    {
+      "date": "Sat Dec 19",
+      "opponent": "Mammoth",
+      "home": true,
+      "outcome": "W",
+      "score": "3-2 (OT)",
+      "gf": 3,
+      "ga": 2
+    },
+    {
+      "date": "Sun Dec 20",
+      "opponent": "Ducks",
+      "home": true,
+      "outcome": "W",
+      "score": "3-2",
+      "gf": 3,
+      "ga": 2
+    }
+  ],
+  "period_leaders": [
+    {
+      "name": "Leon Draisaitl",
+      "gp": 4,
+      "g": 3,
+      "a": 6,
+      "pts": 9
+    },
+    {
+      "name": "Connor McDavid",
+      "gp": 4,
+      "g": 5,
+      "a": 3,
+      "pts": 8
+    },
+    {
+      "name": "Evan Bouchard",
+      "gp": 4,
+      "g": 1,
+      "a": 4,
+      "pts": 5
+    },
+    {
+      "name": "Kasperi Kapanen",
+      "gp": 4,
+      "g": 1,
+      "a": 1,
+      "pts": 2
+    },
+    {
+      "name": "Mathieu Joseph",
+      "gp": 4,
+      "g": 1,
+      "a": 1,
+      "pts": 2
+    }
+  ],
+  "period_goal_scorers": [
+    {
+      "name": "Connor McDavid",
+      "g": 5
+    },
+    {
+      "name": "Leon Draisaitl",
+      "g": 3
+    },
+    {
+      "name": "Evan Bouchard",
+      "g": 1
+    }
+  ],
+  "season_leaders": [
+    {
+      "name": "Connor McDavid",
+      "gp": 39,
+      "g": 26,
+      "a": 56,
+      "pts": 82
+    },
+    {
+      "name": "Leon Draisaitl",
+      "gp": 39,
+      "g": 32,
+      "a": 36,
+      "pts": 68
+    },
+    {
+      "name": "Evan Bouchard",
+      "gp": 39,
+      "g": 14,
+      "a": 42,
+      "pts": 56
+    },
+    {
+      "name": "Vasily Podkolzin",
+      "gp": 39,
+      "g": 17,
+      "a": 12,
+      "pts": 29
+    },
+    {
+      "name": "Kasperi Kapanen",
+      "gp": 39,
+      "g": 8,
+      "a": 11,
+      "pts": 19
+    }
+  ],
+  "goalies_period": [
+    {
+      "name": "Devon Levi",
+      "gp": 3,
+      "w": 2,
+      "l": 1,
+      "otl": 0,
+      "saves": 71,
+      "shots": 78,
+      "ga": 7,
+      "so": 0,
+      "svpct": 0.91,
+      "gaa": 2.33
+    },
+    {
+      "name": "Tristan Jarry",
+      "gp": 1,
+      "w": 1,
+      "l": 0,
+      "otl": 0,
+      "saves": 18,
+      "shots": 20,
+      "ga": 2,
+      "so": 0,
+      "svpct": 0.9,
+      "gaa": 1.99
+    }
+  ],
+  "goalies_season": [
+    {
+      "name": "Devon Levi",
+      "gp": 23,
+      "w": 18,
+      "l": 5,
+      "otl": 0,
+      "saves": 548,
+      "shots": 604,
+      "ga": 57,
+      "so": 2,
+      "svpct": 0.907,
+      "gaa": 2.47
+    },
+    {
+      "name": "Tristan Jarry",
+      "gp": 14,
+      "w": 8,
+      "l": 2,
+      "otl": 4,
+      "saves": 344,
+      "shots": 378,
+      "ga": 35,
+      "so": 2,
+      "svpct": 0.91,
+      "gaa": 2.46
+    }
+  ],
+  "next_games": [
+    {
+      "date": "Sun Dec 27",
+      "dow": "Sun",
+      "home": false,
+      "abbrev": "CBJ",
+      "opponent": "Blue Jackets",
+      "time": "4 PM PT"
+    }
+  ],
+  "standings": [
+    {
+      "abbrev": "EDM",
+      "team": "Oilers",
+      "rank": 1,
+      "gp": 39,
+      "w": 27,
+      "l": 8,
+      "otl": 4,
+      "pts": 58,
+      "league_rank": 1,
+      "streak": "W3",
+      "us": true
+    },
+    {
+      "abbrev": "VGK",
+      "team": "Golden Knights",
+      "rank": 2,
+      "gp": 36,
+      "w": 19,
+      "l": 8,
+      "otl": 9,
+      "pts": 47,
+      "league_rank": 8,
+      "streak": "OT3",
+      "us": false
+    },
+    {
+      "abbrev": "SJS",
+      "team": "Sharks",
+      "rank": 3,
+      "gp": 39,
+      "w": 18,
+      "l": 18,
+      "otl": 3,
+      "pts": 39,
+      "league_rank": 20,
+      "streak": "W4",
+      "us": false
+    },
+    {
+      "abbrev": "SEA",
+      "team": "Kraken",
+      "rank": 4,
+      "gp": 35,
+      "w": 15,
+      "l": 13,
+      "otl": 7,
+      "pts": 37,
+      "league_rank": 21,
+      "streak": "OT3",
+      "us": false
+    },
+    {
+      "abbrev": "ANA",
+      "team": "Ducks",
+      "rank": 5,
+      "gp": 38,
+      "w": 17,
+      "l": 18,
+      "otl": 3,
+      "pts": 37,
+      "league_rank": 22,
+      "streak": "L2",
+      "us": false
+    },
+    {
+      "abbrev": "CGY",
+      "team": "Flames",
+      "rank": 6,
+      "gp": 37,
+      "w": 14,
+      "l": 19,
+      "otl": 4,
+      "pts": 32,
+      "league_rank": 27,
+      "streak": "L1",
+      "us": false
+    },
+    {
+      "abbrev": "LAK",
+      "team": "Kings",
+      "rank": 7,
+      "gp": 34,
+      "w": 14,
+      "l": 17,
+      "otl": 3,
+      "pts": 31,
+      "league_rank": 28,
+      "streak": "L1",
+      "us": false
+    },
+    {
+      "abbrev": "VAN",
+      "team": "Canucks",
+      "rank": 8,
+      "gp": 38,
+      "w": 7,
+      "l": 29,
+      "otl": 2,
+      "pts": 16,
+      "league_rank": 32,
+      "streak": "L3",
+      "us": false
+    }
+  ],
+  "push": {
+    "title": "Weekly stats update",
+    "body": "Oilers week: 3-1-0, now 27-8-4, 1st in Pacific. McDavid 82 pts. Next: Sun @ CBJ 4 PM PT.",
+    "url": "/stats-updates/weekly-2026-12-20.html",
+    "id": "stats:weekly-2026-12-20"
+  }
+}
