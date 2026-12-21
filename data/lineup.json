@@ -3,7 +3,7 @@
   "id": 2026020583,
   "startTimeUTC": "2026-12-21T00:00:00Z",
   "gameDate": "2026-12-20",
-  "state": "LIVE",
+  "state": "OFF",
   "home": true,
   "venue": "Rogers Place",
   "opponent": {
@@ -267,12 +267,12 @@
   },
   "status": "Confirmed",
   "backup": {
-   "id": null,
-   "name": "Tristan Jarry",
-   "num": 35,
+   "id": 8477035,
+   "name": "M. Tomkins",
+   "num": 90,
    "pos": null
   },
-  "note": "Levi will start vs. Anaheim on Sunday. "
+  "note": null
  },
  "scratches": [
   {
@@ -286,6 +286,12 @@
    "name": "Max Jones",
    "num": 46,
    "pos": "L"
+  },
+  {
+   "id": 8477465,
+   "name": "Tristan Jarry",
+   "num": 35,
+   "pos": "G"
   }
  ],
  "opponent": {
@@ -476,8 +482,8 @@
     "num": 33,
     "pos": "G"
    },
-   "note": "Dostal will start in Edmonton on Sunday. "
+   "note": null
   }
  },
- "updated": "2026-12-21T01:11:37Z"
+ "updated": "2026-12-21T05:31:52Z"
 }
