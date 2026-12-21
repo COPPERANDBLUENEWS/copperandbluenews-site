@@ -331,9 +331,9 @@
    ],
    [
     {
-     "id": 8481716,
-     "name": "Dmitri Voronkov",
-     "num": 10,
+     "id": 8477501,
+     "name": "Valeri Nichushkin",
+     "num": 43,
      "pos": "LW"
     },
     {
@@ -343,9 +343,9 @@
      "pos": "C"
     },
     {
-     "id": 8477501,
-     "name": "Valeri Nichushkin",
-     "num": 43,
+     "id": 8478856,
+     "name": "Conor Garland",
+     "num": 83,
      "pos": "RW"
     }
    ],
@@ -421,20 +421,6 @@
     "num": 24,
     "pos": "RW",
     "status": "IR"
-   },
-   {
-    "id": 8484166,
-    "name": "Adam Fantilli",
-    "num": 19,
-    "pos": "C",
-    "status": "Day-to-day"
-   },
-   {
-    "id": 8477497,
-    "name": "Sean Monahan",
-    "num": 23,
-    "pos": "C",
-    "status": "Day-to-day"
    }
   ],
   "notes": [],
@@ -443,8 +429,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
     "what": "line combinations",
-    "basis": "Mark Scheig",
-    "updatedAt": "2026-12-21T14:48:21.759Z"
+    "basis": "Projected",
+    "updatedAt": "2026-12-21T19:33:47.389Z"
    },
    {
     "name": "DailyFaceoff",
@@ -469,5 +455,5 @@
    "note": null
   }
  },
- "updated": "2026-12-21T16:11:43Z"
+ "updated": "2026-12-21T22:28:58Z"
 }
