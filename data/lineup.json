@@ -3,7 +3,7 @@
   "id": 2026020583,
   "startTimeUTC": "2026-12-21T00:00:00Z",
   "gameDate": "2026-12-20",
-  "state": "PRE",
+  "state": "LIVE",
   "home": true,
   "venue": "Rogers Place",
   "opponent": {
@@ -13,7 +13,7 @@
   },
   "puckDropPT": "Sun Dec 20, 5 PM PT"
  },
- "status": "Projected",
+ "status": "Confirmed",
  "forwards": [
   [
    {
@@ -236,14 +236,21 @@
    "status": "Out"
   }
  ],
- "notes": [],
+ "notes": [
+  "Dressed players and starting goalie are official (NHL game sheet). Line combinations are DailyFaceoff's; the NHL doesn't publish lines."
+ ],
  "sources": [
+  {
+   "name": "NHL.com Gamecenter",
+   "url": "https://www.nhl.com/gamecenter/2026020583",
+   "what": "official dressed lineup"
+  },
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Bob Stauffer",
-   "updatedAt": "2026-12-19T20:07:24.753Z"
+   "basis": "Edmonton Oilers",
+   "updatedAt": "2026-12-21T00:25:44.090Z"
   },
   {
    "name": "DailyFaceoff",
@@ -285,7 +292,7 @@
   "abbrev": "ANA",
   "name": "Ducks",
   "place": "Anaheim",
-  "status": "Projected",
+  "status": "Confirmed",
   "forwards": [
    [
     {
@@ -361,9 +368,9 @@
      "pos": "C"
     },
     {
-     "id": 8482118,
-     "name": "Sam Colangelo",
-     "num": 12,
+     "id": 8478366,
+     "name": "Frank Vatrano",
+     "num": 77,
      "pos": "RW"
     }
    ]
@@ -438,11 +445,16 @@
   "notes": [],
   "sources": [
    {
+    "name": "NHL.com Gamecenter",
+    "url": "https://www.nhl.com/gamecenter/2026020583",
+    "what": "official dressed lineup"
+   },
+   {
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations",
     "what": "line combinations",
-    "basis": "Last Game (2026-12-18)",
-    "updatedAt": "2026-12-19T16:25:18.853Z"
+    "basis": "NHL.com",
+    "updatedAt": "2026-12-20T23:56:52.469Z"
    },
    {
     "name": "DailyFaceoff",
@@ -452,20 +464,20 @@
   ],
   "goalie": {
    "starter": {
-    "id": 8478024,
-    "name": "Ville Husso",
-    "num": 33,
-    "pos": "G"
-   },
-   "status": "Unconfirmed",
-   "backup": {
     "id": 8480843,
     "name": "Lukas Dostal",
     "num": 1,
     "pos": "G"
    },
-   "note": null
+   "status": "Confirmed",
+   "backup": {
+    "id": 8478024,
+    "name": "Ville Husso",
+    "num": 33,
+    "pos": "G"
+   },
+   "note": "Dostal will start in Edmonton on Sunday. "
   }
  },
- "updated": "2026-12-20T23:50:12Z"
+ "updated": "2026-12-21T01:11:37Z"
 }
