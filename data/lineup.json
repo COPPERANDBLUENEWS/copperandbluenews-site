@@ -317,26 +317,6 @@
      "pos": "LW"
     },
     {
-     "id": 8484166,
-     "name": "Adam Fantilli",
-     "num": 19,
-     "pos": "C"
-    },
-    {
-     "id": 8478856,
-     "name": "Conor Garland",
-     "num": 83,
-     "pos": "RW"
-    }
-   ],
-   [
-    {
-     "id": 8482705,
-     "name": "Cole Sillinger",
-     "num": 4,
-     "pos": "LW"
-    },
-    {
      "id": 8483432,
      "name": "Luca Del Bel Belluz",
      "num": 93,
@@ -351,9 +331,9 @@
    ],
    [
     {
-     "id": 8482451,
-     "name": "Mikael Pyyhtia",
-     "num": 82,
+     "id": 8482705,
+     "name": "Cole Sillinger",
+     "num": 4,
      "pos": "LW"
     },
     {
@@ -363,9 +343,29 @@
      "pos": "C"
     },
     {
+     "id": 8478856,
+     "name": "Conor Garland",
+     "num": 83,
+     "pos": "RW"
+    }
+   ],
+   [
+    {
+     "id": 8482451,
+     "name": "Mikael Pyyhtia",
+     "num": 82,
+     "pos": "LW"
+    },
+    {
      "id": 8485469,
      "name": "Jack Williams",
      "num": 92,
+     "pos": "C"
+    },
+    {
+     "id": 8481716,
+     "name": "Dmitri Voronkov",
+     "num": 10,
      "pos": "RW"
     }
    ]
@@ -421,6 +421,13 @@
     "num": 24,
     "pos": "RW",
     "status": "IR"
+   },
+   {
+    "id": 8484166,
+    "name": "Adam Fantilli",
+    "num": 19,
+    "pos": "C",
+    "status": "Day-to-day"
    }
   ],
   "notes": [],
@@ -429,8 +436,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
     "what": "line combinations",
-    "basis": "Last Game (2026-12-21)",
-    "updatedAt": "2026-12-22T15:15:21.030Z"
+    "basis": "Projected",
+    "updatedAt": "2026-12-22T21:30:17.847Z"
    },
    {
     "name": "DailyFaceoff",
@@ -455,5 +462,5 @@
    "note": null
   }
  },
- "updated": "2026-12-22T19:37:28Z"
+ "updated": "2026-12-22T23:01:31Z"
 }
