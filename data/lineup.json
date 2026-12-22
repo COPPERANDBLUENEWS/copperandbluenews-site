@@ -291,6 +291,26 @@
   "forwards": [
    [
     {
+     "id": 8477501,
+     "name": "Valeri Nichushkin",
+     "num": 43,
+     "pos": "LW"
+    },
+    {
+     "id": 8477497,
+     "name": "Sean Monahan",
+     "num": 23,
+     "pos": "C"
+    },
+    {
+     "id": 8475745,
+     "name": "Charlie Coyle",
+     "num": 3,
+     "pos": "RW"
+    }
+   ],
+   [
+    {
      "id": 8482720,
      "name": "Matthew Knies",
      "num": 89,
@@ -326,26 +346,6 @@
      "id": 8482660,
      "name": "Kent Johnson",
      "num": 91,
-     "pos": "RW"
-    }
-   ],
-   [
-    {
-     "id": 8477501,
-     "name": "Valeri Nichushkin",
-     "num": 43,
-     "pos": "LW"
-    },
-    {
-     "id": 8477497,
-     "name": "Sean Monahan",
-     "num": 23,
-     "pos": "C"
-    },
-    {
-     "id": 8475745,
-     "name": "Charlie Coyle",
-     "num": 3,
      "pos": "RW"
     }
    ],
@@ -455,5 +455,5 @@
    "note": null
   }
  },
- "updated": "2026-12-22T16:43:16Z"
+ "updated": "2026-12-22T19:37:28Z"
 }
