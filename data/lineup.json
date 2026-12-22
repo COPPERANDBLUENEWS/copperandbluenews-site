@@ -303,9 +303,9 @@
      "pos": "C"
     },
     {
-     "id": 8475745,
-     "name": "Charlie Coyle",
-     "num": 3,
+     "id": 8478856,
+     "name": "Conor Garland",
+     "num": 83,
      "pos": "RW"
     }
    ],
@@ -343,9 +343,9 @@
      "pos": "C"
     },
     {
-     "id": 8478856,
-     "name": "Conor Garland",
-     "num": 83,
+     "id": 8475745,
+     "name": "Charlie Coyle",
+     "num": 3,
      "pos": "RW"
     }
    ],
@@ -429,8 +429,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
     "what": "line combinations",
-    "basis": "Projected",
-    "updatedAt": "2026-12-21T19:33:47.389Z"
+    "basis": "Last Game (2026-12-21)",
+    "updatedAt": "2026-12-22T15:15:21.030Z"
    },
    {
     "name": "DailyFaceoff",
@@ -455,5 +455,5 @@
    "note": null
   }
  },
- "updated": "2026-12-22T06:40:34Z"
+ "updated": "2026-12-22T16:43:16Z"
 }
