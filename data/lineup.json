@@ -291,26 +291,6 @@
   "forwards": [
    [
     {
-     "id": 8477501,
-     "name": "Valeri Nichushkin",
-     "num": 43,
-     "pos": "LW"
-    },
-    {
-     "id": 8477497,
-     "name": "Sean Monahan",
-     "num": 23,
-     "pos": "C"
-    },
-    {
-     "id": 8475745,
-     "name": "Charlie Coyle",
-     "num": 3,
-     "pos": "RW"
-    }
-   ],
-   [
-    {
      "id": 8482720,
      "name": "Matthew Knies",
      "num": 89,
@@ -337,9 +317,29 @@
      "pos": "LW"
     },
     {
-     "id": null,
-     "name": "Isac Lundestrom",
-     "num": 21,
+     "id": 8475745,
+     "name": "Charlie Coyle",
+     "num": 3,
+     "pos": "C"
+    },
+    {
+     "id": 8477501,
+     "name": "Valeri Nichushkin",
+     "num": 43,
+     "pos": "RW"
+    }
+   ],
+   [
+    {
+     "id": 8481716,
+     "name": "Dmitri Voronkov",
+     "num": 10,
+     "pos": "LW"
+    },
+    {
+     "id": 8477497,
+     "name": "Sean Monahan",
+     "num": 23,
      "pos": "C"
     },
     {
@@ -357,15 +357,15 @@
      "pos": "LW"
     },
     {
-     "id": 8485469,
-     "name": "Jack Williams",
-     "num": 92,
+     "id": null,
+     "name": "Isac Lundestrom",
+     "num": 21,
      "pos": "C"
     },
     {
-     "id": 8481716,
-     "name": "Dmitri Voronkov",
-     "num": 10,
+     "id": 8485469,
+     "name": "Jack Williams",
+     "num": 92,
      "pos": "RW"
     }
    ]
@@ -436,8 +436,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
     "what": "line combinations",
-    "basis": "Projected",
-    "updatedAt": "2026-12-22T21:30:17.847Z"
+    "basis": "Mark Scheig",
+    "updatedAt": "2026-12-22T23:42:37.748Z"
    },
    {
     "name": "DailyFaceoff",
@@ -462,5 +462,5 @@
    "note": null
   }
  },
- "updated": "2026-12-22T23:01:31Z"
+ "updated": "2026-12-22T23:57:32Z"
 }

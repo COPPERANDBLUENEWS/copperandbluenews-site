@@ -1,14 +1,30 @@
 {
- "updated": "2026-12-22T23:01:30Z",
+ "updated": "2026-12-22T23:57:31Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (1)",
-  "Google News (90)"
+  "Google News (89)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Oilers beat Buffalo: McDavid scores twice in 3-1 win; streak reaches six games",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV1lDSlVPWDJfVl9tTjQ2djdfWUdfN0V0UGlGb1NFOU1lSWhIRE5XcW9QZnhPUDVWQkJlbU1rTjlvNG16bWNnRVJQZVkyMURKVm56WEdBOHg3NmhXX2RoLUd4VldfYTRUYUhmLUNQbTFnV1VNNHhkOGhuMk9fN2xpWm55bWh4SlFfQm05Q0xhaUQzdzA4ZzVZcVNEOVNfZGpHeWVHcDFJMHJRX2dENzczQXpZLTVTTDBLUVVsQTVYSUNFeC1hU3NV?oc=5",
+   "source": "MSN",
+   "published": "2026-12-22T23:00:04Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers’ star Connor McDavid to become a first-time father",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRnJCb3V5RXM0eElUa1BxVjVpc0lKcmtTMTF0MUNtMDE5RjJJOGFqYWZjVVFtSG9Qdnd4N1VpN1ROYjFGbm5ublpCOTEzS3FhQkY1OWxsVGY1R2twMnlTLU95ZXlnLU1nOFRJU29KSlhVeXhpZnl4VGtsRGZRYWhQNV9lUG1YZ3FoVEJYWW9SVGplc1Yz?oc=5",
+   "source": "insauga.com",
+   "published": "2026-12-22T22:57:04Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Oilers' McDavid isn't leading NHL All-Star voting race despite historic season",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qaVlvSlRmLVA1UTZVWTlDcGZ2RTBJWFlZYlhlcUp5d1NhYmxkSFQ1Ylo0MVBHTFJmc3RsVnBLMUkyeFdJUzY3ZWZfd3ZKU2JfUDRHcm1UWl9JWmV4Sy1BXzMxUFBXT29UTTlyZTJ6SFR1V2M?oc=5",
@@ -22,14 +38,6 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oMGRlU0RBMmVIQ1JrYU5pVzZzNkJlZzFWOV9aU2pndFg3TjdIckRWOE8ycDlXSkZJbzFEUEZMSU1KTjRHR2ZkR013RkdwZVo3NGo1Tjh6WEZ0aWk1U1BXb21SWDBubEthd2p0UkZTdHdTbW90X3FCZGQxRQ?oc=5",
    "source": "Pro Hockey Rumors",
    "published": "2026-12-22T22:40:38Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers’ star Connor McDavid to become a first-time father",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0NQRmF5bHVxUHpudEV3akxPNHc1QjZpY2FqWTVySHFqY2hzRnhwMmVhTVRMSnRqT0tYbGdjQUdiTGdMZlpaNkxaOG83N3pPVHdiWEJkMzQ5akFqYmdoVmdiSmpmT3R2UDEtWS1JakFFWTZfTHBXOFBDRXY4Q0hwdjVxbUdRbWlrZU9aMm1OQTJ6TlFQOWozRktTeTg3Z1hCdW4wem9jMA?oc=5",
-   "source": "NanaimoNewsNOW",
-   "published": "2026-12-22T22:39:24Z",
    "snippet": "",
    "via": "google"
   },
@@ -54,6 +62,14 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3FHMFQ5RHZlU3RsNW1IWDFfUm0yM2VKSWwzZjV1UFlTMEIzZ2t3X01YNTM0ZHBJM1hKMFlCTWhiVkpudzRrRVcwX2VNV2dzUFJxYlMwQl92UDdGcTl4Q044N19UQ29GQ3NMcXRTN2lINllRbHI0RUJySnl0d3llZDFXWDRzNW9ONGw1blUtOTR6RGdZXzFFd0tSNGpnN2dFV2NENG1oYkljMXB2dW0xa1pndkw?oc=5",
    "source": "DAZN",
    "published": "2026-12-22T22:03:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Top 10 Oilers stories of 2026: #10 – Has NHL attendance actually dropped?",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcm1VVFJFSlZDNkVCRmdOYnZoaGN6ZGJTQTJ2bG52SG1CelVrTWVLeFU3aFlTTGwwZUFWNGxHcFNPaDJPMENpY05USTloaUhBUzFJc2trQVNJSlNOSi1kMkx6SlJlc0kxOUlxT0JtZnBpenRURnNWdTFrOU1tRHlqT3hCZnJiU19McnRr?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-22T22:00:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -101,6 +117,14 @@
    "title": "WORLD JUNIORS: Oilers prospects to watch at 2027 World Juniors | Edmonton Oilers",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdEVPbmJPcFB4WVp6bVl6bHpFYnFLeVVVYnpubmpMZEJuak9MZDNvNWZ5SU1oNnZHamFIZGNTVHB3QTRDOEV5RW91UGktZzdPUU93dWd5WHhuSXhGdkNSUGlONmVGaDJKZEdfQ05IYVRiaFdlM2FUMy1VMEhneFJUTGtGdnRWbHI1cV8teTdwUVY3d1lQd0puaQ?oc=5",
    "source": "NHL.com",
+   "published": "2026-12-22T21:04:20Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers’ GM Stan Bowman Needs a Big Second Half of the Season",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNVY4N0N3di1QUWtaZjVsamU2TkFhZ2pLMzhrWnRsY0o3X215dFYtT2JwV3FzaXR4ZXJKdGRkazdZVnVKSXFmc0t1eGprT1FDWU94UVltOEpObVJJMmNVbU1oTWp0UXA3d2FLTjZBalMweXZNcFZjdy13RVdrbDVzX2lfbWpCRV85cDFVZHA5NEZjNXM?oc=5",
+   "source": "The Hockey Writers",
    "published": "2026-12-22T21:00:00Z",
    "snippet": "",
    "via": "google"
@@ -130,28 +154,11 @@
    "via": "google"
   },
   {
-   "title": "How Much Credit Does Mike Babcock Deserve for the Oilers’ Turnaround?",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcEJJZGhQMElWVFdtS1hVY1JhWF81U1RJWm1jUjJqaE01T1hHdFYwSjFlMUFrcWdpZW9yMlJqVDNnYjl1MEV2Ml9Td3dVTEhlOHdpT2traGFaMWRkZW40a2wzQW1xaEY3MkxfWEZ6T29oMGxVdWQ2WlJWRDB3aHd2bjhWcndjV0VGZFhzSmxmWFZ6c09Oa3RwRjVR?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-22T20:14:37Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Vote in the Oilers for this year’s NHL All-Star Game",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXM2LVExckFlNGFsdThaWnlxdWU3UlZyMk5OUWQ4OHV2Q3FaeE9neGtYZmpFZFFpSDhVUlkxRXQ0YTB3TnpzTWYwSGxObWp6ZzZWdXRkMXhHYmt5OURTdHQ3NnE1cVl6dTBXeVdOdFBVNEdLZHRIYWFsaVVYZ3JXRWxZTFlxdWw1Zjl3Tg?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-22T19:51:48Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Connor McDavid and Lauren Kyle are expecting their first baby! Oilers captain and wife announce they're going to be parents with stunning pregnancy photos",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOYTdTZWlTSDVtVV9mZW5KU3VITDBpb1BlcUVqMGdQc1NJZFFqQnozZG1XOXU1ZDFUQUcwcjNnQkVQc00xMDY4TFpvczBLRUROVHNEZVNLQVk4bXV5d1BLRkdFZXczVzRoSmhXdTBZT2dzdVZOSkRmd2sxTmVfZjM4Uk9MR1NXNDFoTzU2ZHE0S1VHU3BqajZSU19xbXRfUFItbXhaSVEtYkNoVWFJQzZVX29SREluUThfdG1RQi1fbEcyTW1mdFZ4SUJhcHRhdXdMc2ktVFpROTJQLVJBZklSYWlsRzdqSWRoZGhRbXBWbUZjaFNaV1R0OW1JTHY2cXdyTE1xYWE0QXlfeEhJMkJ4VjBDVDhCM1RtSC15Zy1Rcw?oc=5",
-   "source": "Yahoo Lifestyle Canada",
-   "published": "2026-12-22T19:42:37Z",
-   "snippet": "",
-   "via": "google"
+   "title": "Vote in the Oilers for this year’s All-Star Game",
+   "url": "https://www.nhl.com/oilers/news/vote-in-the-oilers-for-this-year-s-nhl-all-star-game",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-22T18:52:44.33Z",
+   "snippet": "EDMONTON, AB – Now is the time to cast your vote to see the Edmonton Oilers well-represented at this season's NHL All-Star Game. Being held on Feb. 6 at UBS Arena on Long Island this…"
   },
   {
    "title": "Connor McDavid, wife Lauren announce they’re expecting first child",
@@ -271,13 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-18T15:58:16.041Z",
    "snippet": "EDMONTON, AB – The Edmonton Oilers announced today the return of Bobblehead Nights presented by RONA to Rogers Place, featuring Vasily Podkolzin on January 15, Connor McDavid on February 17…"
-  },
-  {
-   "title": "BLOG: Kapanen grateful for the Oilers taking a chance on him",
-   "url": "https://www.nhl.com/oilers/news/blog-kapanen-grateful-for-the-oilers-taking-a-chance-on-him",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-18T05:54:25.061Z",
-   "snippet": "EDMONTON, AB – There came a moment in Kasperi Kapanen’s career, just over two years ago, when he thought it might’ve been over for him in the NHL. Put on waivers by the St. Louis Blues on…"
   }
  ]
 }
