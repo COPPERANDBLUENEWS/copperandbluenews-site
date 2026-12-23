@@ -1,27 +1,90 @@
 {
- "updated": "2026-12-22T23:57:31Z",
+ "updated": "2026-12-23T05:56:05Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (1)",
-  "Google News (89)"
+  "Sportsnet (2)",
+  "Google News (93)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Oilers beat Buffalo: McDavid scores twice in 3-1 win; streak reaches six games",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV1lDSlVPWDJfVl9tTjQ2djdfWUdfN0V0UGlGb1NFOU1lSWhIRE5XcW9QZnhPUDVWQkJlbU1rTjlvNG16bWNnRVJQZVkyMURKVm56WEdBOHg3NmhXX2RoLUd4VldfYTRUYUhmLUNQbTFnV1VNNHhkOGhuMk9fN2xpWm55bWh4SlFfQm05Q0xhaUQzdzA4ZzVZcVNEOVNfZGpHeWVHcDFJMHJRX2dENzczQXpZLTVTTDBLUVVsQTVYSUNFeC1hU3NV?oc=5",
-   "source": "MSN",
-   "published": "2026-12-22T23:00:04Z",
+   "title": "Return date set for pre-season No. 1 Edmonton Oilers goalie",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbWlxRmJmNkR4Y1VhcVVoTkhXZGdyNWZBQkVBa1A4NzUxWFVoSnhfaUdrNW1obC1uaDNxb1hhVVRCNUU1RS0xamRvZ0xmbGx6ak54R2JIdl9rUmdnWDY5WTFzcndISmNjTHAzMEhsWDNUVkNpRGVfRlRhaUdfUDR5ajk0cllpVjRQT2xxUTdPTzUyZ3IyZ3RsaFlTZFZteE1rYTVmSnczQ0xxbGdiWUpYbTJyR294bVAxMzNnQWItcE4yWVptdDRJ?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-23T04:23:20Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Edmonton Oilers’ star Connor McDavid to become a first-time father",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRnJCb3V5RXM0eElUa1BxVjVpc0lKcmtTMTF0MUNtMDE5RjJJOGFqYWZjVVFtSG9Qdnd4N1VpN1ROYjFGbm5ublpCOTEzS3FhQkY1OWxsVGY1R2twMnlTLU95ZXlnLU1nOFRJU29KSlhVeXhpZnl4VGtsRGZRYWhQNV9lUG1YZ3FoVEJYWW9SVGplc1Yz?oc=5",
-   "source": "insauga.com",
-   "published": "2026-12-22T22:57:04Z",
+   "title": "Edmonton, Red Deer hoping to finally host a normal world juniors",
+   "url": "https://www.sportsnet.ca/world-juniors/article/edmonton-red-deer-hoping-to-finally-host-a-normal-world-juniors/",
+   "source": "Sportsnet",
+   "published": "2026-12-23T04:01:13Z",
+   "snippet": "It would not be an Edmonton-Red Deer world juniors without some controversy. Mark Spector sets the scene as the two Northern Alberta cities ready themselves to host the highly coveted…"
+  },
+  {
+   "title": "Edmonton Oilers - How will Mike Babcock navigate the Oilers’ goaltending situation",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWZvQWNTQllIdXVRbVVEZHdfTldnZ3pGeFJwaFRROUZCUlljTkZlNHJPU01WM0VEZGVXWEpOWkdlN0J5Q01SZFZmWmtsZ0trdnBGbVRyYkM1M2JGS0JjN1FGaHBIbnUyNVEtdEpOYlFDWjV5WkxyM0RRS20wbWpwXzNWelYybnJ4T2VLaWpaNjBZNXVLT01j?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-23T03:27:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "An Oilers prospect steps up for Team Canada with a key goal against Sweden",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OUk1HTFpzWnduNGRsMENsejF2c2VCaTFwVVA2MEpqUkhiMHEteE1ibENubjJFaHNkalVScWVfc3lEMFVYTGk1U09acHl1WmgybTdkUE9DdmRpRWJCaU1aTQ?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-23T02:21:41Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers captain Connor McDavid and wife Lauren expecting first child",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMkNEYmw5V1AySU9TU3JLR2toLUREbjBmN0hXc01NdVFjQ0ZDdUxaUk1EOGtJUVNTZGlNXzRCblNGWDRfT2hVM2hEaFE5YTZPek4tbUJzMDNMN0QydkxYWGp6Y2RZNDY0TTk3bkF5eTBCS0V2YnNWVlFCY2ZhMXNrS1M2YkpxWVE3enR5REJYbHU1YVU?oc=5",
+   "source": "Hockey.com",
+   "published": "2026-12-23T02:13:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers, Maple Leafs at opposite ends of Deseret News NHL power rankings",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEVLUndVSnB5aE1aOVZVc0F5TE5UOXoxYzJqdjV1V25rZ25mR0ppbktKRXZoa1VCbzItZDZ6OENwT2lTQzQ2eFdFYzhtQVlRdTFQYjc3NlZ5VEluVXV3Yk1iakRsOXF5bkFDTDhvNWo1aUc0OGRiQUY4RVJvSG5xZzFpMTdGcjFaWWxfWXFBb0F5XzNTU2ExRFU3NUJ3RVpUNXFtTlMyUVpfZk1GcHZr?oc=5",
+   "source": "Deseret News",
+   "published": "2026-12-23T02:06:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Top 10 Oilers stories of 2026: #10 – Has NHL attendance actually dropped?",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcm1VVFJFSlZDNkVCRmdOYnZoaGN6ZGJTQTJ2bG52SG1CelVrTWVLeFU3aFlTTGwwZUFWNGxHcFNPaDJPMENpY05USTloaUhBUzFJc2trQVNJSlNOSi1kMkx6SlJlc0kxOUlxT0JtZnBpenRURnNWdTFrOU1tRHlqT3hCZnJiU19McnRr?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-23T00:14:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "What are some of the Edmonton Oilers’ trade assets actually worth?",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcEkwS2xjd0o0LTQwUWlRVDY0SVhpZG5uMUp6ZV9FN0gyU0dRMjZwaDdYQmpQWEx5Sl9SaEplRk04M2V5TmhibmJFcjJ2V21UNHdjaldZcTZ3RVM0UHg5ZXd4amlER0tzUF9WS1ItdEhFSkc3UWtFYVRybENreGp5dmptbHhHSnlwQXZB?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-23T00:13:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Ten Thoughts: Why Erik Karlsson isn’t a fit for the Oilers, Boxing Day games, and Toronto’s slide",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbGhQNVZPalBaRVBGUlhaeFhpcFRkZldPUDIzcEFDYlVDc3RWMmFVYUJybHY1TlNOZzZOeU5ObjNFelZGMUZVTlBwMDZxRDFqU3I4RjZ5OC1OMGFoR29MZHdRcDRfR1RvYXhCNmE5amo0SXF0RjFBQ2ZOWDF2eXJkU1RIVzY0UTJhRlBDVVBJbw?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-23T00:13:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Stan Bowman Trade Update: Oilers GM ‘Never Done’ Despite West Lead",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBSGxpcE5nSEthVnlFOHlIZHo2TEdONXIxeWZYcDFZY3lfcDRmckdWZEZYSHFkeEtQcHhDaE45Sy1mRVpHYUlFY1M3anZKLTBtbVd3VFRiaFFSQjhnY3NiOXNyZnZQM2s1WU14Y1BZcw?oc=5",
+   "source": "Inside The Rink",
+   "published": "2026-12-23T00:03:21Z",
    "snippet": "",
    "via": "google"
   },
@@ -50,6 +113,14 @@
    "via": "google"
   },
   {
+   "title": "Edmonton Oilers’ star Connor McDavid to become a first-time father",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT2RNTTVyUXltWG9YZDhmN2dqX2RiUUlsQllIbzQ0RjBfWTFtSGFncEl3azBXWVNLMmlPZUFteEh4aUJKVkpfV1BhdV8tWTgzMXk1VUFCTzlKcVoxZGVnbE11dVFRem1YZVlXTXhBU1d3cnljUVVKd0NCNGZ4ZlRMQXh1STN3V2pnMWNoUTNJbTFyWlBxMUJsV1lheXZYd1ZYc0otTURVdUVSM1B4ZmQ2cjdkU1lnZVhDS1YzZVJaR3l3UTd3OTNLaGFlaU5KRXVRQ0NObXV2RmMtN1dYdXlxSDVNbTJVUQ?oc=5",
+   "source": "The Spec",
+   "published": "2026-12-22T22:26:11Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Edmonton Oilers Star Connor McDavid Announces Heartfelt Personal News",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTmt6eGJTcXVqTHJtT19veHpoOHpkb0ZRY2RzbGdoLTRYUEFYWFhlakU2cEtKYjFfRXBoZjJTYmFXQ2VVR3lWbzVMOXhVVFBLR09Fdno5SnJNd0V3VlgwTnNRNUhjSFZHWmpHTXU3N0t3a3BhaEt4cmVuVGp1QXp3azhRSHBFcUVob20ta2pvV1d4dVFZZXhiZFFZY3lkWnJDeTNnTkYyaDE?oc=5",
    "source": "Yahoo",
@@ -59,17 +130,9 @@
   },
   {
    "title": "NHL Points Leaders: Is Connor McDavid still leading the way?",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3FHMFQ5RHZlU3RsNW1IWDFfUm0yM2VKSWwzZjV1UFlTMEIzZ2t3X01YNTM0ZHBJM1hKMFlCTWhiVkpudzRrRVcwX2VNV2dzUFJxYlMwQl92UDdGcTl4Q044N19UQ29GQ3NMcXRTN2lINllRbHI0RUJySnl0d3llZDFXWDRzNW9ONGw1blUtOTR6RGdZXzFFd0tSNGpnN2dFV2NENG1oYkljMXB2dW0xa1pndkw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWdIeHZabzZCSXV6aGp6TFZseHB0dkJqNUV3R3RKTFFwWW9TX3VvbS1BaXozUGRybGVhajRSbEdQd0VXQU5EOWM2YUZXLTJKa0xFNHk1OGNUQXh4RXdlUHhwTXkyY1dXcnhoRXVmUVJwX1U4OEJnSlRCWlE2bEw1R1Z2OVlKVzJ2dm5TREhqeGl0SFNWTmlMME1HVndIY1dUS29RTWRENW9Ud0lURjR5azZWWXpNTlFoSHc?oc=5",
    "source": "DAZN",
    "published": "2026-12-22T22:03:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Top 10 Oilers stories of 2026: #10 – Has NHL attendance actually dropped?",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcm1VVFJFSlZDNkVCRmdOYnZoaGN6ZGJTQTJ2bG52SG1CelVrTWVLeFU3aFlTTGwwZUFWNGxHcFNPaDJPMENpY05USTloaUhBUzFJc2trQVNJSlNOSi1kMkx6SlJlc0kxOUlxT0JtZnBpenRURnNWdTFrOU1tRHlqT3hCZnJiU19McnRr?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-22T22:00:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -77,23 +140,7 @@
    "title": "Oilers Linked to Potential Blockbuster Erik Karlsson Trade",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMUIwcmFHMlB4eW9KM0QwNmxEUC1sd2ZTa2hZeWZ3aEdnRjhHcHRTY19XOF9TbXh6RHZwRm8wMTVGcTlPLWJWTV82bTVrTk5ITWx4eHhNSFN1NXRKbDlMc05EY1p6dUFsWlI3aGRoS2lhX3lWa1FIc3hvRnNiTnJhWldOLTJOS3NyU2FLVXkzV01fYzhnaVVuamJTRDVvdw?oc=5",
    "source": "Heavy.com",
-   "published": "2026-12-22T21:56:49Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Tristan Jarry takes a temporary leave from the Oilers",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLXBTUnFHOVZCcEdlc1c4U3IzOHRPdXozX1dUYm9QVHZQdzhBQmdyd0dESTNQT3BKUlFZcVZZdXd5d0xPTXhrOUh0VDNraF9DWnJncFN5ME9Ec3ZzVmVVdnJra3lWcUpwdmpFSmlVaFNWY0JaZlJfZDN4dWFXS1dXMkNDV1FTdjJRZW1fZ0hnWXlwQkk?oc=5",
-   "source": "HockeyFeed",
-   "published": "2026-12-22T21:56:31Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Return date set for expected No. 1 Edmonton Oilers goalie",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbWlxRmJmNkR4Y1VhcVVoTkhXZGdyNWZBQkVBa1A4NzUxWFVoSnhfaUdrNW1obC1uaDNxb1hhVVRCNUU1RS0xamRvZ0xmbGx6ak54R2JIdl9rUmdnWDY5WTFzcndISmNjTHAzMEhsWDNUVkNpRGVfRlRhaUdfUDR5ajk0cllpVjRQT2xxUTdPTzUyZ3IyZ3RsaFlTZFZteE1rYTVmSnczQ0xxbGdiWUpYbTJyR294bVAxMzNnQWItcE4yWVptdDRJ?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-22T21:46:02Z",
+   "published": "2026-12-22T22:01:33Z",
    "snippet": "",
    "via": "google"
   },
@@ -114,44 +161,11 @@
    "via": "google"
   },
   {
-   "title": "WORLD JUNIORS: Oilers prospects to watch at 2027 World Juniors | Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdEVPbmJPcFB4WVp6bVl6bHpFYnFLeVVVYnpubmpMZEJuak9MZDNvNWZ5SU1oNnZHamFIZGNTVHB3QTRDOEV5RW91UGktZzdPUU93dWd5WHhuSXhGdkNSUGlONmVGaDJKZEdfQ05IYVRiaFdlM2FUMy1VMEhneFJUTGtGdnRWbHI1cV8teTdwUVY3d1lQd0puaQ?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-22T21:04:20Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers’ GM Stan Bowman Needs a Big Second Half of the Season",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNVY4N0N3di1QUWtaZjVsamU2TkFhZ2pLMzhrWnRsY0o3X215dFYtT2JwV3FzaXR4ZXJKdGRkazdZVnVKSXFmc0t1eGprT1FDWU94UVltOEpObVJJMmNVbU1oTWp0UXA3d2FLTjZBalMweXZNcFZjdy13RVdrbDVzX2lfbWpCRV85cDFVZHA5NEZjNXM?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-22T21:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers officially reassign a goaltender ahead of the holiday break",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OZTFPeG8tVF9BSnJaR0h6M0RsY09lanN4MkNTaTB2TFNMTXNEclVXcFdTbnNjRzRQdmxjUVhwMDU1MktvT0dNOVVCb0FIeVBpZ0ttUjRTZ1YyckpWRlRsLQ?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-22T20:55:43Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers captain Connor McDavid and wife Lauren Kyle announce they are expecting their first chil",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPLURuZ3NpRDVzMEVlWmlPelBFaXVCQzZoLWFDazZxQzFTZjYxbUNObmxhSG5xZzhqQk1Ld0xUb1dIS3Q2aXl0TEE5WXJlYzNoQ2JiZjRCWWc3bkRncEVTQjk0OU5LREZQUFdpRlNhajlGX2paWlpvSVJiQ2luYTVMV2plVjBTbGVRN1pfeV93Tlg2MXAyVk03T0JzU0g3a2t5ZTVpbTF6WVFrblI0aGFkZVdQdzRoRERWR044elVjajg3eE5OTldvNlFYOEt0bkhHRlVKVTdLb3VYejR1OHFkS25mOG9ad21VUHVTRE1wQmw3ZV9pU2FDSENVNGdBQVlaZGxodG9CRHYyYk9aWTJzQ1FJWFRoc0MyYmhuedIBogJBVV95cUxQRnVETVJNNGkyUDNwa3RJMEVJQzR5Mnk4ekZwOHFnaXU3M0ZMRU9XekRpVGpsbHNKNWtEOFNGUklOb3lERFJyVlN4X0hzeElRS3FRTXc0RG5qeUU0ZDZDOFJhWkZMdDhYY3FGc2xYV3ROdUlPTmdYYllVU1JmNXR6a1hIOVdORHpKY1VtMkVyczBHLWZvTFJjeXVDYWEwaThjNE52cl9qSjNwdEpkZnN4bjJkQ0pqR2F6ZXZVVHZPd25lN0FSUWdHS1NoVHN6N0NPZFgyUDQyM2JNdnBFM0doZTFOMkpOVWNsdzdvU200MmpibHBScWprUUdaMHZFMFEzWkJ2ZDNxdkxqYXFqZ0o0bUNzQ2FUYmhVVjdXbG40WnlHZw?oc=5",
-   "source": "The Times of India",
-   "published": "2026-12-22T20:24:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "What are some of the Edmonton Oilers’ trade assets actually worth?",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcEkwS2xjd0o0LTQwUWlRVDY0SVhpZG5uMUp6ZV9FN0gyU0dRMjZwaDdYQmpQWEx5Sl9SaEplRk04M2V5TmhibmJFcjJ2V21UNHdjaldZcTZ3RVM0UHg5ZXd4amlER0tzUF9WS1ItdEhFSkc3UWtFYVRybENreGp5dmptbHhHSnlwQXZB?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-22T20:18:00Z",
-   "snippet": "",
-   "via": "google"
+   "title": "WORLD JUNIORS: Oilers prospects to watch at 2027 World Juniors",
+   "url": "https://www.nhl.com/oilers/news/world-juniors-oilers-prospects-to-watch-at-2027-world-juniors",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-22T20:37:16.006Z",
+   "snippet": "EDMONTON, AB – There will be no shortage of Edmonton Oilers prospects to keep an eye on at this year’s 2027 World Juniors, taking place Dec. 26-Jan. 5 at Rogers Place in Edmonton and…"
   },
   {
    "title": "Vote in the Oilers for this year’s All-Star Game",
@@ -264,20 +278,6 @@
    "source": "NHL.com",
    "published": "2026-12-18T22:48:00Z",
    "snippet": "Throw out the Xs and Os and join Short Shifts for our own weekly power rankings. What is our criteria? Whatever makes us smile, laugh, cry or any other wholesome feeling. This list is…"
-  },
-  {
-   "title": "BLOG: Brazeau's big presence & skill an immediate asset for Oilers ",
-   "url": "https://www.nhl.com/oilers/news/blog-brazeau-s-big-presence-skill-an-immediate-asset-for-oilers",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-18T21:32:47.348Z",
-   "snippet": "EDMONTON, AB – First impressions: big, skilled and a lot to handle around the net. Forward Justin Brazeau was on the ice for his first practice with the Oilers on Friday at Rogers Place…"
-  },
-  {
-   "title": "RELEASE: Oilers bobbleheads presented by RONA featuring Hyman, McDavid & Podkolzin return",
-   "url": "https://www.nhl.com/oilers/news/release-oilers-bobbleheads-presented-by-rona-featuring-hyman-mcdavid-podkolzin-return",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-18T15:58:16.041Z",
-   "snippet": "EDMONTON, AB – The Edmonton Oilers announced today the return of Bobblehead Nights presented by RONA to Rogers Place, featuring Vasily Podkolzin on January 15, Connor McDavid on February 17…"
   }
  ]
 }
