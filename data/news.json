@@ -1,19 +1,35 @@
 {
- "updated": "2026-12-23T13:41:59Z",
+ "updated": "2026-12-23T14:19:34Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (2)",
-  "Google News (94)"
+  "Google News (95)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
+   "title": "Andersen's Role With Oilers May Look Different Than Expected",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWmNSNlk0MGh2cWs1Qy1UQzdHNDc2UF9oZVMxdjFjVUpUQTNRZy15c0JoRVBWMXRRMFBJU0ZUWkN1ZnVSLWltZXZDOWRIQkU1azB6Q2g2d0lxSnpUVEFHN0NnWkxaSHI1SktHNk91RWRmdklBSkRScE5KSWFaMVZrYTNIdE41Tl8xYmRld2txMkR5LW1CX20xVzZLU3NOQ1drWExyYXhNQnRJQjhWc2VFVVFsSGhLSlRy?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-23T13:41:32Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "McDavid scores in OT to push Oilers past Mammoth 3-2",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTjFDVGhxOEExOEV2VlFxTkxXRnJJbmV2MXpHbWttWk11RUhSR2xNWjZhYURBSkFoRlVHQVRCRVFPZi02cGFRTXc2Z29RenB5SWhYQlZwcGFuZlNvT1VFWGh0bHFoV19idlVzT3ctM2JCQ0pEc3RHMVdWTjdmX1lHd1NNd2kzWS1vQ21wdV9pc2c1LWZMVXk0emZVOGxyb0xqOGk3U0FHSWMtMnVHcnZpWGhnUTJGczBNRWpRQ0d2WVZkVFVTWXhURGp3MDF1cEFuaDBxR0piTk1GZUVLWHpmeVJDN1d2ckNqd1E?oc=5",
    "source": "New Castle News",
    "published": "2026-12-23T13:33:14Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Justin Brazeau traded to Edmonton Oilers, back on Canadian soil",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMGU2T1p5MHRyeVljeVl2cWJIZ0FSRXJPR1hHNG9RZEN6Ym9CVl8yS3ZWa0IxeHFKYUFqR2VxZHFtSGhsNTRTaWRzSVdPRUhzZmRway1SdmxudTNYVW5ud2w2allTdVZjWUV4NXRIenZmZGNVOFNsZDhjc1VfN0hQSV8zRnRGdHdGb0l1RUxOMlRsc2l5TnN3cDZRZmRvak0?oc=5",
+   "source": "The Temiskaming Speaker",
+   "published": "2026-12-23T13:18:32Z",
    "snippet": "",
    "via": "google"
   },
@@ -37,14 +53,6 @@
    "title": "Festivus 2026: Airing our Oilers grievances and celebrating feats of strength",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDNNZ1BWNnlEaTNzcVE0NmNOTldqdUZvU1lfd0VwWE9tMDdDRGdPc2FaM01mejdLbi1XOWVKV2R4bG8wZ184bkxpOW5DdG53SEhXWldPOHR1NXBINFREYlpwZE1CSnBuT3ZRSzR0Nm9iNC10Q3RlbkxtQXZqOWhLcVhmeGM2VEJBc1dXMDFzMXoybGxfZ3pqd2VObHM0Sjk5U19maVFpbHRXUVlk?oc=5",
    "source": "Oilers Nation",
-   "published": "2026-12-23T12:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers defenseman Evan Bouchard rounds out his game to a Norris Trophy-caliber level",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVzJOUmptejE3SFY4dW1Qay1ncjFscVRRNWQ5bVc3MEU1Qng0TmlwZFVPX21FdVFGbXlZaGdzUGlxempUaW5GaUNiR3pwVVdnUFI3TzlJQ2ZyZFVVa09HN1RsQlJIaU41bktvRjBXUzhIX3VDUERLcWhMZHBzYU9lOHdqdHF2bVdVZ050eW9nWFgxemRuNnZNZHBxbDNIZVRtakEzZ3FBUXdWbkFlanF1MUprYzBYLXhOaU50MHJ2ODdZMUdPd3BVbHg0QWtjN25XYmtFR2cyaU9SYVk1Y0NsY0U2SjJoUWdFRFRUN292ajk0RnBsaE5rbXlJdlVpcmRocHB5T0pKVnM?oc=5",
-   "source": "Oswego County News Now",
    "published": "2026-12-23T12:00:00Z",
    "snippet": "",
    "via": "google"
@@ -153,14 +161,6 @@
    "via": "google"
   },
   {
-   "title": "Connor McDavid, wife Lauren announce they're expecting first child",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQjBDVlRLM0RmdVJ4MG5rRHZXQVlIbFNyTUo0dDlyYlZOQmNqWTYybTdObkFuR05CdkNZMDhOVEhLaWFiS1Bxa2JySG5oS3JPNzhjNW54OF83LXB1QXJQRVkzdTYwMG1hZ1hmS3JsMU8xZUFOMHVPbDIzNHctQ3dXMkU2WnNqdWx3d2dJZlMtLTkwa3VTRkZaaWFwYXJyenZCRmRxdDFNYWtSQQ?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-12-22T22:40:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "WORLD JUNIORS: Oilers prospects to watch at 2027 World Juniors",
    "url": "https://www.nhl.com/oilers/news/world-juniors-oilers-prospects-to-watch-at-2027-world-juniors",
    "source": "EdmontonOilers.com",
@@ -173,6 +173,13 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-22T18:52:44.33Z",
    "snippet": "EDMONTON, AB – Now is the time to cast your vote to see the Edmonton Oilers well-represented at this season's NHL All-Star Game. Being held on Feb. 6 at UBS Arena on Long Island this…"
+  },
+  {
+   "title": "Connor McDavid, wife Lauren announce they’re expecting first child",
+   "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-and-wife-lauren-announce-theyre-expecting-first-child/",
+   "source": "Sportsnet",
+   "published": "2026-12-22T18:40:32Z",
+   "snippet": "Connor McDavid is going to be a father."
   },
   {
    "title": "RELEASE: Oilers activate Janmark from LTIR, loan Tomkins to Condors",
@@ -271,13 +278,6 @@
    "source": "NHL.com",
    "published": "2026-12-18T22:48:00Z",
    "snippet": "Throw out the Xs and Os and join Short Shifts for our own weekly power rankings. What is our criteria? Whatever makes us smile, laugh, cry or any other wholesome feeling. This list is…"
-  },
-  {
-   "title": "BLOG: Brazeau's big presence & skill an immediate asset for Oilers ",
-   "url": "https://www.nhl.com/oilers/news/blog-brazeau-s-big-presence-skill-an-immediate-asset-for-oilers",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-18T21:32:47.348Z",
-   "snippet": "EDMONTON, AB – First impressions: big, skilled and a lot to handle around the net. Forward Justin Brazeau was on the ice for his first practice with the Oilers on Friday at Rogers Place…"
   }
  ]
 }
