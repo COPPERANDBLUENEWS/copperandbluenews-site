@@ -1,18 +1,74 @@
 {
- "updated": "2026-12-24T15:54:47Z",
+ "updated": "2026-12-24T18:42:38Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (3)",
-  "Google News (95)"
+  "Google News (94)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ09meDJjSllvWTBPNWVnaFpvcmFMZFdWN2NVX0pfQnNsV0JUbDVoSzVjQTF4QXB4OFpicjktblZqa2ZueGNWUjR2WmM4TkJsMV9tMzBSdGdjSWJuOWxBSHBaS0IwSGN5TXkxdUI1X1E3MHYydmZySHNacXl3NEhOV0pEY01kRGt0Mjl5N1JFbW4tYmlHeVBEQmFEYUFYdS1PQ1MtMjBBLXVtemFxM1E?oc=5",
-   "source": "Oskaloosa Herald",
+   "title": "Oilers Coaching Revelation: Things Could Have Turned Out Much Differently",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONkNUYUpwQk1GRElDbm1IVmI5cnI5MkJHcGZqWDhYS2VlWTdYRmhldFRRWXZtWng1eEIzTGE0X1dfVFlCcWNZeTdLNjlVVmszV1VuYUVWV1BkajBRRVlESkphLTNfbW85X0NWZHFmUmoyYUZ5R3lSTnh1YUUtZnl3TFQtNGs0cUpRMmM0M3kyQUxHRThWYi1Qdms5YjdFamdKa0ZYdm5KdE1oRDBBTEktMEJxbTNrQ20xLW9pbjlMUkx3VXNFMUxPRUZR?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-24T18:06:38Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "NHL rumors: Elliotte Friedman identifies Oilers’ trade deadline ‘priority’",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZUlMcmpZcGdUa1VTeW51bVhmSU5uZXRhYWlEcWh5NW53dVlmSVBkNFd5akktVFhrTkJMa1VtMlNRN29QdF80eExrZ0N3Y09aN0ROTTBfVXBrT3lLdnltWEp5YU9PREFhNFl1ZU5GSU1SczZhYUVzTnlvdHg1VHhoSEtmcjFjMnNSYUVKeW16U3BqeDdyU2xRU2Z6aHlVdDZmZFRSZU41YmtjQm1RYTRqcjU5dUJjZw?oc=5",
+   "source": "ClutchPoints",
+   "published": "2026-12-24T18:03:45Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Kasperi Kapanen's Interesting Take on the Oilers Superstars",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSUo0RWQ2T0ROLTBFY2RnbVZBYVFWRi05OUxuZnRPMFRHZzNyUGtWSWdYQl9VNERkc1NCUkVqamktb1J5dTVOYWtUVVBUYlJTbFZKNnJ0alVmRm5Xbm5ITy1xTklxNHdKb0dFb20tVVV0Q0dRRE1HSHc1Z3k1VlFuMDFhUHdIMWdvTmJ0TTBNUVliMnAzUjcwcEhrZmk1TEFWcDlzOEJGSWs5bFF5aENRYW9oVDFtMzA?oc=5",
+   "source": "Yardbarker",
+   "published": "2026-12-24T17:06:55Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "NHL Rumors: Maple Leafs to Sit with Matthews, Ristolainen Trade, Oilers and Binnington?",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTFfbkdMaGx1Wnc3TWZuNWxtTjlUSVByVkVocDBrWkR2V1FnNktQSm5hdlY0dmtWMU05WmJwYUhrUlpjZnB5c3ZYLW1xaXpxNVRUMjVYVVYyY0VrNE1KWW1BOXp2VXNKdG9EQWEwbVZ4S0dFYkVOLUZkSC0xQXk4SlhCUXZLRFlJVnBjUmpnempXMzRzLWpTUWxCRDFFLTIxTDF1eg?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-24T16:50:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers Prospect Lafreniere Looks To Model His Game After Nugent-Hopkins",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSF9kSXhrUnd2VG1MSnlmYzlrdDJ3MlRxSTJWa2VhS0ozMGo0ZnJHeWxVNTFnZ29MMlpjVUFGaENJX2stbVhYZEIxcWZpODRkTUk2V1dyYjNfdENtemlsNlFJaVN6b05sX3V1WFdGcEtOeHBPdUYwczFoTG1EQUVnS1dIQzctQ2hTMnpaMnE1LVdjQXAzR1d1d1UtRjc4Qk56UHVlVUR1TzRTZHlzaTgzNkdud2R4RGg3WUpXbUZmZXU2NHo2YUc2WA?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-24T16:38:24Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor McDavid And Leon Draisaitl Face Unexpected Scoring Competition From Edmonton Oilers Teammate Evan Bouchard",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYkc3V2VJTXRONmViQ3V6MTNHSmctYTBlSFkxR1R2S0h3Z3pJT3ViWG1CNXQ5dHpRa2dlY1VMbTI4MmJzak0xN3RrSFBraUV4VmFweUw1cVdyaU9XX1JsSXhXQlFQV05YYUxzVXpiaF9ualN4MVhqZm5aVWhYRmJNeFJXUmF6MXFkT00zMW10Ni1MOHltWVlsUUdaZDRiV21iVG1sWlNTV1pMUUptOGJDVUFfWXVTUGhUQUhhR0FiQ1Q3azdISThvVlRuSXhucWlLYWFpUjlIdTlvaTFnR2s3VHc3Q1NONHNf?oc=5",
+   "source": "NDTV Sports",
+   "published": "2026-12-24T16:11:08Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Top 100 Oilers: No. 11 — Ryan Smyth",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUGlGTzZ5Ml9yTTVLVW9FOEl6a3ZDWmk1NzVkTndDWnVBN1ptZWYxbkc4QnA5eThQTE5Ed3N3Mnlyd1hEV200YjNvX0lHc1ZYV1FOM1l1MTIzX0ZvNWFqRkJTMGI1LVQyV193ZGZBb2NnZ29WbUxBU2xxRnhxUldqaw?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-24T16:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers Stax",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVdVdGkxZmk3aWRfUVJOVkRxRGF6VjE2Q29KYjRZWlJOOVpIUmtJUnBtTjVvQTFOdU5OR09Wc0x2MHkzQTlCdTRqSFdJNS14Rl83Umd5WU9DWnFmbkY1eUZPcUJxdS1aaEhvTDRSeFh0cGdMcmpQSk9FTkFOMm1rTUk4UTY2OEstRE1WV3hicGl5SUNnb25ycUpvQUZMNUw2REhRekFsWnB0YU1ZQVItUDQ0UQ?oc=5",
+   "source": "The Cumberland Times-News",
    "published": "2026-12-24T15:15:49Z",
    "snippet": "",
    "via": "google"
@@ -98,67 +154,11 @@
    "via": "google"
   },
   {
-   "title": "3 depth Oilers who made a difference when it mattered most",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVkxsNTNNZGdBSzVjQ0dMMFZwM1pkR0FMdXlPNERGUEpVSmI3RlNLWW9fcVpON2tNbFdJNGk5TVV2aGlBLU83RV9JNkZjQkhUNXFhNzNUdlYxYjd0WGoyOHpBU29SVFdPT3lIZl9ZendfeERvTjNqZFNpUjF2SEQ0NnBGRGJRSVphVDR6cjJVQzJPTmlWcG93UXVB?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-24T12:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Should Not Pursue Erik Karlsson & Latest News and Rumours",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkk2VjNMNVFSZ0tFZ01fMEJmWVlmQ0tpejR2NzB2a29OUXhhTkx1UE54NWxpNS1KUWs3VS11ZFRPNUJZZVNmeGJ5b0NHejZHY3huQlV4R18xSldfQll6ZTFZV1E2SjE0bWczQXgxWFdxaF9POTMwVF84aTVRMU9nVE5IYnk?oc=5",
-   "source": "Substack",
-   "published": "2026-12-24T11:32:26Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Connor McDavid Stats: 2026-27 Season, Game Log & Career",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SVDlVOGdMUUZFYlRtQ3lkbWQ0N0M1NnNhWFlxMFhIMmZTX0NhbzBtdU9TTlJXN0lSUnp4RWZZam5Dd2JrWDg1UTJiNThKcFJJSnpOdUhKX3hYYjliZWVTb0drRFFkcWM4VUc1Yy1BZjFxdnpPN1E?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-24T09:30:03Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Stan Bowman sets his sights on adding center depth for the Oilers before playoffs",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43T1F2RjdVei1PSm9wWWF6UXByZnFELWo1R280cGZzZGdneHlmV0RuZXdFalFxQkJobGpWWC04T1ZQLVpvY0wzLVlRMlQ0c1VJUDgwOWtLb1JNdU1YQW01bg?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-24T05:03:10Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "How Tkachuk trade resulted in ‘addition by subtraction’ for Senators",
    "url": "https://www.sportsnet.ca/nhl/video/how-tkachuk-trade-resulted-in-addition-by-subtraction-for-senators/",
    "source": "Sportsnet",
    "published": "2026-12-24T05:01:59Z",
    "snippet": "Frank Seravalli joins Evanka Osmak to discuss how the Maple Leafs can get out of this slow start to the season, whether the Ottawa Senators are legitimate Stanley Cup contenders, and how…"
-  },
-  {
-   "title": "Edmonton Oilers folk hero promoted to top line at new NHL home",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWk1GLUgybVRyNFk1d2wwTG50cFhJZzh3dzBXa0x5aXpORlNMS2tVRHMxSlFVWWRBcUswM2ZicnV3RWtsbm5ja1ViTWFGOWNFME9ZUzBxMXV0NUFvTXB4YWhWY0xnc3J3RHRXRDVTX0RKUkNYMXYtVjBXT19pd01xbzhhU1Y4Ynh0ODg5Vm9MWVh5Skx3Vm14S3VLUXFoejJvcnY1U2VkX245Rk5LZXB6ejY2aVo3cW9jNFdENEJsVEpOZHo1RkE?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-24T04:43:25Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton: Security had to deal with a group of Oilers fans dressed as officials causing chaos",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90VGhtdjFVSUMybUF1dlZIWG01dEpuTVVFV2xFTzZVeWJ0X2NfV2hHYi11U2VDRnFhS19fVUNTNWJSc2hGZFNSYWs4N0p5Z0luTUVfcTAtVGJXazJTTzVKQg?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-24T04:28:20Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Evan Bouchard's Bobby Orr Pace and Edmonton's Missing Second Pair",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeEtQb2F2VDVCNVduWnVxc1l2VktPWTVlSnZmWXk3LVNuaWUyNHZsNm1uT0JMeXFnRHN6X1VrdXlZRkJNblhHRGJhQnNaQ3RXak1zVEZzMlhlVXY0OUZmY0xCdTFGdU9ndHV5amVaTkI4bTlRWFVwQjdXVmp3aV9lS1VVS1RuS1lqdVUwdUhGekVYRlZ5Q1FWRVJsbnpQcF9HWjQyRXFuSHZteFh2SmpOMXpieXdYMFZ2aWhoNmRibDRFcXJMUXpKSWN6S1VvOWtqTnNJczlBd3N2UE9TTHFrXzlLNWhlQXViWUVjSEVueVRfeTBhQmdWclhXWjRkQ1hKR3c?oc=5",
-   "source": "KVUE",
-   "published": "2026-12-24T04:21:56Z",
-   "snippet": "",
-   "via": "google"
   },
   {
    "title": "Edmonton, Red Deer hoping to finally host a normal world juniors",
