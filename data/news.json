@@ -1,19 +1,26 @@
 {
- "updated": "2026-12-24T21:30:06Z",
+ "updated": "2026-12-25T01:17:43Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (3)",
-  "Google News (92)"
+  "Sportsnet (2)",
+  "Google News (93)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Mattias Ekholm reached his 1,000th NHL game with the Oilers; they gave $10,000 to Sport Central, and his family matched it with another $10,000",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjByNVBVVko1SGtnTnFpVFVPNnNmclJjSTRyQXdEUWE3QzBQcmJNYjJ5VjBIVjBXR3dHeTRZUU13YXE4SE5jSV9ONVJoVE96Q2tOX0hiSExRQWNDWGwzY2hRdE50eUEzOGpkR1pUX2FyQXVCT3pOREhKaWxTT3d2Q0pLVTh5MTh6SnBMTTFQUldyYW9lYnFnREZFalFuaU1f?oc=5",
-   "source": "Athlon Sports",
-   "published": "2026-12-24T20:59:00Z",
+   "title": "Ben’s Cup tournament keeping legacy of late Oilers’ superfan Stelter alive",
+   "url": "https://www.nhl.com/news/youth-event-bens-cup-keeping-memory-legacy-of-oiler-fan-stelter-alive",
+   "source": "NHL.com",
+   "published": "2026-12-25T05:00:00Z",
+   "snippet": "EDMONTON -- Connor McDavid has fond recollections of Christmas tournaments growing up, but the upcoming Ben's Cup holds special meaning to the Edmonton Oilers captain, as well as the city's…"
+  },
+  {
+   "title": "Frank Seravalli reveals the specific winger profile the Edmonton Oilers are targeting",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43RUZnM0ZZRzRsWHJNZUJqV0FRbHJPZ3NUN3R6dFJ5YU5WMkRpOVFYeldKRTkySlo4bVh3OUt1czg4X3doZDB2WURHb095b2x4Y0VVVkVpdG1jMjlhOFBMMQ?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-24T22:46:31Z",
    "snippet": "",
    "via": "google"
   },
@@ -22,6 +29,22 @@
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSVdVanJtbVhXMUtYSldleHpjLUtBMmVXMDlNZ01nMEdXeUNPbmVVQU13ZVpaTXJnN2xGMHotX09vRWZxQi10V25SU0dYY2Y2UzQ2eXVsY0tQVzZXVk1rZHBkd3lKQU84aE9MWkZHdkMyei1USVI1YU50QklCRVZZdFhxUE1sY0phRE82bnJkU0RFREdYdmhPQk1MTU5sb3dNZWxkSUFCTGxWUEVQMGdaQzFjY0RVRnVhM2x2ejJvUFlTVUROUDlROHJfUTdVNldlZzVXS19ZVWh2b0w4SVlEM2RHalE2bnJ1aDNtNWtUVGFYaGFHZ25HYnZQak80Q1AxN3c?oc=5",
    "source": "New Castle News",
    "published": "2026-12-24T20:42:05Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Watch Edmonton Oilers at Detroit Red Wings",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84aFhoUlRDZXZxdEx3Vk5BWGg1TFJDLXg2MVJNVXhIbF9NOS1RMUFWNFNvemdMM0RnVVNYY3huWG14bHBSR2toUjJidnhGS1FXVVRCTzVjWUpOdC03RW1Z?oc=5",
+   "source": "Fubo",
+   "published": "2026-12-24T20:40:53Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "NHL rumors: Elliotte Friedman identifies Oilers’ trade deadline ‘priority’",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZUlMcmpZcGdUa1VTeW51bVhmSU5uZXRhYWlEcWh5NW53dVlmSVBkNFd5akktVFhrTkJMa1VtMlNRN29QdF80eExrZ0N3Y09aN0ROTTBfVXBrT3lLdnltWEp5YU9PREFhNFl1ZU5GSU1SczZhYUVzTnlvdHg1VHhoSEtmcjFjMnNSYUVKeW16U3BqeDdyU2xRU2Z6aHlVdDZmZFRSZU41YmtjQm1RYTRqcjU5dUJjZw?oc=5",
+   "source": "ClutchPoints",
+   "published": "2026-12-24T20:03:22Z",
    "snippet": "",
    "via": "google"
   },
@@ -38,14 +61,6 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM1J5QWhJU2kzVGI0Z2xQS3lZYnQ4dlFrcDRYZjhxRFpMWGVfNnkzaTc3SUZMZ2t2dDZKQjJuNzBMVXVXS1ltNWxKcEk0VFNfSEtiUmt6WWhzYXZJVG9kVkVYb190WXhGanZwUE5DazFXYkRVMU5GSGk1bUhDblR5TktCN2JObE0?oc=5",
    "source": "Inside The Rink",
    "published": "2026-12-24T19:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "NHL rumors: Elliotte Friedman identifies Oilers’ trade deadline ‘priority’",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFgzN0wwd283R2o4ak9IUUxwc0pUcjYtcHhHNEdiUktrdzNWSWNtTzhCdWVYSHQwek9JVnBVSWJjZnVGOE8wMnpHN0JZNEhBeTl6aU1GOFp1UHhoR0hQeWZFbGd0eEZnOHEzRlVNdkpVbkhHN2ZhX0RZQnRPRGZJRmVZMkxkQTVnRlhJczJzRlBKMk8zNDhj?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-24T18:58:49Z",
    "snippet": "",
    "via": "google"
   },
@@ -83,9 +98,9 @@
   },
   {
    "title": "Oilers Prospect Lafreniere Looks To Model His Game After Nugent-Hopkins",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSF9kSXhrUnd2VG1MSnlmYzlrdDJ3MlRxSTJWa2VhS0ozMGo0ZnJHeWxVNTFnZ29MMlpjVUFGaENJX2stbVhYZEIxcWZpODRkTUk2V1dyYjNfdENtemlsNlFJaVN6b05sX3V1WFdGcEtOeHBPdUYwczFoTG1EQUVnS1dIQzctQ2hTMnpaMnE1LVdjQXAzR1d1d1UtRjc4Qk56UHVlVUR1TzRTZHlzaTgzNkdud2R4RGg3WUpXbUZmZXU2NHo2YUc2WA?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-24T16:38:24Z",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRlBlWllkNWJWNElWeFROb1hwY2RxRmVkSjhORGxsMVRoWXhhbU9BWG1jTTZqZmp1ZllHeTQtc3hSOUU1bmkweGttVVA1UzM2cHhySDlub0xrdU5MQWNMRFowUWE1MmZERlRIYWhuTUxuRHM1dUh6RGlncDFBNkN3eEw1azg3c0ZfVWtabThuUQ?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-24T16:36:23Z",
    "snippet": "",
    "via": "google"
   },
@@ -138,18 +153,10 @@
    "via": "google"
   },
   {
-   "title": "Edmonton Oilers Trade Pitch Lands Blues’ $36 Million Player For Tristan Jarry",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZDdNSzdRSHZBZ19iX3VvYjVoemxuZXpEbkVudXlJN2oxYmZTem8ydnRZcW41cXhReTc5NzZRcEthWlNBNXRsYU05SVZleVlLMVM4QUlkVW9VejhyempQM1V6czBvam5tbWdhOHF0SFhTWlFUdFBqQ3RHZEdTZERZeDR5X0g1VDJheHlZOUV5RQ?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-24T13:44:55Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Watch Utah Mammoth vs. Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZzBvZW1IWkVNb29nYXJLY0NKZ1VPbmlSdnBfTHJTQXpZTFpGS2l4M0VLWWZBNlRDcG5wdWJHN19uMllwNk5BQ0M4MVZGa0E0UnZkYlBQZXVXSWdJSDRFU0lleHNCdGxCWHE0UjhacG5pQnpWQkJWWEp4WkpsM3B6cVFwTjdHUWw1Qk1V?oc=5",
-   "source": "Disney+",
-   "published": "2026-12-24T12:57:22Z",
+   "title": "Baggedmilk’s Christmas wish list for the Oilers",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVNJbUI1d1JkamVycWZqMURwV0ZXZm5RbEZNTnluLUNCbF93VE9yazE5NDRxTzhrU3FGWVNOSVlVaHhjM3dIOUNhX1MzeUVUaXo4blB5cEVlQVEzRVUwWVoySGQxb082T0RscUNldS1rSlJqZVhoS3R2cW5LLWdOQ3B6SQ?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-24T14:00:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -180,13 +187,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-22T18:52:44.33Z",
    "snippet": "EDMONTON, AB – Now is the time to cast your vote to see the Edmonton Oilers well-represented at this season's NHL All-Star Game. Being held on Feb. 6 at UBS Arena on Long Island this…"
-  },
-  {
-   "title": "Connor McDavid, wife Lauren announce they’re expecting first child",
-   "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-and-wife-lauren-announce-theyre-expecting-first-child/",
-   "source": "Sportsnet",
-   "published": "2026-12-22T18:40:32Z",
-   "snippet": "Connor McDavid is going to be a father."
   },
   {
    "title": "RELEASE: Oilers activate Janmark from LTIR, loan Tomkins to Condors",
