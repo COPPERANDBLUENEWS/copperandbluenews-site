@@ -1,27 +1,164 @@
 {
- "updated": "2026-12-26T20:26:46Z",
+ "updated": "2026-12-26T21:45:49Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (0)"
+  "Sportsnet (0)",
+  "Google News (81)"
  ],
  "errors": [
-  "Edmonton Journal: syntax error: line 1, column 0",
-  "Google News: HTTP Error 503: Service Unavailable"
+  "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Edmonton Oilers in January: Eight Rogers Place Home Dates After the World Juniors Leave Town",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZXlJTVZKRFc5MXM5aDNmZVZOaF9JcXQ1bDl5RnByUUw3U2ZkM3lzTW5Iem1pOW9LUE9yTDYxb3k0WGFFNXJ2NTlRNjdBT25lZFdVRV94amJBLV93enAtVW1rOUxkeDdCMkhCV1hBRHJCX2tqX09BOC1BZG51RjhqdTA5WWdWU3g2M09lVV8yc3BRdlpxR2NXQm1aOFZVZXdOeW9TY203bHV3cW1PejROMVBjdmxJRGJ0OXRHN3VNSFI?oc=5",
+   "source": "stupidDOPE",
+   "published": "2026-12-26T21:15:42Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers @ Columbus Blue Jackets: Live game updates, stats, play-by-play",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHkyanJ6ZTV3RFhueUhGaDBZQVVtRFBTOGU5dGNxZ2lnVUZpX2N0cG1EeThjYVRYQ1JHYmZlbFRVay1zMHllWFhjSTR6S3kzNEZkTWNvdUMyQWo5Q09FSHlQUVc5bEtweHRBdldqcGtJMjJ5WUQ2QldiZlN3Z0dMRTBpSFk?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-26T18:16:43Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Five Centers the Edmonton Oilers Should Target at the Trade Deadline",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSzByQnNfRm55anRUakNBemJNaTY3VlFmNE5HazBiWTlkVkRRUUpLMHFUdmxvMEN2NFk5d1ptU3d1bWFhYVFodVBydUROLUdNVXBXenZKamYtaVM4NHNJYW82NWFRMHNhb2JiRlZoNmdDSXcxNGc3OWdpVTBjM01jYW1UQ0pzUnFVTlAyeTlQUER0MlVkZ3hwbFV1NA?oc=5",
+   "source": "Inside The Rink",
+   "published": "2026-12-26T18:15:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers Dominate the 2026 NHL Leaderboards, With One Huge Surprise",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNTRYbGNhTDYxZDlqT3JSOFZ2WUEwLXluSUFHaTFyYlJ1SlRKZE9iaEV1RWFmV2JHTEtPVHJKRjBUdnNobjdEdDZNVmgyNVZNczBzUmg4ZHdWQ21HRWtlbVFxdy1FejVNVnpBT0cwR2M4bFRYZEppeFdWenk0TU1aRmM5Smlpd3ZCVXdKVmtLMkFwbTI3NVMwQ0lfcERaRFZycW5zRjlsc3lsQ1YybEFjN0hxa2cwclppOTg0OXIzVQ?oc=5",
+   "source": "Yardbarker",
+   "published": "2026-12-26T18:00:13Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor McDavid Point Projections: 160 or 182 in 2026-27?",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE5wdjdCMnY4RDVHNll1VFhUTFUxcWpzaWsxMXZJdWs1dTN2dk1ieWJPSWpuUGJWc2hXSElXNnFnWklCbS1sX3E2czJoMkhBMVJNQkJVWWtzekhwT1NxR1BIcmhVbXNxblZYYVdwa2ZUR2RpUjVHZWtvTUhVcXZVZzRTeDVmYlcxSDIzQ19ibGJEUQ?oc=5",
+   "source": "BVM Sports",
+   "published": "2026-12-26T17:44:41Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "The Oilers Priority, and What Were the Mammoth Offering the Red Wings for Edvinsson?",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUFdxTVdxejVSZkhrbVVHZVZxQTJDU2FoZF9WVVZpdV9wX01hZmY1VlkwVXZXUmV0Z29QNXlMeWdVaHh3ejd5SUl3RTJheEFQVlIxM3daMjlaRHVKZWdnR1B4dnl4NXBiLS05SGVjUVhzODdjVE1TU1RROEZLaVVNLWgwY1Q2TVh2TmZGM0Ezb1dwczg1MnhjbGFGaEVlV0dDSXZOTlFaemJRQ0Jod1VoRXI0QXo0ald3VVZKUG9sWmFFdnlLWlVQNnJuM0s1OG55Ums3WnhhQQ?oc=5",
+   "source": "Yardbarker",
+   "published": "2026-12-26T17:23:54Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers vs Blue Jackets: Start Time & Matchup (Dec 27, 2026)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkSkhDNDNCaFcwaFpFN0YzNE5nczhDdWo4Y2w5TTVjazJHdWVyUVFqS2Z4QWc1eHVkNktyTWoxTzNxRUVHUWFEb011R2J0S3hXTnpWajRGZw?oc=5",
+   "source": "Hockey.com",
+   "published": "2026-12-26T17:16:22Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "How many points will Connor McDavid finish with?",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNclBsTjMwUHl0MXA5Y0piNUk4X2tJc25zT204amY0LVByeTNqZkFzS2FKQ3FCN0gyRHdXRThwcTlBd0tDYkR4UWVxMHpWU21HMS1CYlF4RlRnWWZBaklwSE5zS3lEVXNXMzctZ3IwM1pHSnNUaTZ1LWpIZjdYaGpnZEk0ZHZxNXc4SkpYZU56Mlc2SUZPU3ZlVWVPMGZQTmp3eWRjMG1YMTQxc0Z0WXR3?oc=5",
+   "source": "Daily Faceoff",
+   "published": "2026-12-26T17:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Four Oilers Prospects to Watch at the The 2027 World Juniors",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUgtMVE3cl80Qk5ZLTFURGR6cmc3TzRybEUwN0JaaEU4YmZBOUZvTzlGaktUV3ZTd3lzNGVGcDdON09XSC11aFVzWFBTclhOQU1TS3BwalNZWWgtalRyd3E3aFdPcVRISkMxYmpJQXY4X1g0d3FBNnlNTGpSbnZON3JCelE0QWw1d0RKc0FjcXBDVjdqRDFpWlFPSFNpdlMwRzhDV3JFUGZkVGF5OW5pZXd4T3ZRVWtZWnc?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-26T16:44:28Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Can Matt Savoie earn Babcock’s trust when Edmonton Oilers resume?",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcFdJeE41cHpzZi1EemVvMmRDX2ZoTVRiQ3Byd0lHbXotT2huTmd6MGR0LXJYc1pGLXpndW8xb28yZmJoaVI2ZHZwWWVhSV9PRDJCWHRjdmJPWXVSWlZpMHpzRElXcFowZ3gtemRvY1M0a0dtSDZnakZGMGZkcENYSmlLUEVRTkdZamxqZWdtNDg4Yk0?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-26T16:28:23Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "NHL Award Leaders at the Holiday Break: McDavid, Hutson Out Front",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSG5wVEZoakMzUmlNSEJRamV4VnFud05oNVhOZnQyU25vYkIwM19VTU9CY0Z6ZHRGQ1BwOHJNX3Y4RThDVTN1a2NHdlNIcTgtN2F4NmJKWlduWmNkUmtxTHh2bjhjdkNBRWR5SnpkU0pIY2F2NFYwUEZKeWRCY25ZWFYtd0RkOGtPeDRndHlWY2tHVXdn?oc=5",
+   "source": "Inside The Rink",
+   "published": "2026-12-26T15:30:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Matt Rempe Trade Rumors: Do Oilers Still Need Him After Brazeau?",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQUZzS0U2dG5nakpJRnBxdTNvenFwVlhEc2ROVmtRWG1uSHhUUFpJblVBMHVQWlJpSUFOMUdQUVFDc0RzOXQ1WmpYNFVHaVlldEZCNjhNVG5TNGJ6enJmN3hXNXdHekt2UzVpYVFHbExaMi1VbXRNcktqRkdxdUZmWHEwRjRhaHFVYXZkYmp0OWZrLW8zQzI2NmhoYXF2Q0paSGd4bGR4TXpTTW1tYXJrQ2xheDJmb1QwcllOaw?oc=5",
+   "source": "Yardbarker",
+   "published": "2026-12-26T15:27:20Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Top 10 World Juniors performance by Oilers players and what to expect this year - The Athletic",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUhzWXVDLWNNT1p0cWo5Z1RrZnpZTEtWRy1xQVZBaVpjUmlkYzRiN0Q4cG9Bci02eWhWOVFsR2JvNExrdzNtWjlzWkZDN05EQmtBaVRZRnlUWDZJNW93NDc2Sk5aY3dhSG9iZ1lPUHpVWGZSNTU2UlgxQk43MWUyYXF3UzdIMm9YcHkxY3dOeVZ3MXJrU2FBcUhqSnpPWXhK?oc=5",
+   "source": "The New York Times",
+   "published": "2026-12-26T15:15:58Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "The ultimate holiday watchlist for Edmonton Oilers’ fans",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcWRnMmliVVdoM0o4SVlQbnVmOUU1bC10RDNEWk5sTWFPbnNCZGZhMzNRUzRGRDlQcnRYcnJRUjVqY3lpbnZ0WFVnblFxaTRXYmVMTGRGeURhVjNzVW83ekRLQjdCbTJzdWZsVDlhUnhYYkVBYlZsT3Bjc1U5UkJnbnFjUjhiOUFuRzBiRURjWmg?oc=5",
+   "source": "The Oil Rig",
+   "published": "2026-12-26T14:34:29Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers - Columbus Blue Jackets - Dec 27, 2026",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vOXFYT2FObFB6eGV0V0duT01jVnRYazR3TEFHWEkyeERkU0l2aWtwWUNGSmpBNFo1UXVmeXVfWVdZeEJBbHFWQVZQTnFoZlQ4Y3FETlR4cldSbExOYWNNc0FPSUU2UUdoNzBydEFCS28?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-26T14:32:56Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers - Washington Capitals - Dec 28, 2026",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uN1NRdXk1YlZWaWxyODRRRlhoTW16UUc3OUhSYXV5SkFZa1FtV1FBb3A1X2hoaFQ2RFNQcGFqREMyVENVSk0wcnJVSEExZGtEenZSRGdPeUd0OWg3bG9UaWptZmh5RkdKaEZrTmZEM1k?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-26T14:32:54Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Around The League: Maple Leafs Star Could Be an Intriguing Oilers Target",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWVhfcm10QjB4ejQ5MnlQRmQ3aVpETEdXblAwc3dwMTFUNWZPRTZhY1ZlTy1sVjIwZ0JETlJObHFZdDZtMjVvRFo3UFhzcjFMZWlJUGJ6ZkRsNjR2LTdhbThWQTJtMWpwa1Rlbnl2d1U2ZG0zUVNwNUpvMHA5N1dkSGtsNVQ?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-26T14:01:27Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Top 100 Oilers: No. 10 — Ryan Nugent-Hopkins",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZzJuN01LeUFxU1ZOaEp1dlJNQUc2bFd0Tl9xU2UyemMtVFhYVW5DbWVzOFEweEpmLVNWUEFQTGtTbzFOaUZGdU91RWd0cHdhelBkUzE2eURFQldzVFhfVjJZeXdBYTlZT3c1VHBDM0daOHo2NnpSRmtwQXhmNmVKQk16WQ?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-26T14:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Ben’s Cup tournament keeping legacy of late Oilers superfan Stelter alive",
    "url": "https://www.nhl.com/news/youth-event-bens-cup-keeping-memory-legacy-of-oiler-fan-stelter-alive",
    "source": "NHL.com",
    "published": "2026-12-25T05:00:00Z",
    "snippet": "EDMONTON -- Connor McDavid has fond recollections of Christmas tournaments growing up, but the upcoming Ben's Cup holds special meaning to the Edmonton Oilers captain, as well as the city's…"
-  },
-  {
-   "title": "WORLD JUNIORS: Oilers prospects to watch at 2027 World Juniors",
-   "url": "https://www.nhl.com/oilers/news/world-juniors-oilers-prospects-to-watch-at-2027-world-juniors",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-22T20:37:16.006Z",
-   "snippet": "EDMONTON, AB – There will be no shortage of Edmonton Oilers prospects to keep an eye on at this year’s 2027 World Juniors, taking place Dec. 26-Jan. 5 at Rogers Place in Edmonton and…"
   },
   {
    "title": "Vote in the Oilers for this year’s All-Star Game",
@@ -141,34 +278,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-18T15:58:16.041Z",
    "snippet": "EDMONTON, AB – The Edmonton Oilers announced today the return of Bobblehead Nights presented by RONA to Rogers Place, featuring Vasily Podkolzin on January 15, Connor McDavid on February 17…"
-  },
-  {
-   "title": "BLOG: Kapanen grateful for the Oilers taking a chance on him",
-   "url": "https://www.nhl.com/oilers/news/blog-kapanen-grateful-for-the-oilers-taking-a-chance-on-him",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-18T05:54:25.061Z",
-   "snippet": "EDMONTON, AB – There came a moment in Kasperi Kapanen’s career, just over two years ago, when he thought it might’ve been over for him in the NHL. Put on waivers by the St. Louis Blues on…"
-  },
-  {
-   "title": "QUICK RECAP: Oilers 5, Stars 1",
-   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-stars-12-17-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-18T00:57:01.459Z",
-   "snippet": "EDMONTON, AB – The stars were out for the Oilers, while the Stars ran out of ideas. Leon Draisaitl had two goals and two assists, Connor McDavid had two goals & an assist, and Devon Levi…"
-  },
-  {
-   "title": "RELEASE: Frederic placed on IR; Janmark recalled from conditioning loan",
-   "url": "https://www.nhl.com/oilers/news/release-frederic-placed-on-ir-janmark-recalled-from-conditioning-loan",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-17T20:45:50.342Z",
-   "snippet": "EDMONTON, AB – The Edmonton Oilers have placed forward Trent Frederic on Injured Reserve (IR) and recalled forward Mattias Janmark from his conditioning loan with the AHL's Bakersfield…"
-  },
-  {
-   "title": "BLOG: Oilers quick to make Brazeau, new teammates feel comfortable in Edmonton",
-   "url": "https://www.nhl.com/oilers/news/blog-oilers-quick-to-make-brazeau-new-teammates-feel-comfortable-in-edmonton",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-17T20:34:36.835Z",
-   "snippet": "EDMONTON, AB – Extending an outstretched hand can go a long way after being traded, which is exactly what Connor McDavid, his wife Lauren & the rest of his Oilers teammates and their…"
   }
  ]
 }
