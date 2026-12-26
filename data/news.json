@@ -1,14 +1,38 @@
 {
- "updated": "2026-12-26T17:38:59Z",
+ "updated": "2026-12-26T19:21:17Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (2)",
-  "Google News (87)"
+  "Sportsnet (0)",
+  "Google News (85)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Five Centers the Edmonton Oilers Should Target at the Trade Deadline",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSzByQnNfRm55anRUakNBemJNaTY3VlFmNE5HazBiWTlkVkRRUUpLMHFUdmxvMEN2NFk5d1ptU3d1bWFhYVFodVBydUROLUdNVXBXenZKamYtaVM4NHNJYW82NWFRMHNhb2JiRlZoNmdDSXcxNGc3OWdpVTBjM01jYW1UQ0pzUnFVTlAyeTlQUER0MlVkZ3hwbFV1NA?oc=5",
+   "source": "Inside The Rink",
+   "published": "2026-12-26T18:15:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers Dominate the 2026 NHL Leaderboards, With One Huge Surprise",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNTRYbGNhTDYxZDlqT3JSOFZ2WUEwLXluSUFHaTFyYlJ1SlRKZE9iaEV1RWFmV2JHTEtPVHJKRjBUdnNobjdEdDZNVmgyNVZNczBzUmg4ZHdWQ21HRWtlbVFxdy1FejVNVnpBT0cwR2M4bFRYZEppeFdWenk0TU1aRmM5Smlpd3ZCVXdKVmtLMkFwbTI3NVMwQ0lfcERaRFZycW5zRjlsc3lsQ1YybEFjN0hxa2cwclppOTg0OXIzVQ?oc=5",
+   "source": "Yardbarker",
+   "published": "2026-12-26T18:00:13Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor McDavid Point Projections: 160 or 182 in 2026-27?",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE5wdjdCMnY4RDVHNll1VFhUTFUxcWpzaWsxMXZJdWs1dTN2dk1ieWJPSWpuUGJWc2hXSElXNnFnWklCbS1sX3E2czJoMkhBMVJNQkJVWWtzekhwT1NxR1BIcmhVbXNxblZYYVdwa2ZUR2RpUjVHZWtvTUhVcXZVZzRTeDVmYlcxSDIzQ19ibGJEUQ?oc=5",
+   "source": "BVM Sports",
+   "published": "2026-12-26T17:44:41Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "The Oilers Priority, and What Were the Mammoth Offering the Red Wings for Edvinsson?",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUFdxTVdxejVSZkhrbVVHZVZxQTJDU2FoZF9WVVZpdV9wX01hZmY1VlkwVXZXUmV0Z29QNXlMeWdVaHh3ejd5SUl3RTJheEFQVlIxM3daMjlaRHVKZWdnR1B4dnl4NXBiLS05SGVjUVhzODdjVE1TU1RROEZLaVVNLWgwY1Q2TVh2TmZGM0Ezb1dwczg1MnhjbGFGaEVlV0dDSXZOTlFaemJRQ0Jod1VoRXI0QXo0ald3VVZKUG9sWmFFdnlLWlVQNnJuM0s1OG55Ums3WnhhQQ?oc=5",
@@ -18,10 +42,26 @@
    "via": "google"
   },
   {
+   "title": "Oilers vs Blue Jackets: Start Time & Matchup (Dec 27, 2026)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkSkhDNDNCaFcwaFpFN0YzNE5nczhDdWo4Y2w5TTVjazJHdWVyUVFqS2Z4QWc1eHVkNktyTWoxTzNxRUVHUWFEb011R2J0S3hXTnpWajRGZw?oc=5",
+   "source": "Hockey.com",
+   "published": "2026-12-26T17:16:22Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "How many points will Connor McDavid finish with?",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNclBsTjMwUHl0MXA5Y0piNUk4X2tJc25zT204amY0LVByeTNqZkFzS2FKQ3FCN0gyRHdXRThwcTlBd0tDYkR4UWVxMHpWU21HMS1CYlF4RlRnWWZBaklwSE5zS3lEVXNXMzctZ3IwM1pHSnNUaTZ1LWpIZjdYaGpnZEk0ZHZxNXc4SkpYZU56Mlc2SUZPU3ZlVWVPMGZQTmp3eWRjMG1YMTQxc0Z0WXR3?oc=5",
    "source": "Daily Faceoff",
    "published": "2026-12-26T17:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers @ Columbus Blue Jackets: Live game updates, stats, play-by-play",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHkyanJ6ZTV3RFhueUhGaDBZQVVtRFBTOGU5dGNxZ2lnVUZpX2N0cG1EeThjYVRYQ1JHYmZlbFRVay1zMHllWFhjSTR6S3kzNEZkTWNvdUMyQWo5Q09FSHlQUVc5bEtweHRBdldqcGtJMjJ5WUQ2QldiZlN3Z0dMRTBpSFk?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-26T16:46:43Z",
    "snippet": "",
    "via": "google"
   },
@@ -62,14 +102,6 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUhzWXVDLWNNT1p0cWo5Z1RrZnpZTEtWRy1xQVZBaVpjUmlkYzRiN0Q4cG9Bci02eWhWOVFsR2JvNExrdzNtWjlzWkZDN05EQmtBaVRZRnlUWDZJNW93NDc2Sk5aY3dhSG9iZ1lPUHpVWGZSNTU2UlgxQk43MWUyYXF3UzdIMm9YcHkxY3dOeVZ3MXJrU2FBcUhqSnpPWXhK?oc=5",
    "source": "The New York Times",
    "published": "2026-12-26T15:15:58Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Canadian NHL Dec 23: Oilers Lead, Leafs Skid & Odds 2026",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yN1JtRmlEMUw0b3pNMkJFNWg4cG93bU1JTjZpSnpJQXFmdGp4eVlFR0ZJX3U4YWVXZVJFOFQ1dTBQMk1xQU5JU2NibjBXSEppMmNudmswMHgwcldC?oc=5",
-   "source": "NGSC Sports -",
-   "published": "2026-12-26T15:13:41Z",
    "snippet": "",
    "via": "google"
   },
@@ -122,57 +154,11 @@
    "via": "google"
   },
   {
-   "title": "Top 10 stories of 2026: #6 – Did Jarry and Oilers get into practice spat during last season’s lull?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMDIwcmpTbGRNeXpzRGx4MjZlcVNqS200WU02R0NNaG9ucDJsczYwN253UDRSQ0xueGZpMkpxLUJMdFYzNWNLM2hOWk1mZ3dtci1OaGYtUEcxbWRSWFRjcjJVa3Z2ekFXbDJGV3JYeDVtOURjV1pORTNGaS1mVGpqS09mWUdUMW1FTHY4Yw?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-26T12:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Homestand Preview: Odds, Picks and Predictions",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUHM0eUpkWnNrQlZuM3NMN2hIdU4tekVlV2RkRWJfSkpDQzhaTHB6NlJsZURxY1VkX2dSZU5pQmhCZUprd0RPbE9vdVV0ZUdlS3FRU0t2Z09DenJQY1dFcVpQZDQ3LWNIVlk1UGtvX1NwTDZRUVByRjROeVBZUDJ5dQ?oc=5",
-   "source": "NGSC Sports -",
-   "published": "2026-12-26T09:29:23Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Watch Columbus Blue Jackets vs Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mMXVkWl9SYTRUR2hoZE5sY25PVHhENDlYWFZyUVFnNzZBZWNhMVBCRmJvN1BwekNjdWt1Z1hOZGQ5WEZFMHZiUGJsa1B1c1FnSkNyZnFSbTh1dXpVdDhYaVREb1UxUnJ5S09SSmdiZWI2M3YtdVpRNVRQTnI?oc=5",
-   "source": "Fubo",
-   "published": "2026-12-26T09:03:22Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers @ Columbus Blue Jackets: Live game updates, stats, play-by-play",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTnlFREdBQ3BnYklZUFBHYXRkYnFaTjVlYVNnUHJ1UmgzT05YQzhadHFxT1lCZWZQRjFJMzdIUnQ0dkk5NnYwTlJnOTVWblJtYURpUHk0WEpmaU1Vd2FWV0dxRXRzVWYwS2E0WURmVGc5Q3c5YXV5ZkRrVWZTWUo1dXR0WENVSXc3RGY3YXV2OTA2Mko4Q2xkaFJ3?oc=5",
-   "source": "Yahoo",
-   "published": "2026-12-26T06:49:42Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Ben’s Cup tournament keeping legacy of late Oilers superfan Stelter alive",
    "url": "https://www.nhl.com/news/youth-event-bens-cup-keeping-memory-legacy-of-oiler-fan-stelter-alive",
    "source": "NHL.com",
    "published": "2026-12-25T05:00:00Z",
    "snippet": "EDMONTON -- Connor McDavid has fond recollections of Christmas tournaments growing up, but the upcoming Ben's Cup holds special meaning to the Edmonton Oilers captain, as well as the city's…"
-  },
-  {
-   "title": "How Tkachuk trade resulted in ‘addition by subtraction’ for Senators",
-   "url": "https://www.sportsnet.ca/nhl/video/how-tkachuk-trade-resulted-in-addition-by-subtraction-for-senators/",
-   "source": "Sportsnet",
-   "published": "2026-12-24T05:01:59Z",
-   "snippet": "Frank Seravalli joins Evanka Osmak to discuss how the Maple Leafs can get out of this slow start to the season, whether the Ottawa Senators are legitimate Stanley Cup contenders, and how…"
-  },
-  {
-   "title": "Edmonton, Red Deer hoping to finally host a normal world juniors",
-   "url": "https://www.sportsnet.ca/world-juniors/article/edmonton-red-deer-hoping-to-finally-host-a-normal-world-juniors/",
-   "source": "Sportsnet",
-   "published": "2026-12-23T04:01:13Z",
-   "snippet": "It would not be an Edmonton-Red Deer world juniors without some controversy. Mark Spector sets the scene as the two Northern Alberta cities ready themselves to host the highly coveted…"
   },
   {
    "title": "Vote in the Oilers for this year’s All-Star Game",
@@ -278,6 +264,20 @@
    "source": "NHL.com",
    "published": "2026-12-18T22:48:00Z",
    "snippet": "Throw out the Xs and Os and join Short Shifts for our own weekly power rankings. What is our criteria? Whatever makes us smile, laugh, cry or any other wholesome feeling. This list is…"
+  },
+  {
+   "title": "BLOG: Brazeau's big presence & skill an immediate asset for Oilers ",
+   "url": "https://www.nhl.com/oilers/news/blog-brazeau-s-big-presence-skill-an-immediate-asset-for-oilers",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-18T21:32:47.348Z",
+   "snippet": "EDMONTON, AB – First impressions: big, skilled and a lot to handle around the net. Forward Justin Brazeau was on the ice for his first practice with the Oilers on Friday at Rogers Place…"
+  },
+  {
+   "title": "RELEASE: Oilers bobbleheads presented by RONA featuring Hyman, McDavid & Podkolzin return",
+   "url": "https://www.nhl.com/oilers/news/release-oilers-bobbleheads-presented-by-rona-featuring-hyman-mcdavid-podkolzin-return",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-18T15:58:16.041Z",
+   "snippet": "EDMONTON, AB – The Edmonton Oilers announced today the return of Bobblehead Nights presented by RONA to Rogers Place, featuring Vasily Podkolzin on January 15, Connor McDavid on February 17…"
   }
  ]
 }
