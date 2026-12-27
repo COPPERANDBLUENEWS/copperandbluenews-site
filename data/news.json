@@ -1,27 +1,146 @@
 {
- "updated": "2026-12-27T19:42:32Z",
+ "updated": "2026-12-27T23:14:30Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (2)",
-  "Google News (87)"
+  "Sportsnet (3)",
+  "Google News (92)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Connor McDavid on becoming a father: ‘It puts things into perspective’",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWQyOWdrc20wTkdvM0k2eTBoVUZLZUdZU1I1WWJvU1NLQklfWEZqLWJZR2xERURmZUlZZFo5OW84UThzc0N1a1R0emVoZ1Q0M2FOeXgzUE5DQ1BZUnBkcUxGcnIwWU9Rclo0ekNlMVpnMmNlN1pPZV90TVFBRlRicVJWUDhVbzFWLXE1R3FzZ19TOUkzSkQ1RlJQNmdBWFpfdHlQdnN5RFl4R19oRHNlWVIxUQ?oc=5",
-   "source": "Telegraph-Journal",
-   "published": "2026-12-27T19:31:38Z",
+   "title": "LIVE UPDATES: Oilers at Blue Jackets",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR1RsUTMzTGFBVGxNQ3h0VkcxMmpDMENzV1FSV0RILUpFSERud1VMSFNVVW4xXzViT09lVTJrMkpPcjlha01qMmh3c0JRYzNqR09IcUVzS25GY3NCWlM3OXZVelcwVkpTV2UwakYzYjNGVVJsQUpuclFJSG9uRHdwM0tn?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-27T23:12:20Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Edmonton Oilers vs Columbus Blue Jackets Live Stream: How to Watch, Odds and Preview",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NQmdiRVpkT3g3RUEwc0FLYVdRSzlxZ3ZmaWdTVFdPUFpuMDdPTmducXNhTmtNQ20xY2d3cUQ0U09Fb1FHT1lXa1RHZkMyVl85OUVkZTdDSjBCUndiTzRKSGZn?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-27T19:20:00Z",
+   "title": "Blue Jackets vs Oilers Live: Latest News, Match Coverage and Analysis",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfcVVzcVVVVEJ4dEhSclBpemIwWVRGd0JnYkpjR21ITk96ZDJMOGJOY0pSTzZhd1ZTMWN3OXRwS1ZjMHdqb2p0MGFLZUxvN0F1R0E5My1VYmpQcjVyTmhWVVA1SlVQVk9zWVJLNEJNZVJBRzVUWldrTHpFUmNsZw?oc=5",
+   "source": "Times Colonist",
+   "published": "2026-12-27T23:06:19Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers vs Columbus Blue Jackets Live: Latest NHL Match Coverage",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYUZkVG1CLWVyenJ6NFlPS1c3clZXejRzb3RfdDlENmJsMXJ6cjZybzVXN2VXZ2g0emY0TTlkRmNzeXdjWlZjRWpFT3BkOUJucVAxLXVadms5ZDNRaHgtMmhsektWU2xjUnVNNDM0OG5GRmhVMTFOSVVZVDMwLVpLNg?oc=5",
+   "source": "BurlingtonToday.com",
+   "published": "2026-12-27T23:00:21Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Columbus Blue Jackets vs Edmonton Oilers Live: Latest NHL Match Coverage",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GdXlVQW1lM2YzZ0pzRnNpVVBZN0xyUnhEVTdPNl9ZSXdRNm1lWVBTb1NPZXJCS1RuZEF1a19wWEgxSWdWbjlOQUdVejlYTVRfYnY1WWJRN2ZEdjcwdTF1VzZnaWJiZmVhTjJ3dEluUkZRblNUaC1pTkxWVVg3UQ?oc=5",
+   "source": "Squamish Chief",
+   "published": "2026-12-27T23:00:21Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Blue Jackets vs Oilers Live: NHL Game Preview, Key Players and Match Updates",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NcHdjVUFqRTlKM0hab0N2RWRqdWdFUEJpdnRiMHd3WjlfeFdhaE5vS0owNWxtVXVSR0RyeHIwZkpCMTgwZGFGZFVETjVmSTFVMVk2QXY4ZFhaSWJhcDJYbmtmQmtZWElSXzNjTFgwdGRMQ3A4YTVNVnlLWGVuUQ?oc=5",
+   "source": "Times Colonist",
+   "published": "2026-12-27T22:58:17Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers on Sportsnet: Edmonton vs. Columbus",
+   "url": "https://www.sportsnet.ca/hockey/nhl/games/4a67d278-175a-4d60-b665-d8ceddcf3315",
+   "source": "Sportsnet",
+   "published": "2026-12-27T22:49:48Z",
+   "snippet": "Connor McDavid and the Edmonton Oilers get back from the Christmas break looking to keep up their torrid pace on the points leaderboard and in the standings as they take on the Columbus…"
+  },
+  {
+   "title": "Edmonton Oilers @ Washington Capitals: Live game updates, stats, play-by-play",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM1NBYmRFY05VV2hGdF9ka3pUYWFBOWRkdGhlMkZfWnlaVzNOdXV4R3dfdWtiTWdjc1p2bGp3Q2xWSXJ5MllEOTRldnVjT1NaSDlTVGtvaG56M3hpb0JJWWtiSncyeVFJZF9WNkJHTHY1STlUZDZVTDllRUl6Q2FYOGRR?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-27T22:32:28Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers vs. Columbus Blue Jackets",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVnVSdVdxMEF5TlBaeG5sWVlqZ2E0MHFTbk5yaEMxS1F0VlY2WklXU0JQUVpyWmJZMTlBTTlzY3k4Y3JtRlFpa005aGpLY0ZwVUN0LWZyVFU1ZDI1RXhfLUV4V0FBRUdEcnhXSXcycURzajAzRkhNa1hLNmdEa0V2cV8weXdYMEczWGNabl9oRmM4Vm82cEo4eUZLdHBWdjNUSVlMSXNxbTM?oc=5",
+   "source": "ESPN",
+   "published": "2026-12-27T22:26:48Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers @ Columbus Blue Jackets: Live game updates, stats, play-by-play",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHkyanJ6ZTV3RFhueUhGaDBZQVVtRFBTOGU5dGNxZ2lnVUZpX2N0cG1EeThjYVRYQ1JHYmZlbFRVay1zMHllWFhjSTR6S3kzNEZkTWNvdUMyQWo5Q09FSHlQUVc5bEtweHRBdldqcGtJMjJ5WUQ2QldiZlN3Z0dMRTBpSFk?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-27T21:16:44Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers - Washington Capitals - Dec 28, 2026",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uN1NRdXk1YlZWaWxyODRRRlhoTW16UUc3OUhSYXV5SkFZa1FtV1FBb3A1X2hoaFQ2RFNQcGFqREMyVENVSk0wcnJVSEExZGtEenZSRGdPeUd0OWg3bG9UaWptZmh5RkdKaEZrTmZEM1k?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-27T20:32:55Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Columbus Blue Jackets Lines, Defensive Pairings, & Scratches For Tonight's Game vs. Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRy1adkFhRzNVY2lWM0w4bjhnbnoxSlBLSGxVbDlOT1JUN19iWVdGQ1hya2xvMG11c0lWdnBITzBlVGNLaHJoVU93cHlPamU1SXd2WWRxNjI1MmcydVIwT3ZDcnVaYUdLdUNudWZ6Smo1dnp0blRLRmctcmloNlNmdEpaeWwzWDBzWTFiU0JkNVpoRHZUSlR2cFRjTGgwVi1qMER2bTZfNXhHdUx5RENTckZ0N3BjdlRMSkVzYkRkUjd5OTRuV2lqd3BtUWg4Qm5SNmpUYmI2SWFUMWtqeTBqby1GandGZVVVVkZIeDdEbGw?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-27T20:30:56Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers trade rumours: Friedman calls another centre top priority, flags Jake Walman",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYVd1Tml6SWZSeExDaGRzNnFnYnJWM09JM05RRzE0N3pSWEJPcHpJZTE0eG1jdU1hVVVWRGM4QWk1blNoVmpzcmY0VUZXMVp0d180RjNzYWpFd0VpNTRQTXZRRHZoeXFzQkpXbmRlMWtTdkRrRmMwdTgtanhlS1BMMWp4YlJma1c4Z196YVlpQ1Q?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-27T20:24:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Could the Oilers Swing a Trade for 2 Red Wings Forwards?",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNnU1WnZtdmQwR2JTOUt1Z2pFajZNZFVIdk15OV94QVNaWVoySEdYOUpvMVBsZ1J5Z2N5dHFhUXh6WVRja1E2aUFGWTViOG1Gdkk3UEVhdk5wbkhOajl2X09hTmxiUVBrd0ZPbl83eUNPR0d6cXdtR3VEYkF3ZjdfMVhHb2dFdzN3c2hPaUloVDFzZi03Q2RBTTY5MDlkUWRLSkd0aHJaRC1HSHdEMjBKbUlydw?oc=5",
+   "source": "Yardbarker",
+   "published": "2026-12-27T20:23:22Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "2027 World Juniors Day 1 recap: Lewandowski leads three Oilers prospects in openers",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3FsOXBNRExRSlo3RmhaRVJuWHFLbHJnb185SnRyNm1GNFowSjgyUHd6OUp3d080S3lwUXlGWjdDc3Z3TWwxT3Z5ZlFad0hiMV94RHE2QWVzNTdLU3pfVDRZN3VrQWZkaDhkUDZIMTFsdl81RDBKdlY4U3hOSTRHbThWQjJrUQ?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-27T20:11:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers vs Blue Jackets Prediction, Odds & Sunday NHL Picks",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObktYMXk2TVJ5NzNPUDZfOEpkVTgteVZ1YjF6b1pCM1pGX2VEZ3JJSUV4WGJwcU83TGFJRU5kSEt0T3Q4MkdtUGRUcC1iQWkwYmZFdzBrUFNUbTlXNUhwOWdvOUJQdGhrajkyOC1HMnlBeVRmbzk2M0FGV2V6Wl8wQTdyajZuWkFpbVVfTVEzSXJXbFZob3k4eVVXMVBueTVa?oc=5",
+   "source": "Sports Betting Dime",
+   "published": "2026-12-27T20:03:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor McDavid on becoming a father: ‘It puts things into perspective’",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTZBeVdndFV6ZHlRellCd3ZBT2lWOVdvWFhRb0lBZVlfbDNCdEJmVVFUcDVDb1JDbUlIQTAtRFJxUDAxQmJXSUpycHMtSmYwYW1LZE1neDQ0cUgzT0NGWUF3aExLbjlOLUl6ZG9NVy10NE9BTF91bWs3bkxwYmlxR2tudXBEbmJJd2RJbS1jLWp2MmM?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-27T19:19:02Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "GDB 40.0: Oilers take on the Blue Jackets in first game back from Christmas break (5PM, SNW)",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaC04T0J2Um5fT0Q1ajExT1Q3YXA3VHZlQVpySWU3R2ZOMlVFV1E5dF9EZFVCRllVaUh0MVJsMmhIUllsMkhIbE5IQ1dnZ3gwWmZNd19uXzdjQ190R1Rpa1pmNks1aEk4Q0ppOHY5djZkRjZQbFd5V1RpbTNOSEtscUhSVTJVZVVWbzE3MmdMbU9GbmxKSVdhWjg2MnNicDNRVmstWE5Vc2ExVHNfbVRxcEM2SmlnTEVRMnpnVzNHanF2MkQ2LWZvcnR0ZEdDN1U?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-27T19:00:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -42,116 +161,11 @@
    "via": "google"
   },
   {
-   "title": "Clarity on Ivan Demidov Coming, and is Erik Karlsson a fit for the Edmonton Oilers?",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVVwM1R6QWZ6NUIwQzhTUm41Y2h4M2NmbndFVnZTenJhQU9BWmo3R21IX1pNOXJWWTdTWExtSWxhTjROcWNJNTBkZXQ5UU5ad3BfYnBQZnhrNmN5NkYyUzZJeXVha0lxMFZ4ZDdpd0FEV21SWmFsS3o4U2owaEI1Vy1hMmktTmRIdDZ4Zk0yb0hEaVBMajBOWHdTNWJSeEFWLXNfdHRhcWpkM3dQYmQzYjFCdlpCZ9IBuwFBVV95cUxNS2xIUS03aGFSSW4wQmE4Z1BPOUcwYVh5Y3BoaHZKaGtFb3VDMVU1dmdoSmpfenhBbU11YVlFVEwzdE9oeE5NZklFMzFON1ZtOEp1cE5FMTNsV1pNSnVQVDcxLUFBSlVZWUwxM2F3WGd5YnFoYlJiZFBISjBzUHRvYjdZVkI2MEJORTRnSVFlenptMDhLdEVUdUo2azFSSGI1bEVmS0dSTnVKM2lpQlFnVzROdUdGYWpuc3ZR?oc=5",
-   "source": "NHLRumors.com",
-   "published": "2026-12-27T18:15:23Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "What Connor McDavid Needs From the Edmonton Oilers | Three Stars, Three Gifts",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbTVrMl9oNURMX3dYb0x5MXNVR012UWhFVlRtcC04bzlnYzZhVXpDNGxxa0NrczZQdFozdktBaHFRSkJEdUQ1X21iSTR2bkprNVNKdUREWWNIX0lSdWZ3enR6dkQzZ1ZQcEFwbkprTVRVR3NoeXZhMVpPSDJDQTlRYTNpZnJBOVM1eEp2VFlMb2plXy1WcGQwV1FkQnNseWRaRDRoTld6TGdjM0ZaRTIxeXplZTVfTnQtUFQxdzFGR1pWb0RuMDRNSWU3Y3VkWjhTUUtKT1k0S29LWF9qSDFXd1lldURsbUVrSVlxQTMtMGh6OER2NlhxSzdadE5MQ3gwOVVJcUVWZVQzekhmR0xZT29B?oc=5",
-   "source": "kens5.com",
-   "published": "2026-12-27T17:58:33Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Maple Leafs Trade Pitch Sees Top Defensemen Swapped with Oilers and Penguins",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd0NHRVl6Q1J4QVZRazVWbFRjYUZCWldBaFhPamtfV1NKZGN5UUR6cU9fMXVkV2hYU1pVSUdSSFdMYVhuQ3JBcFJsV3d4TjE0aHk1bWk1S0phVGxUNlpIVlRKNGpZQ3A2UFVHSTdhUHFwMjJLZkEzdGJ4WHlwWmh6ZEJOOG1pYlRZcWVPazcxUHdwX2NnZlZZbUFR?oc=5",
-   "source": "Heavy.com",
-   "published": "2026-12-27T17:46:47Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Call Up: Should Hutson, Marjala, Howard Move Up?",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONWtTY1l4QUUyRnV0LUY0RWtQN3EzODk0ZUlXV2tEY0xsZDI0SUUzaXlpUHlIWDVYSnJ6ZHZULXdPb2F3ODFaREY2REJuQlZSQnZZRFdaQWJpMllpZm9ZeEl4V1VoX0hjZnhLRXdkZHdOQTNVNFlSWTNEZGdnVHM4NG4ycTgwUG9UVUhtdk1pVFYxbjg?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-27T17:30:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers’ Mike Babcock faces Blue Jackets for first time since ugly 2023 departure - The Athletic",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFhGMDJrR0NGakdiTGdNSXJVOGdTdTNHMElKMVJjTkJYcE55bGYzTDVYQ3oxdmtJQTl3eUhDUkZJWDA2Q1o0RkUzU2N2ZmxYUFB0eWg0R0NiaUtUdlN6LTk4VlJYbV9yRkJ6bFhISTFBaENmVXR3RWZPa1VwaS0wOUsxVFJBcnU4QmlOb3R3?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-27T17:20:49Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "PROJECTED LINEUP: Oilers at Blue Jackets",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54eGtJSTFZSnhFQU5WVFAzWUc5enpiVzVpWVlITTZDaXlQZnFPVUpOVDlNd2lqd2FpazdmNGcxeGFVSHJ4NW10WC1iX3dEM3JqT09iVG9SdHRBN2h4UjdaZWlhbzRpV1BtaXo1YVNETjFucGlib083U1dQTQ?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-27T17:10:10Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers vs. Blue Jackets - Live Score - December 27, 2026",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzVsLXNEWkxoZnJ1QWQ4ajBUcnNFbTdDQzg0UC1ubFhXai1pTFNSZjhHM2FvdEJBc0ZNaUk4Q01pQzdkeEdkUWlKQ1UwMURtYVpXXzUxWHRpSktGbmJ5UjdSa0VvdDQxRlFWUTA4dEl2MDRZdmtlT3lBSkE3VXo2cldNQ3NoQ0dZQTJnZjlwYjJrSGZjbnhYT2lvMmJlZGx4LWJiSw?oc=5",
-   "source": "FOX Sports",
-   "published": "2026-12-27T16:54:08Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "How to watch Oilers vs. Blue Jackets: TV channel and streaming options for December 27",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFA1a0lacFJzbUpTeTJ1S1FNcm9EN2JGSGRFTjlidHUyeERXY0F6SHBnZ05TOFBNZUZLYWlXMlNEclpMcDNfRUx6cTZ3YTZ2b0tYaEduU1FTejJzS1h3SE96RE1BU1QwNkdhdkI4TVEzaWFiMkxuOHEtR1NBS3NrX0tLM0VjUDdMYmtoTHVndFRPX1Z5cFZVYmxOYW9qQnljNVNWUw?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-27T16:51:16Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers @ Columbus Blue Jackets: Live game updates, stats, play-by-play",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHkyanJ6ZTV3RFhueUhGaDBZQVVtRFBTOGU5dGNxZ2lnVUZpX2N0cG1EeThjYVRYQ1JHYmZlbFRVay1zMHllWFhjSTR6S3kzNEZkTWNvdUMyQWo5Q09FSHlQUVc5bEtweHRBdldqcGtJMjJ5WUQ2QldiZlN3Z0dMRTBpSFk?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-27T16:46:44Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Matt Rempe Trade: Canucks, Oilers Show Interest in Rangers Forward",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02ZUVJUDNNbXE1SG55STVNUEhVUkI0TXZMLXBWQTdnZTFhek42MDB5TnNZYWFudVVOcUpJRjdBZm8tYkwtTXBranVxdURpcmhjSGpSelNZV1M3Z1NWNkpMVnhvMUp0VFl0M2hfTC14dlBIYWt5?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-27T16:45:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers - Columbus Blue Jackets - Dec 27, 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vOXFYT2FObFB6eGV0V0duT01jVnRYazR3TEFHWEkyeERkU0l2aWtwWUNGSmpBNFo1UXVmeXVfWVdZeEJBbHFWQVZQTnFoZlQ4Y3FETlR4cldSbExOYWNNc0FPSUU2UUdoNzBydEFCS28?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-27T16:38:03Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Babcock Still Chasing Original Off-Season Promise as Oilers Return From Holiday Break",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2wyMDc3OWRuc2UyWnhBUjBxOVhHdzlkX1lIcUtkQUs4RzVqS1NOcUFreW1kam1UYnJOWTd1akoxUEJwYWl0TDJnUnNTMmhWU0NmbTBGTlhvSFBCVUl2YkUzejhSQmlrY09samxCSkNVWTlNNk9EVmEzQlVkdklxMzV5c1E1bEVnbENiMVlBN0c?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-27T16:33:21Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Will Leon Draisaitl or Cutter Gauthier finish with more goals at the end of the season",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaVdGdmxZVXNET3E4dWRTcWhOcXNVZlFnU0hOdTV5dGFJXzltb0ZJekJ4bW02MXNNdlpocHBmRTdobHhpZGZXZGM3SWtDaXM1WEF3OE5qaVdMdVVIeV9SQzRBRkVtcEVMODFpdVJCYnFrdmgxcmpIaDhjdzdNWmhuZ3c4S0tVaEdWU1VzVkJXNA?oc=5",
-   "source": "Yahoo",
-   "published": "2026-12-27T16:33:21Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers @ Washington Capitals: Live game updates, stats, play-by-play",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM1NBYmRFY05VV2hGdF9ka3pUYWFBOWRkdGhlMkZfWnlaVzNOdXV4R3dfdWtiTWdjc1p2bGp3Q2xWSXJ5MllEOTRldnVjT1NaSDlTVGtvaG56M3hpb0JJWWtiSncyeVFJZF9WNkJHTHY1STlUZDZVTDllRUl6Q2FYOGRR?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-27T16:32:28Z",
-   "snippet": "",
-   "via": "google"
+   "url": "https://www.nhl.com/oilers/news/projected-lineup-oilers-at-blue-jackets",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-27T15:46:00Z",
+   "snippet": "COLUMBUS, OH – Devon Levi will start in goal for the Edmonton Oilers when they resume their schedule following the holiday break on Sunday night against the Columbus Blue Jackets at…"
   },
   {
    "title": "Norway player stable in hospital with ‘serious’ neck injury",
@@ -264,20 +278,6 @@
    "source": "NHL.com",
    "published": "2026-12-20T01:30:00Z",
    "snippet": "EDMONTON -- Connor McDavid scored 47 seconds into overtime for his 1,300th NHL point, and the Edmonton Oilers recovered to defeat the Utah Mammoth 3-2 at Rogers Place on Saturday."
-  },
-  {
-   "title": "Ekholm honored for 1,000th NHL game",
-   "url": "https://www.nhl.com/news/edmonton-oilers-mattias-ekholm-honored-for-1000th-nhl-game",
-   "source": "NHL.com",
-   "published": "2026-12-19T21:02:00Z",
-   "snippet": "The Edmonton Oilers honored one of their veterans on Saturday. Before their game against the Utah Mammoth at Rogers Place, the team hosted a pregame ceremony to celebrate Mattias Ekholm…"
-  },
-  {
-   "title": "QUICK RECAP: Oilers 3, Mammoth 2 (OT)",
-   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-mammoth-12-19-26",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-19T20:29:42.62Z",
-   "snippet": "EDMONTON, AB – Utah did their best to turn it around, but McDavid's milestone marker in sudden death made possible by Jarry was the difference. Connor McDavid had a goal & assist to reach…"
   }
  ]
 }
