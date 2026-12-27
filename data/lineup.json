@@ -77,9 +77,9 @@
   ],
   [
    {
-    "id": 8479638,
-    "name": "Justin Brazeau",
-    "num": 15,
+    "id": 8483512,
+    "name": "Matt Savoie",
+    "num": 22,
     "pos": "LW"
    },
    {
@@ -89,9 +89,9 @@
     "pos": "C"
    },
    {
-    "id": 8483512,
-    "name": "Matt Savoie",
-    "num": 22,
+    "id": 8479638,
+    "name": "Justin Brazeau",
+    "num": 15,
     "pos": "RW"
    }
   ]
@@ -127,15 +127,15 @@
   ],
   [
    {
-    "id": 8480834,
-    "name": "Ty Emberson",
-    "num": 49,
-    "pos": "LD"
-   },
-   {
     "id": 8478013,
     "name": "Jake Walman",
     "num": 96,
+    "pos": "LD"
+   },
+   {
+    "id": 8480834,
+    "name": "Ty Emberson",
+    "num": 49,
     "pos": "RD"
    }
   ]
@@ -236,16 +236,14 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Projection is based on the Last Game (2026-12-20) lineup until morning skate or practice updates."
- ],
+ "notes": [],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Last Game (2026-12-20)",
-   "updatedAt": "2026-12-21T15:43:08.827Z"
+   "basis": "Bob Stauffer",
+   "updatedAt": "2026-12-27T01:51:16.974Z"
   },
   {
    "name": "DailyFaceoff",
@@ -469,5 +467,5 @@
    "note": null
   }
  },
- "updated": "2026-12-27T00:00:16Z"
+ "updated": "2026-12-27T06:31:54Z"
 }
