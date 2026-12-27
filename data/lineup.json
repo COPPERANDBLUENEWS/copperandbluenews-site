@@ -452,20 +452,20 @@
   ],
   "goalie": {
    "starter": {
-    "id": 8482982,
-    "name": "Jet Greaves",
-    "num": 73,
-    "pos": "G"
-   },
-   "status": "Unconfirmed",
-   "backup": {
     "id": 8475660,
     "name": "Cam Talbot",
     "num": 33,
     "pos": "G"
    },
+   "status": "Unconfirmed",
+   "backup": {
+    "id": 8482982,
+    "name": "Jet Greaves",
+    "num": 73,
+    "pos": "G"
+   },
    "note": null
   }
  },
- "updated": "2026-12-27T06:31:54Z"
+ "updated": "2026-12-27T13:57:13Z"
 }
