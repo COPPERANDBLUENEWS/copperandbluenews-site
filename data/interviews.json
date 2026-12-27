@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:31:52Z",
+ "updated": "2026-12-27T00:00:16Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,11 +12,35 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
-  "rss (7)",
-  "uploads playlist (46)"
+  "rss (5)",
+  "uploads playlist (45)"
  ],
  "errors": [],
  "videos": [
+  {
+   "id": "E0CRu9A6wEU",
+   "type": "Raw",
+   "title": "RAW | Mike Babcock 12.26.26",
+   "published": "2026-12-26T22:12:44Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/E0CRu9A6wEU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=E0CRu9A6wEU",
+   "embed": "https://www.youtube-nocookie.com/embed/E0CRu9A6wEU",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "B7FLpPUtVe8",
+   "type": "Raw",
+   "title": "RAW | Connor McDavid 12.26.26",
+   "published": "2026-12-26T22:02:09Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/B7FLpPUtVe8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=B7FLpPUtVe8",
+   "embed": "https://www.youtube-nocookie.com/embed/B7FLpPUtVe8",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "qd5KuVo01ko",
    "type": "Post-Raw",
@@ -758,30 +782,6 @@
    "thumbnail": "https://i.ytimg.com/vi/SF1FJKsa3cI/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=SF1FJKsa3cI",
    "embed": "https://www.youtube-nocookie.com/embed/SF1FJKsa3cI",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "A5xJjUgWnSI",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Devon Levi 12.01.26",
-   "published": "2026-12-02T04:26:00Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/A5xJjUgWnSI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=A5xJjUgWnSI",
-   "embed": "https://www.youtube-nocookie.com/embed/A5xJjUgWnSI",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "yiFA1PLK22A",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Mathieu Joseph 12.01.26",
-   "published": "2026-12-02T04:10:01Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/yiFA1PLK22A/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=yiFA1PLK22A",
-   "embed": "https://www.youtube-nocookie.com/embed/yiFA1PLK22A",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }
