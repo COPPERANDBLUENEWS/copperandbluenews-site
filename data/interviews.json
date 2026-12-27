@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:00:16Z",
+ "updated": "2026-12-27T19:08:09Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,11 +12,23 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
-  "rss (5)",
-  "uploads playlist (45)"
+  "rss (6)",
+  "uploads playlist (46)"
  ],
  "errors": [],
  "videos": [
+  {
+   "id": "99FhrtJiiKg",
+   "type": "Pre-Raw",
+   "title": "PRE-RAW | Mike Babcock 12.27.26",
+   "published": "2026-12-27T15:29:48Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/99FhrtJiiKg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=99FhrtJiiKg",
+   "embed": "https://www.youtube-nocookie.com/embed/99FhrtJiiKg",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "E0CRu9A6wEU",
    "type": "Raw",
@@ -770,18 +782,6 @@
    "thumbnail": "https://i.ytimg.com/vi/BQUL45rA9gw/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=BQUL45rA9gw",
    "embed": "https://www.youtube-nocookie.com/embed/BQUL45rA9gw",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "SF1FJKsa3cI",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Leon Draisaitl 12.01.26",
-   "published": "2026-12-02T04:28:55Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/SF1FJKsa3cI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=SF1FJKsa3cI",
-   "embed": "https://www.youtube-nocookie.com/embed/SF1FJKsa3cI",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }

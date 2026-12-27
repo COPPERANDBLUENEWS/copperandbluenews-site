@@ -258,14 +258,14 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Unconfirmed",
+  "status": "Confirmed",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
    "num": 35,
    "pos": "G"
   },
-  "note": null
+  "note": "Levi will start in Columbus on Sunday. "
  },
  "scratches": [
   {
@@ -441,8 +441,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
     "what": "line combinations",
-    "basis": "Last Game (2026-12-22)",
-    "updatedAt": "2026-12-23T18:37:30.368Z"
+    "basis": "Last Game (2026-12-26)",
+    "updatedAt": "2026-12-27T15:36:37.867Z"
    },
    {
     "name": "DailyFaceoff",
@@ -452,20 +452,20 @@
   ],
   "goalie": {
    "starter": {
-    "id": 8475660,
-    "name": "Cam Talbot",
-    "num": 33,
-    "pos": "G"
-   },
-   "status": "Unconfirmed",
-   "backup": {
     "id": 8482982,
     "name": "Jet Greaves",
     "num": 73,
     "pos": "G"
    },
+   "status": "Unconfirmed",
+   "backup": {
+    "id": 8475660,
+    "name": "Cam Talbot",
+    "num": 33,
+    "pos": "G"
+   },
    "note": null
   }
  },
- "updated": "2026-12-27T13:57:13Z"
+ "updated": "2026-12-27T19:08:09Z"
 }
