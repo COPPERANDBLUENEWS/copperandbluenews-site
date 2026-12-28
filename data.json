@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:42:21+00:00",
+  "updated": "2026-12-28T01:01:53+00:00",
   "next": {
     "id": 2026020613,
     "gameType": 2,
@@ -8,20 +8,20 @@
     "timeMT": "5 PM MT",
     "timePT": "4 PM PT",
     "venue": "Nationwide Arena",
-    "state": "FUT",
+    "state": "LIVE",
     "scheduleState": "OK",
     "lastPeriod": null,
     "away": {
       "abbrev": "EDM",
       "name": "Oilers",
       "place": "Edmonton",
-      "score": null
+      "score": 2
     },
     "home": {
       "abbrev": "CBJ",
       "name": "Blue Jackets",
       "place": "Columbus",
-      "score": null
+      "score": 2
     }
   },
   "last": {
