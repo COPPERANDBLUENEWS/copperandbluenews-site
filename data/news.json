@@ -1,185 +1,48 @@
 {
- "updated": "2026-12-28T12:24:43Z",
+ "updated": "2026-12-28T22:23:59Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (6)",
-  "Google News (95)"
+  "Sportsnet (3)"
  ],
  "errors": [
-  "Edmonton Journal: syntax error: line 1, column 0"
+  "Edmonton Journal: syntax error: line 1, column 0",
+  "Google News: HTTP Error 503: Service Unavailable"
  ],
  "items": [
   {
-   "title": "Three Edmonton Oilers players who will spike in the season’s second half",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMDBLLUJyaGxpRU56Sm42c2tCd0IwZkRoVUxCOEl0VGxpNmNxT1dzbGxwTk1IOWtZa1dZQVVUVDliRkJSdTRJNjdoOU1SWHNnLW8tclJoQXJteDJzczZ6U25UMGtNaTVOWFZheGduSTRBZm5oTnhfS3BaRjJzVjlmMG1vdWh1Ui1JVDdsakR4Rkk?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-28T12:06:55Z",
-   "snippet": "",
-   "via": "google"
+   "title": "Capitals’ Roy, Chychrun game-time decisions against Oilers",
+   "url": "https://www.sportsnet.ca/nhl/article/capitals-roy-chychrun-game-time-decisions-against-oilers/",
+   "source": "Sportsnet",
+   "published": "2026-12-28T17:43:09Z",
+   "snippet": ""
   },
   {
-   "title": "NHL MVP rankings: Connor McDavid to add dad strength to his skills",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ0tJTmVjQnU3U0pCdlJMblllTUdZcE5KU2hnQ05TWHdwYUk5Q3JYZTlKcEJ6dm9Dck1xUzcxd1VYWTZ6WWVudzhNZmdBa0tyQU40SF9wR2RKcTdjS1dVNmVyaXF5dVBsbWJRRVQwN2EyR25BcTBmSzBDUnFlbEQ4LVpfVFphdExzUlA4TGdQUW0zQXFXWGtJX2Z5UTR0NGY1OGhzaGgydXlJR1lDSXc?oc=5",
-   "source": "USA Today",
-   "published": "2026-12-28T11:06:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Washington Capitals vs Edmonton Oilers Prediction for 12/28/2026 - NHL Betting Tips & Pick",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMW93eVN2WUxMUk8zNXJHNHQ5U1F6OWp2eGY2c2xTQy1JSkQtNUJOdTkyRFdlOFRMaWFuWVF3TzRhZ3gzdmx6azVqTE5EVEIxRW5hOGNPTnlOMUVpV0J5VWVDSjNMdkJOOU5fTG0tUmg2SjBGTWlNdUJpWGkyNHY3SDBiaFN2eFNYc0wycXV5TEQ0d2R1OXZEc3Zqd3htMEZFS2taR0k0Rl9EUWVYZFZIQVFrQ3Y?oc=5",
-   "source": "knup.com",
-   "published": "2026-12-28T10:52:59Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Matthew Knies scores twice, helps Blue Jackets earn a point vs. Oilers, Babcock",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3NWNTQ5S3NZblZTTGxleXZrZ0tCaGxTeEJNdTFBMm54OU51THd6RXlRbk5ZanpGUEpDZVJYYy01aXV6YzdPRDFZWWF2TEluNEtPWkJsQTF5OTNpY3N0QWV4bDU2Y04xYlRxT1dlcUhGb3Nnd1NxMFV4VmFBM216VkpFQlkwdXFNN1A5S2UtekJpZjR2VHhQTEVtWXNIdHZS?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-28T10:45:01Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers edge Columbus Blue Jackets in OT to help Mike Babcock move on from resignation",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQX2VPRkRtUFlSX3ZZQ2M2Y0lhSHgxN3lobVdNQ3ZqZE5wdWlsOUI3Zmh0aFUzdENIRlJvRVBfeURHYjl1eTJYMTBNMHZ2bVRWNWRZVWRwVUVnLVhCQ2gxajhwTkJGMFRpWlRKUXlfeGpLRUFaamZSVHAxX0R3ejkydkNnS1lhcFk4azlGX3NvbzRfQ1hidFVETkJWejBEekxWaksyU0haNWpDcW9raTRBVEIyQkpnVEU0UFhVRVJ0aUpBUGpJdWw3VzhsWEp5ZUUtZkRPTEUzY2ZjQXFJVXhOQ181UWo2Yzd5dndSYw?oc=5",
-   "source": "The Columbus Dispatch",
-   "published": "2026-12-28T10:09:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "McDavid scores in OT, extends points streak to 16 games as Oilers beat Blue Jackets 4-3",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0h2MkFSX21ocGdRei01UEdsSk9FRGFGU05kbEV2dUZiMVlzMHJrNmR1WnQ3TnVTLWVYZTJ6VnktQThqMmVzWnRnNXBQY2d5Wk1WUVlxdGZlaDhnNW14Ql8wN3d3c01zcEhOMm9aSUdDRFVxQThMTVE4cUpUdXFjdzZjQVZWMVJnUDRVMjhCa18?oc=5",
-   "source": "Spectrum News",
-   "published": "2026-12-28T09:44:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers vs Capitals: Prediction, Odds, Team News and the Goalie Call",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVFsZWVON1pDOUtxQ01mYXp5Z0tXV2tHZFc5SHNjdUM1OHpyaGpQSnh5a0NKWFExM1FLZWhnREVLemVfWDU0MnpvVUpLMTZHV2hmcjgzUXQzeEQ4ZmZDb0xyQU5leVBZaDJ6Y2thV0xjOEU1SEhBWVRsRE1kUVM4ajNPcTFUZlBfdGJRandZX0FjQQ?oc=5",
-   "source": "Squawka",
-   "published": "2026-12-28T09:35:12Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers visit the Capitals after Podkolzin's 2-goal game",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjE4VTdHTmdQWEFXenZPSzAzYUg1V0gzeTN3aUpxeGloWDZ3UWtrX3BKU0ZLOHlIMFFuUjdqVzVkQXB6eGs2ZUlERW1ycS1HWnpFY3NjV2s5MXRubExpTmRHQjhzb0RKVWNEbjQ1bDFLOU5kSFVQREpqVS1OLW1VNVVUYUQ1NF9fQlNKZlBRVVB3VWFRQjFr?oc=5",
-   "source": "FOX Sports",
-   "published": "2026-12-28T09:10:53Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Capitals look to slow dangerous Oilers in Washington",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZR3ZRWkFQeXN6SWZfTGtTYTlsdnREbC1kTlh1dUdJRnY0WkJHTlFWZHdNNGVwNV9NV3JEWUhuZ3lFX2I1Q2p6SVhycjJ0Y2V0Zkt1anlpaTRMSzZrcnd5ZzJlTEphNHA0ZHRPWVNB?oc=5",
-   "source": "Raleigh News & Observer",
-   "published": "2026-12-28T08:11:06Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Capitals host Connor McDavid, surging Oilers",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR29iVzNMUDZPYWVfSy1DYk9qc1F6NlRaNHl4Ql81ZS13UEItWGtJMHU3aUpCZFpfNl84NG1ISzZHd3N6U3ZYRDE0S1VpY2tzcDZvM2xhaHhyVGtQYnVkaVNHZDFMSlpNV0hQY0Y5dDhXX09wa0R5a0VURWZfdW9YX0NtVzF6Zw?oc=5",
-   "source": "CBS Sports",
-   "published": "2026-12-28T07:42:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Watch NHL Mini: Edmonton Oilers vs Columbus Blue Jackets",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN3V6U3NBOTdJU2VpY2NJRGF4MGY2Q1FDdzJQaUVYWDVadWIySXFLRnZTaS11ZUpwWW1YYnd3V09kR1JVTUJHSWZIY0FHWmxRem0ySEFWVU5XYmM0YkNwRlppM0FVbHlLenVoOXhlODc4VUZiUTlSREU5TUlsVENqTHdad21ETTJMME9B?oc=5",
-   "source": "Disney+",
-   "published": "2026-12-28T07:34:12Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Connor McDavid makes NHL history as the Edmonton Oilers reach a major milestone",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHZkQ3NDlpYTNBV1JqaWVaa0VlUzdCcnZPWEFyeWxzdng0V1V1OENVb2tkU1NOUzRKeGozQnBMMHRQbmhHd01lQ0tmTmU2NDVBV09nbWdmeW50ZWdJYk9mRQ?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-28T06:45:46Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Connor McDavid Is on Pace for 179 Points as His Overtime Winner Puts the Edmonton Oilers First in the NHL",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcE5manZJVDFBREd4WkdndkxJai1yZkJfaXdac0lLem9yS3RyVUt2MHlUakowblRpam5mSWV4NWFZQ29pUU5jZGY0bnVnMEIyaWhtVWpaUkx4dFlTcUdkSENKNVh3TjlJcWd5d1BtZnh5RUlpWmwxVkxsV1ZwdDJTZ2dfcXdNaU5nMXlWanJsWVE3enZZYmpOOHV2a19LSXY3aFdyRGw0VXo2dnVzaDhxcmVzNVp1UFFKdzVLQVhDY054dEF1a0lKSi11akpvMVJpQ3g3WTg5OA?oc=5",
-   "source": "Culture Alberta",
-   "published": "2026-12-28T06:40:44Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "QUICK RECAP: Oilers 4, Blue Jackets 3 (OT)",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR1RsUTMzTGFBVGxNQ3h0VkcxMmpDMENzV1FSV0RILUpFSERud1VMSFNVVW4xXzViT09lVTJrMkpPcjlha01qMmh3c0JRYzNqR09IcUVzS25GY3NCWlM3OXZVelcwVkpTV2UwakYzYjNGVVJsQUpuclFJSG9uRHdwM0tn?oc=5",
+   "title": "Oilers at Capitals projected lineups",
+   "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-preview-december-28-2026",
    "source": "NHL.com",
-   "published": "2026-12-28T04:54:04Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers - Columbus Blue Jackets - Dec 27, 2026",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LbGJ0RE1pdnh2cnhrcHVFdFdIUXFnT2Z5U0xESHVjSlVCdGZOQm01QjA1NTZ1SXp1aVN6OVc0aEZWeE1hRHZsUXpGaURrLTNwdVJlSi10SHdEZnQ0RWgwLVh5TERfNEJsS0x0SFJoZEVDRmlXYXZXRFFpZw?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-28T04:52:21Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Rust shows at times, but Owen Michaels, Connor McDavid end Edmonton's losing streak in Columbus",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMjlGSXh2NU5ES2dHdVJIZGd2T2dTVkcza3c0Tl9PLTFaWXBvMmNfYnNlaTFnbk8yaTVzRzVPd0pLTnhyMzYwYzJ5Q3I3UVFOYnZDc2JJUFEwcXVlOW9TMnRNM1MyaVhCaUt4ejVVRjVoNjY0R0poYkVOSWFTdmRBRE5rVmoyQzcySGF5RnlhaHA2S1RiSHlQUHN2TDBtVlJQQ0hNc2d1WjhYYjZtbmZwR05hRzhRYnEwTGc?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-28T04:50:00Z",
-   "snippet": "",
-   "via": "google"
+   "published": "2026-12-28T17:17:47.379Z",
+   "snippet": "OILERS (28-8-4) at CAPITALS (20-15-0) 7 p.m. ET; MNMT, SN+, TVAS Oilers projected lineup Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins -- Kasperi…"
   },
   {
    "title": "McDavid scores in OT to lift Oilers past Blue Jackets, pushes point streak to 16",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd0FGVjRmS2w0ZmhEazFBaHhMZU5tMnJITFhBUWdkb2JGamdhbVlIeFFpTmNGM0YxYXEwNVpWQmhadDNwZlFKMlRsZ3BrWTJkNlMzbkFZdlFwYU9tbjg5NURtN0ozM0JsU0s1cHB6MTgzVmF1dFF2bnMyNTh5QjhVUzFUalB2eXUtek55ZEptNzB2WGlB?oc=5",
+   "url": "https://www.nhl.com/news/edmonton-oilers-columbus-blue-jackets-game-recap-december-27-2026",
    "source": "NHL.com",
-   "published": "2026-12-28T04:29:04Z",
-   "snippet": "",
-   "via": "google"
+   "published": "2026-12-28T03:34:00Z",
+   "snippet": "COLUMBUS -- Connor McDavid scored on the power play at 1:21 of overtime and had two assists to extend his point streak to 16 games, lifting the Edmonton Oilers to a 4-3 victory against the…"
   },
   {
-   "title": "McDavid Scores In Overtime As Oilers Win Fourth Straight",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbEM3bVJKZldwXzM0a0RtQ0tVdEF0ZGtvTjFhZGZ2VHZyczV2THBLTDcySlZoWXdaRjFpcnRkcHZidnVVdTlLenJKN2xtZVdkdFhfM3l2UkppVGhZenpSd0JxT2FRWFpFWlRuY3Z6eUJQSE5hMk1DOXA5eFlqUUZyWVZwc3ExaW8ydjJ0UHpqM1RnaXZIUmVSNnpiRzBnWXllZTlLSXVJNTFqbFl0a0Rzc2V5NEc?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-28T04:19:47Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "NHL Highlights: Oilers 4, Blue Jackets 3 (OT)",
-   "url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-oilers-4-blue-jackets-3-ot/",
+   "title": "McDavid scores OT winner, extends point streak as Oilers beat Blue Jackets",
+   "url": "https://www.sportsnet.ca/nhl/article/mcdavid-scores-ot-winner-extends-points-streak-as-oilers-beat-blue-jackets/",
    "source": "Sportsnet",
-   "published": "2026-12-28T01:58:07Z",
-   "snippet": "Connor McDavid scored the overtime winner as the Oilers edged the Blue Jackets 4-3 to extend their winning streak to four games. Vasily Podkolzin scored twice, while McDavid and Leon…"
+   "published": "2026-12-28T02:01:23Z",
+   "snippet": ""
   },
   {
-   "title": "Gotta See It: Oilers’ McDavid makes slick move to fire home backhand OT-winner",
-   "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-oilers-mcdavid-makes-slick-move-to-fire-home-backhand-ot-winner/",
-   "source": "Sportsnet",
-   "published": "2026-12-28T01:54:31Z",
-   "snippet": "Watch as Edmonton Oilers’ Connor McDavid makes a slick move in the offensive zone and fires home a backhand goal for the OT winner against the Columbus Blue Jackets."
-  },
-  {
-   "title": "Blue Jackets’ Knies knocks in tying goal late vs. Oilers",
-   "url": "https://www.sportsnet.ca/nhl/video/blue-jackets-knies-knocks-in-tying-goal-late-vs-oilers/",
-   "source": "Sportsnet",
-   "published": "2026-12-28T01:43:31Z",
-   "snippet": "Watch as Columbus Blue Jackets forward Matthew Knies whacks at a loose puck that ends up beating Devin Levi to tie the game with 38 seconds remaining."
-  },
-  {
-   "title": "Oilers’ Podkolzin opens scoring with help from McDavid, Draisaitl",
-   "url": "https://www.sportsnet.ca/nhl/video/oilers-podkolzin-opens-scoring-with-help-from-mcdavid-draisaitl/",
-   "source": "Sportsnet",
-   "published": "2026-12-27T23:28:37Z",
-   "snippet": "Vasily Podkolzin opens the scoring just 26 seconds into the first period, finishing a beautiful setup from Connor McDavid. Leon Draisaitl also picks up an assist on the early goal for the…"
+   "title": "QUICK RECAP: Oilers 4, Blue Jackets 3 (OT)",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-at-blue-jackets-12-27-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-27T23:09:03.733Z",
+   "snippet": "COLUMBUS, OH – The cannons fired back three times, but there wouldn't be a fourth instance after the Blue & Orange held their ground to come away with their fourth straight victory. Connor…"
   },
   {
    "title": "PROJECTED LINEUP: Oilers at Blue Jackets",
@@ -278,6 +141,55 @@
    "source": "NHL.com",
    "published": "2026-12-20T14:52:00Z",
    "snippet": "EDMONTON -- Connor McDavid has a flare for the dramatic, especially when it comes to milestones."
+  },
+  {
+   "title": "PREVIEW: Oilers vs. Ducks",
+   "url": "https://www.nhl.com/oilers/news/preview-oilers-vs-ducks-12-20-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-20T14:39:01.106Z",
+   "snippet": "The Edmonton Oilers close out their schedule before the holiday break with the second of a back-to-back against the Anaheim Ducks on Sunday at Rogers Place. You can watch the game live on…"
+  },
+  {
+   "title": "McDavid lifts Oilers past Mammoth in OT with 1,300th NHL point",
+   "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026",
+   "source": "NHL.com",
+   "published": "2026-12-20T01:30:00Z",
+   "snippet": "EDMONTON -- Connor McDavid scored 47 seconds into overtime for his 1,300th NHL point, and the Edmonton Oilers recovered to defeat the Utah Mammoth 3-2 at Rogers Place on Saturday."
+  },
+  {
+   "title": "Ekholm honored for 1,000th NHL game",
+   "url": "https://www.nhl.com/news/edmonton-oilers-mattias-ekholm-honored-for-1000th-nhl-game",
+   "source": "NHL.com",
+   "published": "2026-12-19T21:02:00Z",
+   "snippet": "The Edmonton Oilers honored one of their veterans on Saturday. Before their game against the Utah Mammoth at Rogers Place, the team hosted a pregame ceremony to celebrate Mattias Ekholm…"
+  },
+  {
+   "title": "QUICK RECAP: Oilers 3, Mammoth 2 (OT)",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-mammoth-12-19-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-19T20:29:42.62Z",
+   "snippet": "EDMONTON, AB – Utah did their best to turn it around, but McDavid's milestone marker in sudden death made possible by Jarry was the difference. Connor McDavid had a goal & assist to reach…"
+  },
+  {
+   "title": "PRE-GAME REPORT: Oilers vs. Mammoth",
+   "url": "https://www.nhl.com/oilers/news/pre-game-report-oilers-vs-mammoth-12-19-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-19T01:21:53.478Z",
+   "snippet": "The Edmonton Oilers face off against the Utah Mammoth in a matinée matchup at Rogers Place on Saturday. You can watch the game live on Sportsnet at 2:30 PM MT or listen on the Oilers Radio…"
+  },
+  {
+   "title": "Short Shifts Power Rankings: December 18",
+   "url": "https://www.nhl.com/news/short-shifts-power-rankings-december-18-2026",
+   "source": "NHL.com",
+   "published": "2026-12-18T22:48:00Z",
+   "snippet": "Throw out the Xs and Os and join Short Shifts for our own weekly power rankings. What is our criteria? Whatever makes us smile, laugh, cry or any other wholesome feeling. This list is…"
+  },
+  {
+   "title": "BLOG: Brazeau's big presence & skill an immediate asset for Oilers ",
+   "url": "https://www.nhl.com/oilers/news/blog-brazeau-s-big-presence-skill-an-immediate-asset-for-oilers",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-18T21:32:47.348Z",
+   "snippet": "EDMONTON, AB – First impressions: big, skilled and a lot to handle around the net. Forward Justin Brazeau was on the ice for his first practice with the Oilers on Friday at Rogers Place…"
   }
  ]
 }
