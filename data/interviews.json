@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:20:19Z",
+ "updated": "2026-12-28T22:58:03Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,11 +12,23 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
-  "rss (6)",
-  "uploads playlist (47)"
+  "rss (7)",
+  "uploads playlist (48)"
  ],
  "errors": [],
  "videos": [
+  {
+   "id": "9vkx0BDrhU8",
+   "type": "Pre-Raw",
+   "title": "PRE-RAW | Mike Babcock 12.27.26",
+   "published": "2026-12-28T22:48:30Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/9vkx0BDrhU8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=9vkx0BDrhU8",
+   "embed": "https://www.youtube-nocookie.com/embed/9vkx0BDrhU8",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "sruxO8c4fk8",
    "type": "Post-Raw",
@@ -770,18 +782,6 @@
    "thumbnail": "https://i.ytimg.com/vi/SkuizacwAeQ/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=SkuizacwAeQ",
    "embed": "https://www.youtube-nocookie.com/embed/SkuizacwAeQ",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "1a80-RWVB-8",
-   "type": "Pre-Raw",
-   "title": "PRE-RAW | Vasily Podkolzin 12.03.26",
-   "published": "2026-12-03T18:43:34Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/1a80-RWVB-8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=1a80-RWVB-8",
-   "embed": "https://www.youtube-nocookie.com/embed/1a80-RWVB-8",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }

@@ -236,14 +236,16 @@
    "status": "Out"
   }
  ],
- "notes": [],
+ "notes": [
+  "Projection is based on the Last Game (2026-12-27) lineup until morning skate or practice updates."
+ ],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Edmonton Oilers",
-   "updatedAt": "2026-12-27T22:43:15.927Z"
+   "basis": "Last Game (2026-12-27)",
+   "updatedAt": "2026-12-28T15:00:21.699Z"
   },
   {
    "name": "DailyFaceoff",
@@ -253,19 +255,19 @@
  ],
  "goalie": {
   "starter": {
-   "id": 8482221,
-   "name": "Devon Levi",
-   "num": 27,
-   "pos": "G"
-  },
-  "status": "Unconfirmed",
-  "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
    "num": 35,
    "pos": "G"
   },
-  "note": null
+  "status": "Confirmed",
+  "backup": {
+   "id": 8482221,
+   "name": "Devon Levi",
+   "num": 27,
+   "pos": "G"
+  },
+  "note": "Jarry will start in Washington on Monday. "
  },
  "scratches": [
   {
@@ -385,6 +387,20 @@
    ],
    [
     {
+     "id": 8484873,
+     "name": "Cole Hutson",
+     "num": 44,
+     "pos": "LD"
+    },
+    {
+     "id": 8479345,
+     "name": "Jakob Chychrun",
+     "num": 6,
+     "pos": "RD"
+    }
+   ],
+   [
+    {
      "id": null,
      "name": "Martin Fehervary",
      "num": 42,
@@ -394,20 +410,6 @@
      "id": 8479576,
      "name": "Vincent Desharnais",
      "num": 73,
-     "pos": "RD"
-    }
-   ],
-   [
-    {
-     "id": 8484873,
-     "name": "Cole Hutson",
-     "num": 44,
-     "pos": "LD"
-    },
-    {
-     "id": 8480043,
-     "name": "Timothy Liljegren",
-     "num": 27,
      "pos": "RD"
     }
    ]
@@ -433,6 +435,13 @@
     "num": 25,
     "pos": "RW",
     "status": "Day-to-day"
+   },
+   {
+    "id": 8478911,
+    "name": "Matt Roy",
+    "num": 3,
+    "pos": "D",
+    "status": "Day-to-day"
    }
   ],
   "notes": [],
@@ -442,7 +451,7 @@
     "url": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
     "what": "line combinations",
     "basis": "Sammi Silber",
-    "updatedAt": "2026-12-27T16:48:47.140Z"
+    "updatedAt": "2026-12-28T20:02:46.302Z"
    },
    {
     "name": "DailyFaceoff",
@@ -457,15 +466,15 @@
     "num": 48,
     "pos": "G"
    },
-   "status": "Unconfirmed",
+   "status": "Confirmed",
    "backup": {
     "id": 8479292,
     "name": "Charlie Lindgren",
     "num": 79,
     "pos": "G"
    },
-   "note": null
+   "note": "Thompson will start vs. Edmonton on Monday. "
   }
  },
- "updated": "2026-12-28T09:41:49Z"
+ "updated": "2026-12-28T22:58:04Z"
 }
