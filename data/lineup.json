@@ -3,7 +3,7 @@
   "id": 2026020622,
   "startTimeUTC": "2026-12-29T00:00:00Z",
   "gameDate": "2026-12-28",
-  "state": "LIVE",
+  "state": "OFF",
   "home": false,
   "venue": "Capital One Arena",
   "opponent": {
@@ -272,7 +272,7 @@
    "num": 27,
    "pos": "G"
   },
-  "note": "Jarry will start in Washington on Monday. "
+  "note": null
  },
  "scratches": [
   {
@@ -469,8 +469,8 @@
     "num": 79,
     "pos": "G"
    },
-   "note": "Thompson will start vs. Edmonton on Monday. "
+   "note": null
   }
  },
- "updated": "2026-12-29T00:08:35Z"
+ "updated": "2026-12-29T04:11:55Z"
 }
