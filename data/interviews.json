@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:58:03Z",
+ "updated": "2026-12-29T00:08:35Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -13,14 +13,14 @@
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
   "rss (7)",
-  "uploads playlist (48)"
+  "uploads playlist (47)"
  ],
  "errors": [],
  "videos": [
   {
    "id": "9vkx0BDrhU8",
    "type": "Pre-Raw",
-   "title": "PRE-RAW | Mike Babcock 12.27.26",
+   "title": "PRE-RAW | Mike Babcock 12.28.26",
    "published": "2026-12-28T22:48:30Z",
    "publishedSource": "rss",
    "thumbnail": "https://i.ytimg.com/vi/9vkx0BDrhU8/hqdefault.jpg",

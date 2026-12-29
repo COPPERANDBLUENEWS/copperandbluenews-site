@@ -3,7 +3,7 @@
   "id": 2026020622,
   "startTimeUTC": "2026-12-29T00:00:00Z",
   "gameDate": "2026-12-28",
-  "state": "FUT",
+  "state": "LIVE",
   "home": false,
   "venue": "Capital One Arena",
   "opponent": {
@@ -13,7 +13,7 @@
   },
   "puckDropPT": "Mon Dec 28, 5 PM PT"
  },
- "status": "Projected",
+ "status": "Confirmed",
  "forwards": [
   [
    {
@@ -237,9 +237,14 @@
   }
  ],
  "notes": [
-  "Projection is based on the Last Game (2026-12-27) lineup until morning skate or practice updates."
+  "Dressed players and starting goalie are official (NHL game sheet). Line combinations are DailyFaceoff's; the NHL doesn't publish lines."
  ],
  "sources": [
+  {
+   "name": "NHL.com Gamecenter",
+   "url": "https://www.nhl.com/gamecenter/2026020622",
+   "what": "official dressed lineup"
+  },
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
@@ -287,7 +292,7 @@
   "abbrev": "WSH",
   "name": "Capitals",
   "place": "Washington",
-  "status": "Projected",
+  "status": "Confirmed",
   "forwards": [
    [
     {
@@ -373,9 +378,9 @@
   "defence": [
    [
     {
-     "id": 8480873,
-     "name": "Rasmus Sandin",
-     "num": 38,
+     "id": 8479345,
+     "name": "Jakob Chychrun",
+     "num": 6,
      "pos": "LD"
     },
     {
@@ -387,23 +392,23 @@
    ],
    [
     {
-     "id": 8484873,
-     "name": "Cole Hutson",
-     "num": 44,
-     "pos": "LD"
+     "id": 8480873,
+     "name": "Rasmus Sandin",
+     "num": 38,
+     "pos": "RD"
     },
     {
-     "id": 8479345,
-     "name": "Jakob Chychrun",
-     "num": 6,
-     "pos": "RD"
+     "id": 8480796,
+     "name": "Martin Fehérváry",
+     "num": 42,
+     "pos": "D"
     }
    ],
    [
     {
-     "id": null,
-     "name": "Martin Fehervary",
-     "num": 42,
+     "id": 8484873,
+     "name": "Cole Hutson",
+     "num": 44,
      "pos": "LD"
     },
     {
@@ -415,13 +420,6 @@
    ]
   ],
   "injured": [
-   {
-    "id": 8479345,
-    "name": "Jakob Chychrun",
-    "num": 6,
-    "pos": "D",
-    "status": "IR"
-   },
    {
     "id": 8476432,
     "name": "Boone Jenner",
@@ -435,23 +433,21 @@
     "num": 25,
     "pos": "RW",
     "status": "Day-to-day"
-   },
-   {
-    "id": 8478911,
-    "name": "Matt Roy",
-    "num": 3,
-    "pos": "D",
-    "status": "Day-to-day"
    }
   ],
   "notes": [],
   "sources": [
    {
+    "name": "NHL.com Gamecenter",
+    "url": "https://www.nhl.com/gamecenter/2026020622",
+    "what": "official dressed lineup"
+   },
+   {
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
     "what": "line combinations",
     "basis": "Sammi Silber",
-    "updatedAt": "2026-12-28T20:02:46.302Z"
+    "updatedAt": "2026-12-28T23:35:49.637Z"
    },
    {
     "name": "DailyFaceoff",
@@ -476,5 +472,5 @@
    "note": "Thompson will start vs. Edmonton on Monday. "
   }
  },
- "updated": "2026-12-28T22:58:04Z"
+ "updated": "2026-12-29T00:08:35Z"
 }
