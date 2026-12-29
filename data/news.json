@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:47:22Z",
+ "updated": "2026-12-29T23:32:31Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (3)",
@@ -9,6 +9,38 @@
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Oilers Suddenly Waive 28 Year-Old Struggling Forward",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejJKazI5LTVpWF8xTk5wcWVWN0VxRU9MWllucVRpV0VGV2pDODV2M19FUzdOUlFCMEM3VjR5RmZXb1NvYlJRcHBidGV1OFRybGpsbG5BY1h3amRBOXpSMks3OHQ1U3k0OGxnMWFpdVRia2h0enlMVklqVldsZGYtTHQ5U1kxT29Z?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-29T22:38:06Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Max Jones on Waivers: What It Means for the Oilers",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRnhEcU5ycll1VFB3U0U0bU5hSXZzT0I5VXNMYzZtREJxZVlTVDcyd01tYnpNUnZQeEdKSjhxSmM3UFZ4OS1BNDhmVEZ6ZU8wckZZY1FNWm5ZbGZnajA0NU80dXlmbTFQZ0JjOFpjbkYxbkE1MHd2dkdHOXFYWUJyMFhmdVBnNjhRdEZYQU0tVFMtMHJF?oc=5",
+   "source": "Inside The Rink",
+   "published": "2026-12-29T22:10:40Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Do The Edmonton Oilers Need To Add Size As Mike Babcock Suggests?: The Hockey News Wraparound",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMDM0WU85M0hZVndoOEVoUkxERXpiQ25nMF96R3R2c3hWN0VmenhmUkRqZ2ZMNUQ1c2pkbkJvWmNSVlJOdjAtSWcwSTJ6M2M5TTlwcU8zZVBrWmxSSXFWS2MtM0JkVTFpSkZNMTRHUlFsOGYzV3dKdW9jM3BzdnZ4YUdhM0NLaGRUU3NaQlhMeG5fN3NXa19pQmNod1VjQzFtNFJyalJrYzBKSHBtZHdVcXRoWGd0U2ZlWnoyOVJQWklkZFItZ1hnSm1Lcm1GMFE?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-29T22:00:53Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Top 10 Oilers stories of 2026: #4 – Did the Oilers look unprofessional in how they fired Kris Knoblauch?",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS3FRVUxtdVVtbU1SOXVBNENWbFNGeUFiWkhrNlFFS08zTWtUOUNsU2k0QU4tX25ra25VVWJjX0ZzN3RnRHlJWkduU0dvLVhpUXhoTmFKby1rdUVqRkR6eGFQejE4Y0NOYS1DTFFmQVRmbmVRb3FvUFVUWFFySDhkUU5QNXN4SlVGRnlPUWh1YjNfR0RObnVXWGlZMWNRRXdVcFhRejhkcThiVUlOdGNPYmhKNktmSkpiYkc2UGwzeXVEa1VGUThtUA?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-29T22:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "‘The Oilers need depth’: Edmonton should prioritize scoring over size",
    "url": "https://www.sportsnet.ca/nhl/video/the-oilers-need-depth-edmonton-should-prioritize-scoring-over-size/",
@@ -56,26 +88,18 @@
    "via": "google"
   },
   {
+   "title": "Edmonton Oilers waive veteran winger",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWlZoNG5zc1lEaEpTaWRLaGVuMzVnRXJqcXIwaEQ5aHhMV05sWTVQRllIdEJJMk1JeWxoV2FuaDZqUy1lWkdYOC1uaVBLOFhBbGUwN3pCd1VkeHUtM1d0aGJab0hCcFYza1VfV3ByakF1a1BVTi1vNXphZkI4X01WUzBOMk5RTWNRbnMwVkkyb0hYSTNVUk5qTjZn?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-29T19:41:46Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Forgotten Former Bruins Forward Placed On Waivers By Oilers",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTm52T3kwS2hvckJRM3lrOTZ1QWEybzAxU1N4aHdXdlg4V3Y0SWNNSlpUNk4wMFRnblhQemROLXVsWnhLdHZ0RkdNWGpKQ0dLYXhWSzNjRU15TDJSTXd1bVAzZmdBVy01alpSdW5oRGpvMzQtOXpmT0U5aG5lQUpkR1I0ODR0YmYwamtxVXpRN3lXbEd1Ri1YNDBRRFZJMWlZTThYTHhWd2FFaDdHc0lnbnc4eGU0dw?oc=5",
    "source": "The Hockey News",
    "published": "2026-12-29T19:41:01Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Suddenly Waive 28 Year-Old Struggling Forward",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcWpkb01LQ09lQ2ZseVpnLW4xSTMtTDM2dUdkS3lpLUx0N1kzdW0yWTUwR2RwZ3F5eHJfclJLY0hzUmRpbUdqWjJRX3pxVG50QmZqYzEtRVZlRzVJNVpseXpGcmRmallnLUpBaGpPajZYNUFNSzhCMzk5WUtsemJ0Y2tSWXU3SDJhWUZV?oc=5",
-   "source": "Heavy.com",
-   "published": "2026-12-29T19:38:06Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers waive veteran winger",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWlZoNG5zc1lEaEpTaWRLaGVuMzVnRXJqcXIwaEQ5aHhMV05sWTVQRllIdEJJMk1JeWxoV2FuaDZqUy1lWkdYOC1uaVBLOFhBbGUwN3pCd1VkeHUtM1d0aGJab0hCcFYza1VfV3ByakF1a1BVTi1vNXphZkI4X01WUzBOMk5RTWNRbnMwVkkyb0hYSTNVUk5qTjZn?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-29T19:31:52Z",
    "snippet": "",
    "via": "google"
   },
@@ -128,14 +152,6 @@
    "via": "google"
   },
   {
-   "title": "Mike Babcock Issues Pointed Message to Oilers Management",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQemp2YzRKelhtaDJSUFp5Tkp4UzBYdzJkek5uRnRqOVlvNFR6cldKOFNWdnNNU0p5NWFEbnhaQVpXcUtDOG1KR3duQnB0Y2NPM3pjWFJxVnI5WEJhR1R4N0VZQ0ctYWIyVjhDd2dlWndMZHgxNTNkUVFqMXA2aWdzdWFRNTQxWjlhRjZ3SGR1Vl83Ynd1cFdKZFVYSQ?oc=5",
-   "source": "Heavy.com",
-   "published": "2026-12-29T17:35:31Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "“Got To Add People”: Oilers HC Mike Babcock Calls For Sizeable Additions After 4-2 Loss to Capitals",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQlhNbEQ5Xy1zZjFZREdWQlVVbkRqd1dZa3N2RDJQRDBUTmxmTmtxbUw1MjZzdHRtaV9rcE81UW1OTlBENnFobk9BSjh3LVU3WTR5UGNJd3V6YXNodjZCRWpVbFlocXREa25oQ3dBNjc0SHpsRUNmZ3F4ckZQVHN1YXk1SQ?oc=5",
    "source": "Yahoo Sports",
@@ -148,22 +164,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMjVwQ1NnYUcyTmNXRlZUTWtWRGE4TElUb2FzQjZIWFFpOTRtVHcwZ0llcl9idlhMc2JNYmNxWTJJM2YzWXVRRHl5MHV2aHlMZ2diTnBYWFF3Q1RBbl8tZF9DZGsyZ3pXSFlad2hDVkFSaUdxWnpnSUJ3RWsxSVpSbmVaZ18tVkVheTE3QWVwV2dCbU5GaWlMQlZtU2pTZjRfYkYxMWhrcWt0TUhxNm5kT18xcFFhdlJxekR2OEJpLXBSN3R3N00xaEI3aGdtVk1UbXc?oc=5",
    "source": "DAZN",
    "published": "2026-12-29T17:08:11Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Washington Capitals defeat the Edmonton Oilers as Alex Ovechkin celebrates another major career milestone",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQbjhOOGg2THl5V0Z2NUhJRmVFalJwN2VxaXNybXRHM3NOcThzaFZ3RkZSRXpvbXJfTlY4elZYdVBYVzRXUThhYzA1Z0hUSl9NRDZDaUUzS2F3M0FQRUMxVWNzSlhqM0ZNd3FCZm00SVluRGNEZS1QcDl5MHo2MFl2aUhDWGcxQ1pKQmtYUExBQVZKcnpidmg5VWFSdjd5ak5DVWRnYVRmRkJGal9TbTJFc2xXTTBSSUo1VURCV3lyaUF5XzBfT2xMelVfdWpGbi1EZjExdUVfbVowajhRX3RQR1dvMHlCSFRYM3N4NGU1YTBqRHdLa3BWNTZBVGE5dlpfSFJSSXZFeXR2WXBMbHQ1eFFyZEZsYldhNUtWcTJZdjVpYW50ODZjSzhIdGNwd9IBswJBVV95cUxOMU9mZHk1ejBRckxmUUVZejNvbXZudVJrX3M4SHl1TW5xc0V1QWpkQUgwS1ZPeTltaFFWd1BIS2ZBbkpSQ1lFWE5meGwtWFR6WHFXcU9SQXJxeUQ1a1MtQnBvbGhqSTFNMTRvUVVQVWVRb3RKZ3MtTkxtSnlpeExHeklDWElTTURaTWE1TWR5dzAyVFNvRE5sN25VSGRRVWNvZEEwQ3B4MjBYeWRHNDRnRFRjWWRNaUZJUHgyeE83aDdPMkExUUhQYkI4ZzV1U0xHQzd6WlhQZzFYQVc4MWo3RWd2ekVZcTB4MDJGSkVxMjVORkVSY3hrQkppRUdjcDY0ZDdNcExQZ2pTa0VzRVoxelJZSS1tQmpSY0RXaE1wcUpfeDJCS1c5Q1J6bTAwVm5MS000?oc=5",
-   "source": "The Times of India",
-   "published": "2026-12-29T16:08:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Celebrini, McDavid, Crosby lead fan vote for 2027 NHL All-Star Game",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUmd2RXJtcVJfbm1RQ1JmSUZlSFpWRUtBRTVld0pvRGQ2S1ZMcFI0RVhocTJudHZ3cXZpR19kaDZ2bnRxMFZhYm8yc0FJeFBrMWprd1ZIdUlyNmRpb3lQelVFTEMtejBqVm9renVuSHdwX0pHRXotYWZtcnlDQnhVdXVhQTd0SVBlOUZWQ081dzNhbXBldVdZVWFpVGNROTk0UlVRa2tCQ3FZMUl6b0VrTkJUUGM3dTVkU1piVl9TejNXdzJEU0p5WnZyOFNzT0ZtMU9fd3gzSU5ZQVQ5SS1hRjBZTFlKWkQ3R2REVVNkY2RIWkRuNWJBc3BxVWNLQQ?oc=5",
-   "source": "Daily Faceoff",
-   "published": "2026-12-29T16:00:49Z",
    "snippet": "",
    "via": "google"
   },
