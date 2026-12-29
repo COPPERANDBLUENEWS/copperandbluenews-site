@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T13:56:47Z",
+ "updated": "2026-12-29T17:13:01Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (6)",
+  "Sportsnet (5)",
   "Google News (89)"
  ],
  "errors": [
@@ -10,10 +10,74 @@
  ],
  "items": [
   {
+   "title": "Washington Capitals defeat the Edmonton Oilers as Alex Ovechkin celebrates another major career milestone",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQbjhOOGg2THl5V0Z2NUhJRmVFalJwN2VxaXNybXRHM3NOcThzaFZ3RkZSRXpvbXJfTlY4elZYdVBYVzRXUThhYzA1Z0hUSl9NRDZDaUUzS2F3M0FQRUMxVWNzSlhqM0ZNd3FCZm00SVluRGNEZS1QcDl5MHo2MFl2aUhDWGcxQ1pKQmtYUExBQVZKcnpidmg5VWFSdjd5ak5DVWRnYVRmRkJGal9TbTJFc2xXTTBSSUo1VURCV3lyaUF5XzBfT2xMelVfdWpGbi1EZjExdUVfbVowajhRX3RQR1dvMHlCSFRYM3N4NGU1YTBqRHdLa3BWNTZBVGE5dlpfSFJSSXZFeXR2WXBMbHQ1eFFyZEZsYldhNUtWcTJZdjVpYW50ODZjSzhIdGNwd9IBswJBVV95cUxOMU9mZHk1ejBRckxmUUVZejNvbXZudVJrX3M4SHl1TW5xc0V1QWpkQUgwS1ZPeTltaFFWd1BIS2ZBbkpSQ1lFWE5meGwtWFR6WHFXcU9SQXJxeUQ1a1MtQnBvbGhqSTFNMTRvUVVQVWVRb3RKZ3MtTkxtSnlpeExHeklDWElTTURaTWE1TWR5dzAyVFNvRE5sN25VSGRRVWNvZEEwQ3B4MjBYeWRHNDRnRFRjWWRNaUZJUHgyeE83aDdPMkExUUhQYkI4ZzV1U0xHQzd6WlhQZzFYQVc4MWo3RWd2ekVZcTB4MDJGSkVxMjVORkVSY3hrQkppRUdjcDY0ZDdNcExQZ2pTa0VzRVoxelJZSS1tQmpSY0RXaE1wcUpfeDJCS1c5Q1J6bTAwVm5MS000?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-29T16:08:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Babcock Says Oilers Need More Size After 4-2 Loss to Capitals",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2pjcVlDd3gxOTh1bXRET0Z1QmQxWGI1dTQ5RGJzNktXa1VPMDY0SEV4aTNmWXpYVjRxWXE0bkE0WVQ0aDU0dmdITVFiNjRjV0pHc1RMV3Nvd25aRkhqWDN0UzFxMWNZQTNEMG5nM0NkV2p4TnJ5VllTVnh3S1M2am1ZNXpqLTZLWWJJYk1BbHlmOWRJV2J0WU9PZE9IdnlpWENyNWhWdk9rcTJ0X1pxclpMOGVzNUxQNVF3?oc=5",
+   "source": "Yardbarker",
+   "published": "2026-12-29T16:00:49Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Mega house of former Oilers co-owner to be torn down",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ0Z6VEd6cWpYVklEYldvMkNjaEEycy13R1Z0emhLZUVaZ0sxcEFUdFZrTUxLMEFSc3IwazYtdWlZb1Nsek04M19SdzJ1MjVaV3RQT3poYnduU2dxdmxUX0dNb2w4S1ZYYVdDUnF6UDBUYzczSzQ5cVpMNzlXa3VxRWMyUEhGOTBBWWlZM3Q1THhLM21EeE1CaGw5SGU?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-29T15:41:21Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "3 Takeaways From the Oilers’ 4-2 Loss to the Capitals",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWFNuUVBWMl9QNVU5bndGdHg0MXVnSGNENWpoVzgtRUhEeTZsY0tkUlJjTnhZaFc5WkhKc1NDdlRVSjE2U2twOFp1RkFoVER0R1VWalhEMVN6RVN4R1h1VDVHektUQ0tQZU13aFI5S0dRVUlDVm9yaUtpSFBPczBLX056UlhiVnI4RFE?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-29T14:15:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Washington Capitals defeat Edmonton Oilers 4-2 with a decisive goal from Jakob Chychrun",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN3NScDVvaUFuOEEwanhkOVItZWVlanRGYl9ZOGdRYUE4MnlJRFE0OW40TzBCTG1wMUI5akwtU2sxbkV5dFh1b0pxNndEVEttdWtSU1ltRFE1SVRreE1qSlJPb3Y4NTNjSUNwSTVWMS1abFdrTkdJT29KRDVmQWpveUU5UHdRRjEwTFB1djE3VE82aE82UHh4aXoyaEtzeHl3akN4OXBodmdWeEI0YzFPbDZzUzgxZFg1QW4wZUVPQk1Xdw?oc=5",
+   "source": "arabcanadanews.ca",
+   "published": "2026-12-29T14:03:54Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "The Day After 41.0: Mike Babcock calls for more physicality after Oilers’ loss to Capitals",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMGh0U1lMeHBtTENjSFdQQnNMTV9KblktaVFieXZ3U1gxQXRkMDd2Z21PSFBhUUVjX1NZdW1fUXJvemxYWHYxN1FDY3k0MmJ4MmU2Zkh6bTRMT3RsWldoUVNmT3h6ZEc0cmIydjFBbkIxMUMzTzRyeUdyT3VITkFHT2YxdXdPZ3M3Z3NwRTl3?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-29T14:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Ovechkin Reaches 1,700 Points as Capitals Top Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVmRmRmhrVTY5WUdodEF6a2ZvNjI2N1RDZnlCRkJHakZDcmlYcTRQWUZkNkgtc3ZZQTRVeEo2c0RUdUNTRWlfT0g1LW53SEpkNE40NFpBemhSUWdIbnV3Z2k2VnlzbGctanhrSkY0Z3N3QTRNRjFOOVR0ZTRLbmsyRmtYRzUzYWFzMXc?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-29T13:54:33Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Oilers Trend Tracker: 60 Points, 14% Shooting, PDO Warning",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQmVDMEhXRHhFc0NtZDNqMW1OOHZZNFBjcXhwWWZoalBSd013ZTFaeXhFcTViUTduQWd6ZlFSUE5rTlVsM2ZlbHp2VmlyVG9NVTdmQWg5bmplYV80YjhjWHpSSFpPcWdjX0xoUW41RDRnUWkwejNrZnU0dG16a05PdmhaTEtzZnY3UGhONjNUZXVVSlhBTHF0S2IxeVBDY0d5RERKVlk4TFFkX0Z0?oc=5",
    "source": "RG.org",
    "published": "2026-12-29T13:38:02Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Watch NHL Mini: Edmonton Oilers vs Columbus Blue Jackets",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX041ZkZjbDEtLUZSZUU3aTdYWXMxVkdfRTdEZFVTTmZTWDJ0X3FHX1dCYWk0WEVFWmZ1NUhKNS1JQ0ZVR1hKeHlDR1dqbV96Qk9xYy1JTFV1a2VDTW9Pb1FScHBhZWppQTVWTmpkSG1PU3ZOOHlfa0FzdGtSVkxlY3ZyMU5feXFnWjVF?oc=5",
+   "source": "Disney+",
+   "published": "2026-12-29T13:35:03Z",
    "snippet": "",
    "via": "google"
   },
@@ -58,18 +122,18 @@
    "via": "google"
   },
   {
-   "title": "Anthony Beauvillier with a Goal vs. Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUjJndm1DSjM4RWZUaWpVeGhEamZ1RTRWTkctYmFaZUM0NEFoUVRRbDJUMHZzaFpWd0xNbEYtb1ROaVdRQkIwaDZZNy1mMi03UmV1c2hCMjByZ3dSMlBBWUxwMTFvcUJfUmpBemJQU0RmVnhRT01zYVFLMGFXVllGSWhRb3JqdENxR2VkMG9wbjFINkc0ME5NUUlYT2hwMjFK?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-29T07:56:05Z",
+   "title": "Washington Capitals vs. Edmonton Oilers | NHL Highlights",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWkpZd0JIYlVvZVIwRzEwS2R4UHlYOHBrVlVVQlVvTG9yNGRLdUxIQzJMMUxKcDRWdTJNeHB2V3lOdWpsd2lydTFnWXpRTXBHMmFta0JGSUM0b21UdHBjaTdfRlQzZ21VTHAxR2tfX3ZSWUFQVFowbDNmRDRMcHB4TWZVYk9jbTdkdG5pR21kU0RBSEk?oc=5",
+   "source": "BVM Sports",
+   "published": "2026-12-29T09:04:21Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Tom Wilson livid over roughing call after big hit on Connor McDavid, gives Oilers star an earful",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFNyRXBGa3FUUWNWYkxScGRYLThBRDIzRm9TTGR6T0tmUTRaX2R0MXhSOXU4S0o5LVltcVRwMWI0NXBib2tqWlBvM1puVzd0a2t2d0s1WVlIOXVHTkM3V1l2ZEN3LXVHSXpCV01Qa2FxT1NmbFNSeDduQ2k1N0oxRWUtZVFVSFBBYkZmSnpQM19yRmVtQ2pjdm5nZzJyRTFJblE?oc=5",
-   "source": "RMNB",
-   "published": "2026-12-29T07:11:31Z",
+   "title": "Anthony Beauvillier with a Goal vs. Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUjJndm1DSjM4RWZUaWpVeGhEamZ1RTRWTkctYmFaZUM0NEFoUVRRbDJUMHZzaFpWd0xNbEYtb1ROaVdRQkIwaDZZNy1mMi03UmV1c2hCMjByZ3dSMlBBWUxwMTFvcUJfUmpBemJQU0RmVnhRT01zYVFLMGFXVllGSWhRb3JqdENxR2VkMG9wbjFINkc0ME5NUUlYT2hwMjFK?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-29T07:56:05Z",
    "snippet": "",
    "via": "google"
   },
@@ -90,75 +154,18 @@
    "via": "google"
   },
   {
-   "title": "Edmonton Oilers - Washington Capitals - Dec 28, 2026",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UT09ROHlwdXBybU5SY1ZPQWJWcGdWWjJJRmVXNmp6QWo5OWJrb25kV0pIRnRTOWVNRTBTTlRQdmJTanVwWTBhWUdoaUlneFFrbXJEeFF0bXpnYUdHWHp3bTlzcF8xQTBXY3ZlS1N6OVIwUnFTSHpmRUJjRm1Dcm8?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-29T05:55:51Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Mike Babcock sounds off on what the Edmonton Oilers lacked against Washington",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IR0dCYXVvbldIMW0tekhkcTZkcjhROG9WYWVyQU95SDJKb3VPNDJOLWRyTXBIUU56MERJaG5IWnNUbDZwbHFTVWdUcG1Qd052S2wwUDEwb1pBODB0VUFrRA?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-29T05:46:12Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers star Connor McDavid joins team in classy gesture to Alex Ovechkin after loss",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMzhuTlEzaE1UOGdtaVluQnUwLUI1blhsTlJLWFM1WGE0TkJpTEgyclhIenRYQ2g5YVVFa1RtdUZBUUtCUWdsMUtTUy1oNDg3RVg4ZWdYSzRTOU9CaEJOQURnVUJ0R2tsbHhzLWFxaWR1TTlzczdlemZVYWxLQVhLZWF1WE5MdE9pelpNQmVB?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-29T05:45:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Ovechkin shown 'respect' by Oilers after getting 1,700th point",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSkxqUHo5dFR5ZEdzY09FTWhvRV9wQzREWmtNX2NYTVhnb0NrVldrX1doSTlLRnN2alhudHJCb00wTVp5azdnTkowNGg5NjNUN2pEOWJ3ZUhpaGhmVTZyMHRRME1mb2pwN0tTN2lJclN3ZWZ2VW40N0duMFFoOFVqNjlkSlBUQkFTaG9fN1czUzc4V1pVaEJWX1djSzNCUGlz?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-29T05:34:46Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Alex Ovechkin Gets Unexpected Edmonton Oilers Tribute As Connor McDavid Leads Special Postgame Gesture",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdld0NjFRRXYxZ043N2MyNVBZRHpYMVYxcWlrVlNOWWNKNTBMX1ZKVFNhRmxsZ3YzOW92WWlIMzlKM08tdUdSYXgyeTRmRUtjc01ieXZlOWRlSENXUHM3czRsYlhtVUJwRjJFbGQ0TGQ0VlQwMk4xTjNmc2xvZmp5VW55OWUzeTJDbDNNQWRHY2R6NmRFV3F1Q2FPVTB2Tm9pbHNPLU1mX3lRYm96ODNVZ0dRbXg3U0hueWRBdDJtcUNybmJXOVZ5VGtEalJFMUluUGhaa1FzaDFKQQ?oc=5",
-   "source": "NDTV Sports",
-   "published": "2026-12-29T05:33:20Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Fast start doesn't help the Edmonton Oilers this time as they lose to the Capitals",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTGMzT29TdllwanhvRzlxcnVoako2UUxpXzlOamV2V2NtZHdhSUpDSWViZnk1R2ZNeXpKazZEdklvd3I3SThxd25saXNmalh3MVhHYk5VXzFEaGhlRHltbGlCY1JEQXByRy1FVGx1TnVydzJMajdyMTcyYXU2cXJkbUE1ZkF0ZXRPOHE0ZFB6MTY4NVZoellQYUJCc2JXbE5kT19hTGl1RUtVTC05WUk2c2ZfTlJ1X1dwMXc?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-29T05:27:37Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Connor McDavid and the Oilers honor Alexander Ovechkin in a rare postgame moment",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBYkJaNDl6bjNqTkpxcW8zVU55bVNtbWtwU2VLSjdkOFRiMmJvVFBDRGdPeVJQZkZZYVA5X3N2NjRQZFFwYUx5WmdkWXg1ejZUcnhkcURGcWVnVmxLNjg4VA?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-29T05:26:11Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers' Lack Of A Heavyweight Exposed In Loss To Capitals",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGdSalhaZDQ1MFVmQjdCN09WRnlSdUNEOHBKN1JpUmVDUEFGYWlNNVdxY183RndzS0VHYzhzVTlFLUZybkhybDBaYTBMbHFqTzhRYXVGNFBKYTJ3TGZJWTdCWFF0WEU3RE01cWhYOUowV1ppS1ZrV3phTnpSdUNKaTB0a2xVLWhhQlZOcGpXY1huTjFPTno3UVg5cm1qZ2ZYTTRINWFYQldXOGQ5OEZiWWNIUEE?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-29T04:52:35Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Ovechkin caps last scheduled meeting with McDavid by reaching 1,700 points",
    "url": "https://www.sportsnet.ca/nhl/article/ovechkin-caps-last-scheduled-meeting-with-mcdavid-by-reaching-1700-points/",
    "source": "Sportsnet",
    "published": "2026-12-29T04:17:02Z",
    "snippet": ""
+  },
+  {
+   "title": "Oilers’ lack of physicality exposed in loss to Capitals",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-lack-of-physicality-exposed-in-loss-to-capitals/",
+   "source": "Sportsnet",
+   "published": "2026-12-29T03:48:02Z",
+   "snippet": "There haven’t been many holes in the Oilers’ collective game this season, but the Capitals did their best to expose one on Monday night. Mark Spector explains."
   },
   {
    "title": "Oilers lead handshake line with Ovi after final matchup",
@@ -215,13 +222,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-27T15:46:00Z",
    "snippet": "COLUMBUS, OH – Devon Levi will start in goal for the Edmonton Oilers when they resume their schedule following the holiday break on Sunday night against the Columbus Blue Jackets at…"
-  },
-  {
-   "title": "Norway player stable in hospital with ‘serious’ neck injury",
-   "url": "https://www.sportsnet.ca/nhl/article/norway-player-stable-in-hospital-with-serious-neck-injury/",
-   "source": "Sportsnet",
-   "published": "2026-12-27T14:45:40Z",
-   "snippet": "Kjølmoen, who was hit from behind during a world juniors pre-tournament game Wednesday, is stable but remains hospitalized in Edmonton with a “serious” neck injury, the federation said."
   },
   {
    "title": "Oiles at Blue Jackets projected lineups",

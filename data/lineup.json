@@ -237,15 +237,15 @@
   }
  ],
  "notes": [
-  "Projection is based on the Last Game (2026-12-27) lineup until morning skate or practice updates."
+  "Projection is based on the Last Game (2026-12-28) lineup until morning skate or practice updates."
  ],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Last Game (2026-12-27)",
-   "updatedAt": "2026-12-28T15:00:21.699Z"
+   "basis": "Last Game (2026-12-28)",
+   "updatedAt": "2026-12-29T14:52:29.025Z"
   },
   {
    "name": "DailyFaceoff",
@@ -311,6 +311,26 @@
    ],
    [
     {
+     "id": 8482175,
+     "name": "JJ Peterka",
+     "num": 10,
+     "pos": "LW"
+    },
+    {
+     "id": 8483505,
+     "name": "Matthew Poitras",
+     "num": 51,
+     "pos": "C"
+    },
+    {
+     "id": 8482177,
+     "name": "Marat Khusnutdinov",
+     "num": 92,
+     "pos": "RW"
+    }
+   ],
+   [
+    {
      "id": 8479999,
      "name": "Casey Mittelstadt",
      "num": 11,
@@ -326,26 +346,6 @@
      "id": 8485395,
      "name": "James Hagens",
      "num": 44,
-     "pos": "RW"
-    }
-   ],
-   [
-    {
-     "id": 8482177,
-     "name": "Marat Khusnutdinov",
-     "num": 92,
-     "pos": "LW"
-    },
-    {
-     "id": 8483505,
-     "name": "Matthew Poitras",
-     "num": 51,
-     "pos": "C"
-    },
-    {
-     "id": 8482175,
-     "name": "JJ Peterka",
-     "num": 10,
      "pos": "RW"
     }
    ],
@@ -457,8 +457,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
     "what": "line combinations",
-    "basis": "Last Game (2026-12-27)",
-    "updatedAt": "2026-12-28T15:14:18.116Z"
+    "basis": "Belle Fraser",
+    "updatedAt": "2026-12-29T15:57:27.542Z"
    },
    {
     "name": "DailyFaceoff",
@@ -473,15 +473,10 @@
     "num": 30,
     "pos": "G"
    },
-   "status": "Unconfirmed",
-   "backup": {
-    "id": null,
-    "name": "Simon Zajicek",
-    "num": null,
-    "pos": null
-   },
-   "note": null
+   "status": "Confirmed",
+   "backup": null,
+   "note": "DiPietro will start vs. Columbus on Wednesday. "
   }
  },
- "updated": "2026-12-29T13:56:50Z"
+ "updated": "2026-12-29T17:13:02Z"
 }
