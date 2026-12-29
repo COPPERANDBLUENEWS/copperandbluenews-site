@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-28T22:23:45+00:00",
+  "updated": "2026-12-29T06:59:48+00:00",
   "next": {
-    "id": 2026020622,
+    "id": 2026020639,
     "gameType": 2,
-    "startTimeUTC": "2026-12-29T00:00:00Z",
-    "dateMT": "Mon Dec 28",
-    "timeMT": "6 PM MT",
-    "timePT": "5 PM PT",
-    "venue": "Capital One Arena",
+    "startTimeUTC": "2026-12-31T00:30:00Z",
+    "dateMT": "Wed Dec 30",
+    "timeMT": "6:30 PM MT",
+    "timePT": "5:30 PM PT",
+    "venue": "TD Garden",
     "state": "FUT",
     "scheduleState": "OK",
     "lastPeriod": null,
@@ -18,45 +18,45 @@
       "score": null
     },
     "home": {
-      "abbrev": "WSH",
-      "name": "Capitals",
-      "place": "Washington",
+      "abbrev": "BOS",
+      "name": "Bruins",
+      "place": "Boston",
       "score": null
     }
   },
   "last": {
-    "id": 2026020613,
+    "id": 2026020622,
     "gameType": 2,
-    "startTimeUTC": "2026-12-27T23:00:00Z",
-    "dateMT": "Sun Dec 27",
-    "timeMT": "5 PM MT",
-    "timePT": "4 PM PT",
-    "venue": "Nationwide Arena",
+    "startTimeUTC": "2026-12-29T00:00:00Z",
+    "dateMT": "Mon Dec 28",
+    "timeMT": "6 PM MT",
+    "timePT": "5 PM PT",
+    "venue": "Capital One Arena",
     "state": "OFF",
     "scheduleState": "OK",
-    "lastPeriod": "OT",
+    "lastPeriod": "REG",
     "away": {
       "abbrev": "EDM",
       "name": "Oilers",
       "place": "Edmonton",
-      "score": 4
+      "score": 2
     },
     "home": {
-      "abbrev": "CBJ",
-      "name": "Blue Jackets",
-      "place": "Columbus",
-      "score": 3
+      "abbrev": "WSH",
+      "name": "Capitals",
+      "place": "Washington",
+      "score": 4
     }
   },
   "standings": {
     "wins": 28,
-    "losses": 8,
+    "losses": 9,
     "otLosses": 4,
     "points": 60,
-    "gamesPlayed": 40,
+    "gamesPlayed": 41,
     "divisionSequence": 1,
     "divisionName": "Pacific",
-    "streakCode": "W",
-    "streakCount": 4
+    "streakCode": "L",
+    "streakCount": 1
   }
 }

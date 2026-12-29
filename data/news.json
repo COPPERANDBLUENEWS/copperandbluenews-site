@@ -1,27 +1,91 @@
 {
- "updated": "2026-12-29T04:55:52Z",
+ "updated": "2026-12-29T06:59:57Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (6)",
-  "Google News (92)"
+  "Google News (94)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Oilers' Lack Of A Heavyweight Exposed In Loss To Capitals",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGdSalhaZDQ1MFVmQjdCN09WRnlSdUNEOHBKN1JpUmVDUEFGYWlNNVdxY183RndzS0VHYzhzVTlFLUZybkhybDBaYTBMbHFqTzhRYXVGNFBKYTJ3TGZJWTdCWFF0WEU3RE01cWhYOUowV1ppS1ZrV3phTnpSdUNKaTB0a2xVLWhhQlZOcGpXY1huTjFPTno3UVg5cm1qZ2ZYTTRINWFYQldXOGQ5OEZiWWNIUEE?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-29T04:52:35Z",
+   "title": "QUICK RECAP: Capitals 4, Oilers 2",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kdHFGa3lWbklFTXBUb0NoQnQ5NG5sRU9QY1FockRZQVJvTWhSVjRicmdqNmpyYXBsVXpnSG41dTF6VWNlTzdHVXAtZ0tFTkVCNEdWcmItaUtZcDVSelp4N1dXd1JldHVvZ19WbmY3U3NRbmlSTHdVb0oydlg?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-29T06:07:15Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Connor McDavid Vs. the Caps",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oTkVHX25oc0tIb3lhQ0VyZHJnZHdQYS01aEFaeHpWdnV1N2FxVjZ0NjNGVlB4VnFILXZsbWdOcjRhTWdzR2RrSWdsZ1F3YTVOaTFabEU5MUl6UnVfRzVIUmlTSUFIdGVlN3U1dFV5MEdrUHJpcHc?oc=5",
-   "source": "Capitals Outsider",
-   "published": "2026-12-29T04:49:44Z",
+   "title": "Ovechkin gets 1,700th career point in Capitals win against Oilers",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVVOSlZPYmxucHB1OGxRQlBaamprSm1ybzBkT1NBdkRMMzBrOEk3MWR1czYweEhucXlPOW9XSHp6X0wwamFmT1ZfdjVUOGNZRXZYZXdTdjZJalUycTdDbkFkWTBwTlU4V0phQWFnaEFxOXd1aTBPZEE0cDhpaGNjdnR3OUVsaWxJbVZHMWl0VVh4UQ?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-29T06:03:55Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers - Washington Capitals - Dec 28, 2026",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UT09ROHlwdXBybU5SY1ZPQWJWcGdWWjJJRmVXNmp6QWo5OWJrb25kV0pIRnRTOWVNRTBTTlRQdmJTanVwWTBhWUdoaUlneFFrbXJEeFF0bXpnYUdHWHp3bTlzcF8xQTBXY3ZlS1N6OVIwUnFTSHpmRUJjRm1Dcm8?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-29T05:55:51Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Mike Babcock sounds off on what the Edmonton Oilers lacked against Washington",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IR0dCYXVvbldIMW0tekhkcTZkcjhROG9WYWVyQU95SDJKb3VPNDJOLWRyTXBIUU56MERJaG5IWnNUbDZwbHFTVWdUcG1Qd052S2wwUDEwb1pBODB0VUFrRA?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-29T05:46:12Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers star Connor McDavid joins team in classy gesture to Alex Ovechkin after loss",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMzhuTlEzaE1UOGdtaVluQnUwLUI1blhsTlJLWFM1WGE0TkJpTEgyclhIenRYQ2g5YVVFa1RtdUZBUUtCUWdsMUtTUy1oNDg3RVg4ZWdYSzRTOU9CaEJOQURnVUJ0R2tsbHhzLWFxaWR1TTlzczdlemZVYWxLQVhLZWF1WE5MdE9pelpNQmVB?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-29T05:45:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Ovechkin shown 'respect' by Oilers after getting 1,700th point",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSkxqUHo5dFR5ZEdzY09FTWhvRV9wQzREWmtNX2NYTVhnb0NrVldrX1doSTlLRnN2alhudHJCb00wTVp5azdnTkowNGg5NjNUN2pEOWJ3ZUhpaGhmVTZyMHRRME1mb2pwN0tTN2lJclN3ZWZ2VW40N0duMFFoOFVqNjlkSlBUQkFTaG9fN1czUzc4V1pVaEJWX1djSzNCUGlz?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-29T05:34:46Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Alex Ovechkin Gets Unexpected Edmonton Oilers Tribute As Connor McDavid Leads Special Postgame Gesture",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdld0NjFRRXYxZ043N2MyNVBZRHpYMVYxcWlrVlNOWWNKNTBMX1ZKVFNhRmxsZ3YzOW92WWlIMzlKM08tdUdSYXgyeTRmRUtjc01ieXZlOWRlSENXUHM3czRsYlhtVUJwRjJFbGQ0TGQ0VlQwMk4xTjNmc2xvZmp5VW55OWUzeTJDbDNNQWRHY2R6NmRFV3F1Q2FPVTB2Tm9pbHNPLU1mX3lRYm96ODNVZ0dRbXg3U0hueWRBdDJtcUNybmJXOVZ5VGtEalJFMUluUGhaa1FzaDFKQQ?oc=5",
+   "source": "NDTV Sports",
+   "published": "2026-12-29T05:33:20Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Fast start doesn't help the Edmonton Oilers this time as they lose to the Capitals",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTGMzT29TdllwanhvRzlxcnVoako2UUxpXzlOamV2V2NtZHdhSUpDSWViZnk1R2ZNeXpKazZEdklvd3I3SThxd25saXNmalh3MVhHYk5VXzFEaGhlRHltbGlCY1JEQXByRy1FVGx1TnVydzJMajdyMTcyYXU2cXJkbUE1ZkF0ZXRPOHE0ZFB6MTY4NVZoellQYUJCc2JXbE5kT19hTGl1RUtVTC05WUk2c2ZfTlJ1X1dwMXc?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-29T05:27:37Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor McDavid and the Oilers honor Alexander Ovechkin in a rare postgame moment",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBYkJaNDl6bjNqTkpxcW8zVU55bVNtbWtwU2VLSjdkOFRiMmJvVFBDRGdPeVJQZkZZYVA5X3N2NjRQZFFwYUx5WmdkWXg1ejZUcnhkcURGcWVnVmxLNjg4VA?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-29T05:26:11Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers' Lack Of A Heavyweight Exposed In Loss To Capitals",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQejh3TG9LZjFCc0tFZDBNQ3VVWmJHYWwxbHl1UUgtb21OaVJKRHRDYks1QmwzMmFDRGMwdl9PVmlQemF5enI4VVRCV0M3SkVXUHNuaGQycFNDTUZJQVlxSnUtczFpa2poZUVXRS1jRy1ERFd1NGppcTdvU1VOTm5jOVlJLTU2ZmFmVThmMzgwNzB5UU0?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-29T04:51:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -42,10 +106,18 @@
    "via": "google"
   },
   {
-   "title": "Ovechkin gets 1,700th career point in Capitals win against Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2s1TXRpLUZWLUpJUUhzMGdYZUFCeGFIOGZPNGhQbGdwSWxHWkJ6MmVIeDBPSHlqbzZqeHRJU0FabzB3d0x5UmFSa29pTDlEQy0yUkNBRmt4U1llVmh6ZGRsNEN5YUZGUmIwbkxQZlVEMGNaaGl2WDJuNm44TmFrTFhONGRnNXlLem5QRGpfcGJ5UXN3SHl3LUhzT0dKaGxydVc4?oc=5",
+   "title": "Alex Ovechkin reflects on bittersweet handshake line with Connor McDavid and Edmonton Oilers: ‘It’s cool, and kind of sad’",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSHlEcXBqNklYRFFmZ1kxRHA2MXIwNi0wamh0TDFHR01oem1kUUVKR2JsVmM5bDBGT0tQNWtiRHVvUi1VbldzbjhPNDEzMFV2SEh3ODdCdUhZLWtJVmhTaUhGV1VqblQxZFZDTHdhenRQaTI4MXhyN05FWXVzMnVraVZXbnd2bVlFUy03THJVSWdsdkpfc2hVMXp3?oc=5",
+   "source": "RMNB",
+   "published": "2026-12-29T04:39:06Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "OILERS TODAY | Post-Game at WSH",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUWl4cEY1RzRiVVk3bk84cm96UXRkRTFubjZNQTBYOEZma184RHhockdsNFphU1FjbENzcHA3WmZ6aUhRTHhpTFc4c05oNmJpYXhkSHVRSk04Q243SEpuU3ZwYWVGZHhYOG53RFpkRFNPOFZBREdMVVh6b3NkbkJicHdR?oc=5",
    "source": "NHL.com",
-   "published": "2026-12-29T04:28:09Z",
+   "published": "2026-12-29T04:32:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -59,7 +131,7 @@
   {
    "title": "Alex Ovechkin Reaches 1,700 Points As Capitals Beat Oilers",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV0ZYQ1J6eGFhVk1CZWxjZkZwV1hSTl90Z1ZXZ0k0ZVRnN0syNFVpTUZqVEVfUHdqMjF4OGpXTzRkSkNPSUZERjZmWjFVMmRId09oM2treHpIcEpVTFNGUG5qQkExQm5PY0oteWpETG5vVHI2cUFhNmIxVmJvak5LMFFrVDd5X2VXSi1VMjl5U2xjeHlBb2lzeG9n?oc=5",
-   "source": "dallassportsjournal.com",
+   "source": "Dallas Hoops Journal",
    "published": "2026-12-29T04:03:53Z",
    "snippet": "",
    "via": "google"
@@ -81,26 +153,10 @@
    "via": "google"
   },
   {
-   "title": "‘Something we gotta address’: Babcock calls for changes after Washington Capitals outmuscle Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdk9LYnJsVHdpY3VZaEJxRjhqcWxMYUxOTmpTU1RjSU94NS1hRVFlU3doYTJPRGZTdW1BakczUXVHc2o0VnJuU0k0YVljVU5UaDZ1dk9QUjZpVE9uMDJ4NTJmcTZQZkJXR3FMOXJVVjB1ZHlILTI3bHlUVnhoMHZwVC1weGlzWFF3ZVJXVDNTZ0xKQ0w5ZURTd19EclNrTEJZMXhYLVd5al9KSDg0YkpDQVhLNE82dm13aVdVTnA4MURvWWpFZGc?oc=5",
-   "source": "Telegraph-Journal",
-   "published": "2026-12-29T03:45:09Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Chychrun scores in return, Ovechkin reaches 1,700 points as Capitals top Oilers 4-2",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkY2S1dwR1FOaDNoNkp0VjBiMU01VjV5QURaS05nWnFkclVUT0ptNjBJMU9XV25LZ1FXczJ1czkwcE41TG0zbzE2VVAyNl9jMUo4OFBsbTRvc1M3djgzMU11UlFONkxud1Btd2hWX3FEcHpuYldOZXJkWWl6d2VuMDMtWHY0cmxZVTVxSmtwak1jUldzS0FkQzFYOHJYX2hTWUZVcDYxcnRsZnQtLXhTMFNyMXM?oc=5",
-   "source": "CKPG Today",
-   "published": "2026-12-29T03:38:27Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "QUICK RECAP: Capitals 4, Oilers 2",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kdHFGa3lWbklFTXBUb0NoQnQ5NG5sRU9QY1FockRZQVJvTWhSVjRicmdqNmpyYXBsVXpnSG41dTF6VWNlTzdHVXAtZ0tFTkVCNEdWcmItaUtZcDVSelp4N1dXd1JldHVvZ19WbmY3U3NRbmlSTHdVb0oydlg?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-29T03:32:15Z",
+   "title": "Capitals 4-2 Oilers (Dec 28, 2026) Game Recap",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xRUlhbUpIQ3FQVy1xOTVxdlNNRnRkMlRycXc1blM0MlU5NS02eWhHUTRkbFZYT3Z3aU5DbTRCbGFzaFRNMHl1clBMMmFmWXdnSW1IazJ3bk1lU0k?oc=5",
+   "source": "ESPN",
+   "published": "2026-12-29T03:27:31Z",
    "snippet": "",
    "via": "google"
   },
@@ -112,67 +168,11 @@
    "snippet": "Jakob Chychrun scored the game-winning goal and Alex Ovechkin got his 1,700th career point as the Washington Capitals beat the Edmonton Oilers 4-2."
   },
   {
-   "title": "Oilers have four-game win streak snapped in loss to Capitals",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObGh4VklFRzdZRjA4UThoT3ctNnN1RTNqX1J3MkoyNk1zMVZLRW9PVG1xb0ZvdFVTdkZLNndPV1A2eUNaUlM1SnBkdFM4MXBaTl9jQlNwQzlacGdpTHlUQXlfZ3Axd2hWMERQQl90VWR6Y2ozR2FQNHFEb2RnWjFwNDNSMWEzVmFVYmhkbDc2Y0p2bW1pNHRpX2FwX0dYWjQ?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-12-29T02:57:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Wilson’s late hit on Oilers’ McDavid leads to massive scrum",
    "url": "https://www.sportsnet.ca/nhl/video/capitals-wilsons-late-hit-on-oilers-mcdavid-causes-massive-scrum/",
    "source": "Sportsnet",
    "published": "2026-12-29T02:55:24Z",
    "snippet": "Watch as Washington Capitals forward Tom Wilson lays a big hit on Edmonton Oilers captain Connor McDavid after the whistle leading to a huge scrum between both teams."
-  },
-  {
-   "title": "Player grades: Edmonton Oilers run out of gas in loss to Washington Captitals",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRnRTLVA5UkJ2NTVxU2NSWk5GTDAxYUk3YUhER2J1QXM2MmpyS2U0RkFYXzkwcWtTUW1fb1Bod2FJRXlHMDJLcTZySWVvU1BYTThMOTN0WEJ5TFBUUHA5SHVHaVJ5NVRqTTFyWXZlLXdPQVYybDAwMDlTWWo3a1F2UDFMTjRvSGswZ3FzRnNObVBSYXpCaDVrNTFXd3ZZWHpXNHFuV1BfRHFqcFFm?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-29T02:55:14Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Capitals 4-2 Oilers (Dec 28, 2026) Game Recap",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xRUlhbUpIQ3FQVy1xOTVxdlNNRnRkMlRycXc1blM0MlU5NS02eWhHUTRkbFZYT3Z3aU5DbTRCbGFzaFRNMHl1clBMMmFmWXdnSW1IazJ3bk1lU0k?oc=5",
-   "source": "ESPN",
-   "published": "2026-12-29T02:53:09Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Washington Capitals vs. Edmonton Oilers - Game Highlights",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRzFIdmRNcnRCVmhfcDlPcm1rTW9VTjZteG1kWUN4UkNHemlwV2Zoem83aG45ZkZKMjBYSnI0ak5NbWJRNEpPREVDTzI4ZzAyeG1hTzVBWlhXbURLVzBvZzloZEtUb240OTk2c0duVDcyY1VFQk56SnBmM252SUlPbTA2QXNNNm5RcjN4OEJrYklabGNiSXhWRQ?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-29T02:50:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Aliaksei Protas with a Hit vs. Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb3VpTEtFN3ZjZE9wTGxmbVgzVnZBT1ZCUU8yUVR3djBmSFFuckN2WF9zOHgwVjE0OUVFQ1AyR0E2ZklTVzdISmtQRlRTRW9xazJsdUE1X1I3VkdzNVBGekZTc0JfV1J2T2VWczBPNkZKZGlGYkdjMXRJTk1jbHJzOGE3N09TZ0dYS2tDRnRrSQ?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-29T02:48:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Logan Thompson with a Goalie Save vs. Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVE9JTXpuSU1tWGZrclVNN3pWOWd0WnJtRVN4UUNzbnJiVnVSdjFVSnlJa3ZuZ0dnOWpQY1hKREFmbkVOOE5ISlJEeXRrQ1lnRDROR1A2ZXZOeExHS2xISWx0NXJHTEgydW40TGdZZmVjQ3FxTEM5blRmWnV0S3JZbHpwTFdhU1AtcUdFaw?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-29T02:48:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Trent Frederic may be most useful to Oilers on LTIR",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTV9WS09sOER5WXpPdkg2ZUF4VEVUUjB1Vzc0WFQ2WTh3eDdYUl9mMHlhZWJ3V3VvV29pcEdPVGVIaUFsRWtUWHJnZTRjT1Z5amkxTHNSSXoxZGJpV2pMOThVSi1fSmVpVU5nU2VOaTdQSWFWYUI2MjZtR2NHZ2pvOTQyTm90WHE2MVNMazBsRkQ?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-29T02:24:00Z",
-   "snippet": "",
-   "via": "google"
   },
   {
    "title": "Oilers’ McDavid scores in opening minute vs. Capitals to extend goal streak",
