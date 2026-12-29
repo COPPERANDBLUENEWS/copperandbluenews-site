@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:08:35Z",
+ "updated": "2026-12-29T04:55:55Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,10 +12,11 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
-  "rss (7)",
   "uploads playlist (47)"
  ],
- "errors": [],
+ "errors": [
+  "rss: HTTP Error 503: Service Unavailable"
+ ],
  "videos": [
   {
    "id": "9vkx0BDrhU8",
@@ -26,6 +27,30 @@
    "thumbnail": "https://i.ytimg.com/vi/9vkx0BDrhU8/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=9vkx0BDrhU8",
    "embed": "https://www.youtube-nocookie.com/embed/9vkx0BDrhU8",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "M-fmJuZunsI",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Mike Babcock 12.28.26",
+   "published": "2026-12-28T18:00:00Z",
+   "publishedSource": "title",
+   "thumbnail": "https://i.ytimg.com/vi/M-fmJuZunsI/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=M-fmJuZunsI",
+   "embed": "https://www.youtube-nocookie.com/embed/M-fmJuZunsI",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "HFrykCsLy3o",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Evan Bouchard 12.28.26",
+   "published": "2026-12-28T18:00:00Z",
+   "publishedSource": "title",
+   "thumbnail": "https://i.ytimg.com/vi/HFrykCsLy3o/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=HFrykCsLy3o",
+   "embed": "https://www.youtube-nocookie.com/embed/HFrykCsLy3o",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   },
@@ -758,30 +783,6 @@
    "thumbnail": "https://i.ytimg.com/vi/Q-i-JuHUjDY/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=Q-i-JuHUjDY",
    "embed": "https://www.youtube-nocookie.com/embed/Q-i-JuHUjDY",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "-vWOlkzRExA",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Vasily Podkolzin 12.03.26",
-   "published": "2026-12-04T04:15:38Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/-vWOlkzRExA/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=-vWOlkzRExA",
-   "embed": "https://www.youtube-nocookie.com/embed/-vWOlkzRExA",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "SkuizacwAeQ",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Leon Draisaitl 12.03.26",
-   "published": "2026-12-04T04:12:41Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/SkuizacwAeQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=SkuizacwAeQ",
-   "embed": "https://www.youtube-nocookie.com/embed/SkuizacwAeQ",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }
