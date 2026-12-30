@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T23:32:31Z",
+ "updated": "2026-12-30T02:12:51Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (3)",
+  "Sportsnet (2)",
   "Google News (85)"
  ],
  "errors": [
@@ -10,10 +10,26 @@
  ],
  "items": [
   {
-   "title": "Oilers Suddenly Waive 28 Year-Old Struggling Forward",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejJKazI5LTVpWF8xTk5wcWVWN0VxRU9MWllucVRpV0VGV2pDODV2M19FUzdOUlFCMEM3VjR5RmZXb1NvYlJRcHBidGV1OFRybGpsbG5BY1h3amRBOXpSMks3OHQ1U3k0OGxnMWFpdVRia2h0enlMVklqVldsZGYtTHQ5U1kxT29Z?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-29T22:38:06Z",
+   "title": "Edmonton Oilers expected to bring in hardcore enforcer for next game",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRjhidnA3RWdGb2EzUDhVWWQxbXluSElsZGppd1BqRjlwU0lTMHROUmVtLUpqM2t1OGwtMU1wU2twbkpjUFV5aWFTRXRSTlh4aDFHY2d6ejNYX2pUaGNRWmJ2MlYwX1NOUGpDM3ZyYUt5U0N6Yk1fSzZEbnlNWjBrSWZfZFU4amZRWGdQM21kdW4zLU5IVmFJemhpZmYyLWRrSFdFbUtNUQ?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-30T01:47:56Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Top 10 Oilers stories of 2026: #3 — Oilers black aces arrive in Anaheim",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWXNjMWZqdGhpeVVvbkZoemRxaFZ3VzFOVUFVYThVTkh2aVpPdE9aUXdpall2NWIxSkNqcmFHYmtQLUdwNkNLWndEQ2FUSWVCNnV5S1B4elZPamUzR0FVRl9UVzRsQTMxTzlkWkFNdVhtMjdyZVRQMm1IYVVoZDFrdnRQb2o3QlZpWEE?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-30T01:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers waive veteran winger",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWlZoNG5zc1lEaEpTaWRLaGVuMzVnRXJqcXIwaEQ5aHhMV05sWTVQRllIdEJJMk1JeWxoV2FuaDZqUy1lWkdYOC1uaVBLOFhBbGUwN3pCd1VkeHUtM1d0aGJab0hCcFYza1VfV3ByakF1a1BVTi1vNXphZkI4X01WUzBOMk5RTWNRbnMwVkkyb0hYSTNVUk5qTjZn?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2026-12-30T00:45:08Z",
    "snippet": "",
    "via": "google"
   },
@@ -42,13 +58,6 @@
    "via": "google"
   },
   {
-   "title": "‘The Oilers need depth’: Edmonton should prioritize scoring over size",
-   "url": "https://www.sportsnet.ca/nhl/video/the-oilers-need-depth-edmonton-should-prioritize-scoring-over-size/",
-   "source": "Sportsnet",
-   "published": "2026-12-29T21:15:48Z",
-   "snippet": "The Frankly Hockey Show discusses comments made by Edmonton Oilers head coach Mike Babcock following the team’s loss to the Washington Capitals saying they need more size, and Seravalli…"
-  },
-  {
    "title": "Oilers HC Mike Babcock takes indirect shot at GM after loss to Capitals",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX2dzU2htMEJfZHVLdG0wWWQ1Z3BWdTduXzNQbjhQTl9HU25RbldDMG9jVDFOb25GTjBuVFozTFdCLW5fMUhRNTU5Wkc4SlFNSVdzUUpzYkRzeHlYUmllRlotVTlELUtRNVl5WFo5c3lvOVBJel9pVGhuNElnX25SdzMyUVQ?oc=5",
    "source": "The Big Lead",
@@ -61,6 +70,14 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSld6NG1zbEJOMVZLeF9WaG9jZTFnMFNYM3hWd0J3Y19jOG9ITjAxOG9rdThZb2I2Q1U1TUpZaVZlWG15YjdiNzFMUDg4c3BuM1YwYXdheFRIT2Y2ZXpubnUtbFFxN3F0Y2piOWtKdEZWeU5DOWtTUll5dmZKZ0FiRWFmSW1IZWhZcW5aRGx2SHRGaXltYzdobWRDUmFhWW9FTk81X1NMbkFoazRUdFRab3JwVVZHdw?oc=5",
    "source": "The Hockey News",
    "published": "2026-12-29T21:05:15Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Bruins Goalie Jeremy Swayman Announces Troubling Personal News Before Oilers Game",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYU1Cd0NMQnNoYXZadjhSN0JmSTJ1aGJxdDZtazBsV19MLUlpcUtmV1VKZ3JqNktuMEtBbzNXV2Z2MGtfc3BEMU01cXVaNjY2WHp1dk1tRnpnWVZjbkR4U1lOVHJzcUtRaFNycnh6QXBOMDhNeEtPNGEyM1FxVUw5Z053OFBzNHczdWVkSFNWTFlLc21IWHc?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-29T20:53:34Z",
    "snippet": "",
    "via": "google"
   },
@@ -84,14 +101,6 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGRmNUxSTENfaERSNmtCSHBDTmxDa0lleG9ZWlZ0WW9QWERqVlZieFFqQXVrUWNlR2E1NndRcG15ekRTVzlKMlI3VHExZHhTNm1kVkdsQTA3YW5vVVZqd3owZlJNNl9KN3Q4YkJraXZxV0FrMC1mLVlzRGFzMkdHUEFtaXI?oc=5",
    "source": "Pro Hockey Rumors",
    "published": "2026-12-29T19:45:04Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers waive veteran winger",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWlZoNG5zc1lEaEpTaWRLaGVuMzVnRXJqcXIwaEQ5aHhMV05sWTVQRllIdEJJMk1JeWxoV2FuaDZqUy1lWkdYOC1uaVBLOFhBbGUwN3pCd1VkeHUtM1d0aGJab0hCcFYza1VfV3ByakF1a1BVTi1vNXphZkI4X01WUzBOMk5RTWNRbnMwVkkyb0hYSTNVUk5qTjZn?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-29T19:41:46Z",
    "snippet": "",
    "via": "google"
   },
@@ -144,26 +153,10 @@
    "via": "google"
   },
   {
-   "title": "Bruins Goalie Jeremy Swayman Announces Troubling Personal News Before Oilers Game",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmNSZFRDR29PZWJoT1VVdjZSa2xxWk1TeHZtcEFlOHhXMUxDQTVOYTVFdl9nXzVTTkVCLXpKWTZYMXZ6WFlhTFNfbWhUaGNOVkY4eW42ZHZlVm5odjFxdXZFMDdBTF80RGV6RUVmN3RZZlYyM0ZKOUR2QlMyZDViVV9qN2ptbjFuODJCX2tkVQ?oc=5",
-   "source": "Heavy.com",
-   "published": "2026-12-29T17:54:46Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "“Got To Add People”: Oilers HC Mike Babcock Calls For Sizeable Additions After 4-2 Loss to Capitals",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQlhNbEQ5Xy1zZjFZREdWQlVVbkRqd1dZa3N2RDJQRDBUTmxmTmtxbUw1MjZzdHRtaV9rcE81UW1OTlBENnFobk9BSjh3LVU3WTR5UGNJd3V6YXNodjZCRWpVbFlocXREa25oQ3dBNjc0SHpsRUNmZ3F4ckZQVHN1YXk1SQ?oc=5",
    "source": "Yahoo Sports",
    "published": "2026-12-29T17:19:07Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Alex Oveckin notches 1,700 career points in final matchup against Connor McDavid",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMjVwQ1NnYUcyTmNXRlZUTWtWRGE4TElUb2FzQjZIWFFpOTRtVHcwZ0llcl9idlhMc2JNYmNxWTJJM2YzWXVRRHl5MHV2aHlMZ2diTnBYWFF3Q1RBbl8tZF9DZGsyZ3pXSFlad2hDVkFSaUdxWnpnSUJ3RWsxSVpSbmVaZ18tVkVheTE3QWVwV2dCbU5GaWlMQlZtU2pTZjRfYkYxMWhrcWt0TUhxNm5kT18xcFFhdlJxekR2OEJpLXBSN3R3N00xaEI3aGdtVk1UbXc?oc=5",
-   "source": "DAZN",
-   "published": "2026-12-29T17:08:11Z",
    "snippet": "",
    "via": "google"
   },
@@ -278,6 +271,13 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-21T03:13:00Z",
    "snippet": "EDMONTON, AB – Streakin' into the holiday season. Thanks to an exceptional 34-save performance from goalie Devon Levi, plus a goal & assist apiece from Connor McDavid and Leon Draisaitl,…"
+  },
+  {
+   "title": "Caulfield's Late Goal Not Enough as Ducks Fall to Oilers",
+   "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-december-20-2026-x7063",
+   "source": "NHL.com",
+   "published": "2026-12-21T03:06:00Z",
+   "snippet": "EDMONTON -- Connor McDavid had a goal and an assist to extend his point streak to 15 games, and the Edmonton Oilers held on for a 3-2 win against the Anaheim Ducks at Rogers Place on Sunday."
   }
  ]
 }
