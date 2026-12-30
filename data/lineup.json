@@ -236,16 +236,14 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Projection is based on the Last Game (2026-12-28) lineup until morning skate or practice updates."
- ],
+ "notes": [],
  "sources": [
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
    "what": "line combinations & PP units",
-   "basis": "Last Game (2026-12-28)",
-   "updatedAt": "2026-12-29T14:52:29.025Z"
+   "basis": "Bob Stauffer",
+   "updatedAt": "2026-12-30T17:52:12.709Z"
   },
   {
    "name": "DailyFaceoff",
@@ -260,14 +258,14 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Unconfirmed",
+  "status": "Likely",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
    "num": 35,
    "pos": "G"
   },
-  "note": null
+  "note": "Levi is expected to start in Boston on Wednesday. "
  },
  "scratches": [
   {
@@ -475,8 +473,8 @@
    },
    "status": "Confirmed",
    "backup": null,
-   "note": "DiPietro will start vs. Columbus on Wednesday. "
+   "note": "DiPietro will start vs. Edmonton on Wednesday. "
   }
  },
- "updated": "2026-12-30T06:14:34Z"
+ "updated": "2026-12-30T18:00:05Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:56:50Z",
+ "updated": "2026-12-30T18:00:05Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,11 +12,35 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
-  "rss (7)",
+  "rss (8)",
   "uploads playlist (47)"
  ],
  "errors": [],
  "videos": [
+  {
+   "id": "MeFAPJWhSrw",
+   "type": "Pre-Raw",
+   "title": "PRE-RAW | Ryan Shea 12.30.26",
+   "published": "2026-12-30T17:11:13Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/MeFAPJWhSrw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=MeFAPJWhSrw",
+   "embed": "https://www.youtube-nocookie.com/embed/MeFAPJWhSrw",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "Citiet5qI-s",
+   "type": "Pre-Raw",
+   "title": "PRE-RAW | Mike Babcock 12.30.26",
+   "published": "2026-12-30T16:54:18Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/Citiet5qI-s/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Citiet5qI-s",
+   "embed": "https://www.youtube-nocookie.com/embed/Citiet5qI-s",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "M-fmJuZunsI",
    "type": "Post-Raw",
@@ -758,30 +782,6 @@
    "thumbnail": "https://i.ytimg.com/vi/qQE2RjiZUIw/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=qQE2RjiZUIw",
    "embed": "https://www.youtube-nocookie.com/embed/qQE2RjiZUIw",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "xx4Kr6j008g",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Mike Babcock 12.03.26",
-   "published": "2026-12-04T04:19:12Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/xx4Kr6j008g/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=xx4Kr6j008g",
-   "embed": "https://www.youtube-nocookie.com/embed/xx4Kr6j008g",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "Q-i-JuHUjDY",
-   "type": "Post-Raw",
-   "title": "POST-RAW | Devon Levi 12.03.26",
-   "published": "2026-12-04T04:17:32Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/Q-i-JuHUjDY/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=Q-i-JuHUjDY",
-   "embed": "https://www.youtube-nocookie.com/embed/Q-i-JuHUjDY",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }
