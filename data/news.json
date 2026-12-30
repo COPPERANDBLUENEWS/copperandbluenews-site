@@ -1,27 +1,138 @@
 {
- "updated": "2026-12-30T18:00:04Z",
+ "updated": "2026-12-30T21:11:44Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (1)",
-  "Google News (89)"
+  "Sportsnet (2)",
+  "Google News (90)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "Maple Leafs Vs Kings, Oilers Vs Bruins: Best Bets Today (Dec. 30)",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSnlnTjc1bHg3UVk2UXNVVnBUWFN2SHY5dzVQVDhuQUxSNENlREs0R3VpaUJYSG5aRXZFeWpGTnVMcXlQUE5xUHAtRE5FeFRtVWh2SWkzUUhoY1FsZENrNVZITTFiUEhmNlNmbFJNWnN0NzZZWVZqeFQyUWE2RHJRbm9HNEE2QTMxcm5fbmgzUllqNXVzLWFrMXBlZnZIdTgwSXRNV19SU1o5WC1I?oc=5",
-   "source": "RG.org",
-   "published": "2026-12-30T17:26:53Z",
+   "title": "What Does Josh Brown's Recall Mean For The Oilers' Defence?",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdTZCWEN2QkJnTXVvMGNibzF4WEc5V2NYNjdqbjdlRGZKNk43b1NDbG16bjJFQzQyTnFrVG1sQ0gtbnZqdERxblhGX3NtUG1SeGJHNERCbThCX21xck1qdDNGUlhEakE1Z0g3SmRscDk4NzY1WVVnOWhBQU50MTFTNWFZeUowZmpxa0htcVlTbGNLU1BNVUxIcl9ITk1PU2ZzaGtSNDNiTEZ0d0ZPc3BvUQ?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-30T21:04:18Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Need to Know: Bruins vs. Oilers",
+   "title": "Former Oilers Co-Owner Bruce Saville's 17,500-Square-Foot",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVEphSVNOZXU4Q2VlRzYxWnN2bGM1SDVicTRSaC1WZ2FsREY1ZFhzQnhOck1MMEZqRWg4UEVDQ0NjVEFHT0ZoMVRkNDhLeEp5V2d6aTZ0VVRISDJxNmZWYlVtUHhqZExMcmtUQTV2NXlEcDNqUEFZVUx3enZEUUs1X0RfdXBFRHFGd1JIdWlBVFY3c3ppQy1XRDhIYkE3NEd4Rjlic0JYQVNvXzg5dWNKQTBhby1WamhDdHNOOWVfaERmbDdoajBRdHBXNXZHNURydlBON3JR?oc=5",
+   "source": "Culture Alberta",
+   "published": "2026-12-30T20:49:15Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Mike Babcock faces pushback over roster decision for the Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UTnlmclVKYWhiZ04wT3ByTGF6eTEyZFBTZkU1OTN5dXBoQ0s3NDFZRG1oaVpMU1pfX3hkS0xEMzJYTDZVWEcxWEVBaVdBQklWX1dDMkZ3WENmbnVxV1hVMw?oc=5",
+   "source": "Markerzone.com",
+   "published": "2026-12-30T20:49:13Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Matt Savoie Deserves a Bigger Role in the Oilers Lineup",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTjdPRjdYcVYtamcyTnFxSWdZYWNuLTdkeVJ0UDA2bVZCV1M1YjBrWXRaX1p4Z3RRMVlBdVRoT3p1elh5eGJzZTNjcFVEaEFFMzdDZ1NCaGNlSjFYR0dyX09seWtUOWxQb0NxMlF2LXhEMFZDTnVTbXNvUkNxSWVweTdiUXlFX2R5NkJwaVJ3?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-30T19:50:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "An Oilers fan's guide to the 2027 Winter Classic",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTE1hOHdHM1lPWVh6M1p0eXM5VjM1eGRCbjdRSUNzby1QNTNtNEpJeWNLWllKQVFFWUh5LVd0MmlydUhBdmNONkFHS213dElvak1fcXVMYWhaanIyNUNINTdBQmtTMmlaOTVHTmJrYXpSOW9xTjdjWjcyVDZhb1ljdW5pbVdTR0Y2cVY0Nw?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-30T19:48:07Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers make pair of roster moves ahead of Bruins clash",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEJodzRDM2lDVjJnX1Z2eWE4RWpNdEJoTG1YbzdNZFNfeUduY0tOWEpTWlNNbkhxdDd1dHZsR0RvYnV3dllRT1Excmt2REZjV2c1c0dLU1FyQk5XUGhFeENjVWQ1UFVhOG9mbmpHS3FtWE4wb0V1WW1sX0dORmNIdmpLU21pTFh4TmI0?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-30T19:47:01Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers Add Toughness in Josh Brown, But Will It Actually Matter?",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdKaDZEdXdUdW5nbnAxZk9jc3g1TUNEdmk0MnRGWHBQdWhvMnlSRXpQS1l0dktfcEl2SWxtclM1Q193OEtKVUVQUVNOUzlYY2d6N3lVM2xXdlNzcXlVQm5UNThZWndhMkpLXzlDR0pvc0pyQmthU2haVW9XUFg3UWFzemZTLTF0U2JRMDNCWm0wemxzNE9oQnBoalgyWEpodFVOUHFHcmZIeTFPZE5Hc3Vnako5RTZ5ckRmdg?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-30T19:42:05Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers at Bruins Game Central: How to Watch, Lines, Injury Updates",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1lsWTZucXQzWkdjeHdVYklmOVh6QzNuUm5Yc0ZEbmpDT2NxUndUTEp3QTJQN3dXdVBvQ3NVc0RlejJiaWRuZXJ5dGlBX296WnpYMW1QeXV2UUl2Q0llemFMX0hXWHVzZUV4aWJpbXp3aU16VFJZNWc0S0xUNzVuRlpxc3RIamhBUmV3ZHhQZFladHU1djg5cw?oc=5",
+   "source": "Sports Illustrated",
+   "published": "2026-12-30T19:30:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers Trade Targets: Would Mike Babcock Approve This List?",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjlTeG53WDNoRDZmUG1Fa2FaZTFBek1SVHY5cmNMYUdacl84SkttTGUtWUNLcTBnVVZoR2ExYVZUWU5Yd1R1aGZ5V3RteWJqOGMycXFuTVNHSXFvQUNPRmtSNzVYcld1TmJpaXRwQW4xc0k5d2NXSmYwdUhoeUhTWGxNNHR6Z3pESFE1NXlqOFJXTTFjaXdSWQ?oc=5",
+   "source": "Inside The Rink",
+   "published": "2026-12-30T19:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "GDB 42.0: Oilers finally finding success in Boston (6:30 pm, Prime)",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMzBoSjBMZzVPWXJzaDRldTVGZHJUUXRDRGdNa3Q4NG5pcG5memRvSTd3N1QyZWdja29iWFFDczJUTVpYWjh3ZnVmQXREbS1UYnl3Z2c0ckRuTVplT1ZSY0RsM2hlYm1DRnFIdjhlOEloeEpZSHJ2empZalZQR3dpb2RHYTZKODc5aVE?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-30T19:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers Recall Josh Brown From Bakersfield, place Shakir Mukhamadullin on IR",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTDMtWU5hb3c2YVZ6cmxldXJFeU1peDQ1enMtRE5nckVQNDdKeVliMFZmZ1c1RmU1S1hiYUljMWtGQW1PbVBfbDM5UEJ1eklMblBoTktsVGtvanRSVGVJaXBRbXdmRkR3dUhxd2s1allYUWJCNXRsR1lDM3hkdzkxMTJiTG0tODFqaXZ3Sy1pNmJRb2NBcDZieTZIMklEVzlZc25COVNkempkSXhFVEhlakc1c2plU3ptQXBNd2lIanBUUHM?oc=5",
+   "source": "The Hockey News",
+   "published": "2026-12-30T18:55:58Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers’ Babcock pokes fun at defenceman Shea ahead of tilt in Boston",
+   "url": "https://www.sportsnet.ca/nhl/video/oilers-babcock-pokes-fun-at-defenceman-shea-ahead-of-tilt-in-boston/",
+   "source": "Sportsnet",
+   "published": "2026-12-30T18:44:09Z",
+   "snippet": "Edmonton Oilers head coach Mike Babcock discusses defenceman Ryan Shea being back in his hometown Boston and how important him and his partner Connor Murphy have been to the Oilers lately."
+  },
+  {
+   "title": "PROJECTED LINEUP: Oilers at Bruins",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzNWhLTExTd09kTEJTbmxUWDJQa05rVjAzdXhMQUg3bDE0ekRrWFdfZlhMWFR4WUhIcHBmT0x0bWdOVDNabWExam5IT0dSdTAzcm5TMjhwUmk0Ti1la3R1dWl4c3MxZFBoLU1LR3pzUklacjVFOGp2Z0l2M0hwYTg?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-30T18:24:20Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers’ McDavid suddenly in Rocket race as 2026 comes to a close",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUWRRbGI4RDVOdWkyS0ZVOElVMFhDR3pyZjY3V0lWOXFib2RCdEpHRUU1NXJqZVYzVXI4bkh4czJOQ0lxT0lJVlRaMTh5LTNNajlVclljN3VrejNHcWFpZ0Q5NGhXQl9lT1J6ZFdocW1mMFRNYWtmalJINEhxU1pPbGpHa3MxRFFXZ1ZTTmN6cHdHblpvbmo3dDFuZmt4SFo5Q2dn?oc=5",
+   "source": "TSN",
+   "published": "2026-12-30T18:12:10Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers at Bruins projected lineups",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORlE1RU5hSWZSSEVrQ21OcDk4M0Q1UXJlSFVSQmhIakxEMmpVbGFfZl9ETXpkenpSX29xQjlZOXI2bU9hdy1XYXNhMWNwbGFqNUpBbmJDXzRFWjA1dndmZ3B0ZDRJdTBBR2ZRbHZ4Wk9WQWVqT2NfRTJMbHppVEZ5Qk93d0s1N3AtaTdfTA?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-30T18:06:40Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Need to Know: Bruins vs. Oilers | Boston Bruins",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUlF5ZkxZUW9oYXRQT1RKZlc0MlV0ZVVKMlA1am5oTkRvSTJNOHNaSDN0ZlVfbGZ1R2YtUFc0bm9NanBGVjZIbnJ6WVgtWTROZUIySEV4cC1fSU9iQWNVZG9pODhWejlRSTgxQnhfeVJUYXdzU1E?oc=5",
    "source": "NHL.com",
-   "published": "2026-12-30T17:26:15Z",
+   "published": "2026-12-30T17:35:48Z",
    "snippet": "",
    "via": "google"
   },
@@ -35,130 +146,26 @@
   },
   {
    "title": "Oilers Announce Significant Roster Decision After Loss to Capitals",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWlpwTkNVbXliNkY1NG1qalJZVHpSa2JOaXd5X09WalQ3Nl90bUdfZF9oTjNxeWc5Q0Y4MlhBVXFuZjZUYVJlMHZPa2ZGMEJROGlqX0w1bTBhcTAtZGhxY1VJSnQ0RzFfLVd1XzRZUmJyNHpTVU1jWEdCMVdKcW9kQm1VZHVpS3VLZHBzWGdzSm5zMFhJM19Hd2RhclZjQ2pJSC0wQ0wwN0RVaVMtbGQ2OA?oc=5",
-   "source": "Athlon Sports",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHloMlBvNG02bmNlcGczbk13X3J6RXJhMEhNdmczWTJDTlRhaFhtZlZQTDNOOVVyOFYtTVhFTWxOeHc0ZWV6N0RpSUJaRVc1MXRVWkY0dl9jYkFkVndQQjF4SG8xd180UlhtQkxmcW9tNUNzUTd6TUR6cmFwQ3hFWm5VVmNmQ25JV205OUctTUE2Q2poVG80bWR4R0U?oc=5",
+   "source": "Yahoo Sports",
    "published": "2026-12-30T16:42:54Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Oilers Place Shakir Mukhamadullin On IR, Recall Josh Brown",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUJwMGFZXzctQ3d6Z0c3MDd5eHJzNGZKeUxNRXgtOF9RY2hhdC0xSmFHTkFVb1FWbVhabkV0ekpLT01DdmVUTkItLVBrSVhUYlNRTDhUMWozWTc2cXRLWW9XQjBmeWdxcUZkeDBrQmtxTTViQ0tXZDE4bXFqWmZmUUtvY1VxenU5bEFEbUVWUnFzNzk2VjlwVFpn?oc=5",
-   "source": "Dallas Hoops Journal",
-   "published": "2026-12-30T16:25:17Z",
+   "title": "Edmonton Oilers @ Boston Bruins: Live game updates, stats, play-by-play",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcVJfX1Y2VnQ4VWZ5dnh6WWhaUHR1SnZXSWJjbDdZU0xacnc0Slhqb2thd0lDelBzWnVzSy14SHQwM3hCdm04N2ZtX2FKYVRlR05GcWFNZEQtV1lQVXNIMXBmcHJNUnB0TXhDNm9GRXBueUlHLWh4MjhPZkpUMnFXbXdoOTRlaEFON3ZTWVFsdw?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-30T16:26:40Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Oilers recall Josh Brown from AHL, place Shakir Mukhamadullin on IR",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-recall-josh-brown-from-ahl-place-shakir-mukhamadullin-on-ir/",
-   "source": "Sportsnet",
-   "published": "2026-12-30T16:08:40Z",
-   "snippet": "The Edmonton Oilers are calling up a defenceman to replace an injured one."
-  },
-  {
-   "title": "4 Oilers Trade Targets For The New Year",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNUhVX1JqQkRLRXhZMTZWaWNwcDhtdU12TW54d1hydVczUWRVc2pvWUlqaXliUkI5WkZJVDJ3aTl6bzB3UTNoMjdCRVhzbzdzLXZMWmxnV0tNMGkyQld2Vmt2UEVRSTZXVlVzcGl2WDFSRk5SakJjVGhKUVlhaEhTaVlHS3I?oc=5",
-   "source": "NHL Trade Rumors",
-   "published": "2026-12-30T16:04:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Mega house of former Oilers co-owner to be torn down",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ0Z6VEd6cWpYVklEYldvMkNjaEEycy13R1Z0emhLZUVaZ0sxcEFUdFZrTUxLMEFSc3IwazYtdWlZb1Nsek04M19SdzJ1MjVaV3RQT3poYnduU2dxdmxUX0dNb2w4S1ZYYVdDUnF6UDBUYzczSzQ5cVpMNzlXa3VxRWMyUEhGOTBBWWlZM3Q1THhLM21EeE1CaGw5SGU?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-30T15:20:20Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Projected to Land $18 Million Star Veteran From Predators",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVTJaSms5cGtuWFhOLXlfX1ZMMXloZTNfZjNqeHRaLUI5T0ZCNFNwRUhjMTNpUGdjYlZpeF9KRi1leHVaaWVDVlYtaFJoZ3hOTFNTRHVxVEx5d2ZjeXZBTklDQ0pzWGNOS2xDT0lVaC1pZzk0Z29YV1dNd1RQR0pKMkZpZXNtcFRKLXVyTWtNaEpORWUyNUE?oc=5",
-   "source": "Heavy.com",
-   "published": "2026-12-30T15:18:10Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Bouchard and Walman announce engagements during Oilers’ Christmas break",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVlCQVctdktOWXVhcXRaMnBxVy1DN1VmaVJxNVpadkVzSkZjdnVzSFFfSVBtaUx2MU9hemxmSEE0bktqWEJBaFFaQThSSHJKalJqcktMOXk5NXJ4SXAyNXI4MEpHUkdtTXhrV242QWZTcHVuSEg3S0Fkalp0RDlPMWw2VVdyQ2ZzcEdLYzNn?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-30T15:16:29Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Connor McDavid’s Point Streak Has Changed How He Scores",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVDFkbzRYUl9IbFdCTGRFQXB4S2VRWFMwWmgzMDBaYncwcVB2Yl8wMEREdkhNbFBXYWlrYnRpWlRwTlIxd3pudFlNX0pTajQ2SVF5Y2gyUGliZmVWcnFqcE93aVg1aVRVVnJqd0NpRzlJYmt4T1BIUnZxclUxdG1ZMWNRN1MxMUowb1FKNDdR?oc=5",
-   "source": "Dallas Hoops Journal",
-   "published": "2026-12-30T15:09:50Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "NHL On Tap: McDavid puts 17-game point streak with Oilers on line at Bruins",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BeHF2akNSZ2pXS0xFRzc5S244aF9OVzYwYnpZN0RfdldybGhIVlpFeVJrVmtkZUdWR3RNMEtEM1RVOUZya2MzYkVjaDlFRVNocTVaMk1MOHRvcVM2TWc3d3IzajducDcwaTl5a1R5cDhkdUEzdWc?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-30T14:51:49Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Why a lighter 2027 NHL schedule gives the Oilers a second-half advantage",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVk1maU1GbEkyTDN4Y2dJSU52dnNpcEN5VktLX2g0bWpCeXJOeExuUXZ5OFYwcjFMQk9aLWhpc1B2M3RpM3R4aFV6SnJPSEhQRVVHb3Y1SkZzdFBHNzhyMWNOR2Q3Q2MxM3hCeEIzdW9ULUxtczA2Q1NrZGZfMXJKUGxDWnZEb3hKM1lGa0J3?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-30T14:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "5 Players the Oilers Can Target to Add Much-Needed Toughness",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ3MyYnJOTTBRX25JLV9nc09QS3UwSVhrSXZfUUlNNnZ5SkJIQ3JWUUIzVmp5ZlU5QkRncVMzWk9OSVM2VElBUnpWN2wxMTY0LWFTM3JuZkxsVmZIVlNXQXpEcjNLNml5YkRzVHM4T2JTSTA1YjhuMTJtYm9NMGdpQVpGTEg5Um9RSUlEM2R5T2ZfbHJI?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-30T13:55:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers' Mike Babcock Sends Clear Message To Stan Bowman",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMThvTTFiUC1wb2pvRFpDTkdlY0tsNlNSU2FqcG9wRmh5RlVmUVVaR0FpNldRZXczRVdPeWlUVG5GalRUZHpYVlZOM2ZDa3djYzVISUZDWmNyVmpaT0tFTmlyZ0VWY1ptOXZhbGFkRkpERGE1ZEp6bUNtak81SDdVWFBOYlVZb2dkTjB5dlR1UnAtd3lVWHFDemZKbEJncDhQNXc?oc=5",
-   "source": "NHL Trade Rumors",
-   "published": "2026-12-30T13:45:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers vs. Bruins Line Combinations, Odds & Preview (Dec. 30)",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRXZueTh4M200OGZ3bUprQkNmYkpscTd5N1BZenpmb3VVZjJWMTc4eGV5enN1T0RDNWNHNXM0Y1VkelVuWWQzaFVpeVNWcGhtRUpEaDN1c1dMX3I1MTFWN243OFN2eE0xU0o4NTVOSkZPRUxjY1Z5eDNsNDM1R19pMm5KTTNZR3BPQzJFOG9POFFJUE9WR3AyWnhuWGpoUHo0WDFrSnEzdzE1dURRemFj?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-30T13:16:49Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Bruins returning to form in time to face red-hot Connor McDavid, Oilers",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPczhzaWhnZ1k3dDQ0Q3EzMXg3MUJRTko2T1JRM3lGanAwOGZ5V0ppbGlzLWpoeVJYU1JjWjNYaW5OSDB6RG15anp0ejhRLUpGb2I5d3BJczBzTVROLWswQmszQWR6Wnl4RkZNSENYWDZ4ZVVMcVg3eUtLWURkUDd1TTZvQkJyelNfdVU4TVlQcjJJT0R3TmZGN3pxcXBQNzBBSW1iNUxxM28wUC14LWNMaQ?oc=5",
-   "source": "CTV News",
-   "published": "2026-12-30T13:01:52Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Mike Babcock makes his feelings known about Oilers lack of physicality; \"you gotta add people\"",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSDdTMVNmNGdLVHlhalhVLTNQd2h4Q1pVYmFOSldudjZmdnVlXzdhYlZmT0d1WDh1N3BleFlHYUN0UVJxbGx5TEFxTnQ0SFVSM0dzem81MjJkY2NPdUlwamtsTnBxVmdxamdLaVVfendicjJLbllpY3Fsd2xGRGZ1clMwc2hPT293M1BhRDNJV3VWdUJYdFNyV3o0UXplUHo2U2VJWWdrM2FPczhFeWppblNzMnVTUHhyT0Exb3BiNFBIN1RXTFE?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-30T13:00:01Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Canadiens and Oilers prospects team up for Germany at World Juniors",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RVUY0cFNOeVNFdmV6NEFoZzNKVl85NXpabUFZMFJYa3ozMzJHSWo2Z2hLbDg2Z2czYTVJbVJLOUJkQV9pTE1hM2hLWnluWTRzTEtnX3pvcnNQQ0RjdmFScw?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-30T12:56:33Z",
-   "snippet": "",
-   "via": "google"
+   "title": "RELEASE: Oilers place Shakir Mukhamadullin on IR; recall Josh Brown from Condors",
+   "url": "https://www.nhl.com/oilers/news/release-oilers-place-shakir-mukhamadullin-on-ir-recall-josh-brown-from-condors",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-30T14:56:53.648Z",
+   "snippet": "BOSTON, MA – The Edmonton Oilers have placed defenceman Shakir Mukhamadullin on Injured Reserve (IR) and recalled defenceman Josh Brown from the AHL's Bakersfield Condors, the team…"
   },
   {
    "title": "PREVIEW: Oilers at Bruins",
@@ -183,8 +190,8 @@
   },
   {
    "title": "Ovechkin gets 1,700th career point in Capitals win against Oilers",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026-x7095",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026",
+   "source": "NHL.com",
    "published": "2026-12-29T04:23:00Z",
    "snippet": "WASHINGTON -- Alex Ovechkin picked up his 1,700th NHL point on Jakob Chychrun’s go-ahead goal early in the third period and the Washington Capitals defeated the Edmonton Oilers 4-2 at…"
   },
@@ -203,13 +210,6 @@
    "snippet": "WASHINGTON, DC – Alex Ovechkin recorded an assist on Jakob Chychrun's winning goal on the power play 1:15 into the third period to record his 1,700th career point as the Edmonton Oilers had…"
   },
   {
-   "title": "Oilers at Capitals projected lineups",
-   "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-preview-december-28-2026",
-   "source": "NHL.com",
-   "published": "2026-12-28T17:17:47.379Z",
-   "snippet": "OILERS (28-8-4) at CAPITALS (20-15-0) 7 p.m. ET; MNMT, SN+, TVAS Oilers projected lineup Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins -- Kasperi…"
-  },
-  {
    "title": "McDavid scores in OT to lift Oilers past Blue Jackets, pushes point streak to 16",
    "url": "https://www.nhl.com/news/edmonton-oilers-columbus-blue-jackets-game-recap-december-27-2026",
    "source": "NHL.com",
@@ -224,25 +224,18 @@
    "snippet": "COLUMBUS, OH – The cannons fired back three times, but there wouldn't be a fourth instance after the Blue & Orange held their ground to come away with their fourth straight victory. Connor…"
   },
   {
-   "title": "PROJECTED LINEUP: Oilers at Blue Jackets",
-   "url": "https://www.nhl.com/oilers/news/projected-lineup-oilers-at-blue-jackets",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-27T15:46:00Z",
-   "snippet": "COLUMBUS, OH – Devon Levi will start in goal for the Edmonton Oilers when they resume their schedule following the holiday break on Sunday night against the Columbus Blue Jackets at…"
-  },
-  {
-   "title": "Oiles at Blue Jackets projected lineups",
-   "url": "https://www.nhl.com/news/edmonton-oilers-columbus-blue-jackets-game-preview-december-27-2026",
-   "source": "NHL.com",
-   "published": "2026-12-27T14:16:00.703Z",
-   "snippet": "OILERS (27-8-4) at BLUE JACKETS (18-18-1) 6 p.m. ET; CBJHN, CBJNHL, SN Oilers projected lineup Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins --…"
-  },
-  {
    "title": "Best goals of 2026 shared by NHL.com writers",
    "url": "https://www.nhl.com/news/nhl-com-writers-share-best-goals-of-2026",
    "source": "NHL.com",
    "published": "2026-12-27T05:00:00Z",
    "snippet": "Who doesn’t like a good goal? It is what fans live for, that jump-out-of-your-seat moment that becomes a lasting memory. Sometimes, such goals are awe-inspiringly beautiful. Other times,…"
+  },
+  {
+   "title": "PREVIEW: Oilers at Blue Jackets",
+   "url": "https://www.nhl.com/oilers/news/preview-oilers-at-blue-jackets-12-27-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-27T01:17:14.819Z",
+   "snippet": "COLUMBUS, OH – Back to work after the break. The Edmonton Oilers are set to resume play following the holidays with the first of a back-to-back on Sunday night at Nationwide Arena against…"
   },
   {
    "title": "Ben’s Cup tournament keeping legacy of late Oilers superfan Stelter alive",
@@ -278,6 +271,13 @@
    "source": "NHL.com",
    "published": "2026-12-21T04:26:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist to extend his point streak to 15 games, and the Edmonton Oilers held on for a 3-2 win against the Anaheim Ducks at Rogers Place on Sunday."
+  },
+  {
+   "title": "QUICK RECAP: Oilers 3, Ducks 2",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-vs-ducks-12-20-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-21T03:13:00Z",
+   "snippet": "EDMONTON, AB – Streakin' into the holiday season. Thanks to an exceptional 34-save performance from goalie Devon Levi, plus a goal & assist apiece from Connor McDavid and Leon Draisaitl,…"
   }
  ]
 }
