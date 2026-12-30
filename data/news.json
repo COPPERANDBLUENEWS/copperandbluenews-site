@@ -1,117 +1,20 @@
 {
- "updated": "2026-12-30T09:51:50Z",
+ "updated": "2026-12-30T14:19:12Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (0)",
-  "Google News (86)"
+  "Sportsnet (0)"
  ],
  "errors": [
-  "Edmonton Journal: syntax error: line 1, column 0"
+  "Edmonton Journal: syntax error: line 1, column 0",
+  "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
   {
-   "title": "How to Watch Bruins vs. Oilers Tonight: Channel, Live Stream & Start Time for NHL Game",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVc5dTdhQ1NOU1Z5NWtFUkF5NU1mQnFFQllvenc1SzduS21DTnFBSnV1ZHRlOXI4cjhNWkRGZmR0SHlRRndpNVp6amE2Mmtid002M3RfcUpKSHAtbXlrSVBZaWxIWjFacHVkdjdURTF3TVZUd0U5SFhWVnBZYWRSQTNLaGlMTGVMV2Y0?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-30T08:00:01Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "PREVIEW: Oilers at Bruins",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hYnlqWHE5ekljTnhQZzVPWFZZbWdHeVdfNm90Q3pzN2tndFpHM0NsN0xybTVvU3dORERqM3d4M3pOXzBpVFhDRVRjakNRM2FVTEFhSWFfSW1NWHpjNjZQWmJudlM4TGY2WEJZZFBka0tfVEU?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-30T05:21:22Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers expected to bring in hardcore enforcer for next game",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRjhidnA3RWdGb2EzUDhVWWQxbXluSElsZGppd1BqRjlwU0lTMHROUmVtLUpqM2t1OGwtMU1wU2twbkpjUFV5aWFTRXRSTlh4aDFHY2d6ejNYX2pUaGNRWmJ2MlYwX1NOUGpDM3ZyYUt5U0N6Yk1fSzZEbnlNWjBrSWZfZFU4amZRWGdQM21kdW4zLU5IVmFJemhpZmYyLWRrSFdFbUtNUQ?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-30T01:47:56Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Top 10 Oilers stories of 2026: #3 — Oilers black aces arrive in Anaheim",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWXNjMWZqdGhpeVVvbkZoemRxaFZ3VzFOVUFVYThVTkh2aVpPdE9aUXdpall2NWIxSkNqcmFHYmtQLUdwNkNLWndEQ2FUSWVCNnV5S1B4elZPamUzR0FVRl9UVzRsQTMxTzlkWkFNdVhtMjdyZVRQMm1IYVVoZDFrdnRQb2o3QlZpWEE?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-30T01:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers waive veteran winger",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWlZoNG5zc1lEaEpTaWRLaGVuMzVnRXJqcXIwaEQ5aHhMV05sWTVQRllIdEJJMk1JeWxoV2FuaDZqUy1lWkdYOC1uaVBLOFhBbGUwN3pCd1VkeHUtM1d0aGJab0hCcFYza1VfV3ByakF1a1BVTi1vNXphZkI4X01WUzBOMk5RTWNRbnMwVkkyb0hYSTNVUk5qTjZn?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-30T00:45:08Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Max Jones on Waivers: What It Means for the Oilers",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRnhEcU5ycll1VFB3U0U0bU5hSXZzT0I5VXNMYzZtREJxZVlTVDcyd01tYnpNUnZQeEdKSjhxSmM3UFZ4OS1BNDhmVEZ6ZU8wckZZY1FNWm5ZbGZnajA0NU80dXlmbTFQZ0JjOFpjbkYxbkE1MHd2dkdHOXFYWUJyMFhmdVBnNjhRdEZYQU0tVFMtMHJF?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-29T22:10:40Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Do The Edmonton Oilers Need To Add Size As Mike Babcock Suggests?: The Hockey News Wraparound",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMDM0WU85M0hZVndoOEVoUkxERXpiQ25nMF96R3R2c3hWN0VmenhmUkRqZ2ZMNUQ1c2pkbkJvWmNSVlJOdjAtSWcwSTJ6M2M5TTlwcU8zZVBrWmxSSXFWS2MtM0JkVTFpSkZNMTRHUlFsOGYzV3dKdW9jM3BzdnZ4YUdhM0NLaGRUU3NaQlhMeG5fN3NXa19pQmNod1VjQzFtNFJyalJrYzBKSHBtZHdVcXRoWGd0U2ZlWnoyOVJQWklkZFItZ1hnSm1Lcm1GMFE?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-29T22:00:53Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Top 10 Oilers stories of 2026: #4 – Did the Oilers look unprofessional in how they fired Kris Knoblauch?",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS3FRVUxtdVVtbU1SOXVBNENWbFNGeUFiWkhrNlFFS08zTWtUOUNsU2k0QU4tX25ra25VVWJjX0ZzN3RnRHlJWkduU0dvLVhpUXhoTmFKby1rdUVqRkR6eGFQejE4Y0NOYS1DTFFmQVRmbmVRb3FvUFVUWFFySDhkUU5QNXN4SlVGRnlPUWh1YjNfR0RObnVXWGlZMWNRRXdVcFhRejhkcThiVUlOdGNPYmhKNktmSkpiYkc2UGwzeXVEa1VGUThtUA?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-29T22:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers HC Mike Babcock takes indirect shot at GM after loss to Capitals",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX2dzU2htMEJfZHVLdG0wWWQ1Z3BWdTduXzNQbjhQTl9HU25RbldDMG9jVDFOb25GTjBuVFozTFdCLW5fMUhRNTU5Wkc4SlFNSVdzUUpzYkRzeHlYUmllRlotVTlELUtRNVl5WFo5c3lvOVBJel9pVGhuNElnX25SdzMyUVQ?oc=5",
-   "source": "The Big Lead",
-   "published": "2026-12-29T21:10:04Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Babcock Wants Physicality: Who Is Out There for the Oilers?",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSld6NG1zbEJOMVZLeF9WaG9jZTFnMFNYM3hWd0J3Y19jOG9ITjAxOG9rdThZb2I2Q1U1TUpZaVZlWG15YjdiNzFMUDg4c3BuM1YwYXdheFRIT2Y2ZXpubnUtbFFxN3F0Y2piOWtKdEZWeU5DOWtTUll5dmZKZ0FiRWFmSW1IZWhZcW5aRGx2SHRGaXltYzdobWRDUmFhWW9FTk81X1NMbkFoazRUdFRab3JwVVZHdw?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-29T21:05:15Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Bouchard and Walman announce engagements during Oilers’ Christmas break",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSndzcmV2UXRHT1RoRUw2aWxpZEdHMFRHVGllZ1ZiZ09ESWVIZVBDSXVtVHY5clB5UEdMSm8tcXAwRVpCWmtBc2QyX19BcmZnQWpHb3c4ampDOVhicDctQUJnQWFjR2tQWnB4b3ZlWi05bzMzVVZ3WlhMUHlNeE1BTTVIRlM0YWlPMFFGQ0FkamhUMzZrN0JkZg?oc=5",
-   "source": "Telegraph-Journal",
-   "published": "2026-12-29T21:04:25Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "RELEASE: Oilers place Max Jones on waivers",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS2piMjJoV3hhWEx2bXdpdjNfc3FVdEJaRFAwUTlUTHNncThzanItOExETWlNajMyYng2aFlYdUpfeWhfbzJZRkNNZjVpM0NDV2VrS1dDRHVwMEp6VzlvMDJyUnRSemFzSjQ2dVJzR2ZCLV9jY2xhTzNobjNNaVoxeQ?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-29T20:53:35Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Bruins Goalie Jeremy Swayman Announces Troubling Personal News Before Oilers Game",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYU1Cd0NMQnNoYXZadjhSN0JmSTJ1aGJxdDZtazBsV19MLUlpcUtmV1VKZ3JqNktuMEtBbzNXV2Z2MGtfc3BEMU01cXVaNjY2WHp1dk1tRnpnWVZjbkR4U1lOVHJzcUtRaFNycnh6QXBOMDhNeEtPNGEyM1FxVUw5Z053OFBzNHczdWVkSFNWTFlLc21IWHc?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-29T20:53:34Z",
-   "snippet": "",
-   "via": "google"
+   "url": "https://www.nhl.com/oilers/news/preview-oilers-at-bruins-12-29-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-30T05:16:09.057Z",
+   "snippet": "The Edmonton Oilers visit TD Garden on Wednesday night for a matchup with the Boston Bruins as they continue their six-game road trip. You can watch the game live on Sportsnet at 6:30 PM MT…"
   },
   {
    "title": "Short Shifts Year in Review 2026: Top moments from around the NHL",
@@ -121,44 +24,11 @@
    "snippet": "Unbelievable goals, amazing saves, thrilling games. We got a new League champion, some new faces made huge impacts on and off the ice and a legend of the game decided that 2026 would be his…"
   },
   {
-   "title": "Forgotten Former Bruins Forward Placed On Waivers By Oilers",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTm52T3kwS2hvckJRM3lrOTZ1QWEybzAxU1N4aHdXdlg4V3Y0SWNNSlpUNk4wMFRnblhQemROLXVsWnhLdHZ0RkdNWGpKQ0dLYXhWSzNjRU15TDJSTXd1bVAzZmdBVy01alpSdW5oRGpvMzQtOXpmT0U5aG5lQUpkR1I0ODR0YmYwamtxVXpRN3lXbEd1Ri1YNDBRRFZJMWlZTThYTHhWd2FFaDdHc0lnbnc4eGU0dw?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-29T19:41:01Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers place forward Jones on waivers",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GU2dmVExoX0dhMlZHSzhuNUpkMmkzSFNLQlY1cU52ODY4SUk2YVdFRE14US1sWW9ieS1JOVI0c3g0TC1uazh1bkRzbVBvX1RGblZwUjZwbEZUeERCMU03dk4zeFNsckV0YnRuM21hSUE?oc=5",
-   "source": "TSN",
-   "published": "2026-12-29T19:20:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "After Babcock pleads for more size, Oilers place Max Jones on waivers",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdkhSZ3dEUFpWTmRjeERvTFZCbzA0ckNIanZYNlY0cUJQaVYxTDY4VHhCT2o1emRzcHB1THZCZU1mNnk2TzRpWHN2a2w1eGRpWlBmc1p5aXU4ellaYnFyQ2hxd2l1bkVqa1NFVEdhS21ta2RrSDlSWVFWelNsdjZLV0x3?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-29T19:16:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers place a forward on waivers ahead of matchup with Bruins",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iYzUwR1pvOS1DaHE5LXZaeDczaWtCT3RxczRZZ2lBZzFyeUlFNDlsOWRsVm5hMnh3blZSWFpjN0pHY2dTWVBzalRWaEw1VlQtblZKUERyc0czelhIbDV6Rg?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-29T19:08:21Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Why the Oilers’ top-three defence matters more than depth scoring angst",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTHNWUGhHTnM5WjVwMGxzZ1BQT0ZQSkstcm92N2laVmdqZGVPbjNTUmp6cGZfZ2EycDFPOVhVZzd4RXVzMDE0WFJwREVfTXhYTXdwa0NpNGpwbzJGQ25ILTZHbnlmUHROYk1oRGo2VHN0aWJMc2VjV25ScTF1RDJ5SXVrcw?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-29T19:05:00Z",
-   "snippet": "",
-   "via": "google"
+   "title": "RELEASE: Oilers place Max Jones on waivers",
+   "url": "https://www.nhl.com/oilers/news/release-oilers-place-max-jones-on-waivers-12-29-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-29T19:04:25.225Z",
+   "snippet": "BOSTON, MA – The Edmonton Oilers have placed forward Max Jones on waivers for the purpose of assignment to the AHL's Bakersfield Condors, the team announced on Tuesday."
   },
   {
    "title": "Ovechkin gets 1,700th career point in Capitals win against Oilers",
@@ -278,6 +148,34 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-20T20:58:42.146Z",
    "snippet": "EDMONTON, AB – The Edmonton Oilers have recalled goaltender Matt Tomkins from the AHL's Bakersfield Condors on an emergency basis, the team announced on Sunday. With goaltender Tristan…"
+  },
+  {
+   "title": "Ducks at Oilers projected lineups",
+   "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026",
+   "source": "NHL.com",
+   "published": "2026-12-20T16:42:00Z",
+   "snippet": "DUCKS (17-17-3) at OILERS (26-8-4) 7 p.m. ET; SN, Prime Video, FOXLA+ Ducks projected lineup Anton Wahlberg -- Leo Carlsson -- Cutter Gauthier Alex Killorn -- Mikael Granlund -- Beckett…"
+  },
+  {
+   "title": "McDavid still eyes Cup while rewriting history books for Oilers",
+   "url": "https://www.nhl.com/news/connor-mcdavid-reaches-1-300-nhl-points-as-latest-milestone",
+   "source": "NHL.com",
+   "published": "2026-12-20T14:52:00Z",
+   "snippet": "EDMONTON -- Connor McDavid has a flare for the dramatic, especially when it comes to milestones."
+  },
+  {
+   "title": "PREVIEW: Oilers vs. Ducks",
+   "url": "https://www.nhl.com/oilers/news/preview-oilers-vs-ducks-12-20-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-20T14:39:01.106Z",
+   "snippet": "The Edmonton Oilers close out their schedule before the holiday break with the second of a back-to-back against the Anaheim Ducks on Sunday at Rogers Place. You can watch the game live on…"
+  },
+  {
+   "title": "McDavid lifts Oilers past Mammoth in OT with 1,300th NHL point",
+   "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026",
+   "source": "NHL.com",
+   "published": "2026-12-20T01:30:00Z",
+   "snippet": "EDMONTON -- Connor McDavid scored 47 seconds into overtime for his 1,300th NHL point, and the Edmonton Oilers recovered to defeat the Utah Mammoth 3-2 at Rogers Place on Saturday."
   }
  ]
 }
