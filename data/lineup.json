@@ -255,16 +255,16 @@
  ],
  "goalie": {
   "starter": {
-   "id": 8477465,
-   "name": "Tristan Jarry",
-   "num": 35,
+   "id": 8482221,
+   "name": "Devon Levi",
+   "num": 27,
    "pos": "G"
   },
   "status": "Unconfirmed",
   "backup": {
-   "id": 8482221,
-   "name": "Devon Levi",
-   "num": 27,
+   "id": 8477465,
+   "name": "Tristan Jarry",
+   "num": 35,
    "pos": "G"
   },
   "note": null
@@ -478,5 +478,5 @@
    "note": "DiPietro will start vs. Columbus on Wednesday. "
   }
  },
- "updated": "2026-12-29T17:13:02Z"
+ "updated": "2026-12-30T06:14:34Z"
 }

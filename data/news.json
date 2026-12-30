@@ -1,14 +1,22 @@
 {
- "updated": "2026-12-30T02:12:51Z",
+ "updated": "2026-12-30T06:14:30Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (2)",
-  "Google News (85)"
+  "Sportsnet (1)",
+  "Google News (86)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "PREVIEW: Oilers at Bruins",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hYnlqWHE5ekljTnhQZzVPWFZZbWdHeVdfNm90Q3pzN2tndFpHM0NsN0xybTVvU3dORERqM3d4M3pOXzBpVFhDRVRjakNRM2FVTEFhSWFfSW1NWHpjNjZQWmJudlM4TGY2WEJZZFBka0tfVEU?oc=5",
+   "source": "NHL.com",
+   "published": "2026-12-30T05:21:22Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Edmonton Oilers expected to bring in hardcore enforcer for next game",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRjhidnA3RWdGb2EzUDhVWWQxbXluSElsZGppd1BqRjlwU0lTMHROUmVtLUpqM2t1OGwtMU1wU2twbkpjUFV5aWFTRXRSTlh4aDFHY2d6ejNYX2pUaGNRWmJ2MlYwX1NOUGpDM3ZyYUt5U0N6Yk1fSzZEbnlNWjBrSWZfZFU4amZRWGdQM21kdW4zLU5IVmFJemhpZmYyLWRrSFdFbUtNUQ?oc=5",
@@ -74,18 +82,18 @@
    "via": "google"
   },
   {
-   "title": "Bruins Goalie Jeremy Swayman Announces Troubling Personal News Before Oilers Game",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYU1Cd0NMQnNoYXZadjhSN0JmSTJ1aGJxdDZtazBsV19MLUlpcUtmV1VKZ3JqNktuMEtBbzNXV2Z2MGtfc3BEMU01cXVaNjY2WHp1dk1tRnpnWVZjbkR4U1lOVHJzcUtRaFNycnh6QXBOMDhNeEtPNGEyM1FxVUw5Z053OFBzNHczdWVkSFNWTFlLc21IWHc?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-29T20:53:34Z",
+   "title": "Bouchard and Walman announce engagements during Oilers’ Christmas break",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSndzcmV2UXRHT1RoRUw2aWxpZEdHMFRHVGllZ1ZiZ09ESWVIZVBDSXVtVHY5clB5UEdMSm8tcXAwRVpCWmtBc2QyX19BcmZnQWpHb3c4ampDOVhicDctQUJnQWFjR2tQWnB4b3ZlWi05bzMzVVZ3WlhMUHlNeE1BTTVIRlM0YWlPMFFGQ0FkamhUMzZrN0JkZg?oc=5",
+   "source": "Telegraph-Journal",
+   "published": "2026-12-29T21:04:25Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "Bouchard and Walman announce engagements during Oilers’ Christmas break",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVlCQVctdktOWXVhcXRaMnBxVy1DN1VmaVJxNVpadkVzSkZjdnVzSFFfSVBtaUx2MU9hemxmSEE0bktqWEJBaFFaQThSSHJKalJqcktMOXk5NXJ4SXAyNXI4MEpHUkdtTXhrV242QWZTcHVuSEg3S0Fkalp0RDlPMWw2VVdyQ2ZzcEdLYzNn?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-29T20:41:05Z",
+   "title": "Bruins Goalie Jeremy Swayman Announces Troubling Personal News Before Oilers Game",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYU1Cd0NMQnNoYXZadjhSN0JmSTJ1aGJxdDZtazBsV19MLUlpcUtmV1VKZ3JqNktuMEtBbzNXV2Z2MGtfc3BEMU01cXVaNjY2WHp1dk1tRnpnWVZjbkR4U1lOVHJzcUtRaFNycnh6QXBOMDhNeEtPNGEyM1FxVUw5Z053OFBzNHczdWVkSFNWTFlLc21IWHc?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-29T20:53:34Z",
    "snippet": "",
    "via": "google"
   },
@@ -145,14 +153,6 @@
    "via": "google"
   },
   {
-   "title": "Player grades: Edmonton Oilers run out of gas in loss to Washington Captitals",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRnRTLVA5UkJ2NTVxU2NSWk5GTDAxYUk3YUhER2J1QXM2MmpyS2U0RkFYXzkwcWtTUW1fb1Bod2FJRXlHMDJLcTZySWVvU1BYTThMOTN0WEJ5TFBUUHA5SHVHaVJ5NVRqTTFyWXZlLXdPQVYybDAwMDlTWWo3a1F2UDFMTjRvSGswZ3FzRnNObVBSYXpCaDVrNTFXd3ZZWHpXNHFuV1BfRHFqcFFm?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-29T18:04:39Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "“Got To Add People”: Oilers HC Mike Babcock Calls For Sizeable Additions After 4-2 Loss to Capitals",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQlhNbEQ5Xy1zZjFZREdWQlVVbkRqd1dZa3N2RDJQRDBUTmxmTmtxbUw1MjZzdHRtaV9rcE81UW1OTlBENnFobk9BSjh3LVU3WTR5UGNJd3V6YXNodjZCRWpVbFlocXREa25oQ3dBNjc0SHpsRUNmZ3F4ckZQVHN1YXk1SQ?oc=5",
    "source": "Yahoo Sports",
@@ -162,17 +162,10 @@
   },
   {
    "title": "Ovechkin gets 1,700th career point in Capitals win against Oilers",
-   "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026-x7095",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-29T04:23:00Z",
    "snippet": "WASHINGTON -- Alex Ovechkin picked up his 1,700th NHL point on Jakob Chychrun’s go-ahead goal early in the third period and the Washington Capitals defeated the Edmonton Oilers 4-2 at…"
-  },
-  {
-   "title": "Oilers’ lack of physicality exposed in loss to Capitals",
-   "url": "https://www.sportsnet.ca/nhl/article/oilers-lack-of-physicality-exposed-in-loss-to-capitals/",
-   "source": "Sportsnet",
-   "published": "2026-12-29T03:48:02Z",
-   "snippet": "There haven’t been many holes in the Oilers’ collective game this season, but the Capitals did their best to expose one on Monday night. Mark Spector explains."
   },
   {
    "title": "Oilers lead handshake line with Ovi after final matchup",
@@ -278,6 +271,13 @@
    "source": "NHL.com",
    "published": "2026-12-21T03:06:00Z",
    "snippet": "EDMONTON -- Connor McDavid had a goal and an assist to extend his point streak to 15 games, and the Edmonton Oilers held on for a 3-2 win against the Anaheim Ducks at Rogers Place on Sunday."
+  },
+  {
+   "title": "RELEASE: Oilers recall Matt Tomkins on emergency basis",
+   "url": "https://www.nhl.com/oilers/news/release-oilers-recall-matt-tomkins-on-an-emergency-basis",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-20T20:58:42.146Z",
+   "snippet": "EDMONTON, AB – The Edmonton Oilers have recalled goaltender Matt Tomkins from the AHL's Bakersfield Condors on an emergency basis, the team announced on Sunday. With goaltender Tristan…"
   }
  ]
 }
