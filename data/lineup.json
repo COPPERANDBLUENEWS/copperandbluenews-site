@@ -401,9 +401,9 @@
    ],
    [
     {
-     "id": 8475279,
-     "name": "Ben Chiarot",
-     "num": 8,
+     "id": 8482171,
+     "name": "William Wallinder",
+     "num": 54,
      "pos": "LD"
     },
     {
@@ -436,8 +436,8 @@
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations",
     "what": "line combinations",
-    "basis": "Last Game (2026-12-29)",
-    "updatedAt": "2026-12-30T14:27:42.294Z"
+    "basis": "Detroit Red Wings",
+    "updatedAt": "2026-12-31T19:08:07.444Z"
    },
    {
     "name": "DailyFaceoff",
@@ -462,5 +462,5 @@
    "note": null
   }
  },
- "updated": "2026-12-31T14:28:06Z"
+ "updated": "2026-12-31T21:18:08Z"
 }
