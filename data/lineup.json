@@ -3,7 +3,7 @@
   "id": 2026020639,
   "startTimeUTC": "2026-12-31T00:30:00Z",
   "gameDate": "2026-12-30",
-  "state": "PRE",
+  "state": "LIVE",
   "home": false,
   "venue": "TD Garden",
   "opponent": {
@@ -13,7 +13,7 @@
   },
   "puckDropPT": "Wed Dec 30, 5:30 PM PT"
  },
- "status": "Projected",
+ "status": "Confirmed",
  "forwards": [
   [
    {
@@ -133,10 +133,10 @@
     "pos": "LD"
    },
    {
-    "id": 8480834,
-    "name": "Ty Emberson",
-    "num": 49,
-    "pos": "RD"
+    "id": 8477384,
+    "name": "J. Brown",
+    "num": 44,
+    "pos": null
    }
   ]
  ],
@@ -236,8 +236,15 @@
    "status": "Out"
   }
  ],
- "notes": [],
+ "notes": [
+  "Dressed players and starting goalie are official (NHL game sheet). Line combinations are DailyFaceoff's; the NHL doesn't publish lines."
+ ],
  "sources": [
+  {
+   "name": "NHL.com Gamecenter",
+   "url": "https://www.nhl.com/gamecenter/2026020639",
+   "what": "official dressed lineup"
+  },
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
@@ -258,14 +265,14 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Likely",
+  "status": "Confirmed",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
    "num": 35,
    "pos": "G"
   },
-  "note": "Levi is expected to start in Boston on Wednesday. "
+  "note": "Levi led the Oilers onto the ice for warmups. "
  },
  "scratches": [
   {
@@ -273,13 +280,19 @@
    "name": "Mattias Janmark",
    "num": 13,
    "pos": "C"
+  },
+  {
+   "id": 8480834,
+   "name": "Ty Emberson",
+   "num": 49,
+   "pos": "D"
   }
  ],
  "opponent": {
   "abbrev": "BOS",
   "name": "Bruins",
   "place": "Boston",
-  "status": "Projected",
+  "status": "Confirmed",
   "forwards": [
    [
     {
@@ -446,11 +459,16 @@
   "notes": [],
   "sources": [
    {
+    "name": "NHL.com Gamecenter",
+    "url": "https://www.nhl.com/gamecenter/2026020639",
+    "what": "official dressed lineup"
+   },
+   {
     "name": "DailyFaceoff",
     "url": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
     "what": "line combinations",
-    "basis": "Belle Fraser",
-    "updatedAt": "2026-12-29T15:57:27.542Z"
+    "basis": "Russ Macias",
+    "updatedAt": "2026-12-31T00:19:01.815Z"
    },
    {
     "name": "DailyFaceoff",
@@ -470,5 +488,5 @@
    "note": "DiPietro will start vs. Edmonton on Wednesday. "
   }
  },
- "updated": "2026-12-31T00:00:22Z"
+ "updated": "2026-12-31T01:54:59Z"
 }
