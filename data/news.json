@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T21:18:06Z",
+ "updated": "2026-12-31T21:22:27Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (0)",
-  "Google News (85)"
+  "Google News (86)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
@@ -139,9 +139,9 @@
   },
   {
    "title": "Why the Oilers Don't Need Matt Rempe | Edmonton's Third Line Is Coming Together",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQa0hKeVpwSnBLcjNIZlZlZHQ3SG9aWXdsV0VXQ19YenpOWmIzbGlkTW5RZ0ptUklKamluRHp0T094U1pIUDRRak9vZ1M2MzJEVndxUmpVSjN1VFZ2RTh2ZFlKbGZsbkwzbUEyZ1ZMaGl5X3NuMkotQ3F4VjhRbF81S0F1UElWajJTWER0SkdhQzhvRDBudkZWNnVKcFdSVWpWbURvOWwzaXc5OVFhb0tjQ09fX1RQSFRrcW80dVhXYW84QmoxNTc5WkJvMGRGWWRsMGNyRm1oX1FJUXNFc294SWlzQ01YYjJkLThqTTRBT05hMnUtSURkNTllc0EwR2hFcVZiNFNUeDN6OVY2SS10SVZ3?oc=5",
-   "source": "KSDK",
-   "published": "2026-12-31T13:08:00Z",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdnJ6aldJa3VIRU1ySnk2eDNUZG9wbVoxZ2pRRUtOc0xXREFWU0RQb1dJdm1RdHdLNTZhM1hUc2FpbUlaS0phWUxjdWtScG9kLXNUNTdGQlczNFF2Sms2S3pvNl9FVDdHbEc4eE5FQWtBQm9JRkRQUkdLSXFXeEdMbHRjMUR1V0xabUIwcEZyVVJ2Z1V6R0FhX2R4YnRuTUUyTXlvM05WeC1iM2pYQVBsLU1RVVlnTnplS19DS1FOMWVES2JDTXh4TXhGVTVFUm9wZVpibjZhZmdBMmIwNGZjV2hrNUZhZ0d5N1JXQmROS2dFeU5oWXJPWFdsZkowZHhMeW9MeFI4aHB2Z1M1SV9fRk0tbw?oc=5",
+   "source": "WUSA9",
+   "published": "2026-12-31T13:01:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -211,8 +211,8 @@
   },
   {
    "title": "Ovechkin gets 1,700th career point in Capitals win against Oilers",
-   "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026-x7095",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-29T04:23:00Z",
    "snippet": "WASHINGTON -- Alex Ovechkin picked up his 1,700th NHL point on Jakob Chychrun’s go-ahead goal early in the third period and the Washington Capitals defeated the Edmonton Oilers 4-2 at…"
   },
