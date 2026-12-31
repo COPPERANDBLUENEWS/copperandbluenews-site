@@ -3,7 +3,7 @@
   "id": 2026020639,
   "startTimeUTC": "2026-12-31T00:30:00Z",
   "gameDate": "2026-12-30",
-  "state": "LIVE",
+  "state": "OFF",
   "home": false,
   "venue": "TD Garden",
   "opponent": {
@@ -272,7 +272,7 @@
    "num": 35,
    "pos": "G"
   },
-  "note": "Levi led the Oilers onto the ice for warmups. "
+  "note": null
  },
  "scratches": [
   {
@@ -484,9 +484,14 @@
     "pos": "G"
    },
    "status": "Confirmed",
-   "backup": null,
-   "note": "DiPietro will start vs. Edmonton on Wednesday. "
+   "backup": {
+    "id": 8480280,
+    "name": "Jeremy Swayman",
+    "num": 1,
+    "pos": "G"
+   },
+   "note": null
   }
  },
- "updated": "2026-12-31T01:54:59Z"
+ "updated": "2026-12-31T06:12:40Z"
 }

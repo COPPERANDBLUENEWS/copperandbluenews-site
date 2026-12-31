@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:00:05Z",
+ "updated": "2026-12-31T06:12:40Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,11 +12,48 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
-  "rss (8)",
   "uploads playlist (47)"
  ],
- "errors": [],
+ "errors": [
+  "rss: HTTP Error 503: Service Unavailable"
+ ],
  "videos": [
+  {
+   "id": "RGArWv0wSN0",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Mike Babcock 12.30.26",
+   "published": "2026-12-30T18:00:00Z",
+   "publishedSource": "title",
+   "thumbnail": "https://i.ytimg.com/vi/RGArWv0wSN0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=RGArWv0wSN0",
+   "embed": "https://www.youtube-nocookie.com/embed/RGArWv0wSN0",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "GAQcJrN9EI4",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Colton Dach 12.30.26",
+   "published": "2026-12-30T18:00:00Z",
+   "publishedSource": "title",
+   "thumbnail": "https://i.ytimg.com/vi/GAQcJrN9EI4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=GAQcJrN9EI4",
+   "embed": "https://www.youtube-nocookie.com/embed/GAQcJrN9EI4",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "ynn9l5L71zI",
+   "type": "Post-Raw",
+   "title": "POST-RAW | Ryan Nugent-Hopkins 12.30.26",
+   "published": "2026-12-30T18:00:00Z",
+   "publishedSource": "title",
+   "thumbnail": "https://i.ytimg.com/vi/ynn9l5L71zI/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ynn9l5L71zI",
+   "embed": "https://www.youtube-nocookie.com/embed/ynn9l5L71zI",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "MeFAPJWhSrw",
    "type": "Pre-Raw",
@@ -746,42 +783,6 @@
    "thumbnail": "https://i.ytimg.com/vi/I8tDju64klQ/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=I8tDju64klQ",
    "embed": "https://www.youtube-nocookie.com/embed/I8tDju64klQ",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "0BYEsTZWgjM",
-   "type": "Raw",
-   "title": "RAW | Jason Dickinson 12.04.26",
-   "published": "2026-12-04T19:23:24Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/0BYEsTZWgjM/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=0BYEsTZWgjM",
-   "embed": "https://www.youtube-nocookie.com/embed/0BYEsTZWgjM",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "LLJFDjXUchc",
-   "type": "Raw",
-   "title": "RAW | Frederik Andersen 12.04.26",
-   "published": "2026-12-04T19:04:05Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/LLJFDjXUchc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=LLJFDjXUchc",
-   "embed": "https://www.youtube-nocookie.com/embed/LLJFDjXUchc",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "qQE2RjiZUIw",
-   "type": "Raw",
-   "title": "RAW | Mike Babcock 12.04.26",
-   "published": "2026-12-04T18:48:55Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/qQE2RjiZUIw/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=qQE2RjiZUIw",
-   "embed": "https://www.youtube-nocookie.com/embed/qQE2RjiZUIw",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }

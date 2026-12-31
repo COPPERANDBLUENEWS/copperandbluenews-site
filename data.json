@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-30T21:18:54+00:00",
+  "updated": "2026-12-31T06:12:25+00:00",
   "next": {
-    "id": 2026020639,
+    "id": 2026020655,
     "gameType": 2,
-    "startTimeUTC": "2026-12-31T00:30:00Z",
-    "dateMT": "Wed Dec 30",
-    "timeMT": "6:30 PM MT",
-    "timePT": "5:30 PM PT",
-    "venue": "TD Garden",
+    "startTimeUTC": "2027-01-02T20:30:00Z",
+    "dateMT": "Sat Jan 2",
+    "timeMT": "2:30 PM MT",
+    "timePT": "1:30 PM PT",
+    "venue": "Little Caesars Arena",
     "state": "FUT",
     "scheduleState": "OK",
     "lastPeriod": null,
@@ -18,20 +18,20 @@
       "score": null
     },
     "home": {
-      "abbrev": "BOS",
-      "name": "Bruins",
-      "place": "Boston",
+      "abbrev": "DET",
+      "name": "Red Wings",
+      "place": "Detroit",
       "score": null
     }
   },
   "last": {
-    "id": 2026020622,
+    "id": 2026020639,
     "gameType": 2,
-    "startTimeUTC": "2026-12-29T00:00:00Z",
-    "dateMT": "Mon Dec 28",
-    "timeMT": "6 PM MT",
-    "timePT": "5 PM PT",
-    "venue": "Capital One Arena",
+    "startTimeUTC": "2026-12-31T00:30:00Z",
+    "dateMT": "Wed Dec 30",
+    "timeMT": "6:30 PM MT",
+    "timePT": "5:30 PM PT",
+    "venue": "TD Garden",
     "state": "OFF",
     "scheduleState": "OK",
     "lastPeriod": "REG",
@@ -39,24 +39,24 @@
       "abbrev": "EDM",
       "name": "Oilers",
       "place": "Edmonton",
-      "score": 2
+      "score": 4
     },
     "home": {
-      "abbrev": "WSH",
-      "name": "Capitals",
-      "place": "Washington",
-      "score": 4
+      "abbrev": "BOS",
+      "name": "Bruins",
+      "place": "Boston",
+      "score": 1
     }
   },
   "standings": {
-    "wins": 28,
+    "wins": 29,
     "losses": 9,
     "otLosses": 4,
-    "points": 60,
-    "gamesPlayed": 41,
+    "points": 62,
+    "gamesPlayed": 42,
     "divisionSequence": 1,
     "divisionName": "Pacific",
-    "streakCode": "L",
+    "streakCode": "W",
     "streakCount": 1
   }
 }
