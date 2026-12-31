@@ -1,19 +1,19 @@
 {
  "game": {
-  "id": 2026020639,
-  "startTimeUTC": "2026-12-31T00:30:00Z",
-  "gameDate": "2026-12-30",
-  "state": "OFF",
+  "id": 2026020655,
+  "startTimeUTC": "2027-01-02T20:30:00Z",
+  "gameDate": "2027-01-02",
+  "state": "FUT",
   "home": false,
-  "venue": "TD Garden",
+  "venue": "Little Caesars Arena",
   "opponent": {
-   "abbrev": "BOS",
-   "name": "Bruins",
-   "place": "Boston"
+   "abbrev": "DET",
+   "name": "Red Wings",
+   "place": "Detroit"
   },
-  "puckDropPT": "Wed Dec 30, 5:30 PM PT"
+  "puckDropPT": "Sat Jan 2, 1:30 PM PT"
  },
- "status": "Confirmed",
+ "status": "Projected",
  "forwards": [
   [
    {
@@ -133,10 +133,10 @@
     "pos": "LD"
    },
    {
-    "id": 8477384,
-    "name": "J. Brown",
-    "num": 44,
-    "pos": null
+    "id": null,
+    "name": "Josh Brown",
+    "num": null,
+    "pos": "RD"
    }
   ]
  ],
@@ -236,15 +236,8 @@
    "status": "Out"
   }
  ],
- "notes": [
-  "Dressed players and starting goalie are official (NHL game sheet). Line combinations are DailyFaceoff's; the NHL doesn't publish lines."
- ],
+ "notes": [],
  "sources": [
-  {
-   "name": "NHL.com Gamecenter",
-   "url": "https://www.nhl.com/gamecenter/2026020639",
-   "what": "official dressed lineup"
-  },
   {
    "name": "DailyFaceoff",
    "url": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
@@ -254,7 +247,7 @@
   },
   {
    "name": "DailyFaceoff",
-   "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-30",
+   "url": "https://www.dailyfaceoff.com/starting-goalies/2027-01-02",
    "what": "starting goalie"
   }
  ],
@@ -265,7 +258,7 @@
    "num": 27,
    "pos": "G"
   },
-  "status": "Confirmed",
+  "status": "Unconfirmed",
   "backup": {
    "id": 8477465,
    "name": "Tristan Jarry",
@@ -289,88 +282,88 @@
   }
  ],
  "opponent": {
-  "abbrev": "BOS",
-  "name": "Bruins",
-  "place": "Boston",
-  "status": "Confirmed",
+  "abbrev": "DET",
+  "name": "Red Wings",
+  "place": "Detroit",
+  "status": "Projected",
   "forwards": [
    [
     {
-     "id": 8479987,
-     "name": "Morgan Geekie",
-     "num": 39,
+     "id": 8479337,
+     "name": "Alex DeBrincat",
+     "num": 93,
      "pos": "LW"
     },
     {
-     "id": 8478401,
-     "name": "Pavel Zacha",
+     "id": 8484471,
+     "name": "Emmitt Finnie",
+     "num": 58,
+     "pos": "C"
+    },
+    {
+     "id": 8484794,
+     "name": "Michael Brandsegg-Nygård",
+     "num": 28,
+     "pos": "RW"
+    }
+   ],
+   [
+    {
+     "id": 8483464,
+     "name": "Marco Kasper",
+     "num": 92,
+     "pos": "LW"
+    },
+    {
+     "id": 8477429,
+     "name": "Andrew Copp",
      "num": 18,
      "pos": "C"
     },
     {
-     "id": 8477956,
-     "name": "David Pastrnak",
-     "num": 88,
+     "id": 8482078,
+     "name": "Lucas Raymond",
+     "num": 23,
      "pos": "RW"
     }
    ],
    [
     {
-     "id": 8482175,
-     "name": "JJ Peterka",
-     "num": 10,
+     "id": 8477456,
+     "name": "J.T. Compher",
+     "num": 37,
      "pos": "LW"
     },
     {
-     "id": 8483505,
-     "name": "Matthew Poitras",
-     "num": 51,
+     "id": 8481523,
+     "name": "Kirby Dach",
+     "num": 17,
      "pos": "C"
     },
     {
-     "id": 8482177,
-     "name": "Marat Khusnutdinov",
-     "num": 92,
+     "id": 8478434,
+     "name": "Keegan Kolesar",
+     "num": 55,
      "pos": "RW"
     }
    ],
    [
     {
-     "id": 8479999,
-     "name": "Casey Mittelstadt",
-     "num": 11,
+     "id": 8483459,
+     "name": "Dylan James",
+     "num": 70,
      "pos": "LW"
     },
     {
-     "id": 8483489,
-     "name": "Fraser Minten",
-     "num": 93,
+     "id": 8484160,
+     "name": "Nate Danielson",
+     "num": 29,
      "pos": "C"
     },
     {
-     "id": 8485395,
-     "name": "James Hagens",
-     "num": 44,
-     "pos": "RW"
-    }
-   ],
-   [
-    {
-     "id": 8479661,
-     "name": "Tanner Jeannot",
-     "num": 84,
-     "pos": "LW"
-    },
-    {
-     "id": 8483930,
-     "name": "Ivan Ivan",
-     "num": 49,
-     "pos": "C"
-    },
-    {
-     "id": 8480355,
-     "name": "Mark Kastelic",
-     "num": 47,
+     "id": 8482802,
+     "name": "Carter Mazur",
+     "num": 34,
      "pos": "RW"
     }
    ]
@@ -378,120 +371,94 @@
   "defence": [
    [
     {
-     "id": 8481219,
-     "name": "Jonathan Aspirot",
-     "num": 45,
-     "pos": "LD"
-    },
-    {
-     "id": 8479325,
-     "name": "Charlie McAvoy",
-     "num": 73,
-     "pos": "RD"
-    }
-   ],
-   [
-    {
-     "id": 8482511,
-     "name": "Mason Lohrei",
-     "num": 6,
-     "pos": "LD"
-    },
-    {
-     "id": 8480035,
-     "name": "Henri Jokiharju",
+     "id": 8481607,
+     "name": "Albert Johansson",
      "num": 20,
+     "pos": "LD"
+    },
+    {
+     "id": 8481542,
+     "name": "Moritz Seider",
+     "num": 53,
      "pos": "RD"
     }
    ],
    [
     {
-     "id": 8483017,
-     "name": "Frederic Brunet",
-     "num": 42,
+     "id": 8482762,
+     "name": "Simon Edvinsson",
+     "num": 77,
      "pos": "LD"
     },
     {
-     "id": 8477365,
-     "name": "Connor Clifton",
-     "num": 75,
+     "id": 8475753,
+     "name": "Justin Faulk",
+     "num": 72,
+     "pos": "RD"
+    }
+   ],
+   [
+    {
+     "id": 8475279,
+     "name": "Ben Chiarot",
+     "num": 8,
+     "pos": "LD"
+    },
+    {
+     "id": 8483679,
+     "name": "Anton Johansson",
+     "num": 42,
      "pos": "RD"
     }
    ]
   ],
   "injured": [
    {
-    "id": 8477496,
-    "name": "Elias Lindholm",
-    "num": 28,
+    "id": 8478891,
+    "name": "Mason Appleton",
+    "num": 22,
     "pos": "C",
-    "status": "IR"
+    "status": "Out"
    },
    {
-    "id": 8477507,
-    "name": "Nikita Zadorov",
-    "num": 91,
-    "pos": "D",
-    "status": "IR"
-   },
-   {
-    "id": 8476854,
-    "name": "Hampus Lindholm",
-    "num": 27,
-    "pos": "D",
-    "status": "IR"
-   },
-   {
-    "id": 8478840,
-    "name": "Will Borgen",
-    "num": 17,
-    "pos": "D",
-    "status": "IR"
-   },
-   {
-    "id": 8480280,
-    "name": "Jeremy Swayman",
-    "num": 1,
-    "pos": "G",
+    "id": 8478042,
+    "name": "Viktor Arvidsson",
+    "num": 33,
+    "pos": "LW",
     "status": "Day-to-day"
    }
   ],
   "notes": [],
   "sources": [
    {
-    "name": "NHL.com Gamecenter",
-    "url": "https://www.nhl.com/gamecenter/2026020639",
-    "what": "official dressed lineup"
-   },
-   {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
+    "url": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations",
     "what": "line combinations",
-    "basis": "Russ Macias",
-    "updatedAt": "2026-12-31T00:19:01.815Z"
+    "basis": "Last Game (2026-12-29)",
+    "updatedAt": "2026-12-30T14:27:42.294Z"
    },
    {
     "name": "DailyFaceoff",
-    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-30",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2027-01-02",
     "what": "starting goalie"
    }
   ],
   "goalie": {
    "starter": {
-    "id": 8480022,
-    "name": "Michael DiPietro",
-    "num": 30,
+    "id": 8485545,
+    "name": "Michal Postava",
+    "num": 35,
     "pos": "G"
    },
-   "status": "Confirmed",
+   "status": "Unconfirmed",
    "backup": {
-    "id": 8480280,
-    "name": "Jeremy Swayman",
-    "num": 1,
+    "id": 8480193,
+    "name": "Daniil Tarasov",
+    "num": 80,
     "pos": "G"
    },
    "note": null
   }
  },
- "updated": "2026-12-31T06:12:40Z"
+ "updated": "2026-12-31T07:19:07Z"
 }
