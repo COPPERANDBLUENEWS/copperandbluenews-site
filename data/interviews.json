@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:12:40Z",
+ "updated": "2026-12-31T14:28:06Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -12,18 +12,17 @@
  ],
  "note": "Oilers+ (https://www.oilersplus.com) is the club subscription stream, not a separate YouTube channel. Public Pre-Raw, Post-Raw, and non-game-day Raw interviews are uploaded to the official Edmonton Oilers channel.",
  "sources": [
+  "rss (7)",
   "uploads playlist (47)"
  ],
- "errors": [
-  "rss: HTTP Error 503: Service Unavailable"
- ],
+ "errors": [],
  "videos": [
   {
    "id": "RGArWv0wSN0",
    "type": "Post-Raw",
    "title": "POST-RAW | Mike Babcock 12.30.26",
-   "published": "2026-12-30T18:00:00Z",
-   "publishedSource": "title",
+   "published": "2026-12-31T04:00:39Z",
+   "publishedSource": "rss",
    "thumbnail": "https://i.ytimg.com/vi/RGArWv0wSN0/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=RGArWv0wSN0",
    "embed": "https://www.youtube-nocookie.com/embed/RGArWv0wSN0",
@@ -34,8 +33,8 @@
    "id": "GAQcJrN9EI4",
    "type": "Post-Raw",
    "title": "POST-RAW | Colton Dach 12.30.26",
-   "published": "2026-12-30T18:00:00Z",
-   "publishedSource": "title",
+   "published": "2026-12-31T03:57:36Z",
+   "publishedSource": "rss",
    "thumbnail": "https://i.ytimg.com/vi/GAQcJrN9EI4/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=GAQcJrN9EI4",
    "embed": "https://www.youtube-nocookie.com/embed/GAQcJrN9EI4",
@@ -46,8 +45,8 @@
    "id": "ynn9l5L71zI",
    "type": "Post-Raw",
    "title": "POST-RAW | Ryan Nugent-Hopkins 12.30.26",
-   "published": "2026-12-30T18:00:00Z",
-   "publishedSource": "title",
+   "published": "2026-12-31T03:45:27Z",
+   "publishedSource": "rss",
    "thumbnail": "https://i.ytimg.com/vi/ynn9l5L71zI/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=ynn9l5L71zI",
    "embed": "https://www.youtube-nocookie.com/embed/ynn9l5L71zI",

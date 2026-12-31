@@ -1,14 +1,94 @@
 {
- "updated": "2026-12-31T07:19:03Z",
+ "updated": "2026-12-31T14:27:59Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (3)",
-  "Google News (95)"
+  "Google News (93)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Should the Edmonton Oilers Trade Jake Walman for Pavel Zacha?",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc2FnbnMtQ0VLQXFtME1LUnRDdFcxMF9TN2dlT1h1NlJyQUJHaHI1bnBwV1A0enBjaEJFR1NCM3FMX1hyR1BiWnJpS2Nqc0kycUhHeUdWb2pPLW53U0RrbGp0MXJwZVlQWlFmeXZ1bjBuMGoxQzFnSnpDeXd2a1J0THRJclRUWUp1NXl1N3M5a2k?oc=5",
+   "source": "Inside The Rink",
+   "published": "2026-12-31T14:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers’ 2027 New Year’s Resolutions",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oZVQ4b1Q5b1NPOHFaaGZRUTFVa0I4YW9FUGIzc2tnRjN5T1p6cTA4cnBtc3VTb2ZMNGIyVzU1bnFxa3l6cVc2TkVPdDZHN0dNdkpuX1lacUZfby0waE9MdzhkSUNwTlFuRUZJZy01UkNaamx0b2p3dG5kTko?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2026-12-31T13:35:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Why the Oilers Don't Need Matt Rempe | Edmonton's Third Line Is Coming Together",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPaV9ySktVY2JQc2sxMTVNdDgtTENRVWN5by01Q0JwbWJQSWxfU3llemZiaG93clFqWFFWN1NBM3VFb2dMc1BjLUg0UlBYMUh4bFpQYVBVR2lFa29GbndwbjJtZmxUQTBJN0s3WVROcDRUVEdSVE4teXlKTUVQODJtSGxKN3Z3WWIyV1l1OG12bUpUck5YOUpvdmhudDJIeHZnOXluSklIMzlLeU5TM1pKbHVpVjZqWUNYNnVYQW5lMTRVTXFNQ3dCRDlsbDhWSWlVLXpwajhyeHRrUEtONzJIOUhHQ3ZCaUlGV25sdXBUS2lpNlpCcVp4U0tFb3c0X2F1SGdiTzJNLWRUczhPOGNickVURQ?oc=5",
+   "source": "WWLTV.com",
+   "published": "2026-12-31T13:06:05Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Watch NHL Minis: Edmonton Oilers vs Boston Bruins",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZXd1TVVFNG1qWkZYbHRGazIxWWNDWFp2V2dBNmRSQXJrMXFsa0piRG4teEJyNWpwS3BlWXZhcFpXcVdVNFZCMmgxTkRHMU9XbnVvSnlsaFdqZmFUV3lObTdibHZlWV9NR2xpRDdFcVJHS0MzZzlHcHJPZno4RUZveFJBSnJ6QlhsbXBr?oc=5",
+   "source": "Disney+",
+   "published": "2026-12-31T12:51:53Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Why Colton Dach, Not Josh Brown, Is the Toughness the Edmonton Oilers Need",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONUpBODFOX25MWXRoeFBqaFlzSWtsdnFUcEZxZWR0dUs2QjJaRkNTVHoxejhWUXlUaURLa3BGOHliejNfWDhSMlBGUUVIQmxvZXl4c3c3dklGSFVmaUNHQ25YZ0xiWS1zRzl0VDVyZ0ZWX2pjUENVb1lHbkRDLUtaSHBVWWpaQmRuUmt5cThiWmFtZmxFNF9tS3FKMXFNZWVtSlFhUkFISEw0UWJ4a2wxV04xckprV29iTWhCaVd5dTZYOTlvbUpjQi1TblFTbWkzSXliSmR5R3NfbXVhZlY3ZG52WjZPeHh2OEZLV2k2SS1ZZl9BZTFib19oOExuVlUtSFhjYklNM1RzeFdHbGc?oc=5",
+   "source": "KVUE",
+   "published": "2026-12-31T12:50:37Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "A Kucherov trade could mean an Oilers fan favourite must go the other way",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT0V5dXk2UW5HM1g2ZEdKNDdxbjRqTE0xVktoOGFUNzN5X2RzT3pZVWxCNVZqOHQ3V0VreThaWHZud29wU2kxalRDVE0xQTI5cWtPcE0yMmh6cWQyUFZHekJMaVNQRGhSVVlaQXlOdFVOaHdIYnVBTmtOOUtvbElicEtZTGE0RnI0TWdRNF81SFNlT0NHb05fN2ZULWtSS0NyNTlsYnMzOW5ONGtySHc?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-31T12:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers vs. Bruins Game Recap, Matt Savoie Deserves Bigger Role & Latest News and Rumours",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxWG5sTWVvRk5wSXRPcGJUWUstTUE0TDhGZkVRX0lVQm1sUU1DVHJZdXV5M2ZZY0FWREIzelV2SlZTeWxpMElSVG5wbmU5SlpyYkY2RmlFMDAwdV9UNVNObVREZGtqU013QkcxdndZUmIxVlNYUXp2SHNfSEI?oc=5",
+   "source": "Substack",
+   "published": "2026-12-31T11:33:31Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Yesterday’s Scores, Oilers Add Bite, Canadiens’ Best Defensive Duo & Zach Benson Is Becoming a Superstar",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWTFrN0sybS1FMGdwaHVCRVRqZnFXOVV0WkRpYWhJZmhhQnB1TV9Rend2WXRLR0FHamNQYTBZN09heU1iNkV0ZFI4T3VDZm4yMG52RXlzNEtTUjFXelFUdDZZc1FtcVI5LURNX0hJSDN1MkU4TkdydXpjN2F4TE5SUWE3cmVxZw?oc=5",
+   "source": "Substack",
+   "published": "2026-12-31T11:30:50Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "SIMMONS: Connor McDavid is Postmedia's 2026 Male Athlete of the Year, and maybe hockey's best ever",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOVFkSXJweTJibjRFM3hpWlI4NVhlZ1UyNU9qdGJhbHlRb3RFeU5PU29tUGJqN3lPTmdjeGxCb3dqb3p2eDgwQldpN05xSkdLMHdPRUlOYl9OWkJzS042b0s0d2tHNzNjU2JGQjBIZm5VdnpIaUpXWG5kZU9tcnh0Q19nLWFXWEpiRTgtaUFEMk93YWlHTEdWdTdOWEdNZw?oc=5",
+   "source": "Toronto Sun",
+   "published": "2026-12-31T11:01:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Top 10 Oilers stories of 2026: #2 — Pickard’s agent says ‘not enough evidence’ Jarry or Ingram were better",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUjJSMU9FWm9DZ0JiVFVBbndtWU9EZVdfaVJiV2lhT0hzYm1ZbGVjS0pJczFrdmFmenc0UHNrNXlsekNZRnEzT2w0LVdkLUJicjlBX1M4SXNDbjFHZ2Y5T0xYMlNOcGhqTE1ucjZrc1d6ell1U0Ricy1INDNlT1VZY1RrcHFQRHBWY3VXZ2picTFBUG9OUEIyRWYyOA?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-31T11:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "McDavid pushes point streak to 18, Oilers defeat Bruins",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYVBMMklaM3JaVS1FdFp6VVVaSXRmRFd2c3FLOUZJanhmOW9Nb2pET3BfME8tbXdoUV9mVGc5V0lILWZBS3BCQWtnTjl6Tm04bEZUWURlWXRhUnhFVFJzT2NMdFZ5Ni16MFVmVi04cjNYRGlrUUZmd3lndVBBSzVlUGZta2tkMUpVbkE?oc=5",
@@ -58,7 +138,15 @@
    "via": "google"
   },
   {
-   "title": "QUICK RECAP: Oilers 4, Bruins 1",
+   "title": "Brazeau deflects Draisaitl’s shot to score first goal with Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWFpanNINmo5dHZkYllPNXdQYWpHNjFBdFYyWTRKTlFUQ082U0pYSl9UU3pfUEE3QzcxVnpPRU4xcnB3b2p3SzFPZ29jeW5fbEhDQ3hpaExCbjJnQ0VGTGFqTkhiWFJKUDg3QlEzZklQVEhrZXNhVUMzblEtdlgyVmlOT3NHRXZqWUhKcXMwRU1MT1JCaFhYYW40VFpqbk9RWkE?oc=5",
+   "source": "Sportsnet.ca",
+   "published": "2026-12-31T06:07:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "QUICK RECAP: Oilers 4, Bruins 1 | Edmonton Oilers",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Nckpwa0dDSGRqaS1mbFRoME9LUDBNVTQwMGVfR3NEZHRLZko2aUJWUWZyNVI0QWNyNFhYQ25RdEVkM2Y5VFZuVElILWU4em80bXp5d1BWYzlhaEM5U3c5Zkk3WUZCb0REbTFPV3AxWVhOYVUzbVFTVDN3?oc=5",
    "source": "NHL.com",
    "published": "2026-12-31T05:57:26Z",
@@ -66,68 +154,11 @@
    "via": "google"
   },
   {
-   "title": "Nikita Kucherov At $20 Million? Hard Pass For The Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzVodFhLLVBCdG82ZkNWV0VxT0RUSDhmdDdWVGJOMzV1d2FpSHctS29JR1AyZDB5N3BtamFoTWtteVp0amR1VWNBYzYxZjRHOXdiRTFVZ2F2eEZVU3hIa2djLXRJby05QTdBaWlLTmx0dGxYc19MUG42RHozTWJ6UkppWFIzZ0Ria3J2X0xXRmd2Nk9rU1h1Ykl3Q1BxZEFXSDYyNHpiY1ZTQzdHV0JzdnprVGFSLVFoQUx5eUVR?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-31T05:49:15Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Brazeau deflects Draisaitl’s shot to score first goal with Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWFpanNINmo5dHZkYllPNXdQYWpHNjFBdFYyWTRKTlFUQ082U0pYSl9UU3pfUEE3QzcxVnpPRU4xcnB3b2p3SzFPZ29jeW5fbEhDQ3hpaExCbjJnQ0VGTGFqTkhiWFJKUDg3QlEzZklQVEhrZXNhVUMzblEtdlgyVmlOT3NHRXZqWUhKcXMwRU1MT1JCaFhYYW40VFpqbk9RWkE?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-12-31T05:33:40Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Oilers grind down Bruins for seventh straight win in Boston",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY1VmSGFyRHZLZmgyaURtNUszZ3B3dWs0bWZZa3hUWGwxdTRWQXV2RzRiRWRUY1RRa0FiNVZWeElNd29xLXpUR0VZa0lnLWNuLWpsQkJMU1JDV2lLcUY3VFFYb3ZWMXBOVjB6MTA4OF9fcXhDNGJNeVFmU2FZVEt0VlRqUGlnOGVkZTQ2RjczTzB4THhoZU9yS2JOWDRRQQ?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-12-31T05:18:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers Hand Boston Bruins 4-1 Defeat As Connor McDavid Extends Incredible Point Streak",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUmZ4ZksxbVNoR1QyaE5fVzA2aFAzd0Yxb0paa0FZb2FWeXBHcmRlN0FhWUxCV1hRV210QUVIbGxWdi1jNU5UN2hYTTUwbEZtQ1VNcjZvLVNOR3g0Sm8tTzFtaXJHdnhzT2VLYUdZSHVyU2dTdk16UmVxSnhGNEpqVndiS2dWR1RUUmhoMmpGNEE4eHRTLXU1MHRqSzdjMXpyUkdOdUc5eWREUzhoaUphNl9SX2xjM040YnNmSndvazBSeWhhWUhod0tIazVINjRp?oc=5",
-   "source": "NDTV Sports",
-   "published": "2026-12-31T04:52:41Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Player grades: Levi, Bouchard lead way as Edmonton Oilers beat Boston Bruins",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUFZUSmpsODdhV3BrMXhnOUJqUWM1blp5aHNzMlhNVmo5bkR4dGVySGZzd0xEdFU0cXEwbmRwNkdZVjhJY01rcl9EdnlxMzdKZDFKU3NuNXB0ejlDc1lrYWVrQnpNWE13RWh4Q2trb2NTYkNFa1JST2JtZk1FMmJEM3dSNjN0MFJ3Wmo0eVhrbWVqSDljLXZpb2lqQS1JN1VQMExMbWZGd3AwUFhDWmZOc1p3U19lZ1VnZ0xSaDdMa1VZUHI4?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-31T04:47:42Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Bruins Fall 4-1 to Oilers, ‘Something We Can Build Off as a Group’",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUp3ZkJFNk1iRjZmbXp2VENXdV9icWhnZ1VaVEtmbTZGZ3J5TzlneVM2bjVHZFVoY0NvQVJFZk83LTVFbmQ0VzRKZkYzSmdJQVVCVC05WjNiZ0NqalFGMWYzbmlKLVAtSFJKODl6dVF4OXRjaXRBbUczTFlyV0x6NTNrVHF2U2JCRXJqcGQyekoyWUdieVRKWnY4TQ?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-31T04:40:20Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Answer Babcock's Challenge With 4-1 Rebound Win Over The Bruins",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdFJDVko1SE5DcU1PdkhYdURrN0d6QktZZ1BYUjFGbVRqdTIzcE5fVENLRHRXcldURUNMaVJ5TFpjUHNHOXRXa053em14akhYNmlVTjNoR0tyak9ScGVXajQ3MkRWeldWSHh1ZUg0d293cEk0SEUwS1p3MExwWC1aNjhhUkJHVEc4OHB5NkdzSXJHYVpucGh1Z3pEd0xOSGs5emozQjJfY0dlVnQxQjdJNF9ZV3NRMEs4TmJ0bWUwci1icklGRGc?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-31T04:39:10Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers shut down Boston Bruins with another display of defence and killer instinct",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWNsSFVuZVVjSzg3akF2VllpOXZrc0ltR1BZWEs1QWZlNWdzeXRIWlBCaUU0aURBSnAzRFo4MFhRRmQtWHF0RG5ZdG9UTG5oYTFOX180QURXU2ktRmV4MzNPc2xCMEtKR1JWcWhfajRkZUZDdXY3dUZfZmk0VG1qeA?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2026-12-31T04:28:04Z",
-   "snippet": "",
-   "via": "google"
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-grind-down-bruins-for-seventh-straight-win-in-boston/",
+   "source": "Sportsnet",
+   "published": "2026-12-31T05:16:34Z",
+   "snippet": "The Oilers found a fresh way to win, in a building where they almost never lose. On this night, special teams and goaltending led the way as Edmonton notched another victory in Boston."
   },
   {
    "title": "NHL Highlights: Oilers 4, Bruins 1",
@@ -137,28 +168,11 @@
    "snippet": "Evan Bouchard scored a goal and added an assist while Connor McDavid registered a pair of helpers in the Edmonton Oilers’ 4-1 win over the Boston Bruins."
   },
   {
-   "title": "Edmonton Oilers - Boston Bruins - Dec 30, 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jdHNpbVpSWGJaWml0Y3EzSVJIVnJuQ01BZTBmejlaOGlneWw5WTF2WVBtWnVtd3JSd1EyazYtdUdLLThPcGY3S1dRRUtpeG9TUlZ5UE51RnVWZFBzcnVfTkg1UmZueWlDcWdiQml1MjI?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-31T04:23:04Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "POST-RAW | Nugent-Hopkins 12.30.26",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXYyc0ZXcjVvelMyRTYxRTlFcldPOXdMX2w1R3JONHYzYnNOT05pcjgyVWU2WWE3X09ZNVVkNTU1WTg1ZWVQTTBsck5IS0M3RWgyVnhUeWlpY3hnbmxTb1BSY1g4YmxRZ2JSX3ZHZkplWmNHbWdEMWRyY3ZwYXB6Y0xDUDRKTHItbEtDYQ?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-31T04:13:04Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Brazeau, Bouchard score early power-play goals in the Oilers' 4-1 victory over the Bruins",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkhSd3p5ekRJWG5maUgxRmtnSlpoNy1YOUt0XzNWU05vTkhGbUpqYzhvdEVhdUNQaGx3OGRHSHBLT1p0akJZUk1Ec1lIM1pPZkl0RzR0cndQOFVzR1lJeGRLa1ZwbFg3T0YxRUVhSTBVWFFyLTViZWttcDZFb200ZW40WkxUM3lvVVNINy1lWWM2bENpRmdjUmRWMjA0MGhuTE4xSWZsWE1nazZBZHc?oc=5",
-   "source": "Stamford Advocate",
-   "published": "2026-12-31T04:08:10Z",
-   "snippet": "",
-   "via": "google"
+   "title": "QUICK RECAP: Oilers 4, Bruins 1 ",
+   "url": "https://www.nhl.com/oilers/news/live-updates-oilers-at-bruins-12-30-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-31T00:37:52.559Z",
+   "snippet": "BOSTON, MA – How ya Bruin? Justin Brazeau scored the game-winning goal and his first in Blue & Orange, while Devon Levi made 27 saves for the win and all three of Connor McDavid, Ryan…"
   },
   {
    "title": "World juniors roundup: Oilers prospect Berzkalns leads Latvia to quarterfinals",
@@ -211,8 +225,8 @@
   },
   {
    "title": "Ovechkin gets 1,700th career point in Capitals win against Oilers",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026-x7095",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026",
+   "source": "NHL.com",
    "published": "2026-12-29T04:23:00Z",
    "snippet": "WASHINGTON -- Alex Ovechkin picked up his 1,700th NHL point on Jakob Chychrun’s go-ahead goal early in the third period and the Washington Capitals defeated the Edmonton Oilers 4-2 at…"
   },
@@ -264,20 +278,6 @@
    "source": "NHL.com",
    "published": "2026-12-25T05:00:00Z",
    "snippet": "EDMONTON -- Connor McDavid has fond recollections of Christmas tournaments growing up, but the upcoming Ben's Cup holds special meaning to the Edmonton Oilers captain, as well as the city's…"
-  },
-  {
-   "title": "WORLD JUNIORS: Oilers prospects to watch at 2027 World Juniors",
-   "url": "https://www.nhl.com/oilers/news/world-juniors-oilers-prospects-to-watch-at-2027-world-juniors",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-22T20:37:16.006Z",
-   "snippet": "EDMONTON, AB – There will be no shortage of Edmonton Oilers prospects to keep an eye on at this year’s 2027 World Juniors, taking place Dec. 26-Jan. 5 at Rogers Place in Edmonton and…"
-  },
-  {
-   "title": "Vote in the Oilers for this year’s All-Star Game",
-   "url": "https://www.nhl.com/oilers/news/vote-in-the-oilers-for-this-year-s-nhl-all-star-game",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-22T18:52:44.33Z",
-   "snippet": "EDMONTON, AB – Now is the time to cast your vote to see the Edmonton Oilers well-represented at this season's NHL All-Star Game. Being held on Feb. 6 at UBS Arena on Long Island this…"
   }
  ]
 }
