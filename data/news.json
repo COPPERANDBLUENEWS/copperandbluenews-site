@@ -1,164 +1,41 @@
 {
- "updated": "2026-12-30T21:19:10Z",
+ "updated": "2026-12-31T00:00:18Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (2)",
-  "Google News (90)"
+  "Google News (0)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
-   "title": "What Does Josh Brown's Recall Mean For The Oilers' Defence?",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdTZCWEN2QkJnTXVvMGNibzF4WEc5V2NYNjdqbjdlRGZKNk43b1NDbG16bjJFQzQyTnFrVG1sQ0gtbnZqdERxblhGX3NtUG1SeGJHNERCbThCX21xck1qdDNGUlhEakE1Z0g3SmRscDk4NzY1WVVnOWhBQU50MTFTNWFZeUowZmpxa0htcVlTbGNLU1BNVUxIcl9ITk1PU2ZzaGtSNDNiTEZ0d0ZPc3BvUQ?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-30T21:04:18Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Former Oilers Co-Owner Bruce Saville's 17,500-Square-Foot",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVEphSVNOZXU4Q2VlRzYxWnN2bGM1SDVicTRSaC1WZ2FsREY1ZFhzQnhOck1MMEZqRWg4UEVDQ0NjVEFHT0ZoMVRkNDhLeEp5V2d6aTZ0VVRISDJxNmZWYlVtUHhqZExMcmtUQTV2NXlEcDNqUEFZVUx3enZEUUs1X0RfdXBFRHFGd1JIdWlBVFY3c3ppQy1XRDhIYkE3NEd4Rjlic0JYQVNvXzg5dWNKQTBhby1WamhDdHNOOWVfaERmbDdoajBRdHBXNXZHNURydlBON3JR?oc=5",
-   "source": "Culture Alberta",
-   "published": "2026-12-30T20:49:15Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Mike Babcock faces pushback over roster decision for the Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UTnlmclVKYWhiZ04wT3ByTGF6eTEyZFBTZkU1OTN5dXBoQ0s3NDFZRG1oaVpMU1pfX3hkS0xEMzJYTDZVWEcxWEVBaVdBQklWX1dDMkZ3WENmbnVxV1hVMw?oc=5",
-   "source": "Markerzone.com",
-   "published": "2026-12-30T20:49:13Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Matt Savoie Deserves a Bigger Role in the Oilers Lineup",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTjdPRjdYcVYtamcyTnFxSWdZYWNuLTdkeVJ0UDA2bVZCV1M1YjBrWXRaX1p4Z3RRMVlBdVRoT3p1elh5eGJzZTNjcFVEaEFFMzdDZ1NCaGNlSjFYR0dyX09seWtUOWxQb0NxMlF2LXhEMFZDTnVTbXNvUkNxSWVweTdiUXlFX2R5NkJwaVJ3?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-30T19:50:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "An Oilers fan's guide to the 2027 Winter Classic",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTE1hOHdHM1lPWVh6M1p0eXM5VjM1eGRCbjdRSUNzby1QNTNtNEpJeWNLWllKQVFFWUh5LVd0MmlydUhBdmNONkFHS213dElvak1fcXVMYWhaanIyNUNINTdBQmtTMmlaOTVHTmJrYXpSOW9xTjdjWjcyVDZhb1ljdW5pbVdTR0Y2cVY0Nw?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2026-12-30T19:48:07Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers make pair of roster moves ahead of Bruins clash",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEJodzRDM2lDVjJnX1Z2eWE4RWpNdEJoTG1YbzdNZFNfeUduY0tOWEpTWlNNbkhxdDd1dHZsR0RvYnV3dllRT1Excmt2REZjV2c1c0dLU1FyQk5XUGhFeENjVWQ1UFVhOG9mbmpHS3FtWE4wb0V1WW1sX0dORmNIdmpLU21pTFh4TmI0?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-30T19:47:01Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Add Toughness in Josh Brown, But Will It Actually Matter?",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdKaDZEdXdUdW5nbnAxZk9jc3g1TUNEdmk0MnRGWHBQdWhvMnlSRXpQS1l0dktfcEl2SWxtclM1Q193OEtKVUVQUVNOUzlYY2d6N3lVM2xXdlNzcXlVQm5UNThZWndhMkpLXzlDR0pvc0pyQmthU2haVW9XUFg3UWFzemZTLTF0U2JRMDNCWm0wemxzNE9oQnBoalgyWEpodFVOUHFHcmZIeTFPZE5Hc3Vnako5RTZ5ckRmdg?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-30T19:42:05Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers at Bruins Game Central: How to Watch, Lines, Injury Updates",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1lsWTZucXQzWkdjeHdVYklmOVh6QzNuUm5Yc0ZEbmpDT2NxUndUTEp3QTJQN3dXdVBvQ3NVc0RlejJiaWRuZXJ5dGlBX296WnpYMW1QeXV2UUl2Q0llemFMX0hXWHVzZUV4aWJpbXp3aU16VFJZNWc0S0xUNzVuRlpxc3RIamhBUmV3ZHhQZFladHU1djg5cw?oc=5",
-   "source": "Sports Illustrated",
-   "published": "2026-12-30T19:30:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers Trade Targets: Would Mike Babcock Approve This List?",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjlTeG53WDNoRDZmUG1Fa2FaZTFBek1SVHY5cmNMYUdacl84SkttTGUtWUNLcTBnVVZoR2ExYVZUWU5Yd1R1aGZ5V3RteWJqOGMycXFuTVNHSXFvQUNPRmtSNzVYcld1TmJpaXRwQW4xc0k5d2NXSmYwdUhoeUhTWGxNNHR6Z3pESFE1NXlqOFJXTTFjaXdSWQ?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-30T19:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "GDB 42.0: Oilers finally finding success in Boston (6:30 pm, Prime)",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMzBoSjBMZzVPWXJzaDRldTVGZHJUUXRDRGdNa3Q4NG5pcG5memRvSTd3N1QyZWdja29iWFFDczJUTVpYWjh3ZnVmQXREbS1UYnl3Z2c0ckRuTVplT1ZSY0RsM2hlYm1DRnFIdjhlOEloeEpZSHJ2empZalZQR3dpb2RHYTZKODc5aVE?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-30T19:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers Recall Josh Brown From Bakersfield, place Shakir Mukhamadullin on IR",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTDMtWU5hb3c2YVZ6cmxldXJFeU1peDQ1enMtRE5nckVQNDdKeVliMFZmZ1c1RmU1S1hiYUljMWtGQW1PbVBfbDM5UEJ1eklMblBoTktsVGtvanRSVGVJaXBRbXdmRkR3dUhxd2s1allYUWJCNXRsR1lDM3hkdzkxMTJiTG0tODFqaXZ3Sy1pNmJRb2NBcDZieTZIMklEVzlZc25COVNkempkSXhFVEhlakc1c2plU3ptQXBNd2lIanBUUHM?oc=5",
-   "source": "The Hockey News",
-   "published": "2026-12-30T18:55:58Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers’ Babcock pokes fun at defenceman Shea ahead of tilt in Boston",
-   "url": "https://www.sportsnet.ca/nhl/video/oilers-babcock-pokes-fun-at-defenceman-shea-ahead-of-tilt-in-boston/",
+   "title": "World juniors roundup: Oilers prospect Berzkalns leads Latvia to quarterfinals",
+   "url": "https://www.sportsnet.ca/world-juniors/article/world-juniors-roundup-oilers-prospect-berzkalns-leads-latvia-to-quarterfinals/",
    "source": "Sportsnet",
-   "published": "2026-12-30T18:44:09Z",
-   "snippet": "Edmonton Oilers head coach Mike Babcock discusses defenceman Ryan Shea being back in his hometown Boston and how important him and his partner Connor Murphy have been to the Oilers lately."
+   "published": "2026-12-30T21:58:30Z",
+   "snippet": "Latvia has avoided the relegation game at the world junior championship thanks in large part to an Edmonton Oilers draft pick."
   },
   {
    "title": "PROJECTED LINEUP: Oilers at Bruins",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzNWhLTExTd09kTEJTbmxUWDJQa05rVjAzdXhMQUg3bDE0ekRrWFdfZlhMWFR4WUhIcHBmT0x0bWdOVDNabWExam5IT0dSdTAzcm5TMjhwUmk0Ti1la3R1dWl4c3MxZFBoLU1LR3pzUklacjVFOGp2Z0l2M0hwYTg?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-30T18:24:20Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers’ McDavid suddenly in Rocket race as 2026 comes to a close",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUWRRbGI4RDVOdWkyS0ZVOElVMFhDR3pyZjY3V0lWOXFib2RCdEpHRUU1NXJqZVYzVXI4bkh4czJOQ0lxT0lJVlRaMTh5LTNNajlVclljN3VrejNHcWFpZ0Q5NGhXQl9lT1J6ZFdocW1mMFRNYWtmalJINEhxU1pPbGpHa3MxRFFXZ1ZTTmN6cHdHblpvbmo3dDFuZmt4SFo5Q2dn?oc=5",
-   "source": "TSN",
-   "published": "2026-12-30T18:12:10Z",
-   "snippet": "",
-   "via": "google"
+   "url": "https://www.nhl.com/oilers/news/projected-lineup-oilers-at-bruins-12-30-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-30T18:11:54.318Z",
+   "snippet": "BOSTON, MA – Goaltender Devon Levi is expected to be back between the pipes while defenceman Josh Brown will slot into a third-pairing role alongside Jake Walman for the Edmonton Oilers on…"
   },
   {
    "title": "Oilers at Bruins projected lineups",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORlE1RU5hSWZSSEVrQ21OcDk4M0Q1UXJlSFVSQmhIakxEMmpVbGFfZl9ETXpkenpSX29xQjlZOXI2bU9hdy1XYXNhMWNwbGFqNUpBbmJDXzRFWjA1dndmZ3B0ZDRJdTBBR2ZRbHZ4Wk9WQWVqT2NfRTJMbHppVEZ5Qk93d0s1N3AtaTdfTA?oc=5",
+   "url": "https://www.nhl.com/news/edmonton-oilers-boston-bruins-game-preview-december-30-2026",
    "source": "NHL.com",
-   "published": "2026-12-30T18:06:40Z",
-   "snippet": "",
-   "via": "google"
+   "published": "2026-12-30T18:00:00Z",
+   "snippet": "OILERS (28-9-4) at BRUINS (21-17-1) 7:30 p.m. ET; NESN, Prime Oilers projected lineup Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins -- Kasperi…"
   },
   {
-   "title": "Need to Know: Bruins vs. Oilers | Boston Bruins",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUlF5ZkxZUW9oYXRQT1RKZlc0MlV0ZVVKMlA1am5oTkRvSTJNOHNaSDN0ZlVfbGZ1R2YtUFc0bm9NanBGVjZIbnJ6WVgtWTROZUIySEV4cC1fSU9iQWNVZG9pODhWejlRSTgxQnhfeVJUYXdzU1E?oc=5",
-   "source": "NHL.com",
-   "published": "2026-12-30T17:35:48Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "How to watch Oilers vs. Bruins: TV channel and streaming options for December 30",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnpiVDB1WkFBQ3ZnN1UxWlZvRDlXRmJhbHhxMnJibDNYRFljWk5MTUFZYlFZQm1oOG9Kb0gtbm1vU2Zrd2hzSVNHMlhmZEJTOXcwbmxYMHM1LXFucDE4Rm9raG1kbVpqTnNsT0hmMGhpZS1mNjM5UW42TV85c0IwOUtFa01mT3FiaW1tcl8wOVh0S0VTZjBaQ3RnRjQ?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-30T16:47:23Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers Announce Significant Roster Decision After Loss to Capitals",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHloMlBvNG02bmNlcGczbk13X3J6RXJhMEhNdmczWTJDTlRhaFhtZlZQTDNOOVVyOFYtTVhFTWxOeHc0ZWV6N0RpSUJaRVc1MXRVWkY0dl9jYkFkVndQQjF4SG8xd180UlhtQkxmcW9tNUNzUTd6TUR6cmFwQ3hFWm5VVmNmQ25JV205OUctTUE2Q2poVG80bWR4R0U?oc=5",
-   "source": "Yahoo Sports",
-   "published": "2026-12-30T16:42:54Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers @ Boston Bruins: Live game updates, stats, play-by-play",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcVJfX1Y2VnQ4VWZ5dnh6WWhaUHR1SnZXSWJjbDdZU0xacnc0Slhqb2thd0lDelBzWnVzSy14SHQwM3hCdm04N2ZtX2FKYVRlR05GcWFNZEQtV1lQVXNIMXBmcHJNUnB0TXhDNm9GRXBueUlHLWh4MjhPZkpUMnFXbXdoOTRlaEFON3ZTWVFsdw?oc=5",
-   "source": "Yahoo",
-   "published": "2026-12-30T16:26:40Z",
-   "snippet": "",
-   "via": "google"
+   "title": "Oilers recall Josh Brown from AHL, place Shakir Mukhamadullin on IR",
+   "url": "https://www.sportsnet.ca/nhl/article/oilers-recall-josh-brown-from-ahl-place-shakir-mukhamadullin-on-ir/",
+   "source": "Sportsnet",
+   "published": "2026-12-30T16:08:40Z",
+   "snippet": "The Edmonton Oilers are calling up a defenceman to replace an injured one."
   },
   {
    "title": "RELEASE: Oilers place Shakir Mukhamadullin on IR; recall Josh Brown from Condors",
@@ -278,6 +155,34 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-21T03:13:00Z",
    "snippet": "EDMONTON, AB – Streakin' into the holiday season. Thanks to an exceptional 34-save performance from goalie Devon Levi, plus a goal & assist apiece from Connor McDavid and Leon Draisaitl,…"
+  },
+  {
+   "title": "Caulfield's Late Goal Not Enough as Ducks Fall to Oilers",
+   "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-december-20-2026-x7063",
+   "source": "NHL.com",
+   "published": "2026-12-21T03:06:00Z",
+   "snippet": "EDMONTON -- Connor McDavid had a goal and an assist to extend his point streak to 15 games, and the Edmonton Oilers held on for a 3-2 win against the Anaheim Ducks at Rogers Place on Sunday."
+  },
+  {
+   "title": "RELEASE: Oilers recall Matt Tomkins on emergency basis",
+   "url": "https://www.nhl.com/oilers/news/release-oilers-recall-matt-tomkins-on-an-emergency-basis",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-20T20:58:42.146Z",
+   "snippet": "EDMONTON, AB – The Edmonton Oilers have recalled goaltender Matt Tomkins from the AHL's Bakersfield Condors on an emergency basis, the team announced on Sunday. With goaltender Tristan…"
+  },
+  {
+   "title": "PROJECTED LINEUP: Oilers vs. Ducks",
+   "url": "https://www.nhl.com/oilers/news/projected-lineup-oilers-vs-ducks-12-20-26",
+   "source": "EdmontonOilers.com",
+   "published": "2026-12-20T17:47:02.65Z",
+   "snippet": "EDMONTON, AB – Goalie Devon Levi will be back between the pipes to make the start behind an unchanged lineup for Head Coach Mike Babcock on Sunday when the Edmonton Oilers host the Anaheim…"
+  },
+  {
+   "title": "Ducks at Oilers projected lineups",
+   "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026",
+   "source": "NHL.com",
+   "published": "2026-12-20T16:42:00Z",
+   "snippet": "DUCKS (17-17-3) at OILERS (26-8-4) 7 p.m. ET; SN, Prime Video, FOXLA+ Ducks projected lineup Anton Wahlberg -- Leo Carlsson -- Cutter Gauthier Alex Killorn -- Mikael Granlund -- Beckett…"
   }
  ]
 }
