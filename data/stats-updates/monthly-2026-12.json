@@ -1,0 +1,466 @@
+{
+  "id": "monthly-2026-12",
+  "kind": "monthly",
+  "label": "December 2026",
+  "start": "2026-12-01",
+  "end": "2026-12-31",
+  "title": "Oilers month in review",
+  "published": "2027-01-01",
+  "intro": "Edmonton went 11-2-0 in December, earning 22 of 26 points and outscoring opponents 42-25. They finished the month 1st in the Pacific at 29-9-4 (62 pts).",
+  "period": {
+    "gp": 13,
+    "w": 11,
+    "l": 2,
+    "otl": 0,
+    "pts": 22,
+    "pts_avail": 26,
+    "gf": 42,
+    "ga": 25
+  },
+  "season": {
+    "w": 29,
+    "l": 9,
+    "otl": 4,
+    "pts": 62,
+    "gp": 42,
+    "rank": 1,
+    "league_rank": 2,
+    "streak": "W1",
+    "pace": 121
+  },
+  "movement": {
+    "rank_start": 1,
+    "rank_end": 1,
+    "pts_start": 40,
+    "pts_end": 62,
+    "pace_start": 113,
+    "pace_end": 121,
+    "league_rank_start": 3,
+    "league_rank_end": 2
+  },
+  "results": [
+    {
+      "date": "Tue Dec 1",
+      "opponent": "Sabres",
+      "home": true,
+      "outcome": "W",
+      "score": "3-2 (SO)",
+      "gf": 3,
+      "ga": 2
+    },
+    {
+      "date": "Thu Dec 3",
+      "opponent": "Capitals",
+      "home": true,
+      "outcome": "W",
+      "score": "4-2",
+      "gf": 4,
+      "ga": 2
+    },
+    {
+      "date": "Sun Dec 6",
+      "opponent": "Blackhawks",
+      "home": false,
+      "outcome": "W",
+      "score": "4-2",
+      "gf": 4,
+      "ga": 2
+    },
+    {
+      "date": "Tue Dec 8",
+      "opponent": "Wild",
+      "home": false,
+      "outcome": "W",
+      "score": "5-1",
+      "gf": 5,
+      "ga": 1
+    },
+    {
+      "date": "Thu Dec 10",
+      "opponent": "Sabres",
+      "home": false,
+      "outcome": "W",
+      "score": "3-1",
+      "gf": 3,
+      "ga": 1
+    },
+    {
+      "date": "Sat Dec 12",
+      "opponent": "Senators",
+      "home": false,
+      "outcome": "W",
+      "score": "1-0 (OT)",
+      "gf": 1,
+      "ga": 0
+    },
+    {
+      "date": "Mon Dec 14",
+      "opponent": "Canadiens",
+      "home": false,
+      "outcome": "L",
+      "score": "1-4",
+      "gf": 1,
+      "ga": 4
+    },
+    {
+      "date": "Thu Dec 17",
+      "opponent": "Stars",
+      "home": true,
+      "outcome": "W",
+      "score": "5-1",
+      "gf": 5,
+      "ga": 1
+    },
+    {
+      "date": "Sat Dec 19",
+      "opponent": "Mammoth",
+      "home": true,
+      "outcome": "W",
+      "score": "3-2 (OT)",
+      "gf": 3,
+      "ga": 2
+    },
+    {
+      "date": "Sun Dec 20",
+      "opponent": "Ducks",
+      "home": true,
+      "outcome": "W",
+      "score": "3-2",
+      "gf": 3,
+      "ga": 2
+    },
+    {
+      "date": "Sun Dec 27",
+      "opponent": "Blue Jackets",
+      "home": false,
+      "outcome": "W",
+      "score": "4-3 (OT)",
+      "gf": 4,
+      "ga": 3
+    },
+    {
+      "date": "Mon Dec 28",
+      "opponent": "Capitals",
+      "home": false,
+      "outcome": "L",
+      "score": "2-4",
+      "gf": 2,
+      "ga": 4
+    },
+    {
+      "date": "Wed Dec 30",
+      "opponent": "Bruins",
+      "home": false,
+      "outcome": "W",
+      "score": "4-1",
+      "gf": 4,
+      "ga": 1
+    }
+  ],
+  "period_leaders": [
+    {
+      "name": "Connor McDavid",
+      "gp": 13,
+      "g": 12,
+      "a": 15,
+      "pts": 27
+    },
+    {
+      "name": "Leon Draisaitl",
+      "gp": 13,
+      "g": 7,
+      "a": 17,
+      "pts": 24
+    },
+    {
+      "name": "Evan Bouchard",
+      "gp": 13,
+      "g": 3,
+      "a": 13,
+      "pts": 16
+    },
+    {
+      "name": "Vasily Podkolzin",
+      "gp": 13,
+      "g": 6,
+      "a": 2,
+      "pts": 8
+    },
+    {
+      "name": "Ryan Nugent-Hopkins",
+      "gp": 13,
+      "g": 1,
+      "a": 5,
+      "pts": 6
+    }
+  ],
+  "period_goal_scorers": [
+    {
+      "name": "Connor McDavid",
+      "g": 12
+    },
+    {
+      "name": "Leon Draisaitl",
+      "g": 7
+    },
+    {
+      "name": "Vasily Podkolzin",
+      "g": 6
+    }
+  ],
+  "season_leaders": [
+    {
+      "name": "Connor McDavid",
+      "gp": 42,
+      "g": 28,
+      "a": 61,
+      "pts": 89
+    },
+    {
+      "name": "Leon Draisaitl",
+      "gp": 42,
+      "g": 32,
+      "a": 42,
+      "pts": 74
+    },
+    {
+      "name": "Evan Bouchard",
+      "gp": 42,
+      "g": 16,
+      "a": 45,
+      "pts": 61
+    },
+    {
+      "name": "Vasily Podkolzin",
+      "gp": 42,
+      "g": 20,
+      "a": 12,
+      "pts": 32
+    },
+    {
+      "name": "Kasperi Kapanen",
+      "gp": 42,
+      "g": 8,
+      "a": 11,
+      "pts": 19
+    }
+  ],
+  "goalies_period": [
+    {
+      "name": "Devon Levi",
+      "gp": 10,
+      "w": 9,
+      "l": 1,
+      "otl": 0,
+      "saves": 252,
+      "shots": 270,
+      "ga": 18,
+      "so": 1,
+      "svpct": 0.933,
+      "gaa": 1.78
+    },
+    {
+      "name": "Tristan Jarry",
+      "gp": 3,
+      "w": 2,
+      "l": 1,
+      "otl": 0,
+      "saves": 70,
+      "shots": 76,
+      "ga": 6,
+      "so": 0,
+      "svpct": 0.921,
+      "gaa": 2.02
+    }
+  ],
+  "goalies_season": [
+    {
+      "name": "Devon Levi",
+      "gp": 25,
+      "w": 20,
+      "l": 5,
+      "otl": 0,
+      "saves": 603,
+      "shots": 663,
+      "ga": 61,
+      "so": 2,
+      "svpct": 0.91,
+      "gaa": 2.43
+    },
+    {
+      "name": "Tristan Jarry",
+      "gp": 15,
+      "w": 8,
+      "l": 3,
+      "otl": 4,
+      "saves": 371,
+      "shots": 408,
+      "ga": 38,
+      "so": 2,
+      "svpct": 0.909,
+      "gaa": 2.5
+    }
+  ],
+  "next_games": [
+    {
+      "date": "Sat Jan 2",
+      "dow": "Sat",
+      "home": false,
+      "abbrev": "DET",
+      "opponent": "Red Wings",
+      "time": "1:30 PM PT"
+    },
+    {
+      "date": "Sun Jan 3",
+      "dow": "Sun",
+      "home": false,
+      "abbrev": "PIT",
+      "opponent": "Penguins",
+      "time": "1 PM PT"
+    },
+    {
+      "date": "Tue Jan 5",
+      "dow": "Tue",
+      "home": false,
+      "abbrev": "NSH",
+      "opponent": "Predators",
+      "time": "5:30 PM PT"
+    },
+    {
+      "date": "Thu Jan 7",
+      "dow": "Thu",
+      "home": true,
+      "abbrev": "FLA",
+      "opponent": "Panthers",
+      "time": "6 PM PT"
+    }
+  ],
+  "standings": [
+    {
+      "abbrev": "EDM",
+      "team": "Oilers",
+      "rank": 1,
+      "gp": 42,
+      "w": 29,
+      "l": 9,
+      "otl": 4,
+      "pts": 62,
+      "league_rank": 2,
+      "streak": "W1",
+      "us": true,
+      "pts_gained": 22,
+      "rank_start": 1
+    },
+    {
+      "abbrev": "VGK",
+      "team": "Golden Knights",
+      "rank": 2,
+      "gp": 42,
+      "w": 21,
+      "l": 10,
+      "otl": 11,
+      "pts": 53,
+      "league_rank": 7,
+      "streak": "L1",
+      "us": false,
+      "pts_gained": 16,
+      "rank_start": 2
+    },
+    {
+      "abbrev": "SJS",
+      "team": "Sharks",
+      "rank": 3,
+      "gp": 43,
+      "w": 21,
+      "l": 19,
+      "otl": 3,
+      "pts": 45,
+      "league_rank": 20,
+      "streak": "L1",
+      "us": false,
+      "pts_gained": 19,
+      "rank_start": 4
+    },
+    {
+      "abbrev": "ANA",
+      "team": "Ducks",
+      "rank": 4,
+      "gp": 41,
+      "w": 19,
+      "l": 19,
+      "otl": 3,
+      "pts": 41,
+      "league_rank": 22,
+      "streak": "L1",
+      "us": false,
+      "pts_gained": 16,
+      "rank_start": 5
+    },
+    {
+      "abbrev": "LAK",
+      "team": "Kings",
+      "rank": 5,
+      "gp": 38,
+      "w": 18,
+      "l": 17,
+      "otl": 3,
+      "pts": 39,
+      "league_rank": 24,
+      "streak": "W4",
+      "us": false,
+      "pts_gained": 17,
+      "rank_start": 7
+    },
+    {
+      "abbrev": "SEA",
+      "team": "Kraken",
+      "rank": 6,
+      "gp": 38,
+      "w": 16,
+      "l": 15,
+      "otl": 7,
+      "pts": 39,
+      "league_rank": 25,
+      "streak": "L1",
+      "us": false,
+      "pts_gained": 13,
+      "rank_start": 3
+    },
+    {
+      "abbrev": "CGY",
+      "team": "Flames",
+      "rank": 7,
+      "gp": 41,
+      "w": 17,
+      "l": 20,
+      "otl": 4,
+      "pts": 38,
+      "league_rank": 26,
+      "streak": "W3",
+      "us": false,
+      "pts_gained": 14,
+      "rank_start": 6
+    },
+    {
+      "abbrev": "VAN",
+      "team": "Canucks",
+      "rank": 8,
+      "gp": 42,
+      "w": 9,
+      "l": 31,
+      "otl": 2,
+      "pts": 20,
+      "league_rank": 32,
+      "streak": "W1",
+      "us": false,
+      "pts_gained": 6,
+      "rank_start": 8
+    }
+  ],
+  "push": {
+    "title": "December stats update",
+    "body": "Oilers December: 11-2-0, now 29-9-4, 1st in Pacific. McDavid led the month with 27 pts. 121-pt pace. Next: Sat @ DET 1:30 PM PT.",
+    "url": "/stats-updates/monthly-2026-12.html",
+    "id": "stats:monthly-2026-12"
+  }
+}

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28T17:02:20-07:00",
+  "updated": "2027-01-01T09:13:46-07:00",
   "items": [
+    {
+      "id": "monthly-2026-12",
+      "kind": "monthly",
+      "label": "December 2026",
+      "title": "Oilers month in review",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "published": "2027-01-01",
+      "record": "11-2-0",
+      "points": "22/26",
+      "gp": 13,
+      "season": "29-9-4",
+      "rank": 1,
+      "summary": "Oilers December: 11-2-0, now 29-9-4, 1st in Pacific. McDavid led the month with 27 pts. 121-pt pace. Next: Sat @ DET 1:30 PM PT.",
+      "url": "stats-updates/monthly-2026-12.html"
+    },
     {
       "id": "weekly-2026-12-27",
       "kind": "weekly",
