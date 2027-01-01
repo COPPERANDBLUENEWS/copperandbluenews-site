@@ -1,14 +1,46 @@
 {
- "updated": "2026-12-31T22:11:26Z",
+ "updated": "2027-01-01T03:13:38Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (0)",
-  "Google News (86)"
+  "Google News (88)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Great news for Edmonton Oilers for New Year: top rugged winger incoming, insider says",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemtQVlRRempqTGV6VE1ZT3JLeUJVclFkZEtHRk5FRG9HSV8tQTNHdVVZVGZITFozYXhTNDRwN3loRFZIRjVRVG02U2lpM0dwcWZhNDU2RFd6YjBib0NTeENPWDV4UldvRkYwbE9FdEJmNU41NVh5WDNkaG4yWk9Vemd5T0xLbm9CVi1US3E3dkt1b21rSjhBdXhIaXZEZXhyQVE?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2027-01-01T02:27:42Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "2026 has been surprisingly kind to the Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdHFEeWRVYmxZS2xRZDRrbEphMWlQSG9FZDM0RFU1M082M21CQ0JncGJqb0VHb2c3TUcxZFB1RVRXbTdVd3ctWUZvM3FMMTZJbjRZSEJHNlE5Qy1WTXBHRmxJNU5hRGxIMXgySWZpX1dnWWZBeHJhb21LazJVa1lCSWVoZXZYSWR5ZXItcWVLZVlPVGRh?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-31T23:48:47Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Yes, the Edmonton Oilers can make the money work for Nikita Kucherov",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkctblMyVnhPc1M2VjZFMDMyODJYY1BWeGpKYjEyWERVUVI0YUFacFJ3SUQyNnI0YUd2Z0F2ejd4QXliaC1pX1otTnh4cG5rdUc2LVN2NEU2bl8wU2V1V0RYM0xnUFFieFNfQy1DbXBYQWctdUJHQkpRU18xNnF5MFBQX0JVMGN5NndOVlJwS0VrVDA1WlphdFFFMkpGZkxOdEpfVUJ3?oc=5",
+   "source": "Oil On Whyte",
+   "published": "2026-12-31T23:29:25Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers on record-setting pace at midway point of the season",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRTMtbXR0dHd2YnFBbkRYUUdqb2MwUjM5TUJfRW9ON1hPTVRUZ2JtcVRzSjdtZTFTMzduUFJwZnRVRmZrbF9RUDR5Vnp1allfWUU2MFQxY0hoS1dKX0Zxb3g5TlhTLTBiZnY2cU5BZGRGelJnQW0zZHJvSTI2UnppelF0OVFUTDNBZTBnNXpwcw?oc=5",
+   "source": "Oilers Nation",
+   "published": "2026-12-31T22:38:00Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Edmonton Oilers reach the season midpoint on their best pace in 40 years",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qQUdNTjFpTUQyaHJoX3AwQ0UwUllqcVlpVWp1M0l6WVl3UVBGM3BFQ1F2UmMtUUVLazM2NURiUGtjajJfaTRGUHFia3pMTFhFeWJPTG4xdHB1NFBVSGI3Sw?oc=5",
@@ -30,14 +62,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbHBYUmVMR2pZRXFId29tcG51ZTR3WjV4SExIOUV2UmZ5aUJzSHBJRFB1ZG1iNlVTRThtZkR6TzdkZWxhcXJWeDFXQnFsNzc3YjM3OUtNZWJTaDRlZnE3Y2xkcDdaSm14UjlCS1ZHUldvT2tEc2tvbzBkZ1FvMmtUOURiN09xTVRKbTNlX1pZUllOSXJHbGh2a2dtLTNadlVBODZBR3VTVVp5U0VHTW1RcFpMOGpQeWQ5NnRz?oc=5",
    "source": "NHL.com",
    "published": "2026-12-31T19:28:21Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers on record-setting pace at midway point of the season",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRTMtbXR0dHd2YnFBbkRYUUdqb2MwUjM5TUJfRW9ON1hPTVRUZ2JtcVRzSjdtZTFTMzduUFJwZnRVRmZrbF9RUDR5Vnp1allfWUU2MFQxY0hoS1dKX0Zxb3g5TlhTLTBiZnY2cU5BZGRGelJnQW0zZHJvSTI2UnppelF0OVFUTDNBZTBnNXpwcw?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-31T19:28:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -106,6 +130,14 @@
    "via": "google"
   },
   {
+   "title": "Edmonton Oilers 2026-27 NHL Regular Season Skating Stats",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFN2RGUyM3BLajBleExKUXpBSDlTSlZlaEwzNEhraW85YWo0SXl4bFdrVTQtZjE1Y2dnOWU2TE5TNnFhWjNPMWR2dmxubjB0eG9qN3VhOTc1TVhfT2ZSVmFLLXpWS3kzOWhPRHhpWXpkQW1YX2czdy1Ea3FIdEwwWQ?oc=5",
+   "source": "ESPN",
+   "published": "2026-12-31T17:11:13Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Oilers Trade Pitch Lands $8.5 Million Maple Leafs Veteran",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWNPc3hwdEJLRkMzang1c1NHUTlHcm1WTU9XYUZsRllheGhWVTgwSk53LUJLSkJGd0VndGEzWGZZSW1ELUJUUmY5dGtGMUlqdFdVeVU1WVRnNHNZNnhWSGpVZy1jM1JXeTFPMll2U3piUFpObWYtYnEzRDk5ZlIwYWFaODdpQ0pTRHJhendWYkh1Zw?oc=5",
    "source": "Heavy.com",
@@ -118,38 +150,6 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zcG9YWVJORWVKSlBBNHU5WDZEN1NlVmRDMWhrZG52ekZxck4xSmt6QTFvMWZjSmdHSlhvSWl0VnRCNTZDVFJkMUMwd3VEZmhzYUlUMUZEaVY1bGNrNWVpVmtzaURTaUxJd1VNTzZB?oc=5",
    "source": "Daily Hive",
    "published": "2026-12-31T16:21:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers grind down Bruins for seventh straight win in Boston",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY1VmSGFyRHZLZmgyaURtNUszZ3B3dWs0bWZZa3hUWGwxdTRWQXV2RzRiRWRUY1RRa0FiNVZWeElNd29xLXpUR0VZa0lnLWNuLWpsQkJMU1JDV2lLcUY3VFFYb3ZWMXBOVjB6MTA4OF9fcXhDNGJNeVFmU2FZVEt0VlRqUGlnOGVkZTQ2RjczTzB4THhoZU9yS2JOWDRRQQ?oc=5",
-   "source": "Sportsnet.ca",
-   "published": "2026-12-31T16:17:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "3 Takeaways From Oilers’ 4-1 Victory Over the Bruins",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOE9MSnhWZnB2WV9BcWZMZURDYTNZMjlUMHpPaVc0OXdsS29QRDI4NXdlS0xKd0VUUTNMTEU3eXBMWmd0NU1xUHBDWXREa3g3djBLUFp1X0VJSTJsSEwwWjBfejd0VnFOUlpQMGUxOEp4MkJhamg0TFJzSE56aU12OURSWENKeDRQ?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-31T16:15:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Should the Edmonton Oilers Trade Jake Walman for Pavel Zacha?",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc2FnbnMtQ0VLQXFtME1LUnRDdFcxMF9TN2dlT1h1NlJyQUJHaHI1bnBwV1A0enBjaEJFR1NCM3FMX1hyR1BiWnJpS2Nqc0kycUhHeUdWb2pPLW53U0RrbGp0MXJwZVlQWlFmeXZ1bjBuMGoxQzFnSnpDeXd2a1J0THRJclRUWUp1NXl1N3M5a2k?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-31T14:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers’ 2027 New Year’s Resolutions",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oZVQ4b1Q5b1NPOHFaaGZRUTFVa0I4YW9FUGIzc2tnRjN5T1p6cTA4cnBtc3VTb2ZMNGIyVzU1bnFxa3l6cVc2TkVPdDZHN0dNdkpuX1lacUZfby0waE9MdzhkSUNwTlFuRUZJZy01UkNaamx0b2p3dG5kTko?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2026-12-31T13:35:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -211,8 +211,8 @@
   },
   {
    "title": "Ovechkin gets 1,700th career point in Capitals win against Oilers",
-   "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026-x7095",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-29T04:23:00Z",
    "snippet": "WASHINGTON -- Alex Ovechkin picked up his 1,700th NHL point on Jakob Chychrun’s go-ahead goal early in the third period and the Washington Capitals defeated the Edmonton Oilers 4-2 at…"
   },
