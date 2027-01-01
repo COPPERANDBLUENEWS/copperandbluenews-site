@@ -1,14 +1,126 @@
 {
- "updated": "2027-01-01T17:21:01Z",
+ "updated": "2027-01-01T20:28:32Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (0)",
-  "Google News (90)"
+  "Sportsnet (1)",
+  "Google News (86)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Oilers at Red Wings projected lineups",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZVJKLW9nUkhYMmZQUjMzeEs1ZnN4bU5EaW8wNkVKSlZENkZMVWtINzhDdGp6b0VVeU85dThGeTBVNmhSeGhpVnZlWDBJQ05Fb2ZuUjF2ZXgxUzFPdVJYbzNmeWItLUpSX1NOQ0ZFMnRPNEZ5TTQzMWs1dWhac2FLeUUyMnB4bHBqRHp3aEZvWQ?oc=5",
+   "source": "NHL.com",
+   "published": "2027-01-01T20:12:44Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "McDavid, Johnston, Celebrini named NHL’s stars of the month for December",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWGVWM255VjFOWjZ1UDZjOXpDbWtQbFB6dmJkNUZMLW5TVVhHVFhWdGtQNXRESHdxcDY0QzJvYmJQdjZkUU92bXh6c3J6eTU2dllBLXRyX0ZLUkNLYWt3VG1NRE01WXRaN1lkdWxiRVp5TnJwQ2M1d1ZsQ3IyY0o5VEN6bG93NWVkQW01QktMdnptdU5NbFcyZTZXQ05QWV80RzBMU0dLODY3dDRt?oc=5",
+   "source": "NanaimoNewsNOW",
+   "published": "2027-01-01T20:11:27Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers’ Potential Kucherov Addition Could Put McDavid’s Future at Risk",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUHBXQi1EOXBQdUthcTh0cVN2Y21Rb192cVVaS2lMQ3NiWTE0cHZHeVlJVjBCTDdfQ24yQ1FEME9BRU1oRHZVRDdOZEVneVFHRE5hM0RRYm5CVFFpVmtwbUMzRTF5dWR6d3ktMHVYVkhVRTFJa18zbkgzOTdiVk5ieU9YV0dzNzFRN2oyWHJsOFVJc1BhVjB0bnpLNE9nXzZfTk41Ql9VTlNRV1VaWm1TS0tWZC1NVDNGM2tRMWxCZlB1RXkyRHc?oc=5",
+   "source": "The Hockey News",
+   "published": "2027-01-01T20:08:29Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Potential Trade Targets for the Edmonton Oilers, and It’s on Quinn Hughes’ Time and Terms",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUXN4N1EyR3E0RWx5QTVLNFpCZ0lEeUdzT2pFMTM2dDZiWWxXSkpQM0c0MlZvaEt0dVl0bHRlNDUzSDk1b1BOaXBMRW1UV05NN0NDS21RWVdNdXlFenZRUHFTZ0poT055T083ZS1zMFJ1eWlwU3laUGVzTWxlZWdpMmYwOWh1MkRYTFRIV1NKSXVxRVNPNDZYQzdxdzZMSkd1SlRFd3k5Umx3YUZZV1VhUWg2UF83QnFfVWpoY1oxMnRlX1lqb3JCNzFiM1o5N0lFVnNLYWR6YzBiRkhY?oc=5",
+   "source": "Yardbarker",
+   "published": "2027-01-01T20:05:27Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "‘We don’t have it yet’: Babcock nails it on identity of 2026-27 Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNXJqaWZ4ekI5UTVrWHoxOGhrdUJXcDZkYzltZWNTUkpIYi03cGlrR3hkRHZMSUZpVXpLY3pZNTRDOU5SSVUwRDk1Y1hDZ3RTRlFaejNZUS1obzF0THJnMzVWcGYtSFFtOG8xUWRGTWlYWG1YYmhzUTFCUUtqbWhlbHZLUmJXejE2NHZXTjBuNGV5ZHNjS25xZHJtU0RnaENyRmRiNGlWNmtranRNYkRaalhQRGw2dkh4b2FGQg?oc=5",
+   "source": "Telegraph-Journal",
+   "published": "2027-01-01T20:00:52Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor McDavid leads NHL stars of the month",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbGNQcWN6bWhCUjBhazU4VXA4YXhCYlY3THhDMGpiVlJURzhnZTVaZTB3SG95STBzVHQ2X0xieFdJb1JkaTcwd1Z3djZiTTJGbEJTdTI5QUlMci1DR2l3SmJmbkFUZXB2VTJNVUJWVlAzM1NmczNfZEI3NjRHcWdISkYxemYtS2s?oc=5",
+   "source": "Global News",
+   "published": "2027-01-01T19:51:56Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "RELEASE: McDavid named NHL's First Star of the Month for December",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNjRZMENBemRuUkM0UzNocFUxeS1xT3d0XzVBcTVNX1N5Q0NsdHJWY1ZFNklWSEVyY0xGX2daTjlhRmZaNE5tSWRzTVJZWU93UmhvUVhQVHBXaXpTV19tamtvSGczN0ZSX0dkSmhKendJNzJrODloRGE2SHlsRExhZDZGUzl6Umw3REZhYlgxYm1MRWxuYVFKYnUwcnU?oc=5",
+   "source": "NHL.com",
+   "published": "2027-01-01T19:30:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers’ Mike Babcock shares honest assessment of Edmonton’s season at midseason mark",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc2tGTWpqMDRaUmh4MERyOXc5dEQ2bWRjT1ZzUDlSRDVINzhHUUd5emFvQ1JpZDlyUno3MzZjWDVEZjdqSWVHUFl4SWtDUEptVnp1RU9qSjRBSkZUV3ZZRUxySE12U05pNGNpSC12b3lWTFBBYmNSRHJoSjBQU0V2WnlWb0k5VjhqbUtPMVNHbXZ3SWdlNVE?oc=5",
+   "source": "The Big Lead",
+   "published": "2027-01-01T19:28:02Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor McDavid headlines NHL's three stars of December",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWUN1bVVOcVYzMEMzNkRtdy1Ta05qcGV5TlBhTktGY1UtaTRLaldoV0dVcFlTMVFhZV9xdkVNNllQNTVORnI2cVRJLXZWemFWdlViWlB2OFJLNlRyd2VDanRBQ091LWpPNk5QUEY3T21udFJValdESGwwZ3BFTXoxdGNLU1lQa2daczFTZlpjaDVLWWE0NHc?oc=5",
+   "source": "Sportsnet.ca",
+   "published": "2027-01-01T19:25:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Must-watch Edmonton Oilers games in January: Five key matchups to circle",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQzNDSmNkZHN6YkdqX09FZVl0QndWX1A2czZ6TVNWdVdHd05IcGhwei1JZmJiNWFUWlIyS3h6T0RfcC1wV01tVTlKMV9fTnNBbWpfU0NvWmdxTjRSNVh6dnE4dDdobXhNdDNBdm1saU5Dc1EwaGxkS0VYWmxHRlVnYkNZalBVS0ZlSndCeEpQT1Z6aWdVeXRV?oc=5",
+   "source": "Oilers Nation",
+   "published": "2027-01-01T19:15:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "McDavid leads 3 Stars of the Month for December",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUExxb09PT1FSb0hSall2bEp0T1RkekdOSUlVYTFPdHNMUWE4Qm4wNGI5Tl9qZE9ESlg1cnJFMkJYSndNYjlXbURoSmYzVTZGbDdNdHlzMnVHSGRQQmpCUzI2c01RdmJpdHdCSm53R2FYejVJOW5mTmhXVC0wMTZKSDZFZWNzeTRVRW5Da1dBanZwOXJQeEE?oc=5",
+   "source": "NHL.com",
+   "published": "2027-01-01T19:03:51Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers News & Rumours: Hyman’s Eventual Return, Potential Trade Deadline Plan & More",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORHpyNF9BMXAwQ0l1S3N4dHJlU3BHc2xEN1JKclBueURaM1RPWEF5YmFmeE1paVRWcE5CNXlkd1hOOFlxYVE0cnN1N1l5T0hKX2NuLWpCZzg3NVVJQkxhZk8yZHo5R2pIbjYxUVpITHZYUk1DWWU3X0pGRDZjN3BBNEhJRjFxMzdxckw3OERUaVl0SGI3R2puTHdVMmdISWFuRmptNWFXUmR4dGs?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2027-01-01T19:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "NHL Rumors: Red Wings Waive Gibson, Oilers and Kucherov, McDavid Linked to Lightning?",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeF9jYnRHVlVvdDBfRm1kbmdxV3otZjRtT3lCN2lJOGJnLWpya3o3SE1YM2c0b1N1cjROdzlSRy1VN29CbmdXLXJXSnVHZmlVcEs4R0l5ZlhiUkRQdkswYnA2SDRIanlSTHR0X1ZwZnVSNVRleEpjOXlONWR0czhqWTJYWTVPMmVXMGRDUnRCZVhDUzFsNTd2cEVJVDZLM1k?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2027-01-01T18:35:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Positive update emerges on Zach Hyman return to the Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IaDk3Mkhibkw1SktPem5SdEtjVXZCWnFNYzZPbDJ4R25lNG1GZ29VN3JWRlpGbGVZX3FaNWo3NWdIaVNFd0pkdS1pRkJCWVpGak9OMmdrZEkzU3JVS3lraw?oc=5",
+   "source": "Markerzone.com",
+   "published": "2027-01-01T18:06:15Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Oilers acquiring Nikita Kucherov is pipe-dream stuff",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXaUwyNUFxLS05UG15MWVWM2xQYV9xNEJJYkJvQU5LSW43TV9JcWE2OTVXNFF5SnFJLWxsV1A2WlMydGhIU2JDc1dfWGNQbWIyNGNJRWl2ZWJyMnI2UmtoRGhjLXdQZ1FQS3lPc3Y2Z3d2UTVoSXpxcW5Td1VGdw?oc=5",
@@ -42,118 +154,6 @@
    "via": "google"
   },
   {
-   "title": "NHL Rumor Roundup: Rumors Destinations for Nikita Kucherov, Oilers Could Shop For Roster Depth",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmVMajVPSEltMjVJbWl0ZWtfa3FPdzhuSjI0OTBDWVl5VzlrMld4c1JYOVZ3MTl2bERqVm5PZ0hIVHBySVlDdUE3YVVGaWZ5Q3lqS21pel9aMGhMMVZoZ21zV1YyS1VnYXUwR1dpbE9YMXhvNmpCTDR0aHNMWGItY2xBbGk2N2Y0ZEtTZXllNk5GRUhJZHV6ZWhkdnROLXhBZzVPek1LTzdiY1llUHNLcnJ1dXlxQ0JVM05sVDg0YVRNSVpUR01jYWMweS1zN2pz?oc=5",
-   "source": "The Hockey News",
-   "published": "2027-01-01T15:41:43Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers’ 3 Stars for December",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0V2tyX3hQSTFYZmp4QWhjTkw5dlliMFphWGNjYUVmRmNQQ1dXUFlKQzZMQlhyc3JHM3QtbUJFWWhUYmhqTEVFVWdTakNLdHlIY3JTczFMU1FFODR0NXJaWVNZaEdXZW1kRjFQbmNKYw?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2027-01-01T14:45:54Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Why The Edmonton Oilers Could Make A Stunning Move For Tampa Bay Lightning Superstar Nikita Kucherov",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd0IyZHVzUXkwcnhENVBFdHc2UmphX2lDbV9nYlJablM1Z1g4X0d3VGZZd09jSTFJM3d4Vno5M0JpZC1tUlY0aEMyRUtZckgzUFVBMmhjNjdaaDBVM0p1bGljUTd4dDJBUU9TeTV1bDIxUDdWSjc0WG9McVRYWUwzLXlieFU5N3hhb0RZTmwtOThyUE9OdlBsWl9NaHdOQW5FbGdWQ1hSRE9uQ3JnTG1SRXJqRDBPTDhBZ2p3SVZjZ0NFU0lOYjM3OHFkNzBwTUpwUGNIRVh2Yw?oc=5",
-   "source": "NDTV Sports",
-   "published": "2027-01-01T14:38:43Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "The top five Edmonton Oilers roster moves of 2026",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT1hWcUV6OFBySmxvbDZxV3pUZTRRM1V5ck9lc1NDaUxrQl9UTGNOcHdkUXBLZXVfOHZpRkFGMDlJYUNiaUxwcXVqVlIxcUFPN2xHWVZZNXAyVjYzdUo4VkdmRVNFR3E5WjM0NS04Ull1NVUxVXJ2ZkdzWHVHbmxLLTVsbFRXVElfYlE?oc=5",
-   "source": "The Oil Rig",
-   "published": "2027-01-01T14:35:46Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Why the Oilers Can't Pull Off a Nikita Kucherov Trade | What It Would Really Cost",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUUJ4R1ZSdS1yQXRkMFJhSDBmZDFqSldLMWR4THNpMmdmekswRG5SRnFtM2FpRlFpb3VYcjhBbFZ1cUc2RVRrTzR4WkhuZ0p1SlVuM0l6c1U1aVNEelZ4azBEczdQYU9hcm9tdWtCLXZYSVEwSkNDTjNCQlU2NlZ5Ul9heG02Z0ZtQlhqVFlQZnhEQUVFSUFCN2IyR1BhVzZsWTJibldNYW8yb3dZR21tTzFsdGFXVWZyWEoxSVRMOEZmNFkxM2staEMxMGx0ZWt5OGFGN3lMbHFySXJ2MURZRmU2MExUZWVxemI2S0hpMERUSjBLM3ZOejIzT21VRW1QWUJqUEdPX3hjMnE3cFVTMzNiMThiVGs?oc=5",
-   "source": "thv11.com",
-   "published": "2027-01-01T13:53:59Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Why is Edmonton Oilers head coach Mike Babcock fading winger Matt Savoie? - The Athletic",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON255U2ZDV2xYNzV0LVhyNmI3YktKNUhqazBoUWlkYVpuMjhoNV9GcFp1MEJfeWoxc2pBUEtNZk14eGQ3MnVYdmMtNEk2elM1d29Ray05akg1b1FERmRiRmhkNjdVSURTUzI4cExCNnRSelc5OHhoRlVrSWluT054NHAzQURScDc3enVGQVVJWW0tNVBDTDZ1RnFCLUI1THRmcDc1WA?oc=5",
-   "source": "The New York Times",
-   "published": "2027-01-01T12:07:38Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Top 10 Oilers stories of 2026: #1 – Stauffer predicts seven-year max extension for Connor McDavid",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUG91SmZvYnQyZEtSOXg4LVVFZHpXWHptWlRoeDhnRDBDQ1NLNS03TVB0YWYycm02RnBuem0zNFpvNjZ0bjNzekdNRmV5U0NVYVpYZ0s4LXpobDBQcGJqeDNHeDg3SjV3TXVINlEwQUItRzdlb092WkJQSERDdlZmbmZwbTk3UTRfbGtsNGp6c09BSEVuOGFKb0Q1RUVxeUo4ZjhJcWE1UXZ1Zw?oc=5",
-   "source": "Oilers Nation",
-   "published": "2027-01-01T12:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "According to a former NHL GM, the Oilers are just one piece away",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVpXSWw4cHpJbWZGWjdTRlRZMnBnV3lTSzY0TVpJOHJGemU4WUktUjBqS1Y1Z2FTTkZtVUFpVUlWbExyRVZhUVc2cWFIcm0zU2hNd2o5VkVpRXlYREk1eDJOenBHMmZrTnFVdVdzSWFYSDBheDZ3RVl5ZVVuMUZESlgxSU9pODFOZFJ6djUtX2UzTlhfWGVpZXNGZFRaMFBY?oc=5",
-   "source": "Oil On Whyte",
-   "published": "2027-01-01T12:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers’ Takeaways From Win vs. Bruins & Latest News and Rumours",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDhyMWFpT21KSTBJdWtRdDB4RUpmaElXRDN5bW1OUmFBNjhLMGxfRUF6QWJzb0ppUHNSR0pRYjRhaE1YRnJxYm5veDRGVUdfNDY1d0taclY4N0tFY3A4Nmo3SUdUXy1SU21YNWNVNmtic0RoeXdSSVFOdkVsNEpCMg?oc=5",
-   "source": "Substack",
-   "published": "2027-01-01T11:32:29Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers vs. Red Wings: Where to Watch, TV Channel and Time (Jan. 2)",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZi1KaFBiMlJSdEotNkQzMEk0ZnpwZ1R6YUVNcnVXbi1SRDJPalFCcU5CaE80c2pRbHJPclA0bGVQNmZXNThKSDNVbzJWeTdRTjVMOW1mOVk3bUdseVZPazJzZEpfYTN0TG1Qai1wWGprelFZSXg5dWhpalJfNE1EYnlmTThub2xuN0VUSTlqaUhDSU1BdTVZa2pYQS0?oc=5",
-   "source": "Fubo",
-   "published": "2027-01-01T10:18:17Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Red Wings and Oilers hit the ice for non-conference matchup",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDJGRFdWcGJHaW9lSE1XVFlkN2RuWjFKcFlhclRaSnJQSDY1N0h6bXJwMDBWYUlDWXRLZjNhbmFRSU8tTVJESkF5Q29iU252TnlPVEQ5Vi13V0N3R1F0TW4wajlLNjlqMmxPQkxUZjgtNm1OaDNGTEJibmFHaC1RdkZUelRLcHZyRmtyQW8tbmRxQVNmWEZQSVpqWGQ?oc=5",
-   "source": "Global News",
-   "published": "2027-01-01T09:12:34Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Watch Detroit Red Wings vs Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WRlF3ZTdiVHMxVkZLVkthTFBJMkU5dXhqeDZJSU4xWUFkdHNUTlFyYTczbmhqdWRsRTVmVXlHZHhvdTF6NTNsdlFRWFd4eEVUelNtSzZpUXhlUlpiMXFyX3VsdjVqZGdhUzJxWXdKTkl5OXBkUTRHVU1rT1c?oc=5",
-   "source": "Fubo",
-   "published": "2027-01-01T09:08:38Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers Headshots",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckdxNEJybGtSSERqcXJxdkVuZUhMMHozTnFGenlPdHl0MjRzb0xrenNEQ0ttd2VMOG56M0lWTlB0TGctdkhCU1NXdnk4M2lBWVBtaEV0QlZBVlVxb2lsZFFqQlVRVXF6U1NfYTYzTUJ3cS1yX0IwYnVjVHJGUm5oOEdnbzA3Tk14dlg1NmVmVjRheThPUnpEbEF1dEotSTVqZUd3NmM4YmRwNGZNOHE5M2ZCRGU3QUZ2?oc=5",
-   "source": "The Bakersfield Californian",
-   "published": "2027-01-01T09:04:24Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Why the Edmonton Oilers’ bottom six is lagging behind the rest of the NHL",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWnJzZkNYcDM1aldiU0VnWXJYVWlmYWYzQXpIckdXTWVReUVITXNJNl9BNEFJSkprRk4zZlRhb185UTFsUFNqU2RHY1FPb2wzQlFpSk1mUzhyRjI1SkNsVjhtUkRUSlpIa2x0Z005RUduTk52dFdHdkJRSGJCdTl4b0k1TzkwT2t0RW00eQ?oc=5",
-   "source": "Oilers Nation",
-   "published": "2027-01-01T07:14:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Gretzky, Bissonnette each would have loved to see 1980s Oilers play outdoors",
    "url": "https://www.nhl.com/news/wayne-gretzky-would-have-loved-to-see-1980s-edmonton-oilers-play-outdoors",
    "source": "NHL.com",
@@ -180,13 +180,6 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-30T18:11:54.318Z",
    "snippet": "BOSTON, MA – Goaltender Devon Levi is expected to be back between the pipes while defenceman Josh Brown will slot into a third-pairing role alongside Jake Walman for the Edmonton Oilers on…"
-  },
-  {
-   "title": "Oilers at Bruins projected lineups",
-   "url": "https://www.nhl.com/news/edmonton-oilers-boston-bruins-game-preview-december-30-2026",
-   "source": "NHL.com",
-   "published": "2026-12-30T18:00:00Z",
-   "snippet": "OILERS (28-9-4) at BRUINS (21-17-1) 7:30 p.m. ET; NESN, Prime Oilers projected lineup Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins -- Kasperi…"
   },
   {
    "title": "RELEASE: Oilers place Shakir Mukhamadullin on IR; recall Josh Brown from Condors",
@@ -218,8 +211,8 @@
   },
   {
    "title": "Ovechkin gets 1,700th career point in Capitals win against Oilers",
-   "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026",
-   "source": "NHL.com",
+   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026-x7095",
+   "source": "EdmontonOilers.com",
    "published": "2026-12-29T04:23:00Z",
    "snippet": "WASHINGTON -- Alex Ovechkin picked up his 1,700th NHL point on Jakob Chychrun’s go-ahead goal early in the third period and the Washington Capitals defeated the Edmonton Oilers 4-2 at…"
   },
@@ -250,6 +243,13 @@
    "source": "EdmontonOilers.com",
    "published": "2026-12-27T23:09:03.733Z",
    "snippet": "COLUMBUS, OH – The cannons fired back three times, but there wouldn't be a fourth instance after the Blue & Orange held their ground to come away with their fourth straight victory. Connor…"
+  },
+  {
+   "title": "Oiles at Blue Jackets projected lineups",
+   "url": "https://www.nhl.com/news/edmonton-oilers-columbus-blue-jackets-game-preview-december-27-2026",
+   "source": "NHL.com",
+   "published": "2026-12-27T14:16:00.703Z",
+   "snippet": "OILERS (27-8-4) at BLUE JACKETS (18-18-1) 6 p.m. ET; CBJHN, CBJNHL, SN Oilers projected lineup Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins --…"
   },
   {
    "title": "Best goals of 2026 shared by NHL.com writers",

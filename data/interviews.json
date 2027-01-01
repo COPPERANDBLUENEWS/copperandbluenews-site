@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:28:06Z",
+ "updated": "2027-01-01T20:28:33Z",
  "channels": [
   {
    "name": "Edmonton Oilers",
@@ -17,6 +17,30 @@
  ],
  "errors": [],
  "videos": [
+  {
+   "id": "OZW97BpvVW8",
+   "type": "Raw",
+   "title": "RAW | Devon Levi 01.01.27",
+   "published": "2027-01-01T18:32:57Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/OZW97BpvVW8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=OZW97BpvVW8",
+   "embed": "https://www.youtube-nocookie.com/embed/OZW97BpvVW8",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
+  {
+   "id": "7irPUfNMf_E",
+   "type": "Raw",
+   "title": "RAW | Mike Babcock 01.01.27",
+   "published": "2027-01-01T18:12:33Z",
+   "publishedSource": "rss",
+   "thumbnail": "https://i.ytimg.com/vi/7irPUfNMf_E/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=7irPUfNMf_E",
+   "embed": "https://www.youtube-nocookie.com/embed/7irPUfNMf_E",
+   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
+   "channel": "Edmonton Oilers"
+  },
   {
    "id": "RGArWv0wSN0",
    "type": "Post-Raw",
@@ -758,30 +782,6 @@
    "thumbnail": "https://i.ytimg.com/vi/C_bIMO5nfWQ/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=C_bIMO5nfWQ",
    "embed": "https://www.youtube-nocookie.com/embed/C_bIMO5nfWQ",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "RupjY18IeCk",
-   "type": "Pre-Raw",
-   "title": "PRE-RAW | Viljami Marjala 12.06.26",
-   "published": "2026-12-06T17:21:39Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/RupjY18IeCk/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=RupjY18IeCk",
-   "embed": "https://www.youtube-nocookie.com/embed/RupjY18IeCk",
-   "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
-   "channel": "Edmonton Oilers"
-  },
-  {
-   "id": "I8tDju64klQ",
-   "type": "Pre-Raw",
-   "title": "PRE-RAW | Connor Murphy 12.06.26",
-   "published": "2026-12-06T17:21:02Z",
-   "publishedSource": "rss",
-   "thumbnail": "https://i.ytimg.com/vi/I8tDju64klQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=I8tDju64klQ",
-   "embed": "https://www.youtube-nocookie.com/embed/I8tDju64klQ",
    "channelId": "UCyfbxrAcT9w7pHvDeYCtc0Q",
    "channel": "Edmonton Oilers"
   }
