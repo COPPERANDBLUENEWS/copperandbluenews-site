@@ -1,19 +1,51 @@
 {
- "updated": "2027-01-01T06:46:59Z",
+ "updated": "2027-01-01T11:49:35Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (0)",
-  "Google News (88)"
+  "Google News (87)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
+   "title": "Oilers’ Takeaways From Win vs. Bruins & Latest News and Rumours",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDhyMWFpT21KSTBJdWtRdDB4RUpmaElXRDN5bW1OUmFBNjhLMGxfRUF6QWJzb0ppUHNSR0pRYjRhaE1YRnJxYm5veDRGVUdfNDY1d0taclY4N0tFY3A4Nmo3SUdUXy1SU21YNWNVNmtic0RoeXdSSVFOdkVsNEpCMg?oc=5",
+   "source": "Substack",
+   "published": "2027-01-01T11:32:29Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Red Wings and Oilers hit the ice for non-conference matchup",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDJGRFdWcGJHaW9lSE1XVFlkN2RuWjFKcFlhclRaSnJQSDY1N0h6bXJwMDBWYUlDWXRLZjNhbmFRSU8tTVJESkF5Q29iU252TnlPVEQ5Vi13V0N3R1F0TW4wajlLNjlqMmxPQkxUZjgtNm1OaDNGTEJibmFHaC1RdkZUelRLcHZyRmtyQW8tbmRxQVNmWEZQSVpqWGQ?oc=5",
+   "source": "Global News",
+   "published": "2027-01-01T09:12:34Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Watch Detroit Red Wings vs Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mbUIwZ1lHNlpQYkpuMENabEVGcFZkSTZYb3hoS0F0Q0JpZ1FqS1ZPVmJHVTVlNnp3bE52YWRJT3pIM3B4NGxxODItOXM3dDdXV1MteERaaEI2RGxsY0JqRGo5Skh5eGhqOGdmNDZJUll0RGtfNkN6MlN2RmU?oc=5",
+   "source": "Fubo",
+   "published": "2027-01-01T09:08:36Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "Edmonton Oilers Headshots",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckdxNEJybGtSSERqcXJxdkVuZUhMMHozTnFGenlPdHl0MjRzb0xrenNEQ0ttd2VMOG56M0lWTlB0TGctdkhCU1NXdnk4M2lBWVBtaEV0QlZBVlVxb2lsZFFqQlVRVXF6U1NfYTYzTUJ3cS1yX0IwYnVjVHJGUm5oOEdnbzA3Tk14dlg1NmVmVjRheThPUnpEbEF1dEotSTVqZUd3NmM4YmRwNGZNOHE5M2ZCRGU3QUZ2?oc=5",
    "source": "The Bakersfield Californian",
-   "published": "2027-01-01T04:41:36Z",
+   "published": "2027-01-01T09:04:24Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Why the Edmonton Oilers’ bottom six is lagging behind the rest of the NHL",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWnJzZkNYcDM1aldiU0VnWXJYVWlmYWYzQXpIckdXTWVReUVITXNJNl9BNEFJSkprRk4zZlRhb185UTFsUFNqU2RHY1FPb2wzQlFpSk1mUzhyRjI1SkNsVjhtUkRUSlpIa2x0Z005RUduTk52dFdHdkJRSGJCdTl4b0k1TzkwT2t0RW00eQ?oc=5",
+   "source": "Oilers Nation",
+   "published": "2027-01-01T07:14:00Z",
    "snippet": "",
    "via": "google"
   },
@@ -82,14 +114,6 @@
    "via": "google"
   },
   {
-   "title": "Why the Edmonton Oilers’ bottom six is lagging behind the rest of the NHL",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWnJzZkNYcDM1aldiU0VnWXJYVWlmYWYzQXpIckdXTWVReUVITXNJNl9BNEFJSkprRk4zZlRhb185UTFsUFNqU2RHY1FPb2wzQlFpSk1mUzhyRjI1SkNsVjhtUkRUSlpIa2x0Z005RUduTk52dFdHdkJRSGJCdTl4b0k1TzkwT2t0RW00eQ?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-31T21:00:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Gretzky, Bissonnette each would have loved to see 1980s Oilers play outdoors",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTERBWUZHMzRpemIxWlZDNUtPS2RnQVhVRVlxdm1ackpJZDB0ZFdtWGh5cVUyQTNoWjdWemY3dXlQMTlqRUJreUlVX1VsZlZvY2RHMDF3SDBYcENnMHlwVFVXZnRJZG9oS0Nfc1Y5M1JjZldZRE1feWUwN01GRUNrX3FFSDRuRndhR2VReEtOeUNEOUJSbzk5cjBWRlVVTXc?oc=5",
    "source": "NHL.com",
@@ -114,22 +138,6 @@
    "via": "google"
   },
   {
-   "title": "BS-EDM-MCDAVID-How many points will he finish the year with",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbEJ6akd1Q1hFM1lickplOXZCeGFmUXIzTnFlUVBrS0htSzVlTlM4TWd1dnhERjRqSVpZYm9La056QnBENnJiZzQ4emcyQjJCYlAxTnZuSnpDaHVOWGV4emZ2eW9KbzNvWnNhR3Fod2RqSUFQME5tNUZsZ2FHWXhiOA?oc=5",
-   "source": "Yahoo",
-   "published": "2026-12-31T18:34:30Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers Prospect Caden Harvey Goal (14) | 2026 Windsor Spitfires vs Saginaw Spirit | Dec 30",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcXlzUVZwc2t1RXlEcmlmeExwYmRYMGNuN29WWXJMSVU3MEZMNFFvel9oMVFPNS1teG92bFRBbVhnbDJweXJGRHNNb0NDUTFJaG1kSnlhck9BWFJYMHlUQnFDVTlYT1JCeFVVX0xaR25YN0Z3VnRVT1k4aE9LWjY2OWdDUThDbHRWWDZfd3RnRlc0SmxCOC15aWhQX0ZMaExQSTNkcFB2QU5FZ1c0ajNTNGN1cjF2ZlUxTTJvQTQ2OU5YMnBRZzNjQ0FHcEkwZw?oc=5",
-   "source": "FloHockey",
-   "published": "2026-12-31T18:24:19Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Watch NHL Minis: Edmonton Oilers vs Boston Bruins",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDVFZUN4bmlWYnJaQlpaekY5UlBHM0ZBV1M1MXc2Q0I1Vy1NM2lILTZkc1Jid0ZocHVwSHZ6Nk1YSjAzVDlGT3ZIbXlIYlVrVkcwOTdneG5tWnNrSXBmRUd4TldvUi1xNEV1OXM3azFxWXR3TDBQVzB1OUk2anU3ekd4cnRuMXpuZHFF?oc=5",
    "source": "Disney+",
@@ -138,18 +146,10 @@
    "via": "google"
   },
   {
-   "title": "Edmonton Oilers All-Time Starting Six Without Gretzky, Messier or McDavid",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2hfaWptMVRQVEMtZWtTZy1BdV9xbGdKSGt0WFdqWDB4TEpUczk3U2NjdDh5bVBJYmluR19JU2VjTFJTa3JmVVN5M0JnNHFEcjk0bm5zN1FlX1oxNy1rQUZVUndYQzhFajJGTVVyYU9MNHNBS2h2akh2U3pwME85aHBrVUpqWjlxMDVWZlhCNEkwMzVnV29hazh4c2Zrd0Rq?oc=5",
-   "source": "Inside The Rink",
-   "published": "2026-12-31T18:10:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Evan Bouchard is ridiculous, Justin Brazeau’s first goal with the Oilers, and ON Everyday on Amazon Prime",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdG5SLVRNMlV2X0N4QUxNZFNxM252QjFFSU8wSTJTekZZSzk3aW9CRkRjdFktYVpiNXE5LWVfQWpvNWxtOE5MR3h5bzcyTHZvYTBiV01WRGVzYW9hSXFZblJ0MGRTdlI3MUltbExpaW9xX0xpN2ZMb2hMSEtyWEJNREhabG5fMzBWWWRQZEZsUXlPdEpKWWt2R0s0VTJFYjV0TEdMeGZyX1hrcWl3aGFxM0dUZ0c3WlBuZUYtTDVSYjJrUElmVndN?oc=5",
-   "source": "Oilers Nation",
-   "published": "2026-12-31T17:23:00Z",
+   "title": "Edmonton Oilers Prospect Caden Harvey Goal (14) | 2026 Windsor Spitfires vs Saginaw Spirit | Dec 30",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcXlzUVZwc2t1RXlEcmlmeExwYmRYMGNuN29WWXJMSVU3MEZMNFFvel9oMVFPNS1teG92bFRBbVhnbDJweXJGRHNNb0NDUTFJaG1kSnlhck9BWFJYMHlUQnFDVTlYT1JCeFVVX0xaR25YN0Z3VnRVT1k4aE9LWjY2OWdDUThDbHRWWDZfd3RnRlc0SmxCOC15aWhQX0ZMaExQSTNkcFB2QU5FZ1c0ajNTNGN1cjF2ZlUxTTJvQTQ2OU5YMnBRZzNjQ0FHcEkwZw?oc=5",
+   "source": "FloHockey",
+   "published": "2026-12-31T18:18:00Z",
    "snippet": "",
    "via": "google"
   },
