@@ -1,14 +1,30 @@
 {
- "updated": "2027-01-01T20:28:32Z",
+ "updated": "2027-01-01T21:39:57Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (1)",
-  "Google News (86)"
+  "Google News (85)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "‘We don’t have it yet’: Babcock nails the reality of 2026-27 Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGdUWTI1a0dVM3ZRREk4ZVVHVmhHdzF5ZFNnU3RfLVBQZGFlalZVMnNYYVRRRFhjMEpDS2ZMVzRUMF9NcjhhT2liRG9ocE52dkYwYWpqMmpBMTltWkZFV2E5bWZYbW9kYWZUb3h3TklNUGJGaklJLUdQTWdLNzFXaTQxd3pPbko3d0hyRUJLcjBlbDNxTm9uRlR2YkF4akNnN0RxbXpfaVZjUEE0alRn?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2027-01-01T20:59:18Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers injury update: Zach Hyman could skate with team again next week, return in February",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVpwOWZBUlRVVktldkJ1NGVYLWlsZjFxQXdrQnpad0gwZThmbjJyMUdPWDBPUlVlUjJLRjcwUGJUVEtHd0VDYkdOOC1NQ3llMmdhdjVxNWlpZjhQZWpCOVgyMW9yTDBXbjJXcnVFaTBPTUJBNkpTQXdQV2cxVHF6Q0huLUVBN1MwaGl1NTlYRQ?oc=5",
+   "source": "Oilers Nation",
+   "published": "2027-01-01T20:35:00Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Oilers at Red Wings projected lineups",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZVJKLW9nUkhYMmZQUjMzeEs1ZnN4bU5EaW8wNkVKSlZENkZMVWtINzhDdGp6b0VVeU85dThGeTBVNmhSeGhpVnZlWDBJQ05Fb2ZuUjF2ZXgxUzFPdVJYbzNmeWItLUpSX1NOQ0ZFMnRPNEZ5TTQzMWs1dWhac2FLeUUyMnB4bHBqRHp3aEZvWQ?oc=5",
@@ -42,14 +58,6 @@
    "via": "google"
   },
   {
-   "title": "‘We don’t have it yet’: Babcock nails it on identity of 2026-27 Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNXJqaWZ4ekI5UTVrWHoxOGhrdUJXcDZkYzltZWNTUkpIYi03cGlrR3hkRHZMSUZpVXpLY3pZNTRDOU5SSVUwRDk1Y1hDZ3RTRlFaejNZUS1obzF0THJnMzVWcGYtSFFtOG8xUWRGTWlYWG1YYmhzUTFCUUtqbWhlbHZLUmJXejE2NHZXTjBuNGV5ZHNjS25xZHJtU0RnaENyRmRiNGlWNmtranRNYkRaalhQRGw2dkh4b2FGQg?oc=5",
-   "source": "Telegraph-Journal",
-   "published": "2027-01-01T20:00:52Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Connor McDavid leads NHL stars of the month",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbGNQcWN6bWhCUjBhazU4VXA4YXhCYlY3THhDMGpiVlJURzhnZTVaZTB3SG95STBzVHQ2X0xieFdJb1JkaTcwd1Z3djZiTTJGbEJTdTI5QUlMci1DR2l3SmJmbkFUZXB2VTJNVUJWVlAzM1NmczNfZEI3NjRHcWdISkYxemYtS2s?oc=5",
    "source": "Global News",
@@ -58,10 +66,10 @@
    "via": "google"
   },
   {
-   "title": "RELEASE: McDavid named NHL's First Star of the Month for December",
+   "title": "RELEASE: McDavid named NHL's First Star of the Month for December | Edmonton Oilers",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNjRZMENBemRuUkM0UzNocFUxeS1xT3d0XzVBcTVNX1N5Q0NsdHJWY1ZFNklWSEVyY0xGX2daTjlhRmZaNE5tSWRzTVJZWU93UmhvUVhQVHBXaXpTV19tamtvSGczN0ZSX0dkSmhKendJNzJrODloRGE2SHlsRExhZDZGUzl6Umw3REZhYlgxYm1MRWxuYVFKYnUwcnU?oc=5",
    "source": "NHL.com",
-   "published": "2027-01-01T19:30:00Z",
+   "published": "2027-01-01T19:34:10Z",
    "snippet": "",
    "via": "google"
   },
@@ -78,6 +86,14 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWUN1bVVOcVYzMEMzNkRtdy1Ta05qcGV5TlBhTktGY1UtaTRLaldoV0dVcFlTMVFhZV9xdkVNNllQNTVORnI2cVRJLXZWemFWdlViWlB2OFJLNlRyd2VDanRBQ091LWpPNk5QUEY3T21udFJValdESGwwZ3BFTXoxdGNLU1lQa2daczFTZlpjaDVLWWE0NHc?oc=5",
    "source": "Sportsnet.ca",
    "published": "2027-01-01T19:25:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers’ Connor McDavid leads NHL’s Three Stars for December",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdDd6dzlRWTBaR2ZseE01c2FFYXdtbERVZWhOaHNtU2YtTHdZZnN6MERlMGhMQ2xNbndnNXlORUtIWHByUzd0UVRnZ05BM3lZMkNCeUpZRzVpZlRIY3JWTlRiQWNNTWNTenJJM1dyQ1BOQUdrTkNsNzdhU3ZwWWI4T1c4UXZLUG55WlhlQmtpczRXQjlBQTdKWQ?oc=5",
+   "source": "Hockey.com",
+   "published": "2027-01-01T19:24:08Z",
    "snippet": "",
    "via": "google"
   },
@@ -106,18 +122,18 @@
    "via": "google"
   },
   {
-   "title": "NHL Rumors: Red Wings Waive Gibson, Oilers and Kucherov, McDavid Linked to Lightning?",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeF9jYnRHVlVvdDBfRm1kbmdxV3otZjRtT3lCN2lJOGJnLWpya3o3SE1YM2c0b1N1cjROdzlSRy1VN29CbmdXLXJXSnVHZmlVcEs4R0l5ZlhiUkRQdkswYnA2SDRIanlSTHR0X1ZwZnVSNVRleEpjOXlONWR0czhqWTJYWTVPMmVXMGRDUnRCZVhDUzFsNTd2cEVJVDZLM1k?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2027-01-01T18:35:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
    "title": "Positive update emerges on Zach Hyman return to the Edmonton Oilers",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IaDk3Mkhibkw1SktPem5SdEtjVXZCWnFNYzZPbDJ4R25lNG1GZ29VN3JWRlpGbGVZX3FaNWo3NWdIaVNFd0pkdS1pRkJCWVpGak9OMmdrZEkzU3JVS3lraw?oc=5",
    "source": "Markerzone.com",
    "published": "2027-01-01T18:06:15Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers’ 3 Stars for December",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0V2tyX3hQSTFYZmp4QWhjTkw5dlliMFphWGNjYUVmRmNQQ1dXUFlKQzZMQlhyc3JHM3QtbUJFWWhUYmhqTEVFVWdTakNLdHlIY3JTczFMU1FFODR0NXJaWVNZaEdXZW1kRjFQbmNKYw?oc=5",
+   "source": "The Hockey Writers",
+   "published": "2027-01-01T17:50:17Z",
    "snippet": "",
    "via": "google"
   },
@@ -134,22 +150,6 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnlPT2JHREJucGVZTi1sZ2NXdGNua3NTajFVZzQ2Zi1tQWxzRjVkcktZTzEtOGNEVHduVnI0TXVOWGpGNmpYLUIxQ2N4Zndja2VubXVCMTUzTnR1U3Itd3R2SGxpTGMxeTAxYVhNdFJUT2Rua1pjRlNvbmFwcXVFSWFzQjZWTi1LOEVLVjg3V2gwdFRSWnA5amNRZWI?oc=5",
    "source": "Dallas Hoops Journal",
    "published": "2027-01-01T16:46:47Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Edmonton Oilers’ 2026-27 Midseason Awards",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZZV85d0ZpWXl2WHk5M3ZXdVZadkNiZ2o5MGRVakJXYkF3ZmZMVzYxaTc5b21jSkRsSnEzaEVCdE9VajN6RmpEYVhmUkc5cENUdHdJN2hWMUN6YW96WW5ZQVpUV3BPbHNyMTYxTWY5aWpvd2NfMlJ2YUFn?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2027-01-01T16:35:00Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Which G.O.A.T. level milestones are within reach for Oilers’ Connor McDavid?",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQN2JBLVdUeWNaTS1jUnZYUFFkWVpka3BRRkMtOVBDWjJGemFHaUFfS2t6R3JQZFZia1c3MGRIWEJOOHNtZ0RUNmcwX1F2Tks0ZXE0YTF1YlQwWDJ6Y3Rnby1lU3lHcnZnODdIYjhYLUlDbHdDR3BUSDNaRGVSOTFMYXRrS0ZFVy1mSmJCR3kwZlAzZ1pGNjdQNWsyd2M4SGY0LW5LbVFhUXctaWd1NEpUejB4MFp5YUJaZmI0UUx1Q0MycGVVQjhjX1RPaThSZFhPMjMxTkdLY21fMjktTVdWMW5IeFJyWVNhZUZSSTR0NE4yUUk?oc=5",
-   "source": "Daily Faceoff",
-   "published": "2027-01-01T16:00:00Z",
    "snippet": "",
    "via": "google"
   },
