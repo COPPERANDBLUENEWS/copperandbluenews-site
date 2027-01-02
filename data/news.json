@@ -1,14 +1,22 @@
 {
- "updated": "2027-01-01T23:32:57Z",
+ "updated": "2027-01-02T01:38:40Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
   "Sportsnet (1)",
-  "Google News (86)"
+  "Google News (87)"
  ],
  "errors": [
   "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
+  {
+   "title": "Is Matt Savoie Running Out Of Runway As Part Of Babock's Oilers?",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZm16WmgwdW9vY0loN2NyMDlYdk11SzNrRkgyN0EwajRValY0QlNyb1k1WVd1U3lic21Kb1FSOXNQYlNMZTlMbFNsWkY1bDZ0a1hxbkxnVkJ3alB0SS1UNnBMbEZtV0RXNzhodUJrU0E3OVhJN0J1eEVxNFRIYW4yVm55dERySzhvYktTZGdkZF9PUkVENUlQV0ZzYlFKTTZNVzdYcDVNY0g0SDM4U3h1NG40Zkg4ZVNsc1E?oc=5",
+   "source": "The Hockey News",
+   "published": "2027-01-02T00:59:52Z",
+   "snippet": "",
+   "via": "google"
+  },
   {
    "title": "Devon Levi breaks his silence on his breakout run with the Edmonton Oilers",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1VHdOYi14cmV5VnhtMGFWcnlnb1BFMkQ4MkFDTHJMMXVRTmsxN3pTdmJ1XzVrYTYwU1kyQS1TcThabGlFS0N6NjBwSGdDN2ZtRGctb0dnRTNnUVo0VHk2VA?oc=5",
@@ -98,18 +106,18 @@
    "via": "google"
   },
   {
-   "title": "Great news for Edmonton Oilers for New Year: top rugged winger incoming, insider says",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemtQVlRRempqTGV6VE1ZT3JLeUJVclFkZEtHRk5FRG9HSV8tQTNHdVVZVGZITFozYXhTNDRwN3loRFZIRjVRVG02U2lpM0dwcWZhNDU2RFd6YjBib0NTeENPWDV4UldvRkYwbE9FdEJmNU41NVh5WDNkaG4yWk9Vemd5T0xLbm9CVi1US3E3dkt1b21rSjhBdXhIaXZEZXhyQVE?oc=5",
-   "source": "Edmonton Journal",
-   "published": "2027-01-01T19:37:06Z",
+   "title": "RELEASE: McDavid named NHL's First Star of the Month for December | Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNjRZMENBemRuUkM0UzNocFUxeS1xT3d0XzVBcTVNX1N5Q0NsdHJWY1ZFNklWSEVyY0xGX2daTjlhRmZaNE5tSWRzTVJZWU93UmhvUVhQVHBXaXpTV19tamtvSGczN0ZSX0dkSmhKendJNzJrODloRGE2SHlsRExhZDZGUzl6Umw3REZhYlgxYm1MRWxuYVFKYnUwcnU?oc=5",
+   "source": "NHL.com",
+   "published": "2027-01-01T19:48:58Z",
    "snippet": "",
    "via": "google"
   },
   {
-   "title": "RELEASE: McDavid named NHL's First Star of the Month for December | Edmonton Oilers",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNjRZMENBemRuUkM0UzNocFUxeS1xT3d0XzVBcTVNX1N5Q0NsdHJWY1ZFNklWSEVyY0xGX2daTjlhRmZaNE5tSWRzTVJZWU93UmhvUVhQVHBXaXpTV19tamtvSGczN0ZSX0dkSmhKendJNzJrODloRGE2SHlsRExhZDZGUzl6Umw3REZhYlgxYm1MRWxuYVFKYnUwcnU?oc=5",
-   "source": "NHL.com",
-   "published": "2027-01-01T19:34:10Z",
+   "title": "Great news for Edmonton Oilers for New Year: top rugged winger incoming, insider says",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemtQVlRRempqTGV6VE1ZT3JLeUJVclFkZEtHRk5FRG9HSV8tQTNHdVVZVGZITFozYXhTNDRwN3loRFZIRjVRVG02U2lpM0dwcWZhNDU2RFd6YjBib0NTeENPWDV4UldvRkYwbE9FdEJmNU41NVh5WDNkaG4yWk9Vemd5T0xLbm9CVi1US3E3dkt1b21rSjhBdXhIaXZEZXhyQVE?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2027-01-01T19:37:06Z",
    "snippet": "",
    "via": "google"
   },
@@ -142,14 +150,6 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUExxb09PT1FSb0hSall2bEp0T1RkekdOSUlVYTFPdHNMUWE4Qm4wNGI5Tl9qZE9ESlg1cnJFMkJYSndNYjlXbURoSmYzVTZGbDdNdHlzMnVHSGRQQmpCUzI2c01RdmJpdHdCSm53R2FYejVJOW5mTmhXVC0wMTZKSDZFZWNzeTRVRW5Da1dBanZwOXJQeEE?oc=5",
    "source": "NHL.com",
    "published": "2027-01-01T19:03:51Z",
-   "snippet": "",
-   "via": "google"
-  },
-  {
-   "title": "Oilers News & Rumours: Hyman’s Eventual Return, Potential Trade Deadline Plan & More",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORHpyNF9BMXAwQ0l1S3N4dHJlU3BHc2xEN1JKclBueURaM1RPWEF5YmFmeE1paVRWcE5CNXlkd1hOOFlxYVE0cnN1N1l5T0hKX2NuLWpCZzg3NVVJQkxhZk8yZHo5R2pIbjYxUVpITHZYUk1DWWU3X0pGRDZjN3BBNEhJRjFxMzdxckw3OERUaVl0SGI3R2puTHdVMmdISWFuRmptNWFXUmR4dGs?oc=5",
-   "source": "The Hockey Writers",
-   "published": "2027-01-01T19:00:00Z",
    "snippet": "",
    "via": "google"
   },
