@@ -1,27 +1,157 @@
 {
- "updated": "2027-01-02T06:01:57Z",
+ "updated": "2027-01-02T08:29:53Z",
  "sources": [
   "NHL.com / EdmontonOilers.com (30)",
-  "Sportsnet (0)"
+  "Sportsnet (0)",
+  "Google News (87)"
  ],
  "errors": [
-  "Edmonton Journal: syntax error: line 1, column 0",
-  "Google News: HTTP Error 429: Too Many Requests"
+  "Edmonton Journal: syntax error: line 1, column 0"
  ],
  "items": [
   {
+   "title": "Islanders vs. Oilers: Start Time, TV & Preview, Jan. 9, 2027",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVVIdzlRVkhGX05oSzZ0c01OdzdMRVVXcmlmSkxMQWg5V3phc1FRLXFxR1lIUUFRU2xUU01ESWNlSUl0Yjg2WTZ5WEZGNWdVektPNDdHYmFuNEFQdjJheGtzYkd0OFV5TG9mamJxZjFmZ3ZuZ2x6b2lCZVdrS1g1SGhXRjdGalJHMWt6MA?oc=5",
+   "source": "Inside The Rink",
+   "published": "2027-01-02T06:37:59Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers vs. Penguins (3 Jan, 2027) Live Score",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uSTdwVW9XbWwxTTRtdGh6b0g5N2VaTXpiZjYxVjFXQWlGTE1XSXp1MWtmQ3Z6Mi1kY2d0dHl6cTM0QUdHTlVRREFqRmNMb2lHZU9BRzJYZDIyTzJOMnJxU2x6N3hOUEE3SWh5NmFHWFlYQWtPeGc?oc=5",
+   "source": "ESPN",
+   "published": "2027-01-02T06:20:56Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Detroit Red Wings vs Edmonton Oilers Prediction for 1/2/2027 - NHL Betting Tips & Pick",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU0FHY251VWVFbm9pSUE0ZlhZNDJJS3c0cEhXYUd2VHRvTEN4NlNPMU03TFdOeFdaTk9kS2paenNEMWpfeTEyMHhQZTRPV09hY0Fpcjg1emtoYVJBOUdwc2tRRlY1UHp0WVFUakZUT2ZjRm1SWklOUmN1cTZsMVFPWVdVcDdId2hiU1laVXpjRktUbjlYc3BkV0lPVmhMSi1xMWVzUjBJN29MTzJsM0dv?oc=5",
+   "source": "knup.com",
+   "published": "2027-01-02T05:45:10Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers Looking To Open 2027 With A Win Against Red Wings",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUNnVDh2YzA4emstNFp4TGZ3YkllMkdxTFQ2OXdhV2l1Qy1mQ29tV2VPbUVzaTl0X0NpV0hZdDYyR2NodFRMRjRzbWR3dGRXdXl5ZHVZSlhtY0pfMUVXeVQ2YmV6YTVOQ0tZUEN5WGFId0p2SzhEeDFqSFh4MU53eTFjVERFLTVKYmcwTVotdUk1RmN1TUhiUjV1eXZWdGdJSEVCaG51STlaLXI3SGx0WDM3NkM?oc=5",
+   "source": "The Hockey News",
+   "published": "2027-01-02T04:10:13Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers Rumors: Zach Hyman Return Nears as Deadline Plan Forms",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWEs1NXRhRW4yMjFjc0VhdWNkN2lhbGJFR213UWxmbkg0VENHSDVNQ3d4NnNWSTBSQXlHSEpLckhPREZ0NjFuYV9XY2x2T09Cb2ZvNDU3S1EtVk95dk9LdUpfd0xlS2NmRnpVWE04R2F2TzdYZTYyVng2bkpGbHlKUUc1dVpodTB5d0lxVzZCZTJBZWpaREJyMm9CQkhLc2NiSFdiUUpPOVpGX2RnUDU4YnVUYXhpQUhfOVE?oc=5",
+   "source": "Yardbarker",
+   "published": "2027-01-02T03:14:30Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
    "title": "PRE-GAME REPORT: Oilers at Red Wings",
-   "url": "https://www.nhl.com/oilers/news/pre-game-report-oilers-at-red-wings-01-02-26",
-   "source": "EdmontonOilers.com",
-   "published": "2027-01-02T02:24:12.698Z",
-   "snippet": "The Edmonton Oilers continue their six-game road trip on Saturday afternoon with their first game of 2027 at Little Caesars Arena against the Detroit Red Wings. You can watch the game live…"
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUDczcHRQZHhYMjJQZzFnTHFwYl9pWjdWc0xULW1MSDhfS1lqc0dXaWJIajBHYzB3UDNJci1IN0lXXy1FMjFscFR5OEZKR3JWZGJvZHJmclFTZHBOMlh6ejlJTFFxZUo0eDdMMW81VUxkRmpqUE1HZHpmUFR3LWpmSjRR?oc=5",
+   "source": "NHL.com",
+   "published": "2027-01-02T02:34:21Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Edmonton Oilers at Dallas Stars - NHL Game Summary - Mar 12, 2026",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNY0RhUl84eGYwQXN4UFlELVlyQVU1SW44YWJHU0wyUVZqbXN1LVZBN25Jb1dIUi04ckNfajNldVdObmFuOHVuWDd4REpvUTl4RHRiMW9tUEVZQlZQNzN3VXI1cVdqbjRDM2R1N094OXBKaXA2YWg5UHdERXNnd0NYeVlQZzBqUkRNUmh4ZnBzSUQ3YzhHT2xGa21HaFNFYzU3eGo4cm1yLXdreXRqY3ZtNjNpeG9fVUlpNFdLVkREb1lsdl9paWNaeHVtaFpKWXNQdUQ3MFBvOE50RXFTc3ZmQjlQdGJLbUpEMmtCakl3?oc=5",
+   "source": "USA Today",
+   "published": "2027-01-02T01:34:45Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Is Matt Savoie Running Out Of Runway As Part Of Babcock's Oilers?",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZm16WmgwdW9vY0loN2NyMDlYdk11SzNrRkgyN0EwajRValY0QlNyb1k1WVd1U3lic21Kb1FSOXNQYlNMZTlMbFNsWkY1bDZ0a1hxbkxnVkJ3alB0SS1UNnBMbEZtV0RXNzhodUJrU0E3OVhJN0J1eEVxNFRIYW4yVm55dERySzhvYktTZGdkZF9PUkVENUlQV0ZzYlFKTTZNVzdYcDVNY0g0SDM4U3h1NG40Zkg4ZVNsc1E?oc=5",
+   "source": "The Hockey News",
+   "published": "2027-01-02T00:59:52Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "McDavid, Johnston, Celebrini named NHL’s stars of the month for December",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaTBqRkFGblBDQnR0VnBFcU9YQW9vWXNIMVBmZE5mbW1pNWt1Zm5kVWRZcHJtNGNSOGhrajhyd3NNTzFUbUFaRHN3bHVXTEpUNzNiZndWc3VXekNzdkdtRzZIY1lSRFVWVmZqbUZTYUNERHVQWjctbVNQVWRkVTNiSjF4QXhDRXBmTzFGQ3puYXVlQU01a0p3YXRRdUF3V2tFeEM4NHhKMU52bFZDVjlF?oc=5",
+   "source": "Fraser Valley Today",
+   "published": "2027-01-01T22:57:56Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Devon Levi breaks his silence on his breakout run with the Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1VHdOYi14cmV5VnhtMGFWcnlnb1BFMkQ4MkFDTHJMMXVRTmsxN3pTdmJ1XzVrYTYwU1kyQS1TcThabGlFS0N6NjBwSGdDN2ZtRGctb0dnRTNnUVo0VHk2VA?oc=5",
+   "source": "Markerzone.com",
+   "published": "2027-01-01T22:23:14Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Another tall task awaits Red Wings as Oilers roll into town",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGxhd2JoWlFNRDhTcXlHMUVyY29SQTJDaDlsQUNqdUtnNWd1QWJqZG5IcnZPcE9LQk1lcjlWVm5IaFdUcjUzMXVtazBsaGVGNEtCTmhHT3lWaUtuTjBHUkJUSGIwZ2pObDFaNkNCaUl0aVBwcURFYzdCVXp0UGpzUnI5NnowZlF3Sk82aWhRUnNISk1TV2p1OA?oc=5",
+   "source": "Field Level Media",
+   "published": "2027-01-01T21:42:52Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "A 29-9-4 start, Darnell Nurse’s trade and Mike Babcock’s hiring: The Oilers’ biggest stories of 2026",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcmZuZzU0eHI5VTFDRjhZLTZRWnY4RlhSblpVYVVzSzNQa285M1hrZXd1VUV3alZpTmkwdXZrRWxFR3VaVzVvZk4xTUxXX2I2cTk1VDdxU1NZVmJuaFdnandvYlpfQWxMWW9wTElHc25Ea2p2RlI4N0I2U0hTZUh3SkZHeEVkVVFhcHFhWDRMOG9GVWF5X21uSkNDdTJHcVAwNGZ2dnF3?oc=5",
+   "source": "Oilers Nation",
+   "published": "2027-01-01T21:00:00Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "‘We don’t have it yet’: Babcock nails the reality of 2026-27 Edmonton Oilers",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGdUWTI1a0dVM3ZRREk4ZVVHVmhHdzF5ZFNnU3RfLVBQZGFlalZVMnNYYVRRRFhjMEpDS2ZMVzRUMF9NcjhhT2liRG9ocE52dkYwYWpqMmpBMTltWkZFV2E5bWZYbW9kYWZUb3h3TklNUGJGaklJLUdQTWdLNzFXaTQxd3pPbko3d0hyRUJLcjBlbDNxTm9uRlR2YkF4akNnN0RxbXpfaVZjUEE0alRn?oc=5",
+   "source": "Edmonton Journal",
+   "published": "2027-01-01T20:59:18Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers injury update: Zach Hyman could skate with team again next week, return in February",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVpwOWZBUlRVVktldkJ1NGVYLWlsZjFxQXdrQnpad0gwZThmbjJyMUdPWDBPUlVlUjJLRjcwUGJUVEtHd0VDYkdOOC1NQ3llMmdhdjVxNWlpZjhQZWpCOVgyMW9yTDBXbjJXcnVFaTBPTUJBNkpTQXdQV2cxVHF6Q0huLUVBN1MwaGl1NTlYRQ?oc=5",
+   "source": "Oilers Nation",
+   "published": "2027-01-01T20:35:00Z",
+   "snippet": "",
+   "via": "google"
   },
   {
    "title": "Oilers at Red Wings projected lineups",
-   "url": "https://www.nhl.com/news/edmonton-oilers-detroit-red-wings-game-preview-january-2-2027",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZVJKLW9nUkhYMmZQUjMzeEs1ZnN4bU5EaW8wNkVKSlZENkZMVWtINzhDdGp6b0VVeU85dThGeTBVNmhSeGhpVnZlWDBJQ05Fb2ZuUjF2ZXgxUzFPdVJYbzNmeWItLUpSX1NOQ0ZFMnRPNEZ5TTQzMWs1dWhac2FLeUUyMnB4bHBqRHp3aEZvWQ?oc=5",
    "source": "NHL.com",
-   "published": "2027-01-01T20:06:54.603Z",
-   "snippet": "OILERS (29-9-4) at RED WINGS (15-21-5) 3:30 p.m. ET; DSN, SN Oilers projected lineup Vasily Podkolzin -- Connor McDavid -- Leon Draisaitl Colton Dach -- Ryan Nugent-Hopkins -- Kasperi…"
+   "published": "2027-01-01T20:12:44Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Oilers’ Potential Kucherov Addition Could Put McDavid’s Future at Risk",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUHBXQi1EOXBQdUthcTh0cVN2Y21Rb192cVVaS2lMQ3NiWTE0cHZHeVlJVjBCTDdfQ24yQ1FEME9BRU1oRHZVRDdOZEVneVFHRE5hM0RRYm5CVFFpVmtwbUMzRTF5dWR6d3ktMHVYVkhVRTFJa18zbkgzOTdiVk5ieU9YV0dzNzFRN2oyWHJsOFVJc1BhVjB0bnpLNE9nXzZfTk41Ql9VTlNRV1VaWm1TS0tWZC1NVDNGM2tRMWxCZlB1RXkyRHc?oc=5",
+   "source": "The Hockey News",
+   "published": "2027-01-01T20:08:29Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Potential Trade Targets for the Edmonton Oilers, and It’s on Quinn Hughes’ Time and Terms",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRFdGUFpvNFFNNVhJZmV4UDRGNXNZdHEwd21xR3NfUG5UMFA5anlyUy1Jdm9wbng0TlNaMG1pamptVGlmN0Z1dXdIeTdVZXJib1FPS1pDRWdOeklORnhNNVR1NG1BYVlNS1I2VVoyZnNZeHFNLUJ5R25MTGsyV1FDS1FudDdmZE5vSjF1cHVEeUpOdTBpcVJTMWZZTkFyOHh5a08yWVgwY2pGWno4MkJEdWVtaFdQTmlQSjJGQw?oc=5",
+   "source": "NHLRumors.com",
+   "published": "2027-01-01T20:00:01Z",
+   "snippet": "",
+   "via": "google"
+  },
+  {
+   "title": "Connor McDavid leads NHL stars of the month",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbGNQcWN6bWhCUjBhazU4VXA4YXhCYlY3THhDMGpiVlJURzhnZTVaZTB3SG95STBzVHQ2X0xieFdJb1JkaTcwd1Z3djZiTTJGbEJTdTI5QUlMci1DR2l3SmJmbkFUZXB2VTJNVUJWVlAzM1NmczNfZEI3NjRHcWdISkYxemYtS2s?oc=5",
+   "source": "Global News",
+   "published": "2027-01-01T19:51:56Z",
+   "snippet": "",
+   "via": "google"
   },
   {
    "title": "RELEASE: McDavid named NHL's First Star of the Month for December",
@@ -88,8 +218,8 @@
   },
   {
    "title": "Ovechkin gets 1,700th career point in Capitals win against Oilers",
-   "url": "https://www.nhl.com/oilers/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026-x7095",
-   "source": "EdmontonOilers.com",
+   "url": "https://www.nhl.com/news/edmonton-oilers-washington-capitals-game-recap-december-28-2026",
+   "source": "NHL.com",
    "published": "2026-12-29T04:23:00Z",
    "snippet": "WASHINGTON -- Alex Ovechkin picked up his 1,700th NHL point on Jakob Chychrun’s go-ahead goal early in the third period and the Washington Capitals defeated the Edmonton Oilers 4-2 at…"
   },
@@ -148,27 +278,6 @@
    "source": "NHL.com",
    "published": "2026-12-25T05:00:00Z",
    "snippet": "EDMONTON -- Connor McDavid has fond recollections of Christmas tournaments growing up, but the upcoming Ben's Cup holds special meaning to the Edmonton Oilers captain, as well as the city's…"
-  },
-  {
-   "title": "WORLD JUNIORS: Oilers prospects to watch at 2027 World Juniors",
-   "url": "https://www.nhl.com/oilers/news/world-juniors-oilers-prospects-to-watch-at-2027-world-juniors",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-22T20:37:16.006Z",
-   "snippet": "EDMONTON, AB – There will be no shortage of Edmonton Oilers prospects to keep an eye on at this year’s 2027 World Juniors, taking place Dec. 26-Jan. 5 at Rogers Place in Edmonton and…"
-  },
-  {
-   "title": "Vote in the Oilers for this year’s All-Star Game",
-   "url": "https://www.nhl.com/oilers/news/vote-in-the-oilers-for-this-year-s-nhl-all-star-game",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-22T18:52:44.33Z",
-   "snippet": "EDMONTON, AB – Now is the time to cast your vote to see the Edmonton Oilers well-represented at this season's NHL All-Star Game. Being held on Feb. 6 at UBS Arena on Long Island this…"
-  },
-  {
-   "title": "RELEASE: Oilers activate Janmark from LTIR, loan Tomkins to Condors",
-   "url": "https://www.nhl.com/oilers/news/release-oilers-activate-mattias-janmark-from-ltir-loan-tomkins-to-condors",
-   "source": "EdmontonOilers.com",
-   "published": "2026-12-21T15:55:13.552Z",
-   "snippet": "EDMONTON, AB – The Edmonton Oilers have activated forward Mattias Janmark off Long Term Injured Reserve (LTIR) and loaned goaltender Matt Tomkins to the AHL's Bakersfield Condors, the team…"
   }
  ]
 }
